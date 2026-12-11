@@ -202,26 +202,20 @@ nav:
       - gnomAD: Projects_gnomAD.md
     - AI: 
       - AI: AI.md 
-      - Agent: AI_Agent.md
-      - Auto_research: AI_Auto_research.md
-      - Benchmark: AI_Benchmark.md
-      - Clinical_EHR: AI_Clinical_EHR.md
-      - Coding: AI_Coding.md
-      - Datasets:
-        - Clinical_EHR: AI_Datasets_Clinical_EHR.md
-        - Health_Survey: AI_Datasets_Health_Survey.md
-        - Physiological_Signals: AI_Datasets_Physiological_Signals.md
-      - Drug_discovery: AI_Drug_discovery.md
-      - GWAS:
-        - Imaging_GWAS: AI_GWAS_Imaging_GWAS.md
-        - Methods: AI_GWAS_Methods.md
-        - Phenotyping: AI_GWAS_Phenotyping.md
-        - Post_GWAS: AI_GWAS_Post_GWAS.md
-        - Review: AI_GWAS_Review.md
-      - Genomic_language_model: AI_Genomic_language_model.md
-      - Imaging: AI_Imaging.md
-      - Major_model_series: AI_Major_model_series.md
-      - Multimodal: AI_Multimodal.md
-      - Protein: AI_Protein.md
-      - Regulatory_model: AI_Regulatory_model.md
-      - Single_cell: AI_Single_cell.md
+      - Development:
+        - Genomic_language_model: AI_Development_Genomic_language_model.md
+        - Sequence_to_function: AI_Development_Sequence_to_function.md
+        - Protein: AI_Development_Protein.md
+        - Single_cell: AI_Development_Single_cell.md
+        - Benchmark: AI_Development_Benchmark.md
+      - Application:
+        - GWAS: AI_Application_GWAS.md
+        - Variant_interpretation: AI_Application_Variant_interpretation.md
+        - Agents: AI_Application_Agents.md
+      - Clinical_multimodal:
+        - Pathology: AI_Clinical_multimodal_Pathology.md
+        - Clinical_EHR: AI_Clinical_multimodal_Clinical_EHR.md
+        - Physiological_signals: AI_Clinical_multimodal_Physiological_signals.md
+        - Health_survey: AI_Clinical_multimodal_Health_survey.md
+        - Chemistry_drug: AI_Clinical_multimodal_Chemistry_drug.md
+        - Research_automation: AI_Clinical_multimodal_Research_automation.md

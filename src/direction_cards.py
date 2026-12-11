@@ -14,7 +14,7 @@ _SECTION_DIRECTION: dict[str, str] = {
     "AI": """\
 **AI in Genomics & Biomedical Research**
 
-The AI tab tracks the intersection of artificial intelligence with human genomics and biomedical discovery. Key trajectories:
+The AI tab tracks the intersection of artificial intelligence with human genomics, in three parts: **Development** (models built on genomic and molecular data), **Application** (AI that answers a genetic question, from GWAS to variant interpretation and agents), and **Clinical & multimodal** (pathology, clinical records, signals and surveys, chemistry and research automation, where these meet GWAS as phenotypes upstream or as interpretation, prediction and translation downstream). Key trajectories:
 
 - **Genomic foundation models** (DNA/RNA): From BPE-based tokenisers (DNABERT, Ji *et al.* PMID 33542176, *Bioinformatics* 2021) to reverse-complement equivariant architectures (HyenaDNA, Nguyen *et al.* *NeurIPS* 2023; Caduceus, Schiff *et al.* *NeurIPS* 2024) to whole-genome autoregressive models (Evo 2, Brixi *et al.* PMID 39664581, *Science* 2025; Genos, Arora *et al.* *bioRxiv* 2025). Scaling trend: kilo-base → mega-base context windows, single-species → cross-species generalization.
 
@@ -46,10 +46,15 @@ Methods for detecting and characterizing gene–environment interactions (G×E) 
 
 Trend: from single-environment cross-sectional scans → multi-environment, multi-ancestry, and longitudinal frameworks integrated with biobank-scale analysis.
 """,
-    ("AI", "GWAS"): """\
+}
+
+# ── Subtopic-level direction cards ─────────────────────────────────────────
+
+_SUBTOPIC_DIRECTION: dict[tuple[str, str, str], str] = {
+    ("AI", "Application", "GWAS"): """\
 **AI-enhanced GWAS**
 
-The GWAS topic within AI covers methods that use machine learning to boost genome-wide association studies. Main trajectories:
+This page covers methods that use machine learning to boost genome-wide association studies. Main trajectories:
 
 - **Imaging GWAS**: Early work applied supervised CNNs (U-Net, ResNet) to medical images for trait quantification and GWAS (Haas PMID 34957434, *Cell Genomics* 2021; Khurshid PMID 36944631, *Nat Commun* 2023). Recent work uses self-supervised contrastive learning to bypass manual annotation, running GWAS directly on image embeddings (iGWAS, Kirchler *et al.* PMID 39020183, *Nature Genetics* 2024).
 
@@ -61,7 +66,7 @@ The GWAS topic within AI covers methods that use machine learning to boost genom
 
 - **Methodology reviews**: Causal ML for single-cell genomics (Tejada-Lapuerta *et al.* PMID 40336376, *Nat Genet* 2025).
 """,
-    ("AI", "Imaging"): """\
+    ("AI", "Clinical_multimodal", "Pathology"): """\
 **Pathology & Medical Imaging Foundation Models**
 
 Rapidly growing since 2024. Models for computational pathology that learn from millions of whole-slide images:
@@ -72,7 +77,7 @@ Rapidly growing since 2024. Models for computational pathology that learn from m
 
 Trend: from single-modal patch-level models → multimodal whole-slide understanding with clinical context.
 """,
-    ("AI", "Genomic_language_model"): """\
+    ("AI", "Development", "Genomic_language_model"): """\
 **DNA/RNA Foundation Models**
 
 Genomic language models that learn representations of DNA sequence for variant effect prediction and genome annotation:
@@ -83,18 +88,17 @@ Genomic language models that learn representations of DNA sequence for variant e
 
 Scaling trajectory: context from 512bp → 1M+ bp, training from single genomes → whole-genome alignments → cross-species.
 """,
-    ("AI", "Agent"): """\
+    ("AI", "Application", "Agents"): """\
 **Biomedical AI Agents**
 
 LLM-powered agents designed for biomedical knowledge tasks, from diagnosis to experiment automation:
 
-- **Diagnostic agents**: Knowledge-driven systems combining LLMs with curated databases and APIs for rare disease diagnosis (AI-MARRVEL, Mao *et al.* PMID 39631886, *NEJM AI* 2024; MARRVEL-MCP, Mao *et al.* *AJHG* 2026).
-- **Multi-agent frameworks**: Self-evolving systems that learn to use diverse biomedical tools (BioMedAgent, Wang *et al.* *Nat Mach Intell* 2026). Specialized agents for gene editing (CRISPR-GPT, Huang *et al.* *Nat Commun* 2026) and rare disease (DeepRare, Chen *et al.* *Nat Med* 2026).
-- **Domain-general platforms**: Open-source, local-first frameworks (OpenClaw, Hermes Agent) vs. cloud-based commercial solutions.
+- **Diagnostic agents** for rare disease (AI-MARRVEL, MARRVEL-MCP, DeepRare) are listed under Variant interpretation.
+- **Multi-agent frameworks**: Self-evolving systems that learn to use diverse biomedical tools (BioMedAgent, Wang *et al.* *Nat Mach Intell* 2026). Specialized agents for gene editing (CRISPR-GPT, Huang *et al.* *Nat Commun* 2026).
 
 Trend: from single-purpose chatbots → modular multi-agent systems with tool-use → self-evolving scientific agents.
 """,
-    ("AI", "Auto_research"): """\
+    ("AI", "Clinical_multimodal", "Research_automation"): """\
 **Autonomous Scientific Discovery**
 
 AI systems that autonomously conduct research — generating hypotheses, designing experiments, and validating results:
@@ -105,7 +109,7 @@ AI systems that autonomously conduct research — generating hypotheses, designi
 
 Trend: from assistive → autonomous, from specialized domains → general-purpose scientific discovery.
 """,
-    ("AI", "Regulatory_model"): """\
+    ("AI", "Development", "Sequence_to_function"): """\
 **Gene Regulation Prediction Models**
 
 Deep learning models predicting molecular phenotypes from DNA sequence:
@@ -115,49 +119,6 @@ Deep learning models predicting molecular phenotypes from DNA sequence:
 - **Cell-type resolution** (2025): Tissue- and cell-type-specific expression prediction with improved positional encoding (Borzoi, Linder *et al.* PMID 39704929, *Nat Genet* 2025; Flashzoi, Linder *et al.* *Nat Genet* 2025).
 
 Trend: 1kb → 200kb context, tissue-average → cell-type-specific, static → condition-aware.
-""",
-}
-
-# ── Subtopic-level direction cards ─────────────────────────────────────────
-
-_SUBTOPIC_DIRECTION: dict[tuple[str, str, str], str] = {
-    ("AI", "GWAS", "Imaging_GWAS"): """\
-**Image-based Phenotyping for GWAS**
-
-Methods using computer vision to extract quantitative traits from medical images for genetic association:
-
-- **Supervised CNNs** (2021-2023): U-Net-based segmentation of organs (Liu PMID 34128465, *eLife* 2021), ResNet transferred from ImageNet for trait regression (Haas PMID 34957434, *Cell Genomics* 2021; Pirruccello PMID 35637384, *Nat Genet* 2022; Khurshid PMID 36944631, *Nat Commun* 2023).
-- **Self-supervised** (2024): Contrastive learning (SimCLR-style CNN encoder) enabling GWAS directly from image embeddings without manual trait definition (iGWAS, Kirchler *et al.* PMID 39020183, *Nat Genet* 2024).
-
-Trend: supervised organ-specific CNNs → self-supervised whole-image representation learning.
-""",
-    ("AI", "GWAS", "Methods"): """\
-**AI-enhanced GWAS Methods**
-
-Machine learning approaches that improve statistical power or discover novel genetic architecture:
-
-- **Non-linear covariate adjustment** using deep neural networks (DeepNull, Hormozdiari *et al.* PMID 36195755, *Nat Commun* 2022).
-- **Neural network-based association tests** with built-in epistasis detection (GWANN, Holzinger *et al.* PMID 38918402, *Nat Genet* 2024).
-- **Transformer models** for discovering trait-relevant genetic variants by learning from summary statistics (InsightGWAS, Song *et al.* *bioRxiv* 2025).
-- **Power-boosting methods** that combine multiple association statistics (Quickdraws, Shi *et al.* *Nat Genet* 2025).
-""",
-    ("AI", "GWAS", "Phenotyping"): """\
-**AI-driven Phenotype Extraction**
-
-ML methods that create or enhance phenotypes from clinical data for GWAS:
-
-- **Ensemble ML** using biomarkers and multimodal features for case ascertainment (MILTON, Garg *et al.* PMID 39471869, *Nat Genet* 2024).
-- **Synthetic surrogates** enabling GWAS on imputed phenotypes (SynSurr, McCaw *et al.* PMID 39468299, *Nat Genet* 2024).
-- **Multimodal topic models** integrating diagnosis codes, medications, and genetics (MixEHR-SAGE, Cui *et al.* PMID 39843619, *Nat Med* 2026).
-""",
-    ("AI", "GWAS", "Post_GWAS"): """\
-**AI for Post-GWAS Interpretation**
-
-ML tools that translate GWAS loci into biological mechanism:
-
-- **Gene prioritization**: Learning trait-relevant gene features from GWAS summary statistics and functional genomics data (PoPS, Weeks *et al.* PMID 37106029, *Nat Genet* 2023). Uses polygenic enrichment to rank genes at GWAS loci.
-
-Current frontier: integrating single-cell and spatial data with GWAS signals for cell-type-specific interpretation.
 """,
 }
 

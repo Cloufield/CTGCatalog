@@ -570,8 +570,6 @@ def configure_table_columns(df_combined, filename):
             sort_cols = ["STAGE_ORDER", "NAME"]
     elif _is_journals_catalog_doc(filename):
         table_columns = ["NAME", "ENTRY_COUNT"]
-    elif "AI_Coding" in filename or "AI_Major_model_series" in filename:
-        table_columns = ["NAME", "COMPANY", "URL", "DESCRIPTION"]
     else:
         table_columns = ["NAME","CITATION","YEAR"]
 

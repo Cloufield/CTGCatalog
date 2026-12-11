@@ -141,6 +141,29 @@ _POPGEN_TOPIC = "Population_Genetics"
 _POPGEN_NAV_TITLE = "Population Genetics"
 _POPGEN_HUB_BASENAME = "Population_Genetics"
 
+# Reading order for topics/subtopics that should not sort alphabetically (others follow, A-Z).
+_NAV_ORDER: dict[str, list[str]] = {
+    "AI": [
+        "Development",
+        "Genomic_language_model", "Sequence_to_function", "Protein", "Single_cell", "Benchmark",
+        "Application",
+        "GWAS", "Variant_interpretation", "Agents",
+        "Clinical_multimodal",
+        "Pathology", "Clinical_EHR", "Physiological_signals", "Health_survey",
+        "Chemistry_drug", "Research_automation",
+    ],
+}
+
+
+def _order_paths(section: str, path_df):
+    order = _NAV_ORDER.get(section)
+    if not order:
+        return path_df
+    rank = {name: i for i, name in enumerate(order)}
+    key = lambda col: col.map(lambda v: (rank.get(v, len(rank)), v))
+    return path_df.sort_values(["TOPIC", "SUBTOPIC"], key=key).reset_index(drop=True)
+
+
 # SECTION stays "Tools" in JSON; Material tab and hub heading use this label (page remains Tools.md).
 _TOOLS_NAV_TITLE = "GWAS Tools"
 
@@ -168,7 +191,9 @@ _SECTION_HUB_LEADS: dict[str, str] = {
         "Major programs and reference resources (e.g. 1000 Genomes, UK Biobank, GTEx) with phased or versioned pages."
     ),
     "AI": (
-        "Genomic models, agents, and AI-assisted tooling for genomics and variant interpretation."
+        "AI in genomics in three parts: Development (models built on genomic and molecular data), "
+        "Application (AI that answers a genetic question), and Clinical & multimodal "
+        "(pathology, clinical records, signals and surveys, where they meet GWAS)."
     ),
 }
 
@@ -294,6 +319,7 @@ def write_mkdcos(
         path_df = df_dir.groupby(folder_cols).count().reset_index()
         path_df["PATH"] = path_df[folder_cols].apply(lambda x: format_path(x), axis=1)
         path_df["LEVEL"] = path_df[folder_cols].apply(lambda x: format_level(x), axis=1)
+        path_df = _order_paths(nav_map_key, path_df)
 
         level_root_dic = {col: [] for col in folder_cols}
         level_count = path_df.loc[path_df["LEVEL"] == 4, :].groupby("TOPIC")["PATH"].count()

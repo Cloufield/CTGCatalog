@@ -202,7 +202,7 @@ _HOMEPAGE_INTRO = """# Complex Trait Genetics Catalog
 <a class="catalog-home-card-link" href="AI/">
 <p><span class="catalog-card-icon" aria-hidden="true">🤖</span> <strong>AI</strong></p>
 <hr>
-<p>Biomedical AI agents and related tooling.</p>
+<p>Genomic models, AI for GWAS and variant interpretation, and clinical &amp; multimodal resources.</p>
 </a>
 </li>
 <li>
@@ -322,15 +322,15 @@ def write_catalog_statistics_page(t: pd.DataFrame) -> None:
     if ai_sec.empty:
         counts = pd.DataFrame(columns=["Field", "Category", "Count"])
     else:
-        ai_sec["CATEGORY"] = ai_sec["CATEGORY"].fillna("MISC")
+        ai_sec["SUBTOPIC"] = ai_sec["SUBTOPIC"].fillna("MISC")
         counts = (
-            ai_sec[["TOPIC", "NAME", "CATEGORY"]]
-            .groupby(["TOPIC", "CATEGORY"])
+            ai_sec[["TOPIC", "NAME", "SUBTOPIC"]]
+            .groupby(["TOPIC", "SUBTOPIC"])
             .count()
             .reset_index()
         )
         counts = counts.rename(
-            columns={"TOPIC": "Field", "NAME": "Count", "CATEGORY": "Category"}
+            columns={"TOPIC": "Field", "NAME": "Count", "SUBTOPIC": "Category"}
         )
 
     with open(path, "a") as f:
