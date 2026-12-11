@@ -1,0 +1,305 @@
+/*
+ * GWASLab shared theme: palette tokens (--academic-*), header, tabs, reading
+ * typography, sidebars. Loaded before each site's own extra.css.
+ *
+ * Source of truth: gwaslab-blog docs/stylesheets/gwaslab-theme.css.
+ * CTGCatalog carries a byte-identical copy; edit here, then copy over.
+ */
+
+
+:root > * {
+  --academic-ink: #1f2933;
+  --academic-muted: #64717d;
+  --academic-accent: #3d5f80;
+  --academic-accent-soft: #edf2f6;
+  --academic-surface: #ffffff;
+  --academic-surface-alt: #f7f8f8;
+  --academic-border: #dfe4e8;
+  --academic-radius: 0.45rem;
+}
+
+[data-md-color-scheme="slate"] {
+  --md-default-bg-color: #15191d;
+  --academic-ink: #e4e8eb;
+  --academic-muted: #aab3bb;
+  --academic-accent: #9bb7cf;
+  --academic-accent-soft: #242c33;
+  --academic-surface: #1b2025;
+  --academic-surface-alt: #20262b;
+  --academic-border: #343c43;
+}
+
+html {
+  font-size: 100%;
+}
+
+@media screen and (min-width: 100em) {
+  html {
+    font-size: 100%;
+  }
+}
+
+@media screen and (min-width: 125em) {
+  html {
+    font-size: 100%;
+  }
+}
+
+body {
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+
+.md-grid {
+  max-width: 1380px;
+}
+
+/* Header and tabs */
+
+.md-header {
+  color: var(--academic-ink);
+  background: var(--academic-surface);
+  border-bottom: 1px solid var(--academic-border);
+  box-shadow: none;
+}
+
+.md-header .md-header__title,
+.md-header .md-header__button,
+.md-header .md-search__icon {
+  color: var(--academic-ink);
+}
+
+.md-header__title {
+  font-family: Georgia, "Noto Serif SC", "Songti SC", serif;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+}
+
+.md-tabs {
+  overflow-y: hidden;
+  background: color-mix(in srgb, var(--academic-surface) 95%, transparent);
+  /* bottom rule drawn inside the bar so the active marker can sit on it */
+  border-bottom: 0;
+  box-shadow: inset 0 -1px 0 var(--academic-border);
+  backdrop-filter: blur(10px);
+}
+
+.md-tabs__list {
+  overflow-y: hidden;
+}
+
+.md-tabs__list {
+  gap: 0.1rem;
+}
+
+.md-tabs__item {
+  position: relative;
+  height: 2.6rem;
+}
+
+.md-tabs__link {
+  position: relative;
+  margin-top: 0.75rem;
+  padding-inline: 0.45rem;
+  color: var(--academic-muted);
+  font-size: 0.75rem;
+  font-weight: 500;
+  opacity: 1;
+}
+
+.md-tabs__link:hover,
+.md-tabs__item--active .md-tabs__link,
+.md-tabs__link--active {
+  color: var(--academic-ink);
+}
+
+.md-tabs__item--active .md-tabs__link,
+.md-tabs__link--active {
+  font-weight: 650;
+}
+
+.md-tabs__item--active::after,
+.md-tabs__item:has(> .md-tabs__link--active)::after {
+  position: absolute;
+  right: 0.45rem;
+  bottom: 0;
+  left: 0.45rem;
+  height: 2px;
+  background: var(--academic-accent);
+  content: "";
+}
+
+/* Reading pages */
+
+.md-content__inner {
+  padding-top: 1.35rem;
+  padding-bottom: 3rem;
+}
+
+.md-typeset {
+  color: var(--academic-ink);
+  font-size: 0.875rem;
+  line-height: 1.65;
+}
+
+.md-typeset h1,
+.md-typeset h2,
+.md-typeset h3 {
+  color: var(--academic-ink);
+  font-family: Georgia, "Noto Serif SC", "Songti SC", serif;
+  letter-spacing: -0.018em;
+  overflow-wrap: anywhere;
+}
+
+.md-typeset h1 {
+  margin-bottom: 0.7rem;
+  font-size: clamp(1.35rem, 2.2vw, 1.6rem);
+  line-height: 1.25;
+}
+
+.md-typeset h2 {
+  margin-top: 1.55rem;
+  padding-bottom: 0.3rem;
+  font-size: 1.2em;
+  border-bottom: 1px solid var(--academic-border);
+}
+
+.md-typeset .gwaslab-spacer {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  margin: 1.8rem 0;
+  color: var(--academic-accent);
+  user-select: none;
+}
+
+.md-typeset .gwaslab-spacer::before,
+.md-typeset .gwaslab-spacer::after {
+  flex: 1 1 auto;
+  height: 1px;
+  background: var(--academic-border);
+  content: "";
+}
+
+.md-typeset .gwaslab-spacer span {
+  font-family: Georgia, "Noto Serif SC", "Songti SC", serif;
+  font-size: 0.72rem;
+  font-weight: 650;
+  letter-spacing: 0.12em;
+}
+
+.md-typeset a:not(.md-button) {
+  color: var(--academic-accent);
+  text-decoration-color: color-mix(in srgb, var(--academic-accent) 35%, transparent);
+  text-underline-offset: 0.16em;
+}
+
+.md-typeset blockquote {
+  border-left: 2px solid var(--academic-accent);
+  background: var(--academic-surface-alt);
+}
+
+.md-typeset table:not([class]) {
+  border-radius: var(--academic-radius);
+  box-shadow: 0 0 0 1px var(--academic-border);
+  overflow: hidden;
+}
+
+.md-typeset table:not([class]) th {
+  background: var(--academic-surface-alt);
+}
+
+.md-typeset pre > code {
+  border-radius: var(--academic-radius);
+}
+
+.md-button {
+  border-radius: 0;
+  font-weight: 600;
+}
+
+.md-button--primary {
+  border-color: var(--academic-accent) !important;
+  background: var(--academic-accent) !important;
+}
+
+.md-typeset .md-button,
+.md-typeset .md-button--primary {
+  border-radius: 0;
+}
+
+.md-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin: 0 0 1.15rem;
+}
+
+.md-typeset .md-tag,
+.md-tag {
+  border-radius: 0;
+  border: 1px solid var(--academic-border);
+  background: transparent;
+  color: var(--academic-muted);
+  padding: 0.08em 0.5em;
+  font-size: 0.68rem;
+  font-weight: 650;
+  letter-spacing: 0.04em;
+  line-height: 1.6;
+}
+
+.md-typeset .md-tag--type,
+.md-tag--type {
+  border-color: var(--academic-accent);
+  background: var(--academic-accent-soft);
+  color: var(--academic-accent);
+}
+
+/* Sidebars and breadcrumbs */
+
+.md-sidebar__scrollwrap {
+  scrollbar-width: thin;
+}
+
+.md-nav__link {
+  white-space: normal;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+.md-nav--primary .md-nav__item {
+  font-size: 0.75rem;
+}
+
+.md-nav--primary .md-nav__title {
+  color: var(--academic-ink);
+  font-weight: 650;
+}
+
+.md-nav__link--active {
+  color: var(--academic-accent);
+  font-weight: 650;
+}
+
+.md-nav--secondary {
+  border-left: 1px solid var(--academic-border);
+}
+
+.md-path {
+  color: var(--academic-muted);
+}
+
+
+/* Responsive */
+
+@media screen and (min-width: 60em) {
+  .md-tabs {
+    display: block;
+  }
+}
+
+@media screen and (max-width: 44.984375em) {
+  .md-content__inner {
+    padding-top: 0.8rem;
+  }
+}

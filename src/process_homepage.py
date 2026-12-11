@@ -152,6 +152,8 @@ _HOMEPAGE_INTRO = """# Complex Trait Genetics Catalog
 <p>CTGCatalog is a GWAS-focused collection for complex trait genetics, including reference data, public summary statistics, software tools, related literature, and AI-related resources. It is a personal curated collection rather than an exhaustive or official resource. AI assists with curation, while all entries are reviewed and maintained manually.</p>
 </div>
 
+{catalog_map}
+
 <div class="grid cards catalog-home-cards">
 <ul>
 <li>
@@ -398,4 +400,7 @@ def write_homepage(table_and_ref: pd.DataFrame):
                 }
             )
         )
-        homepage.write(_HOMEPAGE_INTRO.format(whats_new_preview=whats_new_preview))
+        catalog_map = (Path(__file__).parent / "templates" / "catalog_map.html").read_text(encoding="utf-8")
+        homepage.write(
+            _HOMEPAGE_INTRO.format(whats_new_preview=whats_new_preview, catalog_map=catalog_map.strip())
+        )

@@ -1,28 +1,29 @@
 /*
- * Modern surfaces: cool page tint, white / ink elevated cards, indigo accent rails
- * (not flat grey). Works with Material default or custom palettes.
+ * Catalog components on top of the shared GWASLab theme (gwaslab-theme.css):
+ * surfaces, borders and accent come from --academic-* tokens; only the
+ * categorical colors (journal chart, map) are catalog-specific.
  */
 
-:root {
-  /* Fallback if `data-md-color-scheme` is missing; overridden in palette blocks below. */
-  --catalog-nav-active-fg: #0f172a;
+:root > * {
+  --catalog-nav-active-fg: var(--academic-ink);
   --catalog-radius-sm: 0;
   --catalog-radius-md: 0;
-  --catalog-radius-lg: 0;
-  --catalog-accent: #2563eb;
-  --catalog-accent-soft: rgba(37, 99, 235, 0.1);
-  --catalog-shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
-  --catalog-shadow-md: 0 4px 20px rgba(37, 99, 235, 0.1), 0 2px 6px rgba(15, 23, 42, 0.06);
-  /* light */
-  --catalog-page-bg: #f1f4fb;
-  --catalog-elevated: #ffffff;
-  --catalog-elevated-border: rgba(37, 99, 235, 0.14);
-  --catalog-divider: rgba(37, 99, 235, 0.11);
-  --catalog-table-header: #e8efff;
-  --catalog-border: var(--catalog-divider);
-  --catalog-zebra: rgba(37, 99, 235, 0.04);
-  --catalog-count-bar-bg: color-mix(in srgb, var(--catalog-accent) 34%, transparent);
-  /* Journals page: stacked bar segments by catalog SECTION */
+  --catalog-radius-lg: var(--academic-radius);
+  --catalog-accent: var(--academic-accent);
+  --catalog-accent-soft: var(--academic-accent-soft);
+  --catalog-shadow-sm: none;
+  --catalog-shadow-md: none;
+  --catalog-page-bg: var(--academic-surface);
+  --catalog-elevated: var(--academic-surface);
+  --catalog-elevated-border: var(--academic-border);
+  --catalog-divider: var(--academic-border);
+  --catalog-table-header: var(--academic-surface-alt);
+  --catalog-border: var(--academic-border);
+  --catalog-zebra: color-mix(in srgb, var(--academic-surface-alt) 70%, transparent);
+  --catalog-count-bar-bg: color-mix(in srgb, var(--catalog-accent) 30%, transparent);
+  --catalog-section-header-accent: var(--catalog-accent);
+  --catalog-sidebar-tag-accent: var(--catalog-accent);
+  /* Journals page: stacked bar segments by catalog SECTION (categorical, kept) */
   --catalog-journal-sec-tools: #1d4ed8;
   --catalog-journal-sec-sumstats: #6d28d9;
   --catalog-journal-sec-references: #0d9488;
@@ -33,25 +34,11 @@
   --catalog-journal-sec-coding: #b45309;
   --catalog-journal-sec-misc: #64748b;
   --catalog-journal-sec-unknown: #94a3b8;
-  /* Section hubs / AI / Pop gen — match journal hue family, distinct from neighbors */
   --catalog-section-accent-ai: #6d28d9;
   --catalog-section-accent-population_genetics: #0369a1;
 }
 
 [data-md-color-scheme="slate"] {
-  --catalog-nav-active-fg: var(--md-default-fg-color);
-  --catalog-accent: #7c9eff;
-  --catalog-accent-soft: rgba(124, 158, 255, 0.14);
-  --catalog-shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.45);
-  --catalog-shadow-md: 0 8px 28px rgba(0, 0, 0, 0.55);
-  --catalog-page-bg: #0b0d12;
-  --catalog-elevated: #12161f;
-  --catalog-elevated-border: rgba(124, 140, 255, 0.22);
-  --catalog-divider: rgba(124, 140, 255, 0.16);
-  --catalog-table-header: rgba(99, 102, 241, 0.18);
-  --catalog-border: var(--catalog-divider);
-  --catalog-zebra: rgba(124, 158, 255, 0.06);
-  --catalog-count-bar-bg: color-mix(in srgb, var(--catalog-accent) 42%, transparent);
   --catalog-journal-sec-tools: #60a5fa;
   --catalog-journal-sec-sumstats: #a78bfa;
   --catalog-journal-sec-references: #2dd4bf;
@@ -64,19 +51,6 @@
   --catalog-journal-sec-unknown: #cbd5e1;
   --catalog-section-accent-ai: #a78bfa;
   --catalog-section-accent-population_genetics: #38bdf8;
-  --md-default-bg-color: var(--catalog-page-bg);
-  --md-typeset-table-color: rgba(124, 140, 255, 0.14);
-  --md-footer-bg-color: #0f1219;
-  --md-footer-fg-color: #94a3b8;
-}
-
-/* Page canvas (light) */
-[data-md-color-scheme="default"] {
-  --catalog-nav-active-fg: #0f172a;
-  --md-default-bg-color: var(--catalog-page-bg);
-  --md-typeset-table-color: rgba(37, 99, 235, 0.12);
-  --md-footer-bg-color: #e4e9f4;
-  --md-footer-fg-color: #64748b;
 }
 
 /*
@@ -89,257 +63,20 @@ body:has(.md-main__inner .md-sidebar--primary[hidden]) .md-content {
   min-width: 0;
 }
 
-/*
- * Per-section accent:
- * - Page: front matter class catalog-section-<Section> on md-content__inner article.
- * - Entry cards (incl. tag pages): data-catalog-section="<Section>" on .catalog-entry-card.
- */
-article.md-content__inner.catalog-section-Biobanks,
-.catalog-entry-card[data-catalog-section="Biobanks"] {
-  --catalog-section-header-accent: var(--catalog-journal-sec-biobanks);
-}
-
-article.md-content__inner.catalog-section-Major_Databases,
-.catalog-entry-card[data-catalog-section="Major_Databases"] {
-  --catalog-section-header-accent: var(--catalog-journal-sec-sumstats);
-}
-
-article.md-content__inner.catalog-section-Sumstats,
-.catalog-entry-card[data-catalog-section="Sumstats"] {
-  --catalog-section-header-accent: var(--catalog-journal-sec-sumstats);
-}
-
-article.md-content__inner.catalog-section-Tools,
-.catalog-entry-card[data-catalog-section="Tools"] {
-  --catalog-section-header-accent: var(--catalog-journal-sec-tools);
-}
-
-article.md-content__inner.catalog-section-References,
-.catalog-entry-card[data-catalog-section="References"] {
-  --catalog-section-header-accent: var(--catalog-journal-sec-references);
-}
-
-article.md-content__inner.catalog-section-Single_Cell,
-.catalog-entry-card[data-catalog-section="Single_Cell"] {
-  --catalog-section-header-accent: var(--catalog-journal-sec-single_cell);
-}
-
-article.md-content__inner.catalog-section-Projects,
-.catalog-entry-card[data-catalog-section="Projects"] {
-  --catalog-section-header-accent: var(--catalog-journal-sec-projects);
-}
-
-article.md-content__inner.catalog-section-Journals,
-.catalog-entry-card[data-catalog-section="Journals"] {
-  --catalog-section-header-accent: var(--catalog-journal-sec-journals);
-}
-
-article.md-content__inner.catalog-section-AI,
-.catalog-entry-card[data-catalog-section="AI"] {
-  --catalog-section-header-accent: var(--catalog-section-accent-ai);
-}
-
-article.md-content__inner.catalog-section-Coding,
-.catalog-entry-card[data-catalog-section="Coding"] {
-  --catalog-section-header-accent: var(--catalog-journal-sec-coding);
-}
-
-article.md-content__inner.catalog-section-Population_Genetics,
-.catalog-entry-card[data-catalog-section="Population_Genetics"] {
-  --catalog-section-header-accent: var(--catalog-section-accent-population_genetics);
-}
-
-/* Short intro under Material page titles (section hubs + per-topic listing pages). */
+/* Short intro under page titles (section hubs + topic listing pages). */
 .md-typeset .catalog-nav-lead {
   font-size: 0.92em;
   line-height: 1.55;
-  color: var(--md-default-fg-color--lighter);
+  color: var(--academic-muted);
   margin: 0 0 1.25rem;
-  padding: 0.65rem 0.9rem;
-  border-left: 3px solid var(--catalog-section-header-accent, var(--catalog-accent));
-  background: color-mix(
-    in srgb,
-    var(--catalog-section-header-accent, var(--catalog-accent)) 16%,
-    var(--catalog-page-bg)
-  );
-  border-radius: 0 var(--catalog-radius-sm) var(--catalog-radius-sm) 0;
-}
-
-/*
- * Document title (Material h1): same “accent rail” shape as .catalog-nav-lead —
- * 3px left stripe, flat left edge, rounded right, fill mixed into page canvas.
- * Section pages: --catalog-section-header-accent on article. Tag pages: fallback --catalog-accent.
- */
-.md-typeset.md-content__inner[class*="catalog-section-"] > h1:first-child,
-.md-typeset.md-content__inner.catalog-tags-hub > h1:first-child,
-.md-typeset.md-content__inner.catalog-tag-page > h1:first-child {
-  padding: 0.65rem 0.9rem;
-  margin-bottom: 0.75rem;
-  border: none;
-  border-left: 3px solid var(--catalog-section-header-accent, var(--catalog-accent));
-  border-radius: 0 var(--catalog-radius-sm) var(--catalog-radius-sm) 0;
-  background: color-mix(
-    in srgb,
-    var(--catalog-section-header-accent, var(--catalog-accent)) 16%,
-    var(--catalog-page-bg)
-  );
-  box-shadow: none;
-}
-
-/*
- * One continuous rail when the intro lead sits directly under the page title
- * (e.g. Projects hub, topic listings, Biobanks hub — map is below the lead).
- */
-.md-typeset.md-content__inner[class*="catalog-section-"] > h1:first-child:has(+ .catalog-nav-lead),
-.md-typeset.md-content__inner.catalog-tags-hub > h1:first-child:has(+ .catalog-nav-lead),
-.md-typeset.md-content__inner.catalog-tag-page > h1:first-child:has(+ .catalog-nav-lead) {
-  margin-bottom: 0;
-  padding-bottom: 0.45rem;
-  border-radius: 0 var(--catalog-radius-sm) 0 0;
-}
-
-.md-typeset.md-content__inner[class*="catalog-section-"] > h1:first-child + .catalog-nav-lead,
-.md-typeset.md-content__inner.catalog-tags-hub > h1:first-child + .catalog-nav-lead,
-.md-typeset.md-content__inner.catalog-tag-page > h1:first-child + .catalog-nav-lead {
-  margin-top: 0;
-  margin-bottom: 1.25rem;
-  padding-top: 0.45rem;
-  border-radius: 0 0 var(--catalog-radius-sm) 0;
+  padding: 0.55rem 0.9rem;
+  border-left: 2px solid var(--academic-accent);
+  background: var(--academic-surface-alt);
 }
 
 .md-typeset .catalog-nav-lead p {
   margin: 0;
-}
-
-/*
- * Tag chips (Material tags plugin): same fill recipe as section h1 / .catalog-nav-lead.
- * Article sets --catalog-section-header-accent; sidebar is outside article, so section tint
- * for sidebar tags is driven via --catalog-sidebar-tag-accent on body (see :has rules below).
- */
-article.md-content__inner[class*="catalog-section-"] .md-tags .md-tag,
-article.md-content__inner[class*="catalog-section-"] .md-tags a.md-tag,
-.md-typeset.md-content__inner.catalog-tags-hub .md-tags .md-tag,
-.md-typeset.md-content__inner.catalog-tags-hub .md-tags a.md-tag,
-.md-typeset.md-content__inner.catalog-tag-page .md-tags .md-tag,
-.md-typeset.md-content__inner.catalog-tag-page .md-tags a.md-tag {
-  background: color-mix(
-    in srgb,
-    var(--catalog-section-header-accent, var(--catalog-accent)) 16%,
-    var(--catalog-page-bg)
-  );
-  color: var(--md-default-fg-color);
-  border-color: color-mix(
-    in srgb,
-    var(--catalog-section-header-accent, var(--catalog-accent)) 32%,
-    transparent
-  );
-}
-
-body:has(article.md-content__inner.catalog-section-Biobanks) {
-  --catalog-sidebar-tag-accent: var(--catalog-journal-sec-biobanks);
-}
-
-body:has(article.md-content__inner.catalog-section-Major_Databases) {
-  --catalog-sidebar-tag-accent: var(--catalog-journal-sec-sumstats);
-}
-
-body:has(article.md-content__inner.catalog-section-Sumstats) {
-  --catalog-sidebar-tag-accent: var(--catalog-journal-sec-sumstats);
-}
-
-body:has(article.md-content__inner.catalog-section-Tools) {
-  --catalog-sidebar-tag-accent: var(--catalog-journal-sec-tools);
-}
-
-body:has(article.md-content__inner.catalog-section-References) {
-  --catalog-sidebar-tag-accent: var(--catalog-journal-sec-references);
-}
-
-body:has(article.md-content__inner.catalog-section-Single_Cell) {
-  --catalog-sidebar-tag-accent: var(--catalog-journal-sec-single_cell);
-}
-
-body:has(article.md-content__inner.catalog-section-Projects) {
-  --catalog-sidebar-tag-accent: var(--catalog-journal-sec-projects);
-}
-
-body:has(article.md-content__inner.catalog-section-Journals) {
-  --catalog-sidebar-tag-accent: var(--catalog-journal-sec-journals);
-}
-
-body:has(article.md-content__inner.catalog-section-AI) {
-  --catalog-sidebar-tag-accent: var(--catalog-section-accent-ai);
-}
-
-body:has(article.md-content__inner.catalog-section-Coding) {
-  --catalog-sidebar-tag-accent: var(--catalog-journal-sec-coding);
-}
-
-body:has(article.md-content__inner.catalog-section-Population_Genetics) {
-  --catalog-sidebar-tag-accent: var(--catalog-section-accent-population_genetics);
-}
-
-body:has(article.md-content__inner[class*="catalog-section-"]) .md-sidebar .md-tag,
-body:has(article.md-content__inner[class*="catalog-section-"]) .md-sidebar a.md-tag {
-  background: color-mix(
-    in srgb,
-    var(--catalog-sidebar-tag-accent) 16%,
-    var(--catalog-page-bg)
-  );
-  color: var(--md-default-fg-color);
-  border-color: color-mix(in srgb, var(--catalog-sidebar-tag-accent) 32%, transparent);
-}
-
-body:has(article.md-content__inner.catalog-tags-hub) .md-sidebar .md-tag,
-body:has(article.md-content__inner.catalog-tags-hub) .md-sidebar a.md-tag,
-body:has(article.md-content__inner.catalog-tag-page) .md-sidebar .md-tag,
-body:has(article.md-content__inner.catalog-tag-page) .md-sidebar a.md-tag {
-  background: color-mix(in srgb, var(--catalog-accent) 16%, var(--catalog-page-bg));
-  color: var(--md-default-fg-color);
-  border-color: color-mix(in srgb, var(--catalog-accent) 32%, transparent);
-}
-
-/*
- * Primary sidebar active row: Material uses --md-accent-fg-color--transparent (theme blue).
- * Use the same 16% accent / page-bg mix as the section h1 and .catalog-nav-lead.
- */
-body:has(article.md-content__inner[class*="catalog-section-"]) .md-nav--primary .md-nav__item .md-nav__link--active {
-  /* !important beats Material’s .md-nav--primary … { background: var(--md-accent-fg-color--transparent) } */
-  background: color-mix(
-    in srgb,
-    var(--catalog-sidebar-tag-accent) 16%,
-    var(--catalog-page-bg)
-  ) !important;
-  color: var(--catalog-nav-active-fg) !important;
-}
-
-body:has(article.md-content__inner.catalog-tags-hub) .md-nav--primary .md-nav__item .md-nav__link--active,
-body:has(article.md-content__inner.catalog-tag-page) .md-nav--primary .md-nav__item .md-nav__link--active {
-  background: color-mix(in srgb, var(--catalog-accent) 16%, var(--catalog-page-bg)) !important;
-  color: var(--catalog-nav-active-fg) !important;
-}
-
-/* “On this page” TOC lives under primary when tabs + integrated layout; keep active row in sync. */
-body:has(article.md-content__inner[class*="catalog-section-"]) .md-nav--primary .md-nav--secondary .md-nav__link--active {
-  background: color-mix(
-    in srgb,
-    var(--catalog-sidebar-tag-accent) 16%,
-    var(--catalog-page-bg)
-  ) !important;
-  color: var(--catalog-nav-active-fg) !important;
-}
-
-body:has(article.md-content__inner.catalog-tags-hub) .md-nav--primary .md-nav--secondary .md-nav__link--active,
-body:has(article.md-content__inner.catalog-tag-page) .md-nav--primary .md-nav--secondary .md-nav__link--active {
-  background: color-mix(in srgb, var(--catalog-accent) 16%, var(--catalog-page-bg)) !important;
-  color: var(--catalog-nav-active-fg) !important;
-}
-
-/* Sidebar active row: `code` inside links keeps Material’s link color unless reset. */
-body:has(article.md-content__inner[class*="catalog-section-"]) .md-nav--primary .md-nav__link--active code,
-body:has(article.md-content__inner.catalog-tags-hub) .md-nav--primary .md-nav__link--active code,
-body:has(article.md-content__inner.catalog-tag-page) .md-nav--primary .md-nav__link--active code {
-  color: var(--catalog-nav-active-fg) !important;
+  color: inherit;
 }
 
 /* Catalog statistics page: count column bar (fills from the right, length ∝ count). */
@@ -497,141 +234,14 @@ article.md-content__inner[class*="catalog-section-"] table.catalog-stats-table t
   text-decoration: underline;
 }
 
-/* Frosted header reads on tinted page */
-[data-md-color-scheme="default"] .md-header,
-[data-md-color-scheme="default"] .md-tabs {
-  --md-primary-bg-color: rgba(255, 255, 255, 0.78);
-}
-
-[data-md-color-scheme="slate"] .md-header,
-[data-md-color-scheme="slate"] .md-tabs {
-  --md-primary-bg-color: rgba(18, 22, 31, 0.88);
-}
-
-/* Frosted header / tabs */
-.md-header {
-  backdrop-filter: saturate(180%) blur(18px);
-  -webkit-backdrop-filter: saturate(180%) blur(18px);
-  border-bottom: none;
-  box-shadow: none;
-}
-
-.md-tabs {
-  backdrop-filter: saturate(180%) blur(18px);
-  -webkit-backdrop-filter: saturate(180%) blur(18px);
-  border-bottom: 1px solid var(--catalog-border);
-  background-color: color-mix(in srgb, var(--md-primary-bg-color) 92%, transparent);
-}
-
-/* Tab labels: section tint fills the whole tab cell (link stretches to li). */
-.md-tabs .md-tabs__list {
-  align-items: stretch;
-}
-
-.md-tabs .md-tabs__item {
-  display: flex;
-  align-items: stretch;
-}
-
-/* Home tab uses `href=""`; same accent as default below (explicit for clarity). */
-.md-tabs .md-tabs__link[href=""] {
-  --catalog-tab-accent: var(--catalog-journal-sec-misc);
-}
-
-.md-tabs .md-tabs__link {
-  --catalog-tab-accent: var(--catalog-journal-sec-misc);
-  box-sizing: border-box;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex: 1 1 auto;
-  align-self: stretch;
-  width: 100%;
-  min-height: 100%;
-  margin: 0;
-  padding: 0.55rem 0.75rem;
-  border-radius: 0;
-  transition: background-color 0.15s ease, color 0.15s ease;
-  background-color: color-mix(
-    in srgb,
-    var(--catalog-tab-accent) 22%,
-    transparent
-  );
-}
-
-.md-tabs .md-tabs__link:hover {
-  background-color: color-mix(
-    in srgb,
-    var(--catalog-tab-accent) 34%,
-    transparent
-  );
-}
-
-.md-tabs .md-tabs__item--active .md-tabs__link {
-  background-color: color-mix(
-    in srgb,
-    var(--catalog-tab-accent) 48%,
-    transparent
-  );
-}
-
-.md-tabs .md-tabs__item--active .md-tabs__link:hover {
-  background-color: color-mix(
-    in srgb,
-    var(--catalog-tab-accent) 52%,
-    transparent
-  );
-}
-
-.md-tabs .md-tabs__link[href$="Biobanks/"] {
-  --catalog-tab-accent: var(--catalog-journal-sec-biobanks);
-}
-
-.md-tabs .md-tabs__link[href$="Sumstats/"] {
-  --catalog-tab-accent: var(--catalog-journal-sec-sumstats);
-}
-
-.md-tabs .md-tabs__link[href$="Tools/"] {
-  --catalog-tab-accent: var(--catalog-journal-sec-tools);
-}
-
-.md-tabs .md-tabs__link[href$="Coding/"] {
-  --catalog-tab-accent: var(--catalog-journal-sec-coding);
-}
-
-.md-tabs .md-tabs__link[href$="Population_Genetics/"] {
-  --catalog-tab-accent: var(--catalog-section-accent-population_genetics);
-}
-
-.md-tabs .md-tabs__link[href$="References/"] {
-  --catalog-tab-accent: var(--catalog-journal-sec-references);
-}
-
-.md-tabs .md-tabs__link[href$="Single_Cell/"] {
-  --catalog-tab-accent: var(--catalog-journal-sec-single_cell);
-}
-
-.md-tabs .md-tabs__link[href$="Projects/"] {
-  --catalog-tab-accent: var(--catalog-journal-sec-projects);
-}
-
-.md-tabs .md-tabs__link[href$="AI/"] {
-  --catalog-tab-accent: var(--catalog-section-accent-ai);
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .md-tabs .md-tabs__link {
-    transition: none;
-  }
-}
-
 /* Content surface */
 .md-content {
   border-radius: var(--catalog-radius-lg);
 }
 
 .md-content__inner {
-  margin: 0.5rem 0 2rem;
+  margin-top: 0.5rem;
+  margin-bottom: 2rem;
 }
 
 .md-main__inner {
@@ -1588,4 +1198,374 @@ article.md-content__inner[class*="catalog-section-"] .catalog-summary-table thea
 }
 .md-typeset .catalog-whatsnew-more a {
   font-weight: 500;
+}
+
+/* Homepage structure map (src/templates/catalog_map.html) ------------------
+ * Plain color blocks, one hue per module family; rank shown by fill depth:
+ *   core (complex trait genetics)  blue    deepest fill, white stage blocks
+ *   AI layers (dev / application)  violet  light fill
+ *   clinical & multimodal          green   light fill
+ *   browse                         neutral text
+ */
+
+.ctg-map {
+  --map-core: #2f5577;
+  --map-core-soft: #eaf0f6;
+  --map-ai: #674a8f;
+  --map-ai-soft: #f2eef8;
+  --map-clin: #2c6b5e;
+  --map-clin-soft: #e8f3ef;
+}
+
+[data-md-color-scheme="slate"] .ctg-map {
+  --map-core: #a9c3da;
+  --map-core-soft: #1f2a35;
+  --map-ai: #c3aee6;
+  --map-ai-soft: #2a2438;
+  --map-clin: #97cfc0;
+  --map-clin-soft: #1c2d29;
+}
+
+.md-typeset .ctg-map {
+  margin: 0 0 2rem;
+  font-size: 0.78rem;
+  line-height: 1.45;
+}
+
+.md-typeset .ctg-map ul,
+.md-typeset .ctg-map ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.md-typeset .ctg-map li {
+  margin: 0;
+}
+
+.md-typeset .ctg-map a {
+  text-decoration: none;
+}
+
+.md-typeset .ctg-map a:hover {
+  text-decoration: underline;
+}
+
+.md-typeset .ctg-map__eyebrow {
+  margin: 0 0 0.6rem;
+  color: var(--academic-muted);
+  font-size: 0.68rem;
+  font-weight: 650;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.ctg-map__kicker {
+  display: block;
+  color: var(--academic-muted);
+  font-size: 0.66rem;
+  font-weight: 650;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.ctg-map__note,
+.ctg-map__where {
+  color: var(--academic-muted);
+  font-size: 0.72rem;
+}
+
+/* Legend */
+.md-typeset .ctg-map__legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem 1rem;
+  margin: 0 0 0.7rem;
+  color: var(--academic-muted);
+  font-size: 0.7rem;
+}
+
+.ctg-map__legend span::before {
+  display: inline-block;
+  width: 0.65rem;
+  height: 0.65rem;
+  margin-right: 0.35rem;
+  border-radius: 2px;
+  vertical-align: -0.05rem;
+  content: "";
+}
+
+.ctg-map__legend .is-core::before { background: var(--map-core); }
+.ctg-map__legend .is-ai::before { background: var(--map-ai); }
+.ctg-map__legend .is-clin::before { background: var(--map-clin); }
+
+/* AI bands above and below the core */
+.ctg-map__band {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1.25rem;
+  padding: 0.6rem 0.85rem;
+  border-radius: var(--academic-radius);
+  background: var(--map-ai-soft);
+}
+
+.ctg-map__band-head {
+  display: flex;
+  flex-direction: column;
+  min-width: 14rem;
+}
+
+.ctg-map__band .ctg-map__kicker {
+  color: var(--map-ai);
+}
+
+/* Theme lists default to display: flow-root; the element selector wins. */
+.md-typeset .ctg-map ul.ctg-map__chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.md-typeset .ctg-map .ctg-map__chips a {
+  display: inline-block;
+  padding: 0.15rem 0.55rem;
+  border-radius: 999px;
+  background: var(--academic-surface);
+  color: var(--map-ai);
+}
+
+.md-typeset .ctg-map .ctg-map__chips a:hover {
+  background: color-mix(in srgb, var(--map-ai) 12%, var(--academic-surface));
+  text-decoration: none;
+}
+
+/* Vertical connectors between the AI bands and the core */
+.ctg-map__flow {
+  position: relative;
+  height: 1.7rem;
+  text-align: center;
+}
+
+.ctg-map__flow::before {
+  position: absolute;
+  top: 0.15rem;
+  bottom: 0.15rem;
+  left: 50%;
+  width: 1px;
+  background: var(--map-ai);
+  content: "";
+}
+
+.ctg-map__flow::after {
+  position: absolute;
+  left: calc(50% - 0.3rem);
+  color: var(--map-ai);
+  font-size: 0.6rem;
+  line-height: 1;
+}
+
+.ctg-map__flow--down::after {
+  bottom: 0;
+  content: "▼";
+}
+
+.ctg-map__flow--up::after {
+  top: 0;
+  content: "▲";
+}
+
+.ctg-map__flow span {
+  position: relative;
+  top: 0.35rem;
+  left: 25%;
+  margin-left: 0.6rem;
+  padding: 0 0.3rem;
+  color: var(--academic-muted);
+  font-size: 0.68rem;
+  font-style: italic;
+}
+
+/* Middle row: upstream | core | downstream */
+.ctg-map__middle {
+  display: grid;
+  grid-template-columns: minmax(9rem, 1fr) 4.2rem minmax(0, 3fr) 4.2rem minmax(9rem, 1fr);
+  align-items: center;
+}
+
+/* Clinical & multimodal sides */
+.ctg-map__side {
+  padding: 0.6rem 0.75rem;
+  border-radius: var(--academic-radius);
+  background: var(--map-clin-soft);
+}
+
+.ctg-map__side-head {
+  margin-bottom: 0.4rem;
+}
+
+.ctg-map__side .ctg-map__kicker,
+.md-typeset .ctg-map__side a {
+  color: var(--map-clin);
+}
+
+.md-typeset .ctg-map__list li + li {
+  margin-top: 0.2rem;
+}
+
+/* Horizontal connectors: phenotypes in (green), results out (blue) */
+.ctg-map__link {
+  position: relative;
+  height: 1.6rem;
+  text-align: center;
+}
+
+.ctg-map__link::before {
+  position: absolute;
+  top: 50%;
+  right: 0.2rem;
+  left: 0.2rem;
+  height: 1px;
+  content: "";
+}
+
+.ctg-map__link::after {
+  position: absolute;
+  top: calc(50% - 0.32rem);
+  right: 0.05rem;
+  font-size: 0.6rem;
+  line-height: 1;
+  content: "▶";
+}
+
+.ctg-map__link--in::before { background: var(--map-clin); }
+.ctg-map__link--in::after { color: var(--map-clin); }
+.ctg-map__link--out::before { background: var(--map-core); }
+.ctg-map__link--out::after { color: var(--map-core); }
+
+.ctg-map__link span {
+  position: relative;
+  top: -0.55rem;
+  color: var(--academic-muted);
+  font-size: 0.66rem;
+  font-style: italic;
+}
+
+/* Core: main focus */
+.ctg-map__core {
+  padding: 0.8rem 0.95rem 0.7rem;
+  border-radius: var(--academic-radius);
+  background: color-mix(in srgb, var(--map-core) 13%, var(--academic-surface));
+}
+
+.ctg-map__core-head {
+  margin-bottom: 0.6rem;
+}
+
+.ctg-map__core .ctg-map__kicker {
+  display: inline-block;
+  margin-bottom: 0.25rem;
+  padding: 0.05rem 0.45rem;
+  border-radius: 999px;
+  background: var(--map-core);
+  color: var(--academic-surface);
+}
+
+.md-typeset a.ctg-map__core-title {
+  display: block;
+  color: var(--map-core);
+  font-family: Georgia, "Noto Serif SC", "Songti SC", serif;
+  font-size: 1.3rem;
+  font-weight: 650;
+}
+
+.md-typeset .ctg-map ol.ctg-map__stages {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.6rem;
+}
+
+.md-typeset .ctg-map__stage {
+  position: relative;
+  padding: 0.5rem 0.6rem;
+  border-radius: var(--academic-radius);
+  background: var(--academic-surface);
+}
+
+.md-typeset .ctg-map__stage + .ctg-map__stage::before {
+  position: absolute;
+  top: 0.45rem;
+  left: -0.55rem;
+  color: var(--map-core);
+  font-size: 0.7rem;
+  content: "→";
+}
+
+.ctg-map__stage-name {
+  display: block;
+  margin-bottom: 0.3rem;
+  color: var(--map-core);
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.md-typeset .ctg-map__stage li + li {
+  margin-top: 0.15rem;
+}
+
+.md-typeset .ctg-map__core a:not(.ctg-map__core-title) {
+  color: var(--academic-ink);
+}
+
+.md-typeset a.ctg-map__more {
+  display: inline-block;
+  margin-top: 0.55rem;
+  font-size: 0.72rem;
+}
+
+.md-typeset .ctg-map__foot {
+  margin: 0.9rem 0 0;
+  color: var(--academic-muted);
+  font-size: 0.72rem;
+}
+
+/* Narrow screens: stack everything, arrows point down */
+@media screen and (max-width: 60em) {
+  .ctg-map__middle {
+    grid-template-columns: 1fr;
+  }
+
+  .ctg-map__link::before {
+    top: 0.15rem;
+    bottom: 0.15rem;
+    right: auto;
+    left: 50%;
+    width: 1px;
+    height: auto;
+  }
+
+  .ctg-map__link::after {
+    top: auto;
+    right: auto;
+    bottom: 0;
+    left: calc(50% - 0.3rem);
+    content: "▼";
+  }
+
+  .ctg-map__link span {
+    top: 0.3rem;
+    left: 2.5rem;
+  }
+
+  .md-typeset .ctg-map ol.ctg-map__stages {
+    grid-template-columns: 1fr;
+  }
+
+  .md-typeset .ctg-map__stage + .ctg-map__stage::before {
+    top: -0.62rem;
+    left: 50%;
+    content: "↓";
+  }
 }

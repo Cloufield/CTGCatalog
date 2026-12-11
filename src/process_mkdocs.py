@@ -65,15 +65,15 @@ theme:
   palette:
     - media: "(prefers-color-scheme: light)"
       scheme: default
-      primary: blue
-      accent: blue
+      primary: blue grey
+      accent: indigo
       toggle:
         icon: material/brightness-7
         name: Switch to dark mode
     - media: "(prefers-color-scheme: dark)"
       scheme: slate
-      primary: blue
-      accent: blue
+      primary: blue grey
+      accent: indigo
       toggle:
         icon: material/brightness-4
         name: Switch to light mode
@@ -83,6 +83,7 @@ theme:
       assets/logo.png
 
 extra_css:
+  - stylesheets/gwaslab-theme.css
   - stylesheets/extra.min.css
 
 markdown_extensions:

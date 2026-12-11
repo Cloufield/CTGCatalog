@@ -22,6 +22,7 @@ Editorial criteria for what belongs in the catalog are out of scope here.
 | `src/` | Python pipeline: validate → load JSON → tag index → format → emit `docs/*.md` and `mkdocs.yml`. PubMed enrichment lives in JSON (`sync_json_bibliography.py`). |
 | `scripts/` | CLI helpers: `validate_catalog_schema.py`, `minify_extra_css.py`, `render_trending_pubmed_gwas.py`, biobank map utilities, etc. |
 | `docs/` | Generated Markdown (and hand-maintained static assets). `deploy.sh` removes `docs/*.md` before a full regen. |
+| `docs/stylesheets/` | `gwaslab-theme.css`: shared GWASLab theme (palette tokens `--academic-*`, header, tabs, typography), a byte-identical copy of the file in gwaslab-blog; do not edit it here. `extra.css`: catalog components only, built on those tokens (minified to `extra.min.css`). |
 | `docs/overrides/` | MkDocs Material `custom_dir` templates (e.g. `main.html` appends `class` from page front matter for scoped CSS). |
 | `ranking/` | Input CSVs for the optional PubMed GWAS trending page (see `scripts/render_trending_pubmed_gwas.py`). |
 | `.cache/pubmed/` | Local Entrez efetch XML cache (gitignored); optional. |
