@@ -64,7 +64,6 @@ _JOURNAL_SECTION_BAR_ORDER = (
     "Single_Cell",
     "Biobanks",
     "Projects",
-    "Coding",
     "Journals",
     "MISC",
 )
@@ -76,7 +75,6 @@ _JOURNAL_SECTION_CSS_VARS: dict[str, str] = {
     "Single_Cell": "var(--catalog-journal-sec-single_cell)",
     "Biobanks": "var(--catalog-journal-sec-biobanks)",
     "Projects": "var(--catalog-journal-sec-projects)",
-    "Coding": "var(--catalog-journal-sec-coding)",
     "Journals": "var(--catalog-journal-sec-journals)",
     "MISC": "var(--catalog-journal-sec-misc)",
 }
@@ -574,8 +572,6 @@ def configure_table_columns(df_combined, filename):
         table_columns = ["NAME", "ENTRY_COUNT"]
     elif "AI_Coding" in filename or "AI_Major_model_series" in filename:
         table_columns = ["NAME", "COMPANY", "URL", "DESCRIPTION"]
-    elif "Coding_" in filename:
-        table_columns = ["NAME", "URL", "DESCRIPTION"]
     else:
         table_columns = ["NAME","CITATION","YEAR"]
 
@@ -664,7 +660,6 @@ def _nav_section_display(section: str) -> str:
         "Single_Cell": "Single cell",
         "Projects": "Projects",
         "AI": "AI",
-        "Coding": "Coding",
     }.get(s, _humanize_nav_label(s))
 
 

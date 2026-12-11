@@ -79,7 +79,6 @@ _SECTION_WRITE_ORDER = (
     "Single_Cell",
     "Biobanks",
     "Projects",
-    "Coding",
     "Journals",
     "MISC",
 )

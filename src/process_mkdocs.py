@@ -129,7 +129,6 @@ _NAV_TAB_ORDER = [
     "Biobanks",
     "Sumstats",
     "Tools",
-    "Coding",
     "Population_Genetics",
     "References",
     "Single_Cell",
@@ -155,9 +154,6 @@ _SECTION_HUB_LEADS: dict[str, str] = {
     ),
     "Tools": (
         "GWAS-centric software and pipelines: association tests, fine mapping, PRS, MR, imputation, and visualization."
-    ),
-    "Coding": (
-        "Languages, environments, containers, docs tooling, and workflow engines used day to day for analysis and the site."
     ),
     "Population_Genetics": (
         "Population-genetics methods: ancestry and admixture, genealogies and ARGs, phylogeny, and selection."

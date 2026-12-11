@@ -124,7 +124,6 @@ _SECTION_DEFAULT_BADGES: dict[str, str] = {
     "Sumstats": "Summary statistics",
     "Journals": "Journal",
     "Projects": "Program",
-    "Coding": "Coding",
 }
 
 

@@ -75,7 +75,7 @@ flowchart LR
 
 ## Catalog topology
 
-- **`SECTION`** maps to a top-level site area. Tabs follow **`_NAV_TAB_ORDER`** in `process_mkdocs.py`: **Biobanks**, **Sumstats**, **Tools** (nav label **GWAS Tools**; hub file remains `Tools.md`), **Coding**, **Population Genetics**, **References**, **Single_Cell**, **Projects**, **AI**.
+- **`SECTION`** maps to a top-level site area. Tabs follow **`_NAV_TAB_ORDER`** in `process_mkdocs.py`: **Biobanks**, **Sumstats**, **Tools** (nav label **GWAS Tools**; hub file remains `Tools.md`), **Population Genetics**, **References**, **Single_Cell**, **Projects**, **AI**.
 - **Journals**, **Catalog statistics**, and **Trending** are **not** top tabs: Journals still get Markdown from the pipeline but are linked from the home page; Trending pages are listed under `mkdocs.yml` `not_in_nav` so they build without appearing in the tab bar.
 - Rows with **`SECTION=Tools`** and **`TOPIC=Population_Genetics`** are split into a separate **Population Genetics** tab and hub (`Population_Genetics.md`); underlying page filenames stay `Tools_Population_Genetics_*.md`.
 - **`TOPIC`** and optional **`SUBTOPIC`** define nested nav under that section and the Markdown filename stem: `{SECTION}_{TOPIC}_{SUBTOPIC}.md`.

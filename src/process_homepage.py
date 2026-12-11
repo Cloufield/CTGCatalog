@@ -178,13 +178,6 @@ _HOMEPAGE_INTRO = """# Complex Trait Genetics Catalog
 </a>
 </li>
 <li>
-<a class="catalog-home-card-link" href="Coding/">
-<p><span class="catalog-card-icon" aria-hidden="true">💻</span> <strong>Coding</strong></p>
-<hr>
-<p>Python stack, Conda, containers, Linux shell, workflows, and docs/site tooling.</p>
-</a>
-</li>
-<li>
 <a class="catalog-home-card-link" href="References/">
 <p><span class="catalog-card-icon" aria-hidden="true">📚</span> <strong>References</strong></p>
 <hr>
@@ -362,23 +355,6 @@ def write_catalog_statistics_page(t: pd.DataFrame) -> None:
 
     with open(path, "a") as f:
         f.write("## GWAS Tools\n\n")
-        f.write(_stats_counts_table_html(counts))
-        f.write("\n")
-
-    coding = t.loc[t["SECTION"] == "Coding", :].copy()
-    if coding.empty:
-        counts = pd.DataFrame(columns=["Field", "Count"])
-    else:
-        counts = (
-            coding[["TOPIC", "NAME"]]
-            .groupby(["TOPIC"])
-            .count()
-            .reset_index()
-        )
-        counts = counts.rename(columns={"TOPIC": "Field", "NAME": "Count"})
-
-    with open(path, "a") as f:
-        f.write("## Coding\n\n")
         f.write(_stats_counts_table_html(counts))
         f.write("\n")
 
