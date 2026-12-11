@@ -158,3 +158,11 @@ Duplicate display names also produce **duplicate HTML `id` attributes** on headi
 - **Validation / links:** from the repo root, `python3 scripts/validate_catalog_schema.py` runs the same schema check as `main.py`; internal links are checked in `src/check_docs_links.py` after generation.
 
 For the JSON object shape and full field reference, see [SCHEMA.md](./SCHEMA.md).
+
+## Cross-site links (`manifest.json`)
+
+CTGCatalog and other public sites link to each other through a small JSON manifest that each site publishes (format `schema_version: 1`). Code: `src/cross_links.py`.
+
+- **Out.** `main.py` writes `docs/manifest.json` (served at `<site_url>manifest.json`): one object per entry that has a card on a section page — `id` (`ctg:` + path under `json/` without `.json`, e.g. `ctg:tools/association_tests/saige`), `path` (page + anchor, relative to `base_url`), `title`, `section`, and `homepage` / `pmid` when known. The ID changes only when the JSON file is renamed or moved.
+- **In.** Snapshots of other sites' manifests live in `data/manifests/` (committed). An object whose `links.ctg` lists an entry's ID adds a **GWASLab 中文笔记** row to that entry's card. The build reads only these snapshots — no network, and a missing snapshot just means no links. Refresh with `python scripts/sync_manifests.py` (sibling checkout first, else the live site).
+- A snapshot with a different `schema_version` stops the build; update `cross_links.py` and the snapshot together.

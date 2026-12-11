@@ -5,6 +5,7 @@ import shutil
 import pandas as pd
 from pathlib import Path
 import print_level
+import cross_links
 from load_data import load_table_and_ref
 from process_md import write_md
 from process_homepage import write_homepage
@@ -48,6 +49,7 @@ _tag_buckets, _tag_slug_map, _tag_card_rows = prepare_tag_index(table_and_ref)
 print_level.TAG_SLUG_MAP = _tag_slug_map
 write_md(table_and_ref)
 print_level.TAG_SLUG_MAP = None
+print(f"Manifest: {cross_links.write_manifest(table_and_ref)} entries -> docs/manifest.json")
 
 write_major_databases_md()
 

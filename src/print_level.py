@@ -6,6 +6,8 @@ import pandas as pd
 # Set by main.build before write_md to link badges to docs/tags/<slug>/.
 TAG_SLUG_MAP: dict[str, str] | None = None
 
+import cross_links
+
 _BR_TAG = re.compile(r"(?i)<br\s*/?>")
 _BOLD_MD = re.compile(r"\*\*(.+?)\*\*", re.DOTALL)
 
@@ -304,6 +306,9 @@ def _write_entry_card(
 ) -> None:
     name = str(row["NAME"]).strip()
     aid = html.escape(_heading_id_attr(row), quote=True)
+    ctg_id = row["CTG_ID"] if "CTG_ID" in row.index else None
+    if canonical_href is None:
+        cross_links.register_card(ctg_id, getattr(file, "name", ""), _heading_id_attr(row))
     short_in_title = _short_name_for_title(row, output_items)
     title_inner = html.escape(name)
     if short_in_title is not None:
@@ -405,6 +410,17 @@ def _write_entry_card(
             f"{html.escape(_card_field_label(item))}</div>\n"
         )
         file.write(f'    <div class="catalog-entry-card__value">{_format_field_html(raw)}</div>\n')
+        file.write("  </section>\n")
+
+    notes = cross_links.notes_for(ctg_id)
+    if notes:
+        file.write('  <section class="catalog-entry-card__section catalog-entry-card__section--notes">\n')
+        file.write('    <div class="catalog-entry-card__field-name">GWASLab 中文笔记</div>\n')
+        links = "<br>".join(
+            f'<a href="{html.escape(n["url"], quote=True)}">{html.escape(n["title"])}</a>'
+            for n in notes
+        )
+        file.write(f'    <div class="catalog-entry-card__value">{links}</div>\n')
         file.write("  </section>\n")
 
     file.write("  </div>\n</article>\n")

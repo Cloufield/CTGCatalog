@@ -55,6 +55,8 @@ def _load_json_catalog(json_dir: Path) -> pd.DataFrame:
         meta = rec.pop("_meta", None) or {}
         if "source_sheet" in meta:
             rec["FIELD"] = meta["source_sheet"]
+        # Stable cross-site ID: path under json/ without ".json" (see cross_links.py).
+        rec["CTG_ID"] = path.relative_to(json_dir).with_suffix("").as_posix()
         rows.append(rec)
     if not rows:
         raise FileNotFoundError(
