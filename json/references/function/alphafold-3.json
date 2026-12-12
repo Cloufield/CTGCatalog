@@ -22,5 +22,10 @@
   "FIRST_AUTHOR": "Abramson J",
   "_meta": {
     "source_sheet": "Annotation"
-  }
+  },
+  "TAGS": [
+    "AI",
+    "Protein",
+    "Structure Prediction"
+  ]
 }

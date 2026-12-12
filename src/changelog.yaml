@@ -1,4 +1,5 @@
 2026-12-12:
+  - "Nine new AI development entries: single-cell foundation models **Geneformer**, **scFoundation** and **UCE**; **ESM3** (protein); **Evo** (DNA language model); **SpliceAI** (sequence to function); benchmarks **BEND** and **Genomic Benchmarks**; and **GeneGPT** under Agents. ESM-2, AlphaFold 3 and AlphaMissense stay under References › Function and now carry the AI tag"
   - "Corrected PMIDs on 11 entries (Virchow, scGPT, TDC, Deep EHR, PHBC and six UK Biobank project papers) and the references in the section introductions, now checked against PubMed"
   - "Readable page titles and names in the navigation (e.g. Clinical & multimodal › Pathology, G×E interactions); entries that share a name on one page now each have their own link"
   - "Reviews and tutorials that were listed under a category name (Review, Concepts&Principals, Reviews&Tutorials, Comparison) now show first author and year, e.g. Davey Smith et al. 2003"

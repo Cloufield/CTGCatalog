@@ -29,5 +29,10 @@
   "FIRST_AUTHOR": "Lin Z",
   "_meta": {
     "source_sheet": "Annotation"
-  }
+  },
+  "TAGS": [
+    "AI",
+    "Protein Language Model",
+    "Variant Effect Prediction"
+  ]
 }

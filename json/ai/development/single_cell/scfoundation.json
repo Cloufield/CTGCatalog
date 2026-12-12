@@ -1,0 +1,33 @@
+{
+  "NAME": "scFoundation",
+  "SECTION": "AI",
+  "TOPIC": "Development",
+  "ADDED": "2026-12",
+  "SUBTOPIC": "Single_cell",
+  "TYPE": "Model",
+  "SHORT NAME": "scFoundation",
+  "FULL NAME": "scFoundation (xTrimoscFoundationα) — large-scale foundation model on single-cell transcriptomics",
+  "PMID": 38844628,
+  "DOI": "10.1038/s41592-024-02305-7",
+  "TITLE": "Large-scale foundation model on single-cell transcriptomics.",
+  "ISO": "Nat Methods",
+  "JOURNAL": "Nature methods",
+  "YEAR": "2024",
+  "VOLUME": "21",
+  "ISSUE": "8",
+  "PAGE": "1481-1491",
+  "URL": "https://github.com/biomap-research/scFoundation",
+  "DESCRIPTION": "100-million-parameter model covering about 20,000 genes, pretrained on over 50 million human single-cell transcriptomic profiles with an asymmetric transformer-like architecture. Its embeddings were applied to gene expression enhancement, tissue drug response prediction, single-cell drug response classification and perturbation prediction.",
+  "CITATION": "Hao M, Gong J, Zeng X, Liu C, ...&, Song L. (2024) Large-scale foundation model on single-cell transcriptomics. Nat Methods, 21 (8) 1481-1491. doi:10.1038/s41592-024-02305-7. PMID 38844628",
+  "FIRST_AUTHOR": "Hao M",
+  "Authors": "Hao M,Gong J,Zeng X,Liu C,Guo Y,Cheng X,Wang T,Ma J,Zhang X,Song L",
+  "TAGS": [
+    "AI",
+    "Single Cell",
+    "Foundation Model",
+    "Transformer",
+    "scRNA-seq"
+  ],
+  "ABSTRACT": "Large pretrained models have become foundation models leading to breakthroughs in natural language processing and related fields. Developing foundation models for deciphering the 'languages' of cells and facilitating biomedical research is promising yet challenging. Here we developed a large pretrained model scFoundation, also named 'xTrimoscFoundationα', with 100 million parameters covering about 20,000 genes, pretrained on over 50 million human single-cell transcriptomic profiles. scFoundation is a large-scale model in terms of the size of trainable parameters, dimensionality of genes and volume of training data. Its asymmetric transformer-like architecture and pretraining task design empower effectively capturing complex context relations among genes in a variety of cell types and states. Experiments showed its merit as a foundation model that achieved state-of-the-art performances in a diverse array of single-cell analysis tasks such as gene expression enhancement, tissue drug response prediction, single-cell drug response classification, single-cell perturbation prediction, cell type annotation and gene module inference.",
+  "LAST_REVIEWED": "2026-12"
+}

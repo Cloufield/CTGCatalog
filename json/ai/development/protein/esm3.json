@@ -1,0 +1,33 @@
+{
+  "NAME": "ESM3",
+  "SECTION": "AI",
+  "TOPIC": "Development",
+  "ADDED": "2026-12",
+  "SUBTOPIC": "Protein",
+  "TYPE": "Model",
+  "SHORT NAME": "ESM3",
+  "FULL NAME": "ESM3 — multimodal generative language model for protein sequence, structure and function",
+  "PMID": 39818825,
+  "DOI": "10.1126/science.ads0018",
+  "TITLE": "Simulating 500 million years of evolution with a language model.",
+  "ISO": "Science",
+  "JOURNAL": "Science (New York, N.Y.)",
+  "YEAR": "2025",
+  "VOLUME": "387",
+  "ISSUE": "6736",
+  "PAGE": "850-858",
+  "URL": "https://github.com/evolutionaryscale/esm",
+  "DESCRIPTION": "Generative language model trained on evolutionary data that reasons jointly over protein sequence, structure and function and follows prompts combining them. Prompted to design fluorescent proteins, it produced a bright one with 58% sequence identity to the nearest known fluorescent protein. Successor to ESM-2 (listed under References › Function).",
+  "CITATION": "Hayes T, Rao R, Akin H, Sofroniew NJ, ...&, Rives A. (2025) Simulating 500 million years of evolution with a language model. Science, 387 (6736) 850-858. doi:10.1126/science.ads0018. PMID 39818825",
+  "FIRST_AUTHOR": "Hayes T",
+  "Authors": "Hayes T,Rao R,Akin H,Sofroniew NJ,Oktay D,Lin Z,Verkuil R,Tran VQ,Deaton J,Wiggert M,Badkundri R,Shafkat I,Gong J,Derry A,Molina RS,Thomas N,Khan YA,Mishra C,Kim C,Bartie LJ,Nemeth M,Hsu PD,Sercu T,Candido S,Rives A",
+  "TAGS": [
+    "AI",
+    "Protein",
+    "Protein Language Model",
+    "Generative Model",
+    "Foundation Model"
+  ],
+  "ABSTRACT": "More than 3 billion years of evolution have produced an image of biology encoded into the space of natural proteins. Here, we show that language models trained at scale on evolutionary data can generate functional proteins that are far away from known proteins. We present ESM3, a frontier multimodal generative language model that reasons over the sequence, structure, and function of proteins. ESM3 can follow complex prompts combining its modalities and is highly responsive to alignment to improve its fidelity. We have prompted ESM3 to generate fluorescent proteins. Among the generations that we synthesized, we found a bright fluorescent protein at a far distance (58% sequence identity) from known fluorescent proteins, which we estimate is equivalent to simulating 500 million years of evolution.",
+  "LAST_REVIEWED": "2026-12"
+}

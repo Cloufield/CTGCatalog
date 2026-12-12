@@ -29,5 +29,10 @@
   "FIRST_AUTHOR": "Cheng J",
   "_meta": {
     "source_sheet": "Annotation"
-  }
+  },
+  "TAGS": [
+    "AI",
+    "Missense",
+    "Variant Effect Prediction"
+  ]
 }
