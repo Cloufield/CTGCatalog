@@ -1,3 +1,5 @@
+2026-12-13:
+  - "AlphaFold 2 was listed twice; the References › Function copy is merged into the entry under AI › Development › Protein, which now links the AlphaFold Protein Structure Database"
 2026-12-12:
   - "New **Highlights** tab with two selective pages: **Sequencing & genotyping**, 15 milestones from HapMap to biobank-scale whole genomes and what each let GWAS do; and **Genetics-supported drugs**, 10 targets with human genetic evidence and a drug approved or in phase 3, including the 2026 Lp(a) and IL-6 outcome trials that did not reduce cardiovascular events. Both appear on the homepage map"
   - "Nine new AI development entries: single-cell foundation models **Geneformer**, **scFoundation** and **UCE**; **ESM3** (protein); **Evo** (DNA language model); **SpliceAI** (sequence to function); benchmarks **BEND** and **Genomic Benchmarks**; and **GeneGPT** under Agents. ESM-2, AlphaFold 3 and AlphaMissense stay under References › Function and now carry the AI tag"
