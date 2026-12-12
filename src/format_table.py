@@ -134,6 +134,12 @@ def fix_name_link(df_combined):
         .str.replace(r"[^a-zA-Z0-9-]+", "", regex=True)
         .str.replace(r"[-]+", "-", regex=True)
     )
+    # Same slug twice on one page (REGENIE in two categories, SCENIC vs SCENIC+, several "Review" rows)
+    # would give duplicate HTML ids: keep the first, suffix the rest -2, -3, ...
+    n = df_combined.groupby("NAME_FOR_LINK").cumcount()
+    df_combined["NAME_FOR_LINK"] = df_combined["NAME_FOR_LINK"].where(
+        n == 0, df_combined["NAME_FOR_LINK"] + "-" + (n + 1).astype(str)
+    )
     df_combined["TABLE_NAME"] = "[" +df_combined["NAME"] +"]"+"(#"+ df_combined["NAME_FOR_LINK"] + ")" 
     return df_combined
 

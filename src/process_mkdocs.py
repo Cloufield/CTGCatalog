@@ -24,6 +24,7 @@ from load_data import load_table_and_ref
 from process_major_databases import major_databases_not_in_nav_paths
 from direction_cards import get_section_direction, render_direction_card
 from tag_pages import write_tag_pages
+from labels import display_label
 
 
 def _load_biobanks_world_map_snippet():
@@ -33,7 +34,7 @@ def _load_biobanks_world_map_snippet():
 
 
 PART1_BASE='''site_name: CTGCatalog
-site_url: https://cloufield.github.io/CTGCatalog/
+site_url: https://catalog.gwaslab.org/
 site_description: >-
   Curated map of complex trait genetics resources, from genotypes and phenotypes
   through GWAS to drugs, plus AI in genomics.
@@ -251,7 +252,7 @@ def write_mkdcos(
         nav_label: tab/sidebar title (e.g. Population Genetics); defaults to hub_basename.
         """
         spaces = " " * 2 * (1 + 1)
-        label = nav_label or hub_basename
+        label = nav_label or display_label(hub_basename)
         value = "{}.md".format(hub_basename)
         single_line = "{}- {}: \n".format(spaces, label)
         out.append(single_line)
@@ -274,10 +275,10 @@ def write_mkdcos(
 
             if row["SUBTOPIC"] == "" and row["TOPIC"] in level_root_dic["TOPIC"]:
                 added_topic.append(row["TOPIC"])
-                single_line = "{}- {}:\n".format(spaces, key)
+                single_line = "{}- {}:\n".format(spaces, display_label(key))
                 out.append(single_line)
                 spaces = " " * 2 * (1 + row["LEVEL"])
-                single_line = "{}- {}: {}\n".format(spaces, key, value)
+                single_line = "{}- {}: {}\n".format(spaces, display_label(key), value)
                 out.append(single_line)
 
             elif (
@@ -288,14 +289,14 @@ def write_mkdcos(
                 added_topic.append(row["TOPIC"])
                 col = "TOPIC"
                 spaces = " " * 2 * (1 + row["LEVEL"] - 2)
-                single_line = "{}- {}:\n".format(spaces, row["TOPIC"])
+                single_line = "{}- {}:\n".format(spaces, display_label(row["TOPIC"]))
                 out.append(single_line)
 
                 spaces = " " * 2 * (1 + row["LEVEL"] - 1)
-                single_line = "{}- {}: {}\n".format(spaces, key, value)
+                single_line = "{}- {}: {}\n".format(spaces, display_label(key), value)
                 out.append(single_line)
             else:
-                single_line = "{}- {}: {}\n".format(spaces, key, value)
+                single_line = "{}- {}: {}\n".format(spaces, display_label(key), value)
                 out.append(single_line)
 
     ##################################################################################################################################################################################################################
@@ -391,13 +392,13 @@ def write_mkdcos(
                 ):
                     added_topic.append(row["TOPIC"])
                     single_line = "{}- {} :\n".format(
-                        " " * 2 * (row["LEVEL"] - 3), row["TOPIC"], type_line
+                        " " * 2 * (row["LEVEL"] - 3), display_label(row["TOPIC"]), type_line
                     )
                     file.write(single_line)
                 else:
                     added_topic.append(row["TOPIC"])
 
-                link_key = "[{}]({})".format(string, link_string)
+                link_key = "[{}]({})".format(display_label(string), link_string)
                 single_line = "{}- {} : {}\n".format(spaces, link_key, type_line)
                 file.write(single_line)
 

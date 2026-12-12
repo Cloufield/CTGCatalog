@@ -1,5 +1,5 @@
 site_name: CTGCatalog
-site_url: https://cloufield.github.io/CTGCatalog/
+site_url: https://catalog.gwaslab.org/
 site_description: >-
   Curated map of complex trait genetics resources, from genotypes and phenotypes
   through GWAS to drugs, plus AI in genomics.
@@ -93,81 +93,81 @@ nav:
     - Home : index.md
     - Biobanks: 
       - Biobanks: Biobanks.md 
-      - AFRICA: Biobanks_AFRICA.md
-      - AMERICA: Biobanks_AMERICA.md
-      - ASIA: Biobanks_ASIA.md
-      - EUROPE: Biobanks_EUROPE.md
-      - OCEANIA: Biobanks_OCEANIA.md
+      - Africa: Biobanks_AFRICA.md
+      - America: Biobanks_AMERICA.md
+      - Asia: Biobanks_ASIA.md
+      - Europe: Biobanks_EUROPE.md
+      - Oceania: Biobanks_OCEANIA.md
     - Sumstats: 
       - Sumstats: Sumstats.md 
       - Behaviour: Sumstats_Behaviour.md
       - Epigenetics:
         - Epigenetics: Sumstats_Epigenetics.md
-        - Fetal_brain: Sumstats_Epigenetics_Fetal_brain.md
-        - Single_cell: Sumstats_Epigenetics_Single_cell.md
-        - Whole_Blood: Sumstats_Epigenetics_Whole_Blood.md
-      - Family_GWAS: Sumstats_Family_GWAS.md
+        - Fetal brain: Sumstats_Epigenetics_Fetal_brain.md
+        - Single cell: Sumstats_Epigenetics_Single_cell.md
+        - Whole Blood: Sumstats_Epigenetics_Whole_Blood.md
+      - Family GWAS: Sumstats_Family_GWAS.md
       - General: Sumstats_General.md
-      - Gut_microbiome: Sumstats_Gut_microbiome.md
+      - Gut microbiome: Sumstats_Gut_microbiome.md
       - GxE: Sumstats_GxE.md
       - Imaging: Sumstats_Imaging.md
       - Metabolomics: Sumstats_Metabolomics.md
       - Proteomics: Sumstats_Proteomics.md
-      - Structural_variant: Sumstats_Structural_variant.md
+      - Structural variant: Sumstats_Structural_variant.md
       - Transcriptomics:
         - Transcriptomics: Sumstats_Transcriptomics.md
-        - Bulk_tissue: Sumstats_Transcriptomics_Bulk_tissue.md
-        - Long_read: Sumstats_Transcriptomics_Long_read.md
+        - Bulk tissue: Sumstats_Transcriptomics_Bulk_tissue.md
+        - Long read: Sumstats_Transcriptomics_Long_read.md
         - Project: Sumstats_Transcriptomics_Project.md
-        - Single_cell: Sumstats_Transcriptomics_Single_cell.md
+        - Single cell: Sumstats_Transcriptomics_Single_cell.md
     - GWAS Tools: 
       - GWAS Tools: Tools.md 
       - Annotation: Tools_Annotation.md
-      - Association_tests:
-        - Association_tests: Tools_Association_tests.md
-        - Privacy_Preserving_GWAS_Tool: Tools_Association_tests_Privacy_Preserving_GWAS_Tool.md
+      - Association tests:
+        - Association tests: Tools_Association_tests.md
+        - Privacy-preserving GWAS: Tools_Association_tests_Privacy_Preserving_GWAS_Tool.md
         - RWAS: Tools_Association_tests_RWAS.md
         - TWAS: Tools_Association_tests_TWAS.md
-        - Time_to_event_phenotypes: Tools_Association_tests_Time_to_event_phenotypes.md
+        - Time-to-event phenotypes: Tools_Association_tests_Time_to_event_phenotypes.md
         - eQTL: Tools_Association_tests_eQTL.md
         - sQTL: Tools_Association_tests_sQTL.md
       - Colocalization: Tools_Colocalization.md
-      - Data_processing: Tools_Data_processing.md
-      - Dimension_reduction: Tools_Dimension_reduction.md
-      - Drug_discovery: Tools_Drug_discovery.md
-      - Fine_mapping: Tools_Fine_mapping.md
-      - Functional_prediction: Tools_Functional_prediction.md
-      - Gene_prioritization: Tools_Gene_prioritization.md
-      - Gene_set_pathway_analysis: Tools_Gene_set_pathway_analysis.md
-      - GxE_interactions: Tools_GxE_interactions.md
+      - Data processing: Tools_Data_processing.md
+      - Dimension reduction: Tools_Dimension_reduction.md
+      - Drug discovery: Tools_Drug_discovery.md
+      - Fine mapping: Tools_Fine_mapping.md
+      - Functional prediction: Tools_Functional_prediction.md
+      - Gene prioritization: Tools_Gene_prioritization.md
+      - Gene set & pathway analysis: Tools_Gene_set_pathway_analysis.md
+      - G×E interactions: Tools_GxE_interactions.md
       - HLA: Tools_HLA.md
-      - Heritability_and_genetic_correlation: Tools_Heritability_and_genetic_correlation.md
+      - Heritability and genetic correlation: Tools_Heritability_and_genetic_correlation.md
       - Imputation: Tools_Imputation.md
       - Mediation: Tools_Mediation.md
-      - Mendelian_randomization: Tools_Mendelian_randomization.md
-      - Meta_and_Multi_triat: Tools_Meta_and_Multi_triat.md
-      - Polygenic_risk_scores: Tools_Polygenic_risk_scores.md
-      - Power_analysis: Tools_Power_analysis.md
+      - Mendelian randomization: Tools_Mendelian_randomization.md
+      - Meta-analysis & multi-trait: Tools_Meta_and_Multi_triat.md
+      - Polygenic risk scores: Tools_Polygenic_risk_scores.md
+      - Power analysis: Tools_Power_analysis.md
       - Proteomics: Tools_Proteomics.md
-      - Rare_disease: Tools_Rare_disease.md
+      - Rare disease: Tools_Rare_disease.md
       - Simulation: Tools_Simulation.md
-      - Tissue_and_single_cell: Tools_Tissue_and_single_cell.md
+      - Tissue and single cell: Tools_Tissue_and_single_cell.md
       - Visualization:
         - Chromosome: Tools_Visualization_Chromosome.md
-        - Forest_plot: Tools_Visualization_Forest_plot.md
+        - Forest plot: Tools_Visualization_Forest_plot.md
         - GWAS: Tools_Visualization_GWAS.md
         - Heatmap: Tools_Visualization_Heatmap.md
         - LD: Tools_Visualization_LD.md
-        - UpSet_plots: Tools_Visualization_UpSet_plots.md
-        - Variants_on_protein: Tools_Visualization_Variants_on_protein.md
-      - Winners_curse: Tools_Winners_curse.md
+        - UpSet plots: Tools_Visualization_UpSet_plots.md
+        - Variants on protein: Tools_Visualization_Variants_on_protein.md
+      - Winner's curse: Tools_Winners_curse.md
     - Population Genetics: 
       - Population Genetics: Population_Genetics.md 
-      - Population_Genetics:
+      - Population Genetics:
         - Admixture: Tools_Population_Genetics_Admixture.md
-        - Ancient_DNA: Tools_Population_Genetics_Ancient_DNA.md
+        - Ancient DNA: Tools_Population_Genetics_Ancient_DNA.md
         - Genealogy: Tools_Population_Genetics_Genealogy.md
-        - Phylogenetic_tree: Tools_Population_Genetics_Phylogenetic_tree.md
+        - Phylogenetic tree: Tools_Population_Genetics_Phylogenetic_tree.md
         - Selection: Tools_Population_Genetics_Selection.md
     - References: 
       - References: References.md 
@@ -182,8 +182,8 @@ nav:
       - Spatial: References_Spatial.md
       - Variant: References_Variant.md
       - scRNA: References_scRNA.md
-    - Single_Cell: 
-      - Single_Cell: Single_Cell.md 
+    - Single Cell: 
+      - Single Cell: Single_Cell.md 
       - Annotation: Single_Cell_Annotation.md
       - Framework: Single_Cell_Framework.md
       - Harmonization: Single_Cell_Harmonization.md
@@ -192,8 +192,8 @@ nav:
       - Trajectory: Single_Cell_Trajectory.md
     - Projects: 
       - Projects: Projects.md 
-      - 1000_Genomes: Projects_1000_Genomes.md
-      - All_of_Us: Projects_All_of_Us.md
+      - 1000 Genomes: Projects_1000_Genomes.md
+      - All of Us: Projects_All_of_Us.md
       - BBJ: Projects_BBJ.md
       - CKB: Projects_CKB.md
       - ENCODE: Projects_ENCODE.md
@@ -201,27 +201,27 @@ nav:
       - FinnGen: Projects_FinnGen.md
       - GTEx: Projects_GTEx.md
       - MVP: Projects_MVP.md
-      - Roadmap_Epigenomics: Projects_Roadmap_Epigenomics.md
+      - Roadmap Epigenomics: Projects_Roadmap_Epigenomics.md
       - TOPMed: Projects_TOPMed.md
-      - UK_Biobank: Projects_UK_Biobank.md
+      - UK Biobank: Projects_UK_Biobank.md
       - gnomAD: Projects_gnomAD.md
     - AI: 
       - AI: AI.md 
       - Where AI meets GWAS: AI_GWAS_links.md
       - Development:
-        - Genomic_language_model: AI_Development_Genomic_language_model.md
-        - Sequence_to_function: AI_Development_Sequence_to_function.md
+        - Genomic language model: AI_Development_Genomic_language_model.md
+        - Sequence to function: AI_Development_Sequence_to_function.md
         - Protein: AI_Development_Protein.md
-        - Single_cell: AI_Development_Single_cell.md
+        - Single cell: AI_Development_Single_cell.md
         - Benchmark: AI_Development_Benchmark.md
       - Application:
         - GWAS: AI_Application_GWAS.md
-        - Variant_interpretation: AI_Application_Variant_interpretation.md
+        - Variant interpretation: AI_Application_Variant_interpretation.md
         - Agents: AI_Application_Agents.md
-      - Clinical_multimodal:
+      - Clinical & multimodal:
         - Pathology: AI_Clinical_multimodal_Pathology.md
-        - Clinical_EHR: AI_Clinical_multimodal_Clinical_EHR.md
-        - Physiological_signals: AI_Clinical_multimodal_Physiological_signals.md
-        - Health_survey: AI_Clinical_multimodal_Health_survey.md
-        - Chemistry_drug: AI_Clinical_multimodal_Chemistry_drug.md
-        - Research_automation: AI_Clinical_multimodal_Research_automation.md
+        - Clinical records & EHR: AI_Clinical_multimodal_Clinical_EHR.md
+        - Physiological signals: AI_Clinical_multimodal_Physiological_signals.md
+        - Health survey: AI_Clinical_multimodal_Health_survey.md
+        - Chemistry & drugs: AI_Clinical_multimodal_Chemistry_drug.md
+        - Research automation: AI_Clinical_multimodal_Research_automation.md

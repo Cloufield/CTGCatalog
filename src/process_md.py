@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+from labels import display_label
 import html
 import json
 import re
@@ -644,7 +645,7 @@ def _summary_table_wrapper_class(filename: str) -> str:
 
 
 def _humanize_nav_label(label: str) -> str:
-    s = (label or "").strip().replace("_", " ")
+    s = display_label(label)
     return s if s else "this category"
 
 
@@ -659,6 +660,21 @@ def _nav_section_display(section: str) -> str:
         "Projects": "Projects",
         "AI": "AI",
     }.get(s, _humanize_nav_label(s))
+
+
+def _catalog_listing_title(df: pd.DataFrame) -> str:
+    """Page H1 from TOPIC / SUBTOPIC (otherwise the theme falls back to the file name, e.g. "AI Application GWAS")."""
+    if df.empty:
+        return ""
+    r = df.iloc[0]
+    topic = str(r.get("TOPIC", "") or "").strip()
+    sub = str(r.get("SUBTOPIC", "") or "").strip()
+    if not topic:
+        return ""
+    title = _humanize_nav_label(topic)
+    if sub:
+        title = f"{title} › {_humanize_nav_label(sub)}"
+    return f"# {title}\n\n"
 
 
 def _catalog_listing_lead(df: pd.DataFrame) -> str:
@@ -729,6 +745,7 @@ def overwrite_markdown(filename, df_combined, output_items):
             _write_journals_stats_table_html(file, df_sorted)
             file.write("\n")
         else:
+            file.write(_catalog_listing_title(df_sorted))
             file.write(_catalog_listing_lead(df_sorted))
 
             # Direction card: prefer subtopic, then topic, then nothing

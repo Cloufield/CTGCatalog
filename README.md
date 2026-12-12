@@ -1,5 +1,5 @@
 
-## [CTGCatalog](https://cloufield.github.io/CTGCatalog/)
+## [CTGCatalog](https://catalog.gwaslab.org/)
 
 **Hi there, and welcome to CTGCatalog.**
 
