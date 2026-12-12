@@ -1,0 +1,12 @@
+{
+  "KIND": "evidence",
+  "NAME": "Nelson et al. 2015",
+  "SUMMARY": "The share of drug mechanisms with direct genetic support rises from 2.0% at the preclinical stage to 8.2% among approved drugs; selecting genetically supported targets could double the success rate in clinical development.",
+  "REFERENCES": [
+    {
+      "PMID": 26121088,
+      "LABEL": "Nelson et al., Nat Genet 2015"
+    }
+  ],
+  "LAST_REVIEWED": "2026-12"
+}

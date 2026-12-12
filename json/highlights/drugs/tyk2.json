@@ -1,0 +1,38 @@
+{
+  "KIND": "case",
+  "NAME": "TYK2",
+  "TARGET": "TYK2",
+  "INDICATION": "Plaque psoriasis",
+  "GENETIC_EVIDENCE": "Partial loss-of-function TYK2 alleles protect against several common autoimmune diseases; homozygotes show a signalling optimum between autoimmunity and immunodeficiency.",
+  "EVIDENCE_TYPE": [
+    "GWAS",
+    "Loss of function"
+  ],
+  "STATUS": "Approved",
+  "DRUGS": [
+    {
+      "NAME": "Deucravacitinib",
+      "MODALITY": "Small molecule (allosteric)",
+      "STATUS": "Approved",
+      "YEAR": 2022
+    }
+  ],
+  "REFERENCES": [
+    {
+      "PMID": 27807284,
+      "LABEL": "Dendrou et al., Sci Transl Med 2016",
+      "ROLE": "genetics"
+    },
+    {
+      "PMID": 35820547,
+      "LABEL": "Armstrong et al. (POETYK PSO-1), J Am Acad Dermatol 2023",
+      "ROLE": "trial"
+    },
+    {
+      "PMID": 36401743,
+      "LABEL": "Hoy, Drugs 2022 (approval)",
+      "ROLE": "approval"
+    }
+  ],
+  "LAST_REVIEWED": "2026-12"
+}

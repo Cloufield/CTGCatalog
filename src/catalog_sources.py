@@ -25,7 +25,7 @@ def repo_json_dir() -> Path:
 
 
 # Top-level directories under json/ whose *.json files are registries, not catalog rows.
-_JSON_NON_CATALOG_TOP_DIRS = frozenset({"tags", "databases"})
+_JSON_NON_CATALOG_TOP_DIRS = frozenset({"tags", "databases", "highlights"})
 
 
 def is_catalog_json_file(json_dir: Path, path: Path) -> bool:

@@ -1,0 +1,56 @@
+{
+  "KIND": "case",
+  "NAME": "PCSK9",
+  "TARGET": "PCSK9",
+  "INDICATION": "High LDL cholesterol; cardiovascular risk reduction",
+  "GENETIC_EVIDENCE": "Gain-of-function mutations cause autosomal dominant hypercholesterolaemia; nonsense variants lower LDL cholesterol by 28% and coronary heart disease risk by 88%.",
+  "EVIDENCE_TYPE": [
+    "Mendelian disease",
+    "Loss of function"
+  ],
+  "STATUS": "Approved",
+  "DRUGS": [
+    {
+      "NAME": "Evolocumab",
+      "MODALITY": "Antibody",
+      "STATUS": "Approved",
+      "YEAR": 2015,
+      "NOTE": "FOURIER: fewer cardiovascular events"
+    },
+    {
+      "NAME": "Alirocumab",
+      "MODALITY": "Antibody",
+      "STATUS": "Approved",
+      "YEAR": 2015
+    },
+    {
+      "NAME": "Inclisiran",
+      "MODALITY": "siRNA",
+      "STATUS": "Approved",
+      "YEAR": 2020
+    }
+  ],
+  "REFERENCES": [
+    {
+      "PMID": 12730697,
+      "LABEL": "Abifadel et al., Nat Genet 2003",
+      "ROLE": "genetics"
+    },
+    {
+      "PMID": 16554528,
+      "LABEL": "Cohen et al., N Engl J Med 2006",
+      "ROLE": "genetics"
+    },
+    {
+      "PMID": 28304224,
+      "LABEL": "Sabatine et al. (FOURIER), N Engl J Med 2017",
+      "ROLE": "trial"
+    },
+    {
+      "PMID": 33620677,
+      "LABEL": "Lamb, Drugs 2021 (inclisiran approval)",
+      "ROLE": "approval"
+    }
+  ],
+  "LAST_REVIEWED": "2026-12"
+}

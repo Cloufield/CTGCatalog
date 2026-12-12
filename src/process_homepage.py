@@ -148,7 +148,7 @@ _HOMEPAGE_INTRO = """# Complex Trait Genetics Catalog
 
 <div class="catalog-home-hero">
 <p><strong>A curated map of resources for complex trait genetics: from genotypes and phenotypes, through GWAS and interpretation, to drugs, with the AI that is changing each step.</strong></p>
-<p>I'm Yunye, and I study complex trait genomics. This is the map I keep for my own work: core resources in the centre, AI and clinical data around them. It is selective, not exhaustive, and not the <a href="https://www.ebi.ac.uk/gwas/">NHGRI-EBI GWAS Catalog</a>.</p>
+<p>I'm Yunye, and I study complex trait genomics. This is the map I keep for my own work: core resources in the centre, AI and clinical data around them, sequencing technology and drugs at either end. It is selective, not exhaustive, and not the <a href="https://www.ebi.ac.uk/gwas/">NHGRI-EBI GWAS Catalog</a>.</p>
 <p class="catalog-home-hero__family">Also from GWASLab: <a href="https://cloufield.github.io/gwaslab-agent/">GWASLab</a> Python toolkit · <a href="https://cloufield.github.io/GWASTutorial/">GWASTutorial</a> hands-on · <a href="About/">What gets in</a></p>
 </div>
 
@@ -243,6 +243,26 @@ _HOMEPAGE_INTRO = """# Complex Trait Genetics Catalog
 </ul>
 </div>
 
+<h2 class="catalog-home-group" id="highlights">Highlights</h2>
+<div class="grid cards catalog-home-cards">
+<ul>
+<li>
+<a class="catalog-home-card-link" href="Highlights_Sequencing/">
+<p><span class="catalog-card-icon" aria-hidden="true">🧪</span> <strong>Sequencing &amp; genotyping</strong></p>
+<hr>
+<p>Upstream: milestones in genotyping and sequencing, and what each let GWAS do.</p>
+</a>
+</li>
+<li>
+<a class="catalog-home-card-link" href="Highlights_Drugs/">
+<p><span class="catalog-card-icon" aria-hidden="true">💊</span> <strong>Genetics-supported drugs</strong></p>
+<hr>
+<p>Downstream: targets with human genetic evidence and a drug approved or in phase 3, including trials that failed.</p>
+</a>
+</li>
+</ul>
+</div>
+
 <h2 class="catalog-home-group" id="browse">Browse</h2>
 <div class="grid cards catalog-home-cards">
 <ul>
@@ -322,6 +342,10 @@ A curated map of resources for complex trait genetics, from genotypes and phenot
 | Complex trait genetics | Resources used for, or developed for, genetic analysis of complex traits: cohorts, summary statistics, tools, references, projects | General genomics resources with no complex-trait use (e.g. tumour-only pipelines) |
 | AI in genomics | Models whose input is genomic, genetic or molecular data; AI applied to a genetic or genomic question | General-purpose LLMs and chat assistants; AI coding tools |
 | Clinical & multimodal | Clinical, imaging, signal and chemistry resources with at least one point where they can meet GWAS (phenotyping, interpretation, prediction, validation, translation, automation) | Resources with no such point |
+| Highlights: sequencing & genotyping | Technology milestones that changed what GWAS can do | Platform and product updates |
+| Highlights: genetics-supported drugs | Drugs approved or in phase 3 with clear human genetic evidence for the target | Early-stage programmes; targets without human genetic support |
+
+The two [Highlights](Highlights.md) pages are selective by design: they show the main milestones and cases, not every paper.
 
 Clinical & multimodal entries are labelled **Used in genetics** when the catalog lists a genetic study that uses them, and **Potential** otherwise. [Where AI resources meet GWAS](AI_GWAS_links.md) lists them by meeting point.
 

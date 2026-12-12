@@ -1,0 +1,33 @@
+{
+  "KIND": "case",
+  "NAME": "IL-6 signalling",
+  "TARGET": "IL6R",
+  "INDICATION": "Atherosclerotic cardiovascular disease",
+  "GENETIC_EVIDENCE": "A common IL6R variant that dampens IL-6 signalling lowers coronary heart disease risk (Mendelian randomization).",
+  "EVIDENCE_TYPE": [
+    "Mendelian randomization"
+  ],
+  "STATUS": "Phase 3: outcome trial negative",
+  "DRUGS": [
+    {
+      "NAME": "Ziltivekimab",
+      "MODALITY": "Antibody (IL-6)",
+      "STATUS": "Phase 3 negative",
+      "YEAR": 2026,
+      "NOTE": "ZEUS: IL-6 and CRP lowered, but no reduction in cardiovascular events (HR 0.99)"
+    }
+  ],
+  "REFERENCES": [
+    {
+      "PMID": 22421340,
+      "LABEL": "IL6R MR Consortium, Lancet 2012",
+      "ROLE": "genetics"
+    },
+    {
+      "PMID": 43001751,
+      "LABEL": "Ridker et al. (ZEUS), N Engl J Med 2026",
+      "ROLE": "trial"
+    }
+  ],
+  "LAST_REVIEWED": "2026-12"
+}

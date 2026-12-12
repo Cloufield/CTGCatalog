@@ -1,0 +1,17 @@
+{
+  "NAME": "Long-read sequencing in a population",
+  "YEAR": 2021,
+  "AREA": "Long reads & references",
+  "WHAT_CHANGED": "Long-read sequencing of 3,622 Icelanders found 133,886 reliably genotyped structural variant alleles; imputed into 166,281 people, they could be tested for association with diseases and traits.",
+  "REFERENCES": [
+    {
+      "PMID": 33972781,
+      "LABEL": "Beyter et al., Nat Genet 2021"
+    }
+  ],
+  "RELATED": [
+    "tools/data_processing/locityper",
+    "projects/all-of-us/010-long-read-sequencing"
+  ],
+  "LAST_REVIEWED": "2026-12"
+}

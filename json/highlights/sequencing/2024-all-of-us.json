@@ -1,0 +1,17 @@
+{
+  "NAME": "Diverse genomes with health records",
+  "YEAR": 2024,
+  "AREA": "Sequencing at scale",
+  "WHAT_CHANGED": "All of Us released 245,388 clinical-grade genomes, 77% from communities historically under-represented in biomedical research, linked to health records.",
+  "REFERENCES": [
+    {
+      "PMID": 38374255,
+      "LABEL": "All of Us Genomics Investigators, Nature 2024"
+    }
+  ],
+  "RELATED": [
+    "biobanks/america/all-of-us",
+    "projects/all-of-us/009-flagship-genomics"
+  ],
+  "LAST_REVIEWED": "2026-12"
+}

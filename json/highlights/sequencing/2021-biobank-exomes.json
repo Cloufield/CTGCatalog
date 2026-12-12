@@ -1,0 +1,17 @@
+{
+  "NAME": "Exome sequencing at biobank scale",
+  "YEAR": 2021,
+  "AREA": "Sequencing at scale",
+  "WHAT_CHANGED": "Exomes of 454,787 UK Biobank participants made gene-based tests of rare coding variants possible across hundreds of thousands of people.",
+  "REFERENCES": [
+    {
+      "PMID": 34662886,
+      "LABEL": "Backman et al., Nature 2021"
+    }
+  ],
+  "RELATED": [
+    "sumstats/general/ukb-exome",
+    "projects/uk-biobank/013-wes-50k"
+  ],
+  "LAST_REVIEWED": "2026-12"
+}

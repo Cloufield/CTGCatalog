@@ -1,0 +1,20 @@
+{
+  "NAME": "Low-coverage sequencing instead of arrays",
+  "YEAR": 2015,
+  "AREA": "Low-pass sequencing",
+  "WHAT_CHANGED": "CONVERGE used low-coverage whole-genome sequencing of 5,303 Chinese women with recurrent major depression and 5,337 controls and found the first replicated loci for the disorder. Methods such as GLIMPSE later made imputation from low-coverage data accurate with large reference panels.",
+  "REFERENCES": [
+    {
+      "PMID": 26176920,
+      "LABEL": "CONVERGE consortium, Nature 2015"
+    },
+    {
+      "PMID": 33414550,
+      "LABEL": "Rubinacci et al. (GLIMPSE), Nat Genet 2021"
+    }
+  ],
+  "RELATED": [
+    "tools/imputation/glimpse"
+  ],
+  "LAST_REVIEWED": "2026-12"
+}

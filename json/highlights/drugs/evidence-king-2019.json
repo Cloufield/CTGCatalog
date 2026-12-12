@@ -1,0 +1,12 @@
+{
+  "KIND": "evidence",
+  "NAME": "King et al. 2019",
+  "SUMMARY": "Revised estimates confirm that drugs with genetically supported targets are more likely to succeed in phases II and III.",
+  "REFERENCES": [
+    {
+      "PMID": 31830040,
+      "LABEL": "King et al., PLoS Genet 2019"
+    }
+  ],
+  "LAST_REVIEWED": "2026-12"
+}

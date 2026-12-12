@@ -1,0 +1,17 @@
+{
+  "NAME": "Genetic effects at single-cell resolution",
+  "YEAR": 2022,
+  "AREA": "Single cell",
+  "WHAT_CHANGED": "OneK1K sequenced 1.27 million blood cells from 982 donors and mapped eQTLs in 14 immune cell types, most with cell-type-specific effects, so GWAS loci can be read at the level of cell types.",
+  "REFERENCES": [
+    {
+      "PMID": 35389779,
+      "LABEL": "Yazar et al., Science 2022"
+    }
+  ],
+  "RELATED": [
+    "references/scrna/onek1k",
+    "sumstats/transcriptomics/single-cell/onek1k"
+  ],
+  "LAST_REVIEWED": "2026-12"
+}

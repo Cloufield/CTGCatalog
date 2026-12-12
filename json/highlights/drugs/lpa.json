@@ -1,0 +1,44 @@
+{
+  "KIND": "case",
+  "NAME": "Lipoprotein(a)",
+  "TARGET": "LPA",
+  "INDICATION": "Cardiovascular risk reduction in people with high Lp(a)",
+  "GENETIC_EVIDENCE": "Variants that raise Lp(a) levels increase coronary disease risk, in association and Mendelian randomization studies.",
+  "EVIDENCE_TYPE": [
+    "GWAS",
+    "Mendelian randomization"
+  ],
+  "STATUS": "Phase 3: first outcome trial negative",
+  "DRUGS": [
+    {
+      "NAME": "Pelacarsen",
+      "MODALITY": "Antisense oligonucleotide",
+      "STATUS": "Phase 3 negative",
+      "YEAR": 2026,
+      "NOTE": "Lp(a)-HORIZON: Lp(a) 64 vs 233 nmol/L on placebo at 12 months, but no reduction in major cardiovascular events (HR 1.02)"
+    },
+    {
+      "NAME": "Olpasiran, lepodisiran and others",
+      "MODALITY": "siRNA / small molecule",
+      "STATUS": "Phase 3 ongoing"
+    }
+  ],
+  "REFERENCES": [
+    {
+      "PMID": 20032323,
+      "LABEL": "Clarke et al., N Engl J Med 2009",
+      "ROLE": "genetics"
+    },
+    {
+      "PMID": 19509380,
+      "LABEL": "Kamstrup et al., JAMA 2009",
+      "ROLE": "genetics"
+    },
+    {
+      "PMID": 43001734,
+      "LABEL": "Cho et al. (Lp(a)-HORIZON), N Engl J Med 2026",
+      "ROLE": "trial"
+    }
+  ],
+  "LAST_REVIEWED": "2026-12"
+}

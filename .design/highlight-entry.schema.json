@@ -1,0 +1,81 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Cloufield/CTGCatalog/.design/highlight-entry.schema.json",
+  "title": "CTGCatalog Highlights entry (json/highlights/)",
+  "description": "Selective background pages, not catalog entries. json/highlights/sequencing/*.json uses $defs/milestone; json/highlights/drugs/*.json uses $defs/drug_case or $defs/evidence_paper.",
+  "$defs": {
+    "month": {"type": "string", "pattern": "^[0-9]{4}-(0[1-9]|1[0-2])$"},
+    "reference": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["PMID", "LABEL"],
+      "properties": {
+        "PMID": {"type": "integer", "minimum": 1},
+        "LABEL": {"type": "string", "minLength": 1, "description": "Short citation shown on the page, e.g. \"Cohen et al., N Engl J Med 2006\"."},
+        "ROLE": {"enum": ["genetics", "trial", "approval"]}
+      }
+    },
+    "references": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/reference"}},
+    "related": {
+      "type": "array",
+      "items": {"type": "string", "pattern": "^[a-z0-9_\\-]+(/[a-z0-9_.\\-]+)+$"},
+      "description": "CTG IDs of catalog entries (path under json/ without .json)."
+    },
+    "milestone": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["NAME", "YEAR", "AREA", "WHAT_CHANGED", "REFERENCES", "LAST_REVIEWED"],
+      "properties": {
+        "NAME": {"type": "string", "minLength": 1},
+        "YEAR": {"type": "integer", "minimum": 1990, "maximum": 2100},
+        "AREA": {"enum": ["Arrays & imputation", "Reference panels", "Low-pass sequencing", "Sequencing at scale", "Long reads & references", "Single cell"]},
+        "WHAT_CHANGED": {"type": "string", "minLength": 1, "description": "What it let GWAS do, in one or two sentences."},
+        "REFERENCES": {"$ref": "#/$defs/references"},
+        "RELATED": {"$ref": "#/$defs/related"},
+        "LAST_REVIEWED": {"$ref": "#/$defs/month"}
+      }
+    },
+    "drug": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["NAME", "MODALITY", "STATUS"],
+      "properties": {
+        "NAME": {"type": "string", "minLength": 1},
+        "MODALITY": {"type": "string", "minLength": 1},
+        "STATUS": {"enum": ["Approved", "Phase 3 ongoing", "Phase 3 negative", "Phase 2/3"]},
+        "YEAR": {"type": "integer", "description": "First approval year, or year of the phase 3 result."},
+        "NOTE": {"type": "string"}
+      }
+    },
+    "drug_case": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["KIND", "NAME", "TARGET", "INDICATION", "GENETIC_EVIDENCE", "EVIDENCE_TYPE", "STATUS", "DRUGS", "REFERENCES", "LAST_REVIEWED"],
+      "properties": {
+        "KIND": {"const": "case"},
+        "NAME": {"type": "string", "minLength": 1},
+        "TARGET": {"type": "string", "minLength": 1, "description": "Gene symbol(s)."},
+        "INDICATION": {"type": "string", "minLength": 1},
+        "GENETIC_EVIDENCE": {"type": "string", "minLength": 1},
+        "EVIDENCE_TYPE": {"type": "array", "minItems": 1, "items": {"enum": ["Mendelian disease", "Loss of function", "Gain of function", "GWAS", "Mendelian randomization"]}},
+        "STATUS": {"type": "string", "minLength": 1, "description": "Most advanced status across the drugs listed."},
+        "DRUGS": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/drug"}},
+        "REFERENCES": {"$ref": "#/$defs/references"},
+        "RELATED": {"$ref": "#/$defs/related"},
+        "LAST_REVIEWED": {"$ref": "#/$defs/month"}
+      }
+    },
+    "evidence_paper": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["KIND", "NAME", "SUMMARY", "REFERENCES", "LAST_REVIEWED"],
+      "properties": {
+        "KIND": {"const": "evidence"},
+        "NAME": {"type": "string", "minLength": 1},
+        "SUMMARY": {"type": "string", "minLength": 1},
+        "REFERENCES": {"$ref": "#/$defs/references"},
+        "LAST_REVIEWED": {"$ref": "#/$defs/month"}
+      }
+    }
+  }
+}

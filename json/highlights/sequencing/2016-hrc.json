@@ -1,0 +1,21 @@
+{
+  "NAME": "Large reference panels and imputation servers",
+  "YEAR": 2016,
+  "AREA": "Reference panels",
+  "WHAT_CHANGED": "The Haplotype Reference Consortium combined 64,976 haplotypes (mostly European ancestry) for accurate imputation down to 0.1% allele frequency, and free imputation servers made this routine for any study.",
+  "REFERENCES": [
+    {
+      "PMID": 27548312,
+      "LABEL": "McCarthy et al., Nat Genet 2016"
+    },
+    {
+      "PMID": 27571263,
+      "LABEL": "Das et al., Nat Genet 2016"
+    }
+  ],
+  "RELATED": [
+    "tools/imputation/hrc",
+    "tools/imputation/michigan-imputation-server"
+  ],
+  "LAST_REVIEWED": "2026-12"
+}

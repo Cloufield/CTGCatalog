@@ -205,3 +205,17 @@ for k, n in c.most_common():
 ```
 
 Run from the **repository root**.
+
+## Highlights (`json/highlights/`)
+
+Two selective background pages, not catalog entries: they are excluded from the catalog table, the manifest and tag pages, and have their own schema, `.design/highlight-entry.schema.json`. `src/process_highlights.py` validates them and writes `docs/Highlights.md`, `docs/Highlights_Sequencing.md` and `docs/Highlights_Drugs.md`.
+
+| Folder | One file per | Required fields |
+|---|---|---|
+| `sequencing/` | Milestone in genotyping or sequencing | `NAME`, `YEAR`, `AREA`, `WHAT_CHANGED`, `REFERENCES`, `LAST_REVIEWED` |
+| `drugs/` (`KIND: "case"`) | Target with human genetic evidence and a drug approved or in phase 3 | `NAME`, `TARGET`, `INDICATION`, `GENETIC_EVIDENCE`, `EVIDENCE_TYPE`, `STATUS`, `DRUGS`, `REFERENCES`, `LAST_REVIEWED` |
+| `drugs/` (`KIND: "evidence"`) | Paper on genetic support and drug success | `NAME`, `SUMMARY`, `REFERENCES`, `LAST_REVIEWED` |
+
+- `REFERENCES`: list of `{PMID, LABEL, ROLE?}`; `ROLE` is `genetics`, `trial` or `approval` on drug cases.
+- `RELATED` (optional): CTG IDs of catalog entries, shown as "In the catalog". The build fails if an ID has no card.
+- Drug statuses change: review every case at least once a year and update `LAST_REVIEWED`. Keep cases whose outcome trial failed, with the result.

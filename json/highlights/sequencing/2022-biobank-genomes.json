@@ -1,0 +1,20 @@
+{
+  "NAME": "Whole genomes at biobank scale",
+  "YEAR": 2022,
+  "AREA": "Sequencing at scale",
+  "WHAT_CHANGED": "UK Biobank released 150,119 whole genomes in 2022 and 490,640 in 2025, bringing rare and non-coding variation into association studies with deep phenotypes.",
+  "REFERENCES": [
+    {
+      "PMID": 35859178,
+      "LABEL": "Halldorsson et al., Nature 2022"
+    },
+    {
+      "PMID": 40770095,
+      "LABEL": "UK Biobank WGS Consortium, Nature 2025"
+    }
+  ],
+  "RELATED": [
+    "projects/uk-biobank/020-wgs-full-release"
+  ],
+  "LAST_REVIEWED": "2026-12"
+}

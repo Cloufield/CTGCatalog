@@ -1,0 +1,16 @@
+{
+  "NAME": "HapMap: a map of common variation and LD",
+  "YEAR": 2005,
+  "AREA": "Arrays & imputation",
+  "WHAT_CHANGED": "Genotypes for over a million SNPs in 269 samples from four populations mapped linkage disequilibrium across the genome, so a subset of tag SNPs could stand in for common variation: the design basis of GWAS arrays.",
+  "REFERENCES": [
+    {
+      "PMID": 16255080,
+      "LABEL": "International HapMap Consortium, Nature 2005"
+    }
+  ],
+  "RELATED": [
+    "projects/1000-genomes/001-hapmap-phase1"
+  ],
+  "LAST_REVIEWED": "2026-12"
+}

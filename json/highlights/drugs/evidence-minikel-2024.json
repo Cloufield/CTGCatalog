@@ -1,0 +1,12 @@
+{
+  "KIND": "evidence",
+  "NAME": "Minikel et al. 2024",
+  "SUMMARY": "Drug mechanisms with genetic support have a 2.6 times greater probability of success than those without.",
+  "REFERENCES": [
+    {
+      "PMID": 38632401,
+      "LABEL": "Minikel et al., Nature 2024"
+    }
+  ],
+  "LAST_REVIEWED": "2026-12"
+}

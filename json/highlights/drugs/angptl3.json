@@ -1,0 +1,42 @@
+{
+  "KIND": "case",
+  "NAME": "ANGPTL3",
+  "TARGET": "ANGPTL3",
+  "INDICATION": "Homozygous familial hypercholesterolaemia",
+  "GENETIC_EVIDENCE": "Loss-of-function mutations cause familial combined hypolipidaemia; heterozygous loss-of-function carriers have lower triglycerides and LDL cholesterol and lower coronary risk.",
+  "EVIDENCE_TYPE": [
+    "Loss of function"
+  ],
+  "STATUS": "Approved",
+  "DRUGS": [
+    {
+      "NAME": "Evinacumab",
+      "MODALITY": "Antibody",
+      "STATUS": "Approved",
+      "YEAR": 2021
+    }
+  ],
+  "REFERENCES": [
+    {
+      "PMID": 20942659,
+      "LABEL": "Musunuru et al., N Engl J Med 2010",
+      "ROLE": "genetics"
+    },
+    {
+      "PMID": 28538136,
+      "LABEL": "Dewey et al., N Engl J Med 2017",
+      "ROLE": "genetics"
+    },
+    {
+      "PMID": 32813947,
+      "LABEL": "Raal et al., N Engl J Med 2020",
+      "ROLE": "trial"
+    },
+    {
+      "PMID": 34003472,
+      "LABEL": "Markham, Drugs 2021 (approval)",
+      "ROLE": "approval"
+    }
+  ],
+  "LAST_REVIEWED": "2026-12"
+}

@@ -1,0 +1,17 @@
+{
+  "NAME": "Genotype imputation",
+  "YEAR": 2007,
+  "AREA": "Arrays & imputation",
+  "WHAT_CHANGED": "Inferring untyped SNPs from a haplotype reference let studies on different arrays be tested at the same variants and combined in meta-analysis.",
+  "REFERENCES": [
+    {
+      "PMID": 17572673,
+      "LABEL": "Marchini et al., Nat Genet 2007"
+    }
+  ],
+  "RELATED": [
+    "tools/imputation/impute",
+    "tools/imputation/beagle"
+  ],
+  "LAST_REVIEWED": "2026-12"
+}

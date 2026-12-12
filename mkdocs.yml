@@ -225,3 +225,7 @@ nav:
         - Health survey: AI_Clinical_multimodal_Health_survey.md
         - Chemistry & drugs: AI_Clinical_multimodal_Chemistry_drug.md
         - Research automation: AI_Clinical_multimodal_Research_automation.md
+    - Highlights:
+      - Highlights: Highlights.md
+      - Sequencing & genotyping: Highlights_Sequencing.md
+      - Genetics-supported drugs: Highlights_Drugs.md

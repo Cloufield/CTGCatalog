@@ -1,0 +1,17 @@
+{
+  "NAME": "Deep sequencing of diverse genomes",
+  "YEAR": 2021,
+  "AREA": "Reference panels",
+  "WHAT_CHANGED": "TOPMed sequenced 53,831 diverse genomes; used as an imputation reference it extends GWAS to variants down to about 0.01% frequency.",
+  "REFERENCES": [
+    {
+      "PMID": 33568819,
+      "LABEL": "Taliun et al., Nature 2021"
+    }
+  ],
+  "RELATED": [
+    "tools/imputation/topmed",
+    "projects/uk-biobank/010-array-genotyping-topmed"
+  ],
+  "LAST_REVIEWED": "2026-12"
+}

@@ -1,0 +1,17 @@
+{
+  "NAME": "A human pangenome reference",
+  "YEAR": 2023,
+  "AREA": "Long reads & references",
+  "WHAT_CHANGED": "47 phased diploid assemblies from genetically diverse people formed a draft pangenome; against GRCh38 it cut small-variant errors by 34% and doubled structural variants detected per haplotype in short-read data.",
+  "REFERENCES": [
+    {
+      "PMID": 37165242,
+      "LABEL": "Liao et al., Nature 2023"
+    }
+  ],
+  "RELATED": [
+    "references/genome/first-draft",
+    "tools/data_processing/panman"
+  ],
+  "LAST_REVIEWED": "2026-12"
+}

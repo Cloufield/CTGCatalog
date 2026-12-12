@@ -1,0 +1,33 @@
+{
+  "KIND": "case",
+  "NAME": "IL-23 pathway",
+  "TARGET": "IL23R / IL12B",
+  "INDICATION": "Crohn's disease and other inflammatory diseases",
+  "GENETIC_EVIDENCE": "A GWAS of inflammatory bowel disease found IL23R; the uncommon Arg381Gln allele strongly protects against Crohn's disease.",
+  "EVIDENCE_TYPE": [
+    "GWAS"
+  ],
+  "STATUS": "Approved",
+  "DRUGS": [
+    {
+      "NAME": "Ustekinumab",
+      "MODALITY": "Antibody (IL-12/IL-23 p40)",
+      "STATUS": "Approved",
+      "YEAR": 2016,
+      "NOTE": "Crohn's disease; first approved for psoriasis"
+    }
+  ],
+  "REFERENCES": [
+    {
+      "PMID": 17068223,
+      "LABEL": "Duerr et al., Science 2006",
+      "ROLE": "genetics"
+    },
+    {
+      "PMID": 27959607,
+      "LABEL": "Feagan et al. (UNITI/IM-UNITI), N Engl J Med 2016",
+      "ROLE": "trial"
+    }
+  ],
+  "LAST_REVIEWED": "2026-12"
+}

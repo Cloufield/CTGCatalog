@@ -1,0 +1,53 @@
+{
+  "KIND": "case",
+  "NAME": "APOC3",
+  "TARGET": "APOC3",
+  "INDICATION": "Familial chylomicronaemia syndrome (very high triglycerides)",
+  "GENETIC_EVIDENCE": "Rare loss-of-function mutations lower triglycerides by 39% and coronary heart disease risk by 40%.",
+  "EVIDENCE_TYPE": [
+    "Loss of function"
+  ],
+  "STATUS": "Approved",
+  "DRUGS": [
+    {
+      "NAME": "Olezarsen",
+      "MODALITY": "Antisense oligonucleotide",
+      "STATUS": "Approved",
+      "YEAR": 2024
+    },
+    {
+      "NAME": "Plozasiran",
+      "MODALITY": "siRNA",
+      "STATUS": "Approved",
+      "YEAR": 2025
+    }
+  ],
+  "REFERENCES": [
+    {
+      "PMID": 24941081,
+      "LABEL": "TG and HDL Working Group, N Engl J Med 2014",
+      "ROLE": "genetics"
+    },
+    {
+      "PMID": 24941082,
+      "LABEL": "Jørgensen et al., N Engl J Med 2014",
+      "ROLE": "genetics"
+    },
+    {
+      "PMID": 38587247,
+      "LABEL": "Stroes et al., N Engl J Med 2024",
+      "ROLE": "trial"
+    },
+    {
+      "PMID": 40074987,
+      "LABEL": "Syed, Drugs 2025 (olezarsen approval)",
+      "ROLE": "approval"
+    },
+    {
+      "PMID": 41787196,
+      "LABEL": "Syed, Drugs 2026 (plozasiran approval)",
+      "ROLE": "approval"
+    }
+  ],
+  "LAST_REVIEWED": "2026-12"
+}

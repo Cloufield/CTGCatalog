@@ -25,6 +25,7 @@ from process_major_databases import major_databases_not_in_nav_paths
 from direction_cards import get_section_direction, render_direction_card
 from tag_pages import write_tag_pages
 from labels import display_label
+from process_highlights import nav_lines as highlights_nav_lines
 
 
 def _load_biobanks_world_map_snippet():
@@ -464,6 +465,9 @@ def write_mkdcos(
             continue
         if s in nav_by_section:
             part2_parts.append(nav_by_section[s])
+    # Highlights: selective background pages from json/highlights/ (process_highlights), last tab.
+    if os.path.exists("../docs/Highlights.md"):
+        part2_parts.append(highlights_nav_lines())
     part2 = "".join(part2_parts)
 
     if tag_buckets is not None and tag_slug_map is not None:

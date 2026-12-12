@@ -1,0 +1,13 @@
+{
+  "NAME": "Genome-wide arrays at scale",
+  "YEAR": 2007,
+  "AREA": "Arrays & imputation",
+  "WHAT_CHANGED": "The WTCCC genotyped 14,000 cases of seven common diseases and 3,000 shared controls on genome-wide arrays, establishing the case–control GWAS design.",
+  "REFERENCES": [
+    {
+      "PMID": 17554300,
+      "LABEL": "Wellcome Trust Case Control Consortium, Nature 2007"
+    }
+  ],
+  "LAST_REVIEWED": "2026-12"
+}

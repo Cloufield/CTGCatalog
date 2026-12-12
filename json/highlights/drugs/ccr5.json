@@ -1,0 +1,37 @@
+{
+  "KIND": "case",
+  "NAME": "CCR5",
+  "TARGET": "CCR5",
+  "INDICATION": "HIV-1 infection (CCR5-tropic)",
+  "GENETIC_EVIDENCE": "People homozygous for the CCR5 Δ32 deletion are resistant to HIV-1 infection.",
+  "EVIDENCE_TYPE": [
+    "Loss of function"
+  ],
+  "STATUS": "Approved",
+  "DRUGS": [
+    {
+      "NAME": "Maraviroc",
+      "MODALITY": "Small molecule",
+      "STATUS": "Approved",
+      "YEAR": 2007
+    }
+  ],
+  "REFERENCES": [
+    {
+      "PMID": 8751444,
+      "LABEL": "Samson et al., Nature 1996",
+      "ROLE": "genetics"
+    },
+    {
+      "PMID": 8756719,
+      "LABEL": "Liu et al., Cell 1996",
+      "ROLE": "genetics"
+    },
+    {
+      "PMID": 18832244,
+      "LABEL": "Gulick et al. (MOTIVATE), N Engl J Med 2008",
+      "ROLE": "trial"
+    }
+  ],
+  "LAST_REVIEWED": "2026-12"
+}

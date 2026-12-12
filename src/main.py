@@ -15,6 +15,7 @@ from tag_pages import prepare_tag_index
 from process_major_databases import write_major_databases_md
 from validate_catalog import validate_catalog, validate_databases_json
 from check_docs_links import run_link_check
+from process_highlights import validate_highlights, write_highlights
 
 
 def _emit_trending_pages() -> None:
@@ -40,7 +41,7 @@ def _emit_trending_pages() -> None:
         sys.exit(1)
 
 
-if validate_catalog() != 0 or validate_databases_json() != 0:
+if validate_catalog() != 0 or validate_databases_json() != 0 or validate_highlights() != 0:
     sys.exit(1)
 
 # Load Data and Ref
@@ -55,6 +56,7 @@ print(f"Manifest: {cross_links.write_manifest(table_and_ref)} entries -> docs/ma
 print(f"GWAS links: {entry_links.write_gwas_links_page(table_and_ref)} entries -> docs/{entry_links.GWAS_LINKS_PAGE}.md")
 
 write_major_databases_md()
+print("Highlights: {} milestones, {} drug cases".format(*write_highlights(table_and_ref)))
 
 write_homepage(table_and_ref)
 

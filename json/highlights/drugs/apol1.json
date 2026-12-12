@@ -1,0 +1,32 @@
+{
+  "KIND": "case",
+  "NAME": "APOL1",
+  "TARGET": "APOL1",
+  "INDICATION": "APOL1-mediated proteinuric kidney disease",
+  "GENETIC_EVIDENCE": "Two APOL1 risk variants (G1, G2), common in people of recent African ancestry, are strongly associated with kidney disease.",
+  "EVIDENCE_TYPE": [
+    "GWAS"
+  ],
+  "STATUS": "Phase 2/3",
+  "DRUGS": [
+    {
+      "NAME": "Inaxaplin",
+      "MODALITY": "Small molecule",
+      "STATUS": "Phase 2/3",
+      "NOTE": "Phase 2: reduced proteinuria"
+    }
+  ],
+  "REFERENCES": [
+    {
+      "PMID": 20647424,
+      "LABEL": "Genovese et al., Science 2010",
+      "ROLE": "genetics"
+    },
+    {
+      "PMID": 36920755,
+      "LABEL": "Egbuna et al., N Engl J Med 2023",
+      "ROLE": "trial"
+    }
+  ],
+  "LAST_REVIEWED": "2026-12"
+}

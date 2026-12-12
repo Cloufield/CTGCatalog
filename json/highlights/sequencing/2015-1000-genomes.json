@@ -1,0 +1,17 @@
+{
+  "NAME": "1000 Genomes: a multi-ancestry reference",
+  "YEAR": 2015,
+  "AREA": "Reference panels",
+  "WHAT_CHANGED": "2,504 genomes from 26 populations gave a reference that includes over 99% of SNPs above 1% frequency across ancestries, so imputation reached low-frequency variants beyond European samples.",
+  "REFERENCES": [
+    {
+      "PMID": 26432245,
+      "LABEL": "1000 Genomes Project Consortium, Nature 2015"
+    }
+  ],
+  "RELATED": [
+    "projects/1000-genomes/006-phase3",
+    "tools/imputation/1000-genomes-phase-3-version-5-1kgp3v5"
+  ],
+  "LAST_REVIEWED": "2026-12"
+}

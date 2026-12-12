@@ -1630,3 +1630,176 @@ article.md-content__inner[class*="catalog-section-"] .catalog-summary-table thea
   font-size: 0.85em;
   color: var(--md-default-fg-color--light);
 }
+
+/* Map: Highlights blocks (amber upstream, rose downstream), stacked with the clinical sides. */
+.ctg-map {
+  --map-seq: #8a5a12;
+  --map-seq-soft: #f8f0e1;
+  --map-drug: #9a3b5a;
+  --map-drug-soft: #f8eaef;
+}
+
+[data-md-color-scheme="slate"] .ctg-map {
+  --map-seq: #e3c08a;
+  --map-seq-soft: #2f2719;
+  --map-drug: #e7a8bd;
+  --map-drug-soft: #33212a;
+}
+
+.ctg-map__legend .is-seq::before { background: var(--map-seq); }
+.ctg-map__legend .is-drug::before { background: var(--map-drug); }
+
+.ctg-map__stack {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.md-typeset a.ctg-map__side--seq,
+.md-typeset a.ctg-map__side--drug {
+  display: block;
+  text-decoration: none;
+}
+
+.md-typeset a.ctg-map__side--seq:hover,
+.md-typeset a.ctg-map__side--drug:hover {
+  text-decoration: none;
+  filter: brightness(0.97);
+}
+
+.ctg-map__side--seq { background: var(--map-seq-soft); }
+.ctg-map__side--drug { background: var(--map-drug-soft); }
+
+.md-typeset .ctg-map__side--seq .ctg-map__kicker { color: var(--map-seq); }
+.md-typeset .ctg-map__side--drug .ctg-map__kicker { color: var(--map-drug); }
+
+.ctg-map__side--seq .ctg-map__kicker,
+.ctg-map__side--drug .ctg-map__kicker,
+.ctg-map__side--seq .ctg-map__where,
+.ctg-map__side--drug .ctg-map__where,
+.ctg-map__hint {
+  display: block;
+}
+
+.ctg-map__hint {
+  margin-top: 0.3rem;
+  color: var(--md-default-fg-color--light);
+}
+
+/* Highlights pages */
+.md-typeset ol.ctg-timeline {
+  list-style: none;
+  margin: 1.2rem 0;
+  padding: 0;
+  border-left: 2px solid var(--md-default-fg-color--lightest);
+}
+
+.md-typeset li.ctg-timeline__item {
+  position: relative;
+  display: grid;
+  grid-template-columns: 4rem 1fr;
+  gap: 0.9rem;
+  margin: 0 0 1.1rem;
+  padding-left: 0.9rem;
+}
+
+.md-typeset li.ctg-timeline__item::before {
+  content: "";
+  position: absolute;
+  top: 0.45rem;
+  left: -0.4rem;
+  width: 0.7rem;
+  height: 0.7rem;
+  border-radius: 50%;
+  background: #8a5a12;
+}
+
+[data-md-color-scheme="slate"] .md-typeset li.ctg-timeline__item::before {
+  background: #e3c08a;
+}
+
+.ctg-timeline__year {
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.md-typeset .ctg-timeline__body p,
+.md-typeset .ctg-hl__case p {
+  margin: 0.3rem 0;
+}
+
+.md-typeset .ctg-hl__title {
+  margin: 0.1rem 0 0.2rem;
+  font-size: 0.95rem;
+}
+
+.md-typeset .ctg-hl__area {
+  font-size: 0.7rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--md-default-fg-color--light);
+}
+
+.md-typeset .ctg-hl__refs,
+.md-typeset .ctg-hl__related {
+  font-size: 0.75rem;
+}
+
+.ctg-hl__refs > span,
+.ctg-hl__related > span,
+.ctg-hl__label {
+  margin-right: 0.3rem;
+  font-weight: 600;
+  color: var(--md-default-fg-color--light);
+}
+
+.ctg-hl__muted {
+  font-weight: 400;
+  color: var(--md-default-fg-color--light);
+}
+
+.ctg-hl__chip {
+  display: inline-block;
+  margin: 0 0.25rem 0 0;
+  padding: 0 0.4rem;
+  border-radius: 999px;
+  font-size: 0.65rem;
+  background: var(--md-default-fg-color--lightest);
+}
+
+.ctg-hl__status {
+  display: inline-block;
+  padding: 0 0.4rem;
+  border-radius: 999px;
+  font-size: 0.65rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.ctg-hl__status--approved { color: #2c6b5e; background: #e8f3ef; }
+.ctg-hl__status--trial { color: #2f5577; background: #eaf0f6; }
+.ctg-hl__status--negative { color: #8f3a3a; background: #f7e9e9; }
+
+[data-md-color-scheme="slate"] .ctg-hl__status--approved { color: #97cfc0; background: #1c2d29; }
+[data-md-color-scheme="slate"] .ctg-hl__status--trial { color: #a9c3da; background: #1f2a35; }
+[data-md-color-scheme="slate"] .ctg-hl__status--negative { color: #e6a3a3; background: #352222; }
+
+.ctg-hl__cases {
+  display: grid;
+  gap: 1rem;
+}
+
+.ctg-hl__case {
+  padding: 0.9rem 1.1rem;
+  border-radius: var(--catalog-radius-lg);
+  border: 1px solid var(--catalog-elevated-border);
+  background-color: var(--catalog-elevated);
+}
+
+.md-typeset ul.ctg-hl__drugs {
+  margin: 0.4rem 0 0.4rem 1rem;
+}
+
+.md-typeset table.ctg-hl__table {
+  font-size: 0.75rem;
+}

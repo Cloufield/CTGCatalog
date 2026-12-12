@@ -1,0 +1,17 @@
+{
+  "NAME": "Biobank-scale genotyping",
+  "YEAR": 2018,
+  "AREA": "Arrays & imputation",
+  "WHAT_CHANGED": "Array genotypes and imputation for about 500,000 UK Biobank participants with deep phenotypes made GWAS of hundreds of traits in one cohort routine.",
+  "REFERENCES": [
+    {
+      "PMID": 30305743,
+      "LABEL": "Bycroft et al., Nature 2018"
+    }
+  ],
+  "RELATED": [
+    "projects/uk-biobank/007-array-genotyping-flagship",
+    "biobanks/europe/uk-biobank"
+  ],
+  "LAST_REVIEWED": "2026-12"
+}

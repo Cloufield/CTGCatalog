@@ -1,0 +1,38 @@
+{
+  "KIND": "case",
+  "NAME": "Sclerostin (SOST)",
+  "TARGET": "SOST",
+  "INDICATION": "Osteoporosis",
+  "GENETIC_EVIDENCE": "Loss of SOST causes sclerosteosis, a disorder of very high bone mass.",
+  "EVIDENCE_TYPE": [
+    "Mendelian disease",
+    "Loss of function"
+  ],
+  "STATUS": "Approved",
+  "DRUGS": [
+    {
+      "NAME": "Romosozumab",
+      "MODALITY": "Antibody",
+      "STATUS": "Approved",
+      "YEAR": 2019
+    }
+  ],
+  "REFERENCES": [
+    {
+      "PMID": 11181578,
+      "LABEL": "Balemans et al., Hum Mol Genet 2001",
+      "ROLE": "genetics"
+    },
+    {
+      "PMID": 11179006,
+      "LABEL": "Brunkow et al., Am J Hum Genet 2001",
+      "ROLE": "genetics"
+    },
+    {
+      "PMID": 27641143,
+      "LABEL": "Cosman et al. (FRAME), N Engl J Med 2016",
+      "ROLE": "trial"
+    }
+  ],
+  "LAST_REVIEWED": "2026-12"
+}

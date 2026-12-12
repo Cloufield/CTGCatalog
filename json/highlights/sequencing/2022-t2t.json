@@ -1,0 +1,20 @@
+{
+  "NAME": "A complete human genome (T2T-CHM13)",
+  "YEAR": 2022,
+  "AREA": "Long reads & references",
+  "WHAT_CHANGED": "The first gapless assembly of all chromosomes except Y added nearly 200 million base pairs to the reference and improved variant calling in regions that GRCh38 could not resolve.",
+  "REFERENCES": [
+    {
+      "PMID": 35357919,
+      "LABEL": "Nurk et al., Science 2022"
+    },
+    {
+      "PMID": 35357935,
+      "LABEL": "Aganezov et al., Science 2022"
+    }
+  ],
+  "RELATED": [
+    "references/genome/chm13"
+  ],
+  "LAST_REVIEWED": "2026-12"
+}
