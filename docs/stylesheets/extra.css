@@ -1613,3 +1613,20 @@ article.md-content__inner[class*="catalog-section-"] .catalog-summary-table thea
     content: "↓";
   }
 }
+
+/* Homepage card groups (Complex trait genetics / AI in genomics / Browse). */
+.md-typeset h2.catalog-home-group {
+  margin: 1.8rem 0 0.2rem;
+  font-size: 1.05rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.md-typeset h2.catalog-home-group + .catalog-home-cards {
+  margin-top: 0.6rem;
+}
+
+.md-typeset .catalog-home-hero p.catalog-home-hero__family {
+  font-size: 0.85em;
+  color: var(--md-default-fg-color--light);
+}

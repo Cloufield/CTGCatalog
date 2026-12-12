@@ -147,13 +147,14 @@ def _dump_front_matter(fm: dict) -> str:
 _HOMEPAGE_INTRO = """# Complex Trait Genetics Catalog
 
 <div class="catalog-home-hero">
-<p><strong>Hi there, and welcome to CTGCatalog.</strong></p>
-<p>I'm Yunye, and I study complex trait genomics. I created this collection to bring together resources that I personally find useful for my work. Researchers who share similar interests, or anyone who wants to start studying this field, may find it useful as well.</p>
-<p>CTGCatalog is a GWAS-focused collection for complex trait genetics, including reference data, public summary statistics, software tools, related literature, and AI-related resources. It is a personal curated collection rather than an exhaustive or official resource. AI assists with curation, while all entries are reviewed and maintained manually.</p>
+<p><strong>A curated map of resources for complex trait genetics: from genotypes and phenotypes, through GWAS and interpretation, to drugs, with the AI that is changing each step.</strong></p>
+<p>I'm Yunye, and I study complex trait genomics. This is the map I keep for my own work: core resources in the centre, AI and clinical data around them. It is selective, not exhaustive, and not the <a href="https://www.ebi.ac.uk/gwas/">NHGRI-EBI GWAS Catalog</a>.</p>
+<p class="catalog-home-hero__family">Also from GWASLab: <a href="https://cloufield.github.io/gwaslab-agent/">GWASLab</a> Python toolkit · <a href="https://cloufield.github.io/GWASTutorial/">GWASTutorial</a> hands-on · <a href="About/">What gets in</a></p>
 </div>
 
 {catalog_map}
 
+<h2 class="catalog-home-group" id="complex-trait-genetics">Complex trait genetics</h2>
 <div class="grid cards catalog-home-cards">
 <ul>
 <li>
@@ -172,16 +173,9 @@ _HOMEPAGE_INTRO = """# Complex Trait Genetics Catalog
 </li>
 <li>
 <a class="catalog-home-card-link" href="Tools/">
-<p><span class="catalog-card-icon" aria-hidden="true">🛠️</span> <strong>GWAS Tools</strong></p>
+<p><span class="catalog-card-icon" aria-hidden="true">🛠️</span> <strong>GWAS tools</strong></p>
 <hr>
 <p>Association tests, fine mapping, PRS, visualization, MR, and more.</p>
-</a>
-</li>
-<li>
-<a class="catalog-home-card-link" href="References/">
-<p><span class="catalog-card-icon" aria-hidden="true">📚</span> <strong>References</strong></p>
-<hr>
-<p>Key papers and resources by topic (genome, variant, phenotype, and more).</p>
 </a>
 </li>
 <li>
@@ -192,17 +186,17 @@ _HOMEPAGE_INTRO = """# Complex Trait Genetics Catalog
 </a>
 </li>
 <li>
+<a class="catalog-home-card-link" href="References/">
+<p><span class="catalog-card-icon" aria-hidden="true">📚</span> <strong>References</strong></p>
+<hr>
+<p>Key papers and resources by topic (genome, variant, phenotype, and more).</p>
+</a>
+</li>
+<li>
 <a class="catalog-home-card-link" href="Projects/">
 <p><span class="catalog-card-icon" aria-hidden="true">🗂️</span> <strong>Projects</strong></p>
 <hr>
 <p>Large programs (e.g. 1000 Genomes, UK Biobank, GTEx): one page per project, one card per phase.</p>
-</a>
-</li>
-<li>
-<a class="catalog-home-card-link" href="AI/">
-<p><span class="catalog-card-icon" aria-hidden="true">🤖</span> <strong>AI</strong></p>
-<hr>
-<p>Genomic models, AI for GWAS and variant interpretation, and clinical &amp; multimodal resources.</p>
 </a>
 </li>
 <li>
@@ -212,18 +206,58 @@ _HOMEPAGE_INTRO = """# Complex Trait Genetics Catalog
 <p>National and regional omics archives by country (DDBJ, NBDC, NGDC / CNCB, INSDC partners, and similar).</p>
 </a>
 </li>
+</ul>
+</div>
+
+<h2 class="catalog-home-group" id="ai-in-genomics">AI in genomics</h2>
+<div class="grid cards catalog-home-cards">
+<ul>
+<li>
+<a class="catalog-home-card-link" href="AI_Development_Genomic_language_model/">
+<p><span class="catalog-card-icon" aria-hidden="true">🧠</span> <strong>Development</strong></p>
+<hr>
+<p>Models built on genomic and molecular data: DNA language models, sequence-to-function, protein, single cell, benchmarks.</p>
+</a>
+</li>
+<li>
+<a class="catalog-home-card-link" href="AI_Application_GWAS/">
+<p><span class="catalog-card-icon" aria-hidden="true">🤖</span> <strong>Application</strong></p>
+<hr>
+<p>AI that answers a genetic question: AI for GWAS, variant interpretation, biomedical agents.</p>
+</a>
+</li>
+<li>
+<a class="catalog-home-card-link" href="AI_Clinical_multimodal_Pathology/">
+<p><span class="catalog-card-icon" aria-hidden="true">🩺</span> <strong>Clinical &amp; multimodal</strong></p>
+<hr>
+<p>Pathology, clinical records, signals, surveys and chemistry, each with a point where it meets GWAS.</p>
+</a>
+</li>
+<li>
+<a class="catalog-home-card-link" href="AI_GWAS_links/">
+<p><span class="catalog-card-icon" aria-hidden="true">🔗</span> <strong>Where AI meets GWAS</strong></p>
+<hr>
+<p>Clinical and AI resources grouped by where they meet GWAS, marked used in genetics or potential.</p>
+</a>
+</li>
+</ul>
+</div>
+
+<h2 class="catalog-home-group" id="browse">Browse</h2>
+<div class="grid cards catalog-home-cards">
+<ul>
+<li>
+<a class="catalog-home-card-link" href="tags/">
+<p><span class="catalog-card-icon" aria-hidden="true">🏷️</span> <strong>Tags</strong></p>
+<hr>
+<p>One page per tag, with entries from every section. Click a tag on any card to open its page.</p>
+</a>
+</li>
 <li>
 <a class="catalog-home-card-link" href="Journals/">
 <p><span class="catalog-card-icon" aria-hidden="true">📰</span> <strong>Journals</strong></p>
 <hr>
 <p>Publication venues cited by the catalog, with links and metadata.</p>
-</a>
-</li>
-<li>
-<a class="catalog-home-card-link" href="tags/">
-<p><span class="catalog-card-icon" aria-hidden="true">🏷️</span> <strong>Tags</strong></p>
-<hr>
-<p>Tag hub and one page per tag (entries from every section). Click a tag on any card to open its page.</p>
 </a>
 </li>
 <li>
@@ -240,13 +274,19 @@ _HOMEPAGE_INTRO = """# Complex Trait Genetics Catalog
 <p>Literature trends from PubMed baseline: GWAS-related terms and journal rankings.</p>
 </a>
 </li>
-<li id="about">
-<div class="catalog-home-card-link catalog-home-card-link--static" markdown="block">
+<li>
+<a class="catalog-home-card-link" href="Whats_New/">
+<p><span class="catalog-card-icon" aria-hidden="true">🆕</span> <strong>What's New</strong></p>
+<hr>
+<p>A running log of additions and updates to the catalog.</p>
+</a>
+</li>
+<li>
+<a class="catalog-home-card-link" href="About/">
 <p><span class="catalog-card-icon" aria-hidden="true">ℹ️</span> <strong>About</strong></p>
 <hr>
-<p>For more complex trait genomics content, see <a href="https://cloufield.github.io/GWASTutorial/">GWASTutorial</a></p>
-<p>Contact: <a href="mailto:gwaslab@gmail.com">gwaslab@gmail.com</a></p>
-</div>
+<p>What gets in, how entries are maintained, and how to suggest a resource or correction.</p>
+</a>
 </li>
 </ul>
 </div>
@@ -259,6 +299,54 @@ _HOMEPAGE_INTRO = """# Complex Trait Genetics Catalog
 </div>
 
 """
+
+
+_ABOUT_PAGE = """---
+hide:
+  - navigation
+  - tags
+tags:
+  - About
+---
+
+# About
+
+## What this is
+
+A curated map of resources for complex trait genetics, from genotypes and phenotypes through GWAS and interpretation to drugs, with the AI that is changing each step. It is maintained by one researcher and is selective rather than exhaustive.
+
+## What gets in
+
+| Area | Included | Not included |
+|---|---|---|
+| Complex trait genetics | Resources used for, or developed for, genetic analysis of complex traits: cohorts, summary statistics, tools, references, projects | General genomics resources with no complex-trait use (e.g. tumour-only pipelines) |
+| AI in genomics | Models whose input is genomic, genetic or molecular data; AI applied to a genetic or genomic question | General-purpose LLMs and chat assistants; AI coding tools |
+| Clinical & multimodal | Clinical, imaging, signal and chemistry resources with at least one point where they can meet GWAS (phenotyping, interpretation, prediction, validation, translation, automation) | Resources with no such point |
+
+Clinical & multimodal entries are labelled **Used in genetics** when the catalog lists a genetic study that uses them, and **Potential** otherwise. [Where AI resources meet GWAS](AI_GWAS_links.md) lists them by meeting point.
+
+An entry also needs a primary source: a peer-reviewed paper (PubMed), or for recent AI work a preprint (bioRxiv / arXiv DOI), marked as such.
+
+## How entries are maintained
+
+Each entry is a JSON file in the [repository](https://github.com/Cloufield/CTGCatalog), with citation metadata pulled from PubMed. Entries record the month they were added where it is known. Changes are listed under [What's New](Whats_New/index.md).
+
+## Related sites
+
+- [GWASLab](https://cloufield.github.io/gwaslab-agent/): Python toolkit for GWAS summary statistics.
+- [GWASTutorial](https://cloufield.github.io/GWASTutorial/): hands-on walkthroughs.
+- Not to be confused with the [NHGRI-EBI GWAS Catalog](https://www.ebi.ac.uk/gwas/) (variant–trait associations).
+
+## Suggest a resource or correction
+
+Open an issue on [GitHub](https://github.com/Cloufield/CTGCatalog/issues), or email [gwaslab@gmail.com](mailto:gwaslab@gmail.com).
+"""
+
+
+def write_about_page() -> None:
+    """Write docs/About.md (scope and maintenance notes; linked from the homepage and footer)."""
+    path = Path(__file__).resolve().parents[1] / "docs" / "About.md"
+    path.write_text(_ABOUT_PAGE, encoding="utf-8")
 
 
 def write_catalog_statistics_page(t: pd.DataFrame) -> None:
@@ -362,6 +450,7 @@ def write_catalog_statistics_page(t: pd.DataFrame) -> None:
 def write_homepage(table_and_ref: pd.DataFrame):
     write_catalog_statistics_page(table_and_ref)
     write_whats_new_page()
+    write_about_page()
 
     changelog = _load_changelog()
     whats_new_preview = _generate_whats_new_preview(changelog)

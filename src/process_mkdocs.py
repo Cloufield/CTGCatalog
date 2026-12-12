@@ -35,13 +35,17 @@ def _load_biobanks_world_map_snippet():
 PART1_BASE='''site_name: CTGCatalog
 site_url: https://cloufield.github.io/CTGCatalog/
 site_description: >-
-  Curated index of complex trait genetics resources—biobanks, GWAS summary statistics,
-  software tools, references, single-cell methods, major projects, and AI-related tooling.
+  Curated map of complex trait genetics resources, from genotypes and phenotypes
+  through GWAS to drugs, plus AI in genomics.
 site_author: HE Yunye
 repo_name: 'GitHub'
 repo_url: https://github.com/Cloufield/CTGCatalog/
 edit_uri: ""
-copyright: "CTGCatalog is licensed under the MIT license"
+copyright: >-
+  CTGCatalog is licensed under the MIT license ·
+  Also from GWASLab: <a href="https://cloufield.github.io/gwaslab-agent/">GWASLab</a> ·
+  <a href="https://cloufield.github.io/GWASTutorial/">GWASTutorial</a> ·
+  <a href="https://catalog.gwaslab.org/About/">About</a>
 
 extra:
   social:
@@ -118,6 +122,7 @@ def build_mkdocs_part1_yaml_header(*, major_db_not_in_nav: list[str] | None = No
         "not_in_nav: |",
         "  Trending/index.md",
         "  Trending/Trending_PubMed_GWAS.md",
+        "  About.md",
     ]
     for rel in major_db_not_in_nav or ():
         lines.append(f"  {rel}")

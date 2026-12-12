@@ -1,13 +1,17 @@
 site_name: CTGCatalog
 site_url: https://cloufield.github.io/CTGCatalog/
 site_description: >-
-  Curated index of complex trait genetics resources—biobanks, GWAS summary statistics,
-  software tools, references, single-cell methods, major projects, and AI-related tooling.
+  Curated map of complex trait genetics resources, from genotypes and phenotypes
+  through GWAS to drugs, plus AI in genomics.
 site_author: HE Yunye
 repo_name: 'GitHub'
 repo_url: https://github.com/Cloufield/CTGCatalog/
 edit_uri: ""
-copyright: "CTGCatalog is licensed under the MIT license"
+copyright: >-
+  CTGCatalog is licensed under the MIT license ·
+  Also from GWASLab: <a href="https://cloufield.github.io/gwaslab-agent/">GWASLab</a> ·
+  <a href="https://cloufield.github.io/GWASTutorial/">GWASTutorial</a> ·
+  <a href="https://catalog.gwaslab.org/About/">About</a>
 
 extra:
   social:
@@ -77,6 +81,7 @@ plugins:
 not_in_nav: |
   Trending/index.md
   Trending/Trending_PubMed_GWAS.md
+  About.md
   Major_Databases.md
   Major_Databases_International.md
   Major_Databases_AMERICA.md
