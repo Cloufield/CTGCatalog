@@ -16,15 +16,15 @@ _SECTION_DIRECTION: dict[str, str] = {
 
 The AI tab tracks the intersection of artificial intelligence with human genomics, in three parts: **Development** (models built on genomic and molecular data), **Application** (AI that answers a genetic question, from GWAS to variant interpretation and agents), and **Clinical & multimodal** (pathology, clinical records, signals and surveys, chemistry and research automation, where these meet GWAS as phenotypes upstream or as interpretation, prediction and translation downstream). Key trajectories:
 
-- **Genomic foundation models** (DNA/RNA): From BPE-based tokenisers (DNABERT, Ji *et al.* PMID 33542176, *Bioinformatics* 2021) to reverse-complement equivariant architectures (HyenaDNA, Nguyen *et al.* *NeurIPS* 2023; Caduceus, Schiff *et al.* *NeurIPS* 2024) to whole-genome autoregressive models (Evo 2, Brixi *et al.* PMID 39664581, *Science* 2025; Genos, Arora *et al.* *bioRxiv* 2025). Scaling trend: kilo-base → mega-base context windows, single-species → cross-species generalization.
+- **Genomic foundation models** (DNA/RNA): From BPE-based tokenisers (DNABERT, Ji *et al.* PMID 33538820, *Bioinformatics* 2021) to reverse-complement equivariant architectures (HyenaDNA, Nguyen *et al.* *NeurIPS* 2023; Caduceus, Schiff *et al.* *ICML* 2024) to whole-genome autoregressive models (Evo 2, Brixi *et al.* PMID 41781614, *Nature* 2026; Genos, Lin *et al.* PMID 41122975, *GigaScience* 2025). Scaling trend: kilo-base → mega-base context windows, single-species → cross-species generalization.
 
-- **Pathology foundation models**: 2024 explosion — self-supervised whole-slide image models (UNI, Chen *et al.* *Nat Med* 2024; Virchow, Vorontsov *et al.* *Nat Med* 2024; Prov-GigaPath, Xu *et al.* PMID 38931993, *Nature* 2024) → vision-language alignment for multimodal interpretation (CONCH, Lu *et al.* *Nat Med* 2024; TITAN, Ding *et al.* *Nat Med* 2025) → knowledge-enhanced architectures (KEEP, Li *et al.* PMID 39972922, *Nat Med* 2026).
+- **Pathology foundation models**: 2024 explosion — self-supervised whole-slide image models (UNI, Chen *et al.* *Nat Med* 2024; Virchow, Vorontsov *et al.* *Nat Med* 2024; Prov-GigaPath, Xu *et al.* PMID 38778098, *Nature* 2024) → vision-language alignment for multimodal interpretation (CONCH, Lu *et al.* *Nat Med* 2024; TITAN, Ding *et al.* *Nat Med* 2025) → knowledge-enhanced architectures (KEEP, Zhou *et al.* PMID 41720085, *Cancer Cell* 2026).
 
-- **AI for GWAS**: Image-based phenotyping via CNN/U-Net (Haas *et al.* PMID 34957434, *Cell Genom* 2021; Khurshid *et al.* PMID 36944631, *Nat Commun* 2023) → self-supervised contrastive learning from raw images (iGWAS, Kirchler *et al.* *Nat Genet* 2024) → Transformer-based association methods (InsightGWAS, Song *et al.* *bioRxiv* 2025) → AI-enhanced post-GWAS interpretation (PoPS, Weeks *et al.* PMID 37106029, *Nat Genet* 2023).
+- **AI for GWAS**: Image-based phenotyping via CNN/U-Net (Haas *et al.* PMID 34957434, *Cell Genom* 2021; Khurshid *et al.* PMID 36944631, *Nat Commun* 2023) → self-supervised contrastive learning from raw images (iGWAS, Xie *et al.* PMID 38728357, *PLoS Genet* 2024) → Transformer-based association methods (InsightGWAS, Meng *et al.* PMID 41372126, *Nat Commun* 2025) → AI-enhanced post-GWAS interpretation (PoPS, Weeks *et al.* PMID 37443254, *Nat Genet* 2023).
 
-- **Autonomous AI agents**: From assistive diagnostic tools (AI-MARRVEL, Mao *et al.* PMID 39631886, *NEJM AI* 2024) to fully autonomous scientific discovery — hypothesis generation, experimental design, and execution (AI Scientist, Lu *et al.* *ICML* 2025; Robin, Qiu *et al.* *Nat Biotechnol* 2026; Co-Scientist, Gottweis *et al.* *Nature* 2026).
+- **Autonomous AI agents**: From assistive diagnostic tools (AI-MARRVEL, Mao *et al.* PMID 38962029, *NEJM AI* 2024) to fully autonomous scientific discovery — hypothesis generation, experimental design, and execution (AI Scientist, Lu *et al.* PMID 41882133, *Nature* 2026; Robin, Ghareeb *et al.* PMID 42156546, *Nature* 2026; Co-Scientist, Gottweis *et al.* *Nature* 2026).
 
-- **Regulatory genomics models**: From short-range sequence-to-function prediction (DeepSEA, Zhou & Troyanskaya PMID 26301841, *Nat Methods* 2015) to cell-type-specific, long-range expression models integrating epigenomic context (Enformer, Avsec *et al.* PMID 34316034, *Nat Methods* 2021; Borzoi, Linder *et al.* PMID 39704929, *Nat Genet* 2025).
+- **Regulatory genomics models**: From short-range sequence-to-function prediction (DeepSEA, Zhou & Troyanskaya PMID 26301843, *Nat Methods* 2015) to cell-type-specific, long-range expression models integrating epigenomic context (Enformer, Avsec *et al.* PMID 34608324, *Nat Methods* 2021; Borzoi, Linder *et al.* PMID 39779956, *Nat Genet* 2025).
 """,
 }
 
@@ -36,9 +36,9 @@ _TOPIC_DIRECTION: dict[tuple[str, str], str] = {
 
 Methods for detecting and characterizing gene–environment interactions (G×E) in genome-wide studies:
 
-- **Early foundations** (2010–2019): Environment-wide interaction scans (G×Escan, Gauderman *et al.* PMID 23873611, *PLoS ONE* 2013; StructLMM, Moore *et al.* PMID 30478441, *Nat Genet* 2019) and adaptive G×E tests (Chen *et al.* PMID 30793815, *Genet Epidemiol* 2019).
+- **Early foundations** (2010–2019): Environment-wide interaction scans (G×Escan, Gauderman *et al.* PMID 23873611, *Genet Epidemiol* 2013; StructLMM, Moore *et al.* PMID 30478441, *Nat Genet* 2019) and G×E scans in admixed populations (Chen *et al.* PMID 30793815, *Genet Epidemiol* 2019).
 
-- **Whole-genome regression** (2020–2024): LEMMA (Kerin *et al.* PMID 32888427, *Nat Commun* 2020) and GPLEMMA (Kerin *et al.* PMID 33367483, *Nat Commun* 2021) for genome-wide G×E with multiple environmental variables. IMRP-GxE (Zhu *et al.* PMID 38649715, *Nat Commun* 2024) integrates Mendelian randomization principles.
+- **Whole-genome regression** (2020–2024): LEMMA (Kerin *et al.* PMID 32888427, *Am J Hum Genet* 2020) and GPLEMMA (Kerin *et al.* PMID 33367483, *Bioinformatics* 2021) for genome-wide G×E with multiple environmental variables. IMRP-GxE (Zhu *et al.* PMID 38649715, *Nat Commun* 2024) integrates Mendelian randomization principles.
 
 - **Scalable biobank methods** (2025–2026): SPAGxECCT (Ma *et al.* PMID 40157913, *Nat Commun* 2025) for diverse trait types with saddlepoint calibration. SAGELD (Xu *et al.* PMID 42304093, *Nat Comput Sci* 2026) extends to longitudinal data, using matrix projection and SPA GRM to achieve 10–10,000× speedups while discovering 74 genetic×age and 5 genetic×adiposity loci in UK Biobank.
 
@@ -56,24 +56,24 @@ _SUBTOPIC_DIRECTION: dict[tuple[str, str, str], str] = {
 
 This page covers methods that use machine learning to boost genome-wide association studies. Main trajectories:
 
-- **Imaging GWAS**: Early work applied supervised CNNs (U-Net, ResNet) to medical images for trait quantification and GWAS (Haas PMID 34957434, *Cell Genomics* 2021; Khurshid PMID 36944631, *Nat Commun* 2023). Recent work uses self-supervised contrastive learning to bypass manual annotation, running GWAS directly on image embeddings (iGWAS, Kirchler *et al.* PMID 39020183, *Nature Genetics* 2024).
+- **Imaging GWAS**: Early work applied supervised CNNs (U-Net, ResNet) to medical images for trait quantification and GWAS (Haas PMID 34957434, *Cell Genomics* 2021; Khurshid PMID 36944631, *Nat Commun* 2023). Recent work uses self-supervised contrastive learning to bypass manual annotation, running GWAS directly on image embeddings (iGWAS, Xie *et al.* PMID 38728357, *PLoS Genet* 2024).
 
-- **AI Phenotyping**: Ensemble ML and multimodal topic models (EHR + genetics) for phenotype extraction and GWAS on imputed phenotypes (MILTON, Garg *et al.* PMID 39471869, *Nat Genet* 2024; MixEHR-SAGE, Cui *et al.* PMID 39843619, *Nat Med* 2026).
+- **AI Phenotyping**: Ensemble ML and multimodal topic models (EHR + genetics) for phenotype extraction and GWAS on imputed phenotypes (MILTON, Garg *et al.* PMID 39261665, *Nat Genet* 2024; MixEHR-SAGE, Yang *et al.* PMID 41627341, *Brief Bioinform* 2026).
 
-- **AI Association Methods**: Neural network-based association tests (GWANN, Holzinger *et al.* PMID 38918402, *Nat Genet* 2024) and Transformer-based models for discovering novel loci (InsightGWAS, Song *et al.* *bioRxiv* 2025).
+- **AI Association Methods**: Neural network-based association tests (GWANN, Ghose *et al.* PMID 39775791, *Brief Bioinform* 2024) and Transformer-based models for discovering novel loci (InsightGWAS, Meng *et al.* PMID 41372126, *Nat Commun* 2025).
 
-- **Post-GWAS AI**: Gene prioritization using polygenic features (PoPS, Weeks *et al.* PMID 37106029, *Nat Genet* 2023).
+- **Post-GWAS AI**: Gene prioritization using polygenic features (PoPS, Weeks *et al.* PMID 37443254, *Nat Genet* 2023).
 
-- **Methodology reviews**: Causal ML for single-cell genomics (Tejada-Lapuerta *et al.* PMID 40336376, *Nat Genet* 2025).
+- **Methodology reviews**: Causal ML for single-cell genomics (Tejada-Lapuerta *et al.* PMID 40164735, *Nat Genet* 2025).
 """,
     ("AI", "Clinical_multimodal", "Pathology"): """\
 **Pathology & Medical Imaging Foundation Models**
 
 Rapidly growing since 2024. Models for computational pathology that learn from millions of whole-slide images:
 
-- **Self-supervised pretraining** on slide patches without manual labels (UNI, Chen *et al.* *Nat Med* 2024; Virchow, Vorontsov *et al.* *Nat Med* 2024; Prov-GigaPath, Xu *et al.* PMID 38931993, *Nature* 2024).
-- **Vision-language alignment** connecting histology images with text descriptions for zero-shot tasks (CONCH, Lu *et al.* *Nat Med* 2024; TITAN, Ding *et al.* *Nat Med* 2025; mSTAR, Guo *et al.* *Nat Med* 2025).
-- **Knowledge-enhanced architectures** incorporating biomedical ontologies and multimodal clinical data (KEEP, Li *et al.* PMID 39972922, *Nat Med* 2026; PathOrchestra, Xiong *et al.* *Nat Med* 2025).
+- **Self-supervised pretraining** on slide patches without manual labels (UNI, Chen *et al.* *Nat Med* 2024; Virchow, Vorontsov *et al.* *Nat Med* 2024; Prov-GigaPath, Xu *et al.* PMID 38778098, *Nature* 2024).
+- **Vision-language alignment** connecting histology images with text descriptions for zero-shot tasks (CONCH, Lu *et al.* *Nat Med* 2024; TITAN, Ding *et al.* *Nat Med* 2025; mSTAR, Xu *et al.* PMID 41387679, *Nat Commun* 2025).
+- **Knowledge-enhanced architectures** incorporating biomedical ontologies and multimodal clinical data (KEEP, Zhou *et al.* PMID 41720085, *Cancer Cell* 2026; PathOrchestra, Yan *et al.* PMID 41258399, *npj Digit Med* 2025).
 
 Trend: from single-modal patch-level models → multimodal whole-slide understanding with clinical context.
 """,
@@ -82,9 +82,9 @@ Trend: from single-modal patch-level models → multimodal whole-slide understan
 
 Genomic language models that learn representations of DNA sequence for variant effect prediction and genome annotation:
 
-- **1st generation** (2021-2023): BPE tokenization + BERT-style pretraining on reference genomes (DNABERT, Ji *et al.* PMID 33542176, *Bioinformatics* 2021; DNABERT-2, Zhou *et al.* *arXiv* 2024).
-- **2nd generation** (2023-2024): Biologically motivated architectures — reverse-complement equivariance and long-range operators (HyenaDNA, Nguyen *et al.* *NeurIPS* 2023; Caduceus, Schiff *et al.* *NeurIPS* 2024).
-- **3rd generation** (2025-2026): Species-aware embeddings with Manifold Instance Mixup (DNABERT-S, Zhou *et al.* *Nat Mach Intell* 2025), whole-genome autoregressive training (Evo 2, Brixi *et al.* PMID 39664581, *Science* 2025; Genos, Arora *et al.* *bioRxiv* 2025), and multimodal reasoning (BioReason, Wei *et al.* *NeurIPS* 2025).
+- **1st generation** (2021-2023): BPE tokenization + BERT-style pretraining on reference genomes (DNABERT, Ji *et al.* PMID 33538820, *Bioinformatics* 2021; DNABERT-2, Zhou *et al.* *ICLR* 2024).
+- **2nd generation** (2023-2024): Biologically motivated architectures — reverse-complement equivariance and long-range operators (HyenaDNA, Nguyen *et al.* *NeurIPS* 2023; Caduceus, Schiff *et al.* *ICML* 2024).
+- **3rd generation** (2025-2026): Species-aware embeddings with Manifold Instance Mixup (DNABERT-S, Zhou *et al.* PMID 40662791, *Bioinformatics* 2025), whole-genome autoregressive training (Evo 2, Brixi *et al.* PMID 41781614, *Nature* 2026; Genos, Lin *et al.* PMID 41122975, *GigaScience* 2025), and multimodal reasoning (BioReason, Fallahpour *et al.* *NeurIPS* 2025).
 
 Scaling trajectory: context from 512bp → 1M+ bp, training from single genomes → whole-genome alignments → cross-species.
 """,
@@ -94,7 +94,7 @@ Scaling trajectory: context from 512bp → 1M+ bp, training from single genomes 
 LLM-powered agents designed for biomedical knowledge tasks, from diagnosis to experiment automation:
 
 - **Diagnostic agents** for rare disease (AI-MARRVEL, MARRVEL-MCP, DeepRare) are listed under Variant interpretation.
-- **Multi-agent frameworks**: Self-evolving systems that learn to use diverse biomedical tools (BioMedAgent, Wang *et al.* *Nat Mach Intell* 2026). Specialized agents for gene editing (CRISPR-GPT, Huang *et al.* *Nat Commun* 2026).
+- **Multi-agent frameworks**: Self-evolving systems that learn to use diverse biomedical tools (BioMedAgent, Bu *et al.* PMID 41912700, *Nat Biomed Eng* 2026). Specialized agents for gene editing (CRISPR-GPT, Qu *et al.* PMID 40738974, *Nat Biomed Eng* 2026).
 
 Trend: from single-purpose chatbots → modular multi-agent systems with tool-use → self-evolving scientific agents.
 """,
@@ -103,8 +103,8 @@ Trend: from single-purpose chatbots → modular multi-agent systems with tool-us
 
 AI systems that autonomously conduct research — generating hypotheses, designing experiments, and validating results:
 
-- **Foundation** (2025): Specialized multi-agent systems for structured scientific reasoning (Co-Scientist, Gottweis *et al.* *Nature* 2026; Virtual Lab, Swanson *et al.* PMID 39719521, *Nature* 2025).
-- **Full autonomy** (2025-2026): End-to-end systems that generate complete research papers from idea to manuscript (AI Scientist, Lu *et al.* *ICML* 2025; Robin, Qiu *et al.* *Nat Biotechnol* 2026).
+- **Foundation** (2025): Specialized multi-agent systems for structured scientific reasoning (Co-Scientist, Gottweis *et al.* *Nature* 2026; Virtual Lab, Swanson *et al.* PMID 40730228, *Nature* 2025).
+- **Full autonomy** (2025-2026): End-to-end systems that generate complete research papers from idea to manuscript (AI Scientist, Lu *et al.* PMID 41882133, *Nature* 2026; Robin, Ghareeb *et al.* PMID 42156546, *Nature* 2026).
 - **Open-source pipelines**: Reproducible multi-stage workflows (AutoResearchClaw, CodeScientist from Ai2).
 
 Trend: from assistive → autonomous, from specialized domains → general-purpose scientific discovery.
@@ -114,9 +114,9 @@ Trend: from assistive → autonomous, from specialized domains → general-purpo
 
 Deep learning models predicting molecular phenotypes from DNA sequence:
 
-- **Early work** (2015-2018): Chromatin effect prediction from short DNA windows (DeepSEA, Zhou & Troyanskaya PMID 26301841, *Nat Methods* 2015) and tissue-specific expression prediction (ExPecto, Zhou *et al.* PMID 30013180, *Nat Genet* 2018).
-- **Long-range integration** (2021-2022): Models incorporating up to 200kb context via transformer/enhancer architectures (Enformer, Avsec *et al.* PMID 34316034, *Nat Methods* 2021; Sei, Chen *et al.* PMID 35404663, *Nat Genet* 2022).
-- **Cell-type resolution** (2025): Tissue- and cell-type-specific expression prediction with improved positional encoding (Borzoi, Linder *et al.* PMID 39704929, *Nat Genet* 2025; Flashzoi, Linder *et al.* *Nat Genet* 2025).
+- **Early work** (2015-2018): Chromatin effect prediction from short DNA windows (DeepSEA, Zhou & Troyanskaya PMID 26301843, *Nat Methods* 2015) and tissue-specific expression prediction (ExPecto, Zhou *et al.* PMID 30013180, *Nat Genet* 2018).
+- **Long-range integration** (2021-2022): Models incorporating up to 200kb context via transformer/enhancer architectures (Enformer, Avsec *et al.* PMID 34608324, *Nat Methods* 2021; Sei, Chen *et al.* PMID 35817977, *Nat Genet* 2022).
+- **Cell-type resolution** (2025): Tissue- and cell-type-specific expression prediction with improved positional encoding (Borzoi, Linder *et al.* PMID 39779956, *Nat Genet* 2025; Flashzoi, Hingerl *et al.* PMID 40905959, *Bioinformatics* 2025).
 
 Trend: 1kb → 200kb context, tissue-average → cell-type-specific, static → condition-aware.
 """,

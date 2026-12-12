@@ -1,6 +1,6 @@
 {
   "NAME": "PHBC",
-  "PMID": 40585167,
+  "PMID": 42265310,
   "SECTION": "Tools",
   "TOPIC": "Heritability_and_genetic_correlation",
   "ADDED": "2026-06",
@@ -23,7 +23,7 @@
   "ABSTRACT": "The overall contribution of pleiotropy to disease architectures is unknown, as most studies estimate genetic correlations with each auxiliary disease in turn. Here we propose a method—pleiotropic shared heritability with bias correction (PHBC)—to estimate the liability-scale genetic variance of a target disease that is shared with a specific set of auxiliary diseases (h2_pleio). PHBC estimates h2_pleio from a genetic correlation matrix using a Monte Carlo bias correction procedure to account for sampling noise. The average ratio of h2_pleio to total SNP heritability (h2_pleio/h2) across 15 UK Biobank diseases (spanning seven disease categories) was 27 +/- 3%, increasing to 48 +/- 5% when expanding to 62 auxiliary diseases/traits. h2_pleio/h2 was broadly distributed across disease categories, decreasing only modestly when removing the most informative auxiliary disease categories. The average h2_pleio/h2 was 1.51 +/- 0.16-times larger than the proportion of total phenotypic variance explained by auxiliary diseases, implying higher pleiotropy for genetic effects. In summary, roughly half of common disease heritability is pleiotropic with a broad range of diseases.",
   "DOI": "10.1038/s41588-026-02607-w",
   "PMC ID": "",
-  "CITATION": "Zhao Y, Strober B, Hou K, Kerner G, Danesh J, Gazal S, Cheng W, Inouye M, Price AL, Jiang X. (2026) Pleiotropic shared heritability quantifies the shared genetic variance of common diseases. Nat Genet. doi:10.1038/s41588-026-02607-w. PMID 40585167",
+  "CITATION": "Zhao Y, Strober B, Hou K, Kerner G, Danesh J, Gazal S, Cheng W, Inouye M, Price AL, Jiang X. (2026) Pleiotropic shared heritability quantifies the shared genetic variance of common diseases. Nat Genet. doi:10.1038/s41588-026-02607-w. PMID 42265310",
   "FIRST_AUTHOR": "Zhao Y",
   "_meta": {
     "source_sheet": "Tools"
