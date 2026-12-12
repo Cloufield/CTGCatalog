@@ -6,6 +6,7 @@
   "SECTION": "References",
   "MANUAL_CITATION": "\nShah, N. et al. ClinGen API platform for classification of human genetic variants. Cell Genom. 6, 101211 (2026).\n",
   "TOPIC": "Function",
+  "ADDED": "2026-06",
   "URL": "https://clinicalgenome.org/",
   "TYPE": "DB",
   "DESCRIPTION": "The Clinical Genome Resource (ClinGen) is an NIH-funded resource that provides authoritative standards and resources for evaluating the clinical relevance of genes and variants.",

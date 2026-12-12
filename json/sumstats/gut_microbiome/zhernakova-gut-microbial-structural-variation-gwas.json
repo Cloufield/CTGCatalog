@@ -2,6 +2,7 @@
   "NAME": "Gut microbial structural variation GWAS (Dutch meta-analysis)",
   "SECTION": "Sumstats",
   "TOPIC": "Gut_microbiome",
+  "ADDED": "2026-04",
   "CATEGORY": "GWAS",
   "TYPE": "Microbiome",
   "MAIN_ANCESTRY": "EUR",

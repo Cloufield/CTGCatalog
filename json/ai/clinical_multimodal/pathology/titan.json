@@ -2,6 +2,8 @@
   "NAME": "TITAN",
   "SECTION": "AI",
   "TOPIC": "Clinical_multimodal",
+  "ADDED": "2026-06",
+  "GWAS_LINK": ["phenotyping", "interpretation"],
   "SUBTOPIC": "Pathology",
   "CATEGORY": "WSI Model",
   "TYPE": "Tools",

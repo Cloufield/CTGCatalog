@@ -2,6 +2,8 @@
   "NAME": "Denario",
   "SECTION": "AI",
   "TOPIC": "Clinical_multimodal",
+  "ADDED": "2026-06",
+  "GWAS_LINK": ["automation"],
   "SUBTOPIC": "Research_automation",
   "TYPE": "Tools",
   "SHORT NAME": "Denario",

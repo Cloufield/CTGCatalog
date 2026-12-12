@@ -15,6 +15,7 @@
   "NAME": "PGC schizophrenia CNV",
   "SECTION": "Sumstats",
   "TOPIC": "Structural variant",
+  "ADDED": "2026-04",
   "CATEGORY": "CNV",
   "MAIN_ANCESTRY": "EUR",
   "RELATED_BIOBANK": "Psychiatric Genomics Consortium",

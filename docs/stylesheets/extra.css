@@ -574,6 +574,50 @@ img {
   border: 1px solid color-mix(in srgb, var(--catalog-accent) 35%, var(--catalog-elevated-border));
 }
 
+/* Entry status (src/entry_links.py): preprint, used in genetics / potential */
+.catalog-entry-card__status {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+  margin-top: 0.35rem;
+}
+
+.catalog-badge.catalog-badge--preprint {
+  color: #8a5a00;
+  background: #fbf1dc;
+  border-color: #ecd3a0;
+}
+
+.catalog-badge.catalog-badge--status-used {
+  color: #2c6b5e;
+  background: #e8f3ef;
+  border-color: #b9dccf;
+}
+
+.catalog-badge.catalog-badge--status-potential {
+  color: var(--academic-muted);
+  background: transparent;
+  border-color: var(--academic-border);
+}
+
+[data-md-color-scheme="slate"] .catalog-badge.catalog-badge--preprint {
+  color: #e8c27a;
+  background: #2f2614;
+  border-color: #5a4720;
+}
+
+[data-md-color-scheme="slate"] .catalog-badge.catalog-badge--status-used {
+  color: #97cfc0;
+  background: #1c2d29;
+  border-color: #345a50;
+}
+
+.md-typeset .catalog-entry-card__dates {
+  margin: 0.4rem 0 0;
+  color: var(--academic-muted);
+  font-size: 0.66rem;
+}
+
 a.catalog-badge.catalog-badge--link {
   text-decoration: none;
   color: inherit;

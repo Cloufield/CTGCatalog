@@ -2,6 +2,8 @@
   "NAME": "Causal ML for scGenomics",
   "SECTION": "AI",
   "TOPIC": "Application",
+  "ADDED": "2026-06",
+  "GWAS_LINK": ["interpretation"],
   "CATEGORY": "Review",
   "TYPE": "Perspective",
   "SHORT NAME": "Causal ML sc",

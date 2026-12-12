@@ -2,6 +2,7 @@
   "NAME": "UK Biobank family-based GWAS (Guan et al.)",
   "SECTION": "Sumstats",
   "TOPIC": "Family_GWAS",
+  "ADDED": "2026-04",
   "CATEGORY": "Direct genetic effects",
   "TYPE": "GWAS summary statistics",
   "RELATED_BIOBANK": "UK Biobank",

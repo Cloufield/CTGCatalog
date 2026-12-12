@@ -2,6 +2,8 @@
   "NAME": "ENLIGHT-DeepPT",
   "SECTION": "AI",
   "TOPIC": "Clinical_multimodal",
+  "ADDED": "2026-06",
+  "GWAS_LINK": ["interpretation"],
   "SUBTOPIC": "Pathology",
   "CATEGORY": "Cross-modal Prediction",
   "TYPE": "Tools",

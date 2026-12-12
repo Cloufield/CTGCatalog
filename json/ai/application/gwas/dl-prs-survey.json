@@ -2,6 +2,8 @@
   "NAME": "DL for PRS Survey",
   "SECTION": "AI",
   "TOPIC": "Application",
+  "ADDED": "2026-06",
+  "GWAS_LINK": ["prediction"],
   "CATEGORY": "Review",
   "TYPE": "Review",
   "SHORT NAME": "DL PRS Survey",

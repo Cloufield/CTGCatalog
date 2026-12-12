@@ -2,6 +2,8 @@
   "NAME": "BRFSS",
   "SECTION": "AI",
   "TOPIC": "Clinical_multimodal",
+  "ADDED": "2026-06",
+  "GWAS_LINK": ["validation"],
   "SUBTOPIC": "Health_survey",
   "TYPE": "Dataset",
   "KEYWORDS": "BRFSS, CDC, behavioral risk, telephone survey, public health, chronic disease, risk factors, US surveillance",

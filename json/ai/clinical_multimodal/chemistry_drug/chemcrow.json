@@ -2,6 +2,8 @@
   "NAME": "ChemCrow",
   "SECTION": "AI",
   "TOPIC": "Clinical_multimodal",
+  "ADDED": "2026-06",
+  "GWAS_LINK": ["translation"],
   "SUBTOPIC": "Chemistry_drug",
   "TYPE": "Tools",
   "SHORT NAME": "ChemCrow",

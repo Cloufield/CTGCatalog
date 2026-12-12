@@ -6,6 +6,7 @@ import pandas as pd
 from pathlib import Path
 import print_level
 import cross_links
+import entry_links
 from load_data import load_table_and_ref
 from process_md import write_md
 from process_homepage import write_homepage
@@ -44,12 +45,14 @@ if validate_catalog() != 0 or validate_databases_json() != 0:
 
 # Load Data and Ref
 table_and_ref = load_table_and_ref()
+entry_links.check_fields(table_and_ref)
 
 _tag_buckets, _tag_slug_map, _tag_card_rows = prepare_tag_index(table_and_ref)
 print_level.TAG_SLUG_MAP = _tag_slug_map
 write_md(table_and_ref)
 print_level.TAG_SLUG_MAP = None
 print(f"Manifest: {cross_links.write_manifest(table_and_ref)} entries -> docs/manifest.json")
+print(f"GWAS links: {entry_links.write_gwas_links_page(table_and_ref)} entries -> docs/{entry_links.GWAS_LINKS_PAGE}.md")
 
 write_major_databases_md()
 
@@ -62,6 +65,8 @@ write_mkdcos(
 )
 
 _emit_trending_pages()
+
+print(f"Related links resolved: {entry_links.resolve_placeholders()}")
 
 if run_link_check() != 0:
     sys.exit(1)

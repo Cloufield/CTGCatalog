@@ -2,6 +2,8 @@
   "NAME": "PTB-XL",
   "SECTION": "AI",
   "TOPIC": "Clinical_multimodal",
+  "ADDED": "2026-06",
+  "GWAS_LINK": ["phenotyping"],
   "SUBTOPIC": "Physiological_signals",
   "TYPE": "Dataset",
   "KEYWORDS": "ECG, electrocardiography, 12-lead, cardiovascular, waveform, signal processing, PhysioNet",

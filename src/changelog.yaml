@@ -1,3 +1,9 @@
+2026-12-11:
+  - "New look shared with the GWASLab blog, and a **structure map** on the homepage: complex trait genetics at the centre, AI development and application around it, clinical & multimodal resources upstream and downstream"
+  - "Reorganised **AI** into three parts: **Development** (DNA language models, sequence-to-function, protein, single-cell, benchmarks), **Application** (AI for GWAS, variant interpretation, biomedical agents) and **Clinical & multimodal** (pathology, clinical data & EHR, physiological signals, health surveys, chemistry & drugs, research automation). The five AI › GWAS pages are now one page"
+  - "Removed general-purpose AI tools (chat models, coding assistants, general agents) and the **Coding** section; they are outside the catalog's scope"
+  - "New page **Where AI resources meet GWAS** groups AI and clinical resources by how they connect to a genetic study (phenotyping, interpretation, prediction, validation, translation, automation), marked Used in genetics or Potential"
+  - "Entry cards now show a **Preprint** badge, Used with links to related entries, and the month an entry was added"
 2026-07-09:
   - "Added Imaging Genomics Review (Bian Y PMID 42409965, Nat Rev Genet 2026) — comprehensive review of imaging-derived phenotypes (IDPs) for genetic analysis: MRI/CT/OCT modalities, DL pipelines (U-Net/nnU-Net/contrastive learning), biobank-scale cohorts, GWAS/MR insights across brain/heart/retinal/abdominal IDPs — to **AI** > **GWAS** > **Review**"
   - "Added Diet-Inflammation-Insomnia MR (Zhou Y, medRxiv 2026) — high-dimensional MR of 231 dietary × 731 immune traits for insomnia, cross-release FinnGen R12→R13 follow-up, NHANES/CHARLS validation — to **Tools** > **Mendelian_randomization**"

@@ -193,7 +193,9 @@ _SECTION_HUB_LEADS: dict[str, str] = {
     "AI": (
         "AI in genomics in three parts: Development (models built on genomic and molecular data), "
         "Application (AI that answers a genetic question), and Clinical & multimodal "
-        "(pathology, clinical records, signals and surveys, where they meet GWAS)."
+        "(pathology, clinical records, signals and surveys, where they meet GWAS). "
+        "[Where AI resources meet GWAS](AI_GWAS_links.md) groups them by how they connect "
+        "to a genetic study."
     ),
 }
 
@@ -404,6 +406,9 @@ def write_mkdcos(
             level_root_dic,
             nav_label=nav_label,
         )
+        if nav_map_key == "AI":
+            # Cross-cutting page written by entry_links (not derived from SECTION/TOPIC/SUBTOPIC).
+            nav_lines.insert(2, " " * 6 + "- Where AI meets GWAS: AI_GWAS_links.md\n")
         nav_by_section[nav_map_key] = "".join(nav_lines)
 
     for dirname in table["SECTION"].dropna().unique():

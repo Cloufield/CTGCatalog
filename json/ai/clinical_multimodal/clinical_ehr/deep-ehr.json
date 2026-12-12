@@ -2,6 +2,8 @@
   "NAME": "Deep EHR",
   "SECTION": "AI",
   "TOPIC": "Clinical_multimodal",
+  "ADDED": "2026-06",
+  "GWAS_LINK": ["phenotyping", "prediction"],
   "SUBTOPIC": "Clinical_EHR",
   "TYPE": "Tools",
   "SHORT NAME": "Deep EHR",

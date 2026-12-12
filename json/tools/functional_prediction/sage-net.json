@@ -3,6 +3,7 @@
     "PMID": 42260311,
     "SECTION": "Tools",
     "TOPIC": "Functional_prediction",
+    "ADDED": "2026-06",
     "TYPE": "Tools",
     "SHORT NAME": "SAGE-net",
     "FULL NAME": "scalable framework for sequence-to-function predictions from personal genomes",

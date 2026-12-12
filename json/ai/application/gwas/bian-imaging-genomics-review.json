@@ -2,6 +2,8 @@
   "NAME": "Imaging Genomics Review",
   "SECTION": "AI",
   "TOPIC": "Application",
+  "ADDED": "2026-07",
+  "GWAS_LINK": ["phenotyping"],
   "CATEGORY": "Review",
   "TYPE": "Review",
   "SHORT NAME": "Imaging Genomics Review",

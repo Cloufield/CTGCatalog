@@ -3,6 +3,7 @@
   "PMID": 41672998,
   "SECTION": "Sumstats",
   "TOPIC": "Epigenetics",
+  "ADDED": "2026-04",
   "SUBTOPIC": "Whole Blood",
   "CATEGORY": "Methylation",
   "DESCRIPTION": "Cis-mQTL summary statistics for Taiwan Biobank (EAS_TWB, n=1,997), fixed-effect EAS meta-analysis across 7,619 Han Chinese (TWB plus Peng and Hatton cohorts), and EAS+EUR meta-analysis with EUR_Min (n=27,750). Illumina EPIC and 450K blood methylation.",

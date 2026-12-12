@@ -2,6 +2,8 @@
   "NAME": "AI Agents in Cancer Research",
   "SECTION": "AI",
   "TOPIC": "Clinical_multimodal",
+  "ADDED": "2026-06",
+  "GWAS_LINK": ["automation"],
   "SUBTOPIC": "Research_automation",
   "TYPE": "Review",
   "SHORT NAME": "AI Agents Cancer",

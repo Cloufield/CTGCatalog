@@ -202,6 +202,7 @@ nav:
       - gnomAD: Projects_gnomAD.md
     - AI: 
       - AI: AI.md 
+      - Where AI meets GWAS: AI_GWAS_links.md
       - Development:
         - Genomic_language_model: AI_Development_Genomic_language_model.md
         - Sequence_to_function: AI_Development_Sequence_to_function.md

@@ -2,6 +2,7 @@
   "NAME": "UK Biobank sleep traits (self-report)",
   "SECTION": "Sumstats",
   "TOPIC": "Behaviour",
+  "ADDED": "2026-04",
   "CATEGORY": "Sleep",
   "TYPE": "GWAS",
   "MAIN_ANCESTRY": "EUR",

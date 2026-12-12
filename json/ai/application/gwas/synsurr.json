@@ -2,6 +2,8 @@
   "NAME": "SynSurr",
   "SECTION": "AI",
   "TOPIC": "Application",
+  "ADDED": "2026-06",
+  "GWAS_LINK": ["phenotyping"],
   "CATEGORY": "Phenotyping",
   "TYPE": "Tools",
   "SHORT NAME": "SynSurr",

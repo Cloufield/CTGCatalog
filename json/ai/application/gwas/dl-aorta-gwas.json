@@ -2,6 +2,8 @@
   "NAME": "DL Thoracic Aorta GWAS",
   "SECTION": "AI",
   "TOPIC": "Application",
+  "ADDED": "2026-06",
+  "GWAS_LINK": ["phenotyping"],
   "CATEGORY": "Imaging GWAS",
   "TYPE": "Tools",
   "KEYWORDS": "deep learning, CNN, ImageNet transfer learning, cardiac MRI, thoracic aorta, image regression, UK Biobank",

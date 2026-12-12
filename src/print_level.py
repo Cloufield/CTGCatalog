@@ -7,6 +7,7 @@ import pandas as pd
 TAG_SLUG_MAP: dict[str, str] | None = None
 
 import cross_links
+import entry_links
 
 _BR_TAG = re.compile(r"(?i)<br\s*/?>")
 _BOLD_MD = re.compile(r"\*\*(.+?)\*\*", re.DOTALL)
@@ -351,6 +352,9 @@ def _write_entry_card(
                     f"{html.escape(b)}</span>\n"
                 )
         file.write("    </div>\n")
+    meta_badges = entry_links.header_badges_html(row)
+    if meta_badges:
+        file.write(f'    <div class="catalog-entry-card__status">{meta_badges}</div>\n')
     file.write("  </header>\n")
     file.write('  <div class="catalog-entry-card__fields">\n')
 
@@ -410,6 +414,8 @@ def _write_entry_card(
         )
         file.write(f'    <div class="catalog-entry-card__value">{_format_field_html(raw)}</div>\n')
         file.write("  </section>\n")
+
+    file.write(entry_links.field_sections_html(row))
 
     notes = cross_links.notes_for(ctg_id)
     if notes:

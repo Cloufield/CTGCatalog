@@ -4,29 +4,69 @@
   "title": "CTGCatalog entry",
   "type": "object",
   "additionalProperties": true,
-  "required": ["NAME", "SECTION", "TOPIC"],
+  "required": [
+    "NAME",
+    "SECTION",
+    "TOPIC"
+  ],
   "properties": {
     "_meta": {
       "type": "object",
       "additionalProperties": true,
       "properties": {
-        "source_sheet": { "type": "string" }
+        "source_sheet": {
+          "type": "string"
+        }
       }
     },
-    "NAME": { "type": "string", "minLength": 1 },
-    "SECTION": { "type": "string", "minLength": 1 },
-    "TOPIC": { "type": "string", "minLength": 1 },
-    "SUBTOPIC": { "type": "string" },
-    "PMID": { "type": ["integer", "number", "string"] },
-    "URL": { "type": "string" },
-    "DESCRIPTION": { "type": "string" },
-    "TYPE": { "type": "string" },
-    "CATEGORY": { "type": "string" },
-    "TAG": { "type": "string" },
+    "NAME": {
+      "type": "string",
+      "minLength": 1
+    },
+    "SECTION": {
+      "type": "string",
+      "minLength": 1
+    },
+    "TOPIC": {
+      "type": "string",
+      "minLength": 1
+    },
+    "SUBTOPIC": {
+      "type": "string"
+    },
+    "PMID": {
+      "type": [
+        "integer",
+        "number",
+        "string"
+      ]
+    },
+    "URL": {
+      "type": "string"
+    },
+    "DESCRIPTION": {
+      "type": "string"
+    },
+    "TYPE": {
+      "type": "string"
+    },
+    "CATEGORY": {
+      "type": "string"
+    },
+    "TAG": {
+      "type": "string"
+    },
     "TAGS": {
       "anyOf": [
-        { "type": "string" },
-        { "type": "array", "items": { "type": "string" } }
+        {
+          "type": "string"
+        },
+        {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
       ]
     },
     "MAIN_ANCESTRY": {
@@ -36,6 +76,46 @@
     "PARTICIPANTS": {
       "type": "string",
       "description": "Short prose description of who was enrolled (not numeric counts; use SAMPLE SIZE for scale)."
+    },
+    "PREPRINT": {
+      "type": "boolean",
+      "description": "Main source is a preprint. When absent: no PMID and a bioRxiv/medRxiv/arXiv DOI counts as a preprint."
+    },
+    "ADDED": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-(0[1-9]|1[0-2])$",
+      "description": "Month the entry was added (YYYY-MM)."
+    },
+    "LAST_REVIEWED": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-(0[1-9]|1[0-2])$",
+      "description": "Month the entry was last checked (YYYY-MM)."
+    },
+    "GWAS_LINK": {
+      "type": "array",
+      "uniqueItems": true,
+      "minItems": 1,
+      "items": {
+        "enum": [
+          "phenotyping",
+          "interpretation",
+          "prediction",
+          "validation",
+          "translation",
+          "automation"
+        ]
+      },
+      "description": "Where the resource meets GWAS (see SCHEMA.md)."
+    },
+    "RELATED": {
+      "type": "array",
+      "uniqueItems": true,
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9_]+(/[A-Za-z0-9_.-]+)+$"
+      },
+      "description": "CTG IDs (path under json/ without .json) of entries this one is used with."
     }
   }
 }

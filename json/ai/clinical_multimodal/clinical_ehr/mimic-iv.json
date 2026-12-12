@@ -2,6 +2,8 @@
   "NAME": "MIMIC-IV",
   "SECTION": "AI",
   "TOPIC": "Clinical_multimodal",
+  "ADDED": "2026-06",
+  "GWAS_LINK": ["phenotyping", "validation", "prediction"],
   "SUBTOPIC": "Clinical_EHR",
   "TYPE": "Dataset",
   "KEYWORDS": "EHR, ICU, clinical database, de-identified, Beth Israel, critical care, MIMIC, medical informatics",

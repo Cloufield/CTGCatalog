@@ -2,6 +2,8 @@
   "NAME": "NHANES",
   "SECTION": "AI",
   "TOPIC": "Clinical_multimodal",
+  "ADDED": "2026-06",
+  "GWAS_LINK": ["validation"],
   "SUBTOPIC": "Health_survey",
   "TYPE": "Dataset",
   "KEYWORDS": "NHANES, CDC, health survey, biomarkers, nutrition, demographics, epidemiology, US representative, public health",

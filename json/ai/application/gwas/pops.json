@@ -2,6 +2,8 @@
   "NAME": "PoPS",
   "SECTION": "AI",
   "TOPIC": "Application",
+  "ADDED": "2026-06",
+  "GWAS_LINK": ["interpretation"],
   "CATEGORY": "Post-GWAS",
   "TYPE": "Tools",
   "SHORT NAME": "PoPS",
