@@ -1,4 +1,5 @@
 2026-12-13:
+  - "GWASLab was listed twice (Data processing and Visualization › GWAS); merged into one entry under Data processing with a Visualization tag, citing the 2023 Jxiv preprint and linking the version 5 documentation"
   - "AlphaFold 2 was listed twice; the References › Function copy is merged into the entry under AI › Development › Protein, which now links the AlphaFold Protein Structure Database"
 2026-12-12:
   - "New **Highlights** tab with two selective pages: **Sequencing & genotyping**, 15 milestones from HapMap to biobank-scale whole genomes and what each let GWAS do; and **Genetics-supported drugs**, 10 targets with human genetic evidence and a drug approved or in phase 3, including the 2026 Lp(a) and IL-6 outcome trials that did not reduce cardiovascular events. Both appear on the homepage map"
