@@ -1,4 +1,5 @@
 import html
+import re
 import yaml
 from pathlib import Path
 
@@ -471,7 +472,99 @@ def write_catalog_statistics_page(t: pd.DataFrame) -> None:
         f.write("\n")
 
 
-def write_homepage(table_and_ref: pd.DataFrame):
+_JSON_DIR = Path(__file__).resolve().parent.parent / "json"
+
+# Cards whose link opens one sub-page but whose label covers a whole topic.
+_CARD_COUNT_KEY = {
+    "Development": "AI_Development",
+    "Application": "AI_Application",
+    "Clinical &amp; multimodal": "AI_Clinical_multimodal",
+}
+_CARD_UNIT = {
+    "Projects": "projects",
+    "Major_Databases": "resources",
+    "Highlights_Sequencing": "milestones",
+    "Highlights_Drugs": "cases",
+    "tags": "tags",
+    "Journals": "journals",
+}
+
+
+def _homepage_counts(t: pd.DataFrame, extra: dict[str, int] | None = None) -> dict[str, int]:
+    """Entry counts keyed by page stem (``Tools``, ``AI_Development_Protein``, …).
+
+    A key counts every entry whose SECTION_TOPIC_SUBTOPIC path equals it or starts with it,
+    so ``Tools_Association_tests`` covers its sub-pages too.
+    """
+    parts = t[["SECTION", "TOPIC", "SUBTOPIC"]].fillna("").astype(str)
+    stems = parts.apply(lambda r: "_".join(p for p in r if p), axis=1)
+    counts: dict[str, int] = {}
+    for stem in stems:
+        bits = stem.split("_")
+        for i in range(1, len(bits) + 1):
+            key = "_".join(bits[:i])
+            counts[key] = counts.get(key, 0) + 1
+    # Population genetics has its own tab, outside "GWAS tools".
+    counts["Tools"] = counts.get("Tools", 0) - counts.get("Tools_Population_Genetics", 0)
+    projects = t.loc[t["SECTION"] == "Projects", "TOPIC"]
+    counts["Projects"] = int(projects.nunique())
+    counts["Major_Databases"] = len(list((_JSON_DIR / "databases").glob("*/*.json")))
+    if "GWAS_LINK" in t.columns:
+        counts["AI_GWAS_links"] = int(
+            t["GWAS_LINK"].apply(lambda v: isinstance(v, (list, tuple)) and len(v) > 0).sum()
+        )
+    counts.update(extra or {})
+    return counts
+
+
+def _href_key(href: str) -> str:
+    return href.strip("/").split("/")[0]
+
+
+def _add_homepage_counts(page: str, counts: dict[str, int]) -> str:
+    """Show entry counts on the structure map links and on the section cards."""
+
+    def map_item(m: re.Match) -> str:
+        n = counts.get(_href_key(m.group(1)))
+        if not n:
+            return m.group(0)
+        return f'{m.group(0)[:-4]} <span class="ctg-map__count">{n}</span></a>'
+
+    # Chips and list items in the map: <li><a href="X/">Label</a></li>
+    page = re.sub(r'(?<=<li>)<a href="([^"]+)">[^<]*(?:<sub>[^<]*</sub>[^<]*)?</a>', map_item, page)
+
+    def map_side(m: re.Match) -> str:
+        n = counts.get(_href_key(m.group(2)))
+        if not n:
+            return m.group(0)
+        return f'{m.group(1)}{m.group(3)} <span class="ctg-map__count">{n}</span></span>'
+
+    # Highlight boxes at either end of the map: count next to the kicker.
+    page = re.sub(
+        r'(<a class="ctg-map__side [^"]*" href="([^"]+)"><span class="ctg-map__kicker">)([^<]*)</span>',
+        map_side,
+        page,
+    )
+
+    def card(m: re.Match) -> str:
+        href, title = m.group(2), m.group(4)
+        key = _CARD_COUNT_KEY.get(title, _href_key(href))
+        n = counts.get(key)
+        if not n:
+            return m.group(0)
+        unit = _CARD_UNIT.get(key, "entries")
+        return f'{m.group(0)} <span class="catalog-home-count">{n} {unit}</span>'
+
+    page = re.sub(
+        r'(<a class="catalog-home-card-link" href="([^"]+)">\s*<p>.*?)(<strong>([^<]*)</strong>)',
+        lambda m: card(m),
+        page,
+        flags=re.S,
+    )
+    return page
+
+
+def write_homepage(table_and_ref: pd.DataFrame, extra_counts: dict[str, int] | None = None):
     write_catalog_statistics_page(table_and_ref)
     write_whats_new_page()
     write_about_page()
@@ -490,6 +583,5 @@ def write_homepage(table_and_ref: pd.DataFrame):
             )
         )
         catalog_map = (Path(__file__).parent / "templates" / "catalog_map.html").read_text(encoding="utf-8")
-        homepage.write(
-            _HOMEPAGE_INTRO.format(whats_new_preview=whats_new_preview, catalog_map=catalog_map.strip())
-        )
+        page = _HOMEPAGE_INTRO.format(whats_new_preview=whats_new_preview, catalog_map=catalog_map.strip())
+        homepage.write(_add_homepage_counts(page, _homepage_counts(table_and_ref, extra_counts)))

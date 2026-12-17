@@ -56,9 +56,17 @@ print(f"Manifest: {cross_links.write_manifest(table_and_ref)} entries -> docs/ma
 print(f"GWAS links: {entry_links.write_gwas_links_page(table_and_ref)} entries -> docs/{entry_links.GWAS_LINKS_PAGE}.md")
 
 write_major_databases_md()
-print("Highlights: {} milestones, {} drug cases".format(*write_highlights(table_and_ref)))
+n_milestones, n_drug_cases = write_highlights(table_and_ref)
+print(f"Highlights: {n_milestones} milestones, {n_drug_cases} drug cases")
 
-write_homepage(table_and_ref)
+write_homepage(
+    table_and_ref,
+    extra_counts={
+        "Highlights_Sequencing": n_milestones,
+        "Highlights_Drugs": n_drug_cases,
+        "tags": len(_tag_buckets),
+    },
+)
 
 write_mkdcos(
     tag_buckets=_tag_buckets,

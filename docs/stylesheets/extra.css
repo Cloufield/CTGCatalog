@@ -332,6 +332,15 @@ article.md-content__inner[class*="catalog-section-"] table.catalog-stats-table t
   cursor: default;
 }
 
+/* Entry count beside the card title */
+.md-typeset .catalog-home-count {
+  margin-left: 0.4rem;
+  color: var(--md-default-fg-color--light);
+  font-size: 0.8em;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
 .md-typeset .catalog-home-cards a.catalog-home-card-link:hover {
   color: inherit;
   text-decoration: none;
@@ -1377,6 +1386,17 @@ article.md-content__inner[class*="catalog-section-"] .catalog-summary-table thea
   border-radius: 999px;
   background: var(--academic-surface);
   color: var(--map-ai);
+}
+
+/* Entry counts on map links */
+.ctg-map__count {
+  margin-left: 0.2rem;
+  color: var(--academic-muted);
+  font-size: 0.85em;
+  font-variant-numeric: tabular-nums;
+  font-weight: 500;
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .md-typeset .ctg-map .ctg-map__chips a:hover {
