@@ -1,3 +1,7 @@
+2026-12-18:
+  - "Ten new AI entries, all checked against PubMed: **GPN-Star** (phylogeny-aware DNA language model, Nature 2026); **Decima** (cell-type-specific expression from sequence, Nat Methods 2026); single-cell models **State**, **TranscriptFormer**, **Nicheformer**, **CellFM** and **scPRINT**; **popEVE** under Variant interpretation; **Delphi-2M** (disease trajectories from UK Biobank) under Clinical data & EHR; and **GeneAgent** under Agents"
+  - "Six recent AI preprints, marked Preprint: **hEVO** (genomic foundation model trained on human haplotypes) and **Nucleotide Transformer v3** under DNA language models; **ChromBPNet** (sequence to function); **Stack** (single-cell in-context learning, Arc Institute); a benchmark of six sequence-to-function models (Cao et al.); and Bass et al. under AI for GWAS, which finds AlphaGenome, Borzoi and GPN-Star annotations do not yet add common-variant discoveries beyond baselineLD"
+  - "bioRxiv DOIs with the new 10.64898 prefix are now recognised as preprints"
 2026-12-13:
   - "GWASLab was listed twice (Data processing and Visualization › GWAS); merged into one entry under Data processing with a Visualization tag, citing the 2023 Jxiv preprint and linking the version 5 documentation"
   - "AlphaFold 2 was listed twice; the References › Function copy is merged into the entry under AI › Development › Protein, which now links the AlphaFold Protein Structure Database"

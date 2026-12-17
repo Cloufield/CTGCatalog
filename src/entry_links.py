@@ -38,7 +38,7 @@ GWAS_LINK_VALUES: dict[str, tuple[str, str]] = {
     "automation": ("Throughout", "Agents that run or assist genetic analysis."),
 }
 
-_PREPRINT_DOI_RE = re.compile(r"^(10\.1101/|10\.48550/|arxiv)", re.I)
+_PREPRINT_DOI_RE = re.compile(r"^(10\.1101/|10\.64898/|10\.48550/|arxiv)", re.I)
 
 
 def as_list(value) -> list[str]:
