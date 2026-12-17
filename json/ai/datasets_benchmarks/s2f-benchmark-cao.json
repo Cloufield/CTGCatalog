@@ -1,0 +1,31 @@
+{
+  "NAME": "Sequence-to-function Benchmark",
+  "SECTION": "AI",
+  "TOPIC": "Datasets_and_benchmarks",
+  "ADDED": "2026-12",
+  "TYPE": "Benchmark",
+  "SHORT NAME": "Sequence-to-function Benchmark",
+  "FULL NAME": "Benchmark of six sequence-to-function models across regulatory genomics tasks",
+  "PREPRINT": true,
+  "DOI": "10.64898/2026.12.02.770709",
+  "URL": "https://www.biorxiv.org/content/10.64898/2026.12.02.770709v1",
+  "DESCRIPTION": "Compares ChromBPNet, ASAP, Enigma, Borzoi, Enformer and AlphaGenome on chromatin accessibility, histone marks, TF motifs, regulatory grammar and variant effects, including zero-shot tests in AML patient samples. Larger-context models capture distal signals, higher-resolution models resolve motifs and footprints; in patients AlphaGenome was best at detecting effects and Enigma at their direction and size.",
+  "TITLE": "Benchmarking sequence-to-function models across regulatory genomics tasks and biological contexts.",
+  "ISO": "bioRxiv",
+  "JOURNAL": "bioRxiv",
+  "YEAR": "2026",
+  "VOLUME": "",
+  "ISSUE": "",
+  "PAGE": "",
+  "Authors": "Cao X,Xiang Z,Cao L,Yang Y,Yuan J",
+  "FIRST_AUTHOR": "Cao X",
+  "CITATION": "Cao X, Xiang Z, Cao L, Yang Y, Yuan J. (2026) Benchmarking sequence-to-function models across regulatory genomics tasks and biological contexts. bioRxiv. doi:10.64898/2026.12.02.770709",
+  "TAGS": [
+    "AI",
+    "Benchmark",
+    "Sequence to Function",
+    "Variant Effect"
+  ],
+  "LAST_REVIEWED": "2026-12",
+  "CATEGORY": "Benchmarks"
+}

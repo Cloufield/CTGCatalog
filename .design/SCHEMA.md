@@ -86,8 +86,8 @@ Open schema: **any** top-level string/number field may appear. The groups below 
 
 | Field | Typical type | Notes |
 |-------|--------------|--------|
-| `TYPE` | string | Hub counts, display name rules |
-| `CATEGORY` | string | Summary tables; blank → `MISC` |
+| `TYPE` | string | Hub counts, display name rules. AI entries use one of `Model`, `Method`, `Study`, `Agent`, `Dataset`, `Benchmark`, `Review`. |
+| `CATEGORY` | string | Summary tables; blank → `MISC`. When set, a page groups its cards under one heading per category (order: `CATEGORY_ORDER` in `print_level.py`, then A–Z). |
 | `KEYWORDS`, `USE` | string | |
 | `TAGS` | string or list | **Preferred** for site tags: MkDocs page `tags`, card badges. JSON array of strings, or one string with `;`-separated values |
 | `TAG` | string | Single tag or `;`-separated list (same parsing as `TAGS`) |
@@ -114,8 +114,8 @@ Code: `src/entry_links.py`. The build stops on an unknown `RELATED` ID or `GWAS_
 | `PREPRINT` | boolean | Main source is a preprint; card shows a **Preprint** badge. When absent, an entry with no `PMID` whose `DOI` or `PREPRINT_DOI` is from bioRxiv / medRxiv (`10.1101/`) or arXiv counts as a preprint. Set `false` to override. |
 | `ADDED` | `YYYY-MM` | Month the entry was added. Backfilled from git for entries added after the JSON migration (2026-04-05); earlier entries have no reliable date and leave it empty. |
 | `LAST_REVIEWED` | `YYYY-MM` | Month the entry was last checked against its source. |
-| `GWAS_LINK` | array | Where the resource meets GWAS: `phenotyping` (upstream), `interpretation`, `prediction`, `validation`, `translation` (downstream), `automation` (throughout). Listed on the AI page *Where AI resources meet GWAS* (`AI_GWAS_links.md`). |
-| `RELATED` | array of CTG IDs | Entries this one is used with (ID = path under `json/` without `.json`). Shown as **Used with**. For an entry with `GWAS_LINK`, the card shows **Used in genetics** if the entry is itself a genetic-analysis entry or any related entry is a genetic-analysis entry (any section except AI, or `ai/application/gwas/`), otherwise **Potential**. Add a `RELATED` link when a study uses the resource; the status follows. |
+| `GWAS_LINK` | array | Where the resource meets GWAS: `phenotyping` (upstream), `analysis` (core: the association test itself), `interpretation`, `prediction`, `validation`, `translation` (downstream), `automation` (throughout). Listed on the AI page *AI by GWAS step* (`AI_GWAS_links.md`). |
+| `RELATED` | array of CTG IDs | Entries this one is used with (ID = path under `json/` without `.json`). Shown as **Used with**. For an entry with `GWAS_LINK`, the card shows **Used in genetics** if the entry is itself a genetic-analysis entry or any related entry is a genetic-analysis entry (any section except AI, or `ai/gwas/`), otherwise **Potential**. Add a `RELATED` link when a study uses the resource; the status follows. |
 
 ### Sumstats / cohort-style
 

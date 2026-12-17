@@ -1,0 +1,37 @@
+{
+  "NAME": "GPN-Star",
+  "SECTION": "AI",
+  "TOPIC": "Models",
+  "ADDED": "2026-12",
+  "SUBTOPIC": "DNA_language_models",
+  "TYPE": "Model",
+  "SHORT NAME": "GPN-Star",
+  "FULL NAME": "GPN-Star — genomic pretrained network with species tree and alignment representations",
+  "PMID": 42717086,
+  "URL": "https://github.com/songlab-cal/gpn",
+  "DESCRIPTION": "Phylogeny-aware genomic language model trained on whole-genome alignments and species trees at vertebrate, mammal and primate timescales. Scores coding and non-coding variants; prioritises pathogenic and fine-mapped GWAS variants, gives strong heritability enrichments and improves power in rare variant association tests.",
+  "TAGS": [
+    "AI",
+    "Genomic Language Model",
+    "Variant Effect",
+    "Conservation",
+    "Fine-mapping"
+  ],
+  "LAST_REVIEWED": "2026-12",
+  "TITLE": "Predicting genome-wide functional constraints with GPN-Star.",
+  "ISO": "Nature",
+  "JOURNAL": "Nature",
+  "YEAR": "2026",
+  "VOLUME": "659",
+  "ISSUE": "8139",
+  "PAGE": "141-150",
+  "Authors": "Ye C,Benegas G,Albors C,Li JC,Prillo S,Fields PD,Clarke B,Song YS",
+  "ABSTRACT": "Genomic language models have emerged as a powerful approach for learning genome-wide functional constraints directly from DNA sequences1. However, standard genomic language models adapted from natural language processing often require large model sizes and computational resources, yet still fall short of classical evolutionary models in predictive tasks2-4. Here we introduce a genomic pretrained network with species tree and alignment representations (GPN-Star), which is a biologically grounded genomic language model featuring a phylogeny-aware architecture that leverages whole-genome alignments and species trees to model evolutionary relationships explicitly. Trained on alignments spanning vertebrate, mammal and primate evolutionary timescales, GPN-Star achieves state-of-the-art performance across a wide range of variant effect prediction tasks in both coding and non-coding regions of the human genome. Analyses across timescales show task-dependent advantages of modelling more recent versus deeper evolution. To demonstrate its potential to advance human genetics, we show that GPN-Star substantially outperforms previous methods in prioritizing pathogenic and fine-mapped genome-wide association study variants, yields strong enrichments of complex trait heritability and improves power in rare variant association testing5. Extending beyond humans, we train GPN-Star for five model organisms-Mus musculus, Gallus gallus, Drosophila melanogaster, Caenorhabditis elegans and Arabidopsis thaliana-demonstrating the robustness and generalizability of the framework. Taken together, these results position GPN-Star as a scalable, powerful and flexible tool for genome interpretation, well suited to leverage the growing abundance of comparative genomics data.",
+  "DOI": "10.1038/s41586-026-11005-5",
+  "PMC ID": "PMC13736532",
+  "CITATION": "Ye C, Benegas G, Albors C, Li JC, ...&, Song YS. (2026) Predicting genome-wide functional constraints with GPN-Star. Nature, 659 (8139) 141-150. doi:10.1038/s41586-026-11005-5. PMID 42717086",
+  "FIRST_AUTHOR": "Ye C",
+  "GWAS_LINK": [
+    "interpretation"
+  ]
+}

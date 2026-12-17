@@ -16,6 +16,7 @@ from process_major_databases import write_major_databases_md
 from validate_catalog import validate_catalog, validate_databases_json
 from check_docs_links import run_link_check
 from process_highlights import validate_highlights, write_highlights
+from redirects import write_redirect_pages
 
 
 def _emit_trending_pages() -> None:
@@ -54,6 +55,7 @@ write_md(table_and_ref)
 print_level.TAG_SLUG_MAP = None
 print(f"Manifest: {cross_links.write_manifest(table_and_ref)} entries -> docs/manifest.json")
 print(f"GWAS links: {entry_links.write_gwas_links_page(table_and_ref)} entries -> docs/{entry_links.GWAS_LINKS_PAGE}.md")
+print(f"Redirects: {write_redirect_pages()} moved pages")
 
 write_major_databases_md()
 n_milestones, n_drug_cases = write_highlights(table_and_ref)

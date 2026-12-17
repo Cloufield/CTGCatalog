@@ -22,6 +22,7 @@ import yaml
 
 from load_data import load_table_and_ref
 from process_major_databases import major_databases_not_in_nav_paths
+from redirects import not_in_nav_paths as redirect_not_in_nav_paths
 from direction_cards import get_section_direction, render_direction_card
 from tag_pages import write_tag_pages
 from labels import display_label
@@ -128,6 +129,8 @@ def build_mkdocs_part1_yaml_header(*, major_db_not_in_nav: list[str] | None = No
     ]
     for rel in major_db_not_in_nav or ():
         lines.append(f"  {rel}")
+    for rel in redirect_not_in_nav_paths():
+        lines.append(f"  {rel}")
     return "\n".join(lines) + "\n\n"
 
 
@@ -151,13 +154,10 @@ _POPGEN_HUB_BASENAME = "Population_Genetics"
 # Reading order for topics/subtopics that should not sort alphabetically (others follow, A-Z).
 _NAV_ORDER: dict[str, list[str]] = {
     "AI": [
-        "Development",
-        "Genomic_language_model", "Sequence_to_function", "Protein", "Single_cell", "Benchmark",
-        "Application",
-        "GWAS", "Variant_interpretation", "Agents",
-        "Clinical_multimodal",
-        "Pathology", "Clinical_EHR", "Physiological_signals", "Health_survey",
-        "Chemistry_drug", "Research_automation",
+        "Models",
+        "DNA_language_models", "Sequence_to_function", "Variant_effect", "Protein",
+        "Single_cell", "Clinical_and_pathology",
+        "GWAS", "Agents", "Datasets_and_benchmarks",
     ],
 }
 
@@ -198,11 +198,11 @@ _SECTION_HUB_LEADS: dict[str, str] = {
         "Major programs and reference resources (e.g. 1000 Genomes, UK Biobank, GTEx) with phased or versioned pages."
     ),
     "AI": (
-        "AI in genomics in three parts: Development (models built on genomic and molecular data), "
-        "Application (AI that answers a genetic question), and Clinical & multimodal "
-        "(pathology, clinical records, signals and surveys, where they meet GWAS). "
-        "[Where AI resources meet GWAS](AI_GWAS_links.md) groups them by how they connect "
-        "to a genetic study."
+        "AI in genomics, grouped by what each resource is: **Models** built on genomic, "
+        "molecular or clinical data; **AI for GWAS**, studies and methods that use AI in a "
+        "genetic study; **Agents**, grouped by what they do; and **Datasets & benchmarks**. "
+        "[AI by GWAS step](AI_GWAS_links.md) lists all of them by the step of a genetic "
+        "study they serve."
     ),
 }
 
@@ -415,7 +415,7 @@ def write_mkdcos(
         )
         if nav_map_key == "AI":
             # Cross-cutting page written by entry_links (not derived from SECTION/TOPIC/SUBTOPIC).
-            nav_lines.insert(2, " " * 6 + "- Where AI meets GWAS: AI_GWAS_links.md\n")
+            nav_lines.insert(2, " " * 6 + "- AI by GWAS step: AI_GWAS_links.md\n")
         nav_by_section[nav_map_key] = "".join(nav_lines)
 
     for dirname in table["SECTION"].dropna().unique():

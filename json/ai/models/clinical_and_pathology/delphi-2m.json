@@ -1,0 +1,39 @@
+{
+  "NAME": "Delphi-2M",
+  "SECTION": "AI",
+  "TOPIC": "Models",
+  "ADDED": "2026-12",
+  "SUBTOPIC": "Clinical_and_pathology",
+  "TYPE": "Model",
+  "SHORT NAME": "Delphi-2M",
+  "FULL NAME": "Delphi-2M — generative transformer for the natural history of human disease",
+  "PMID": 40963019,
+  "URL": "https://github.com/gerstung-lab/Delphi",
+  "DESCRIPTION": "GPT-style model trained on disease histories of 0.4 million UK Biobank participants and validated without retraining on 1.9 million Danish individuals. Predicts rates of more than 1,000 diseases given past history and samples synthetic health trajectories up to 20 years ahead.",
+  "TAGS": [
+    "AI",
+    "EHR",
+    "UK Biobank",
+    "Disease Trajectory",
+    "Generative Model"
+  ],
+  "LAST_REVIEWED": "2026-12",
+  "TITLE": "Learning the natural history of human disease with generative transformers.",
+  "ISO": "Nature",
+  "JOURNAL": "Nature",
+  "YEAR": "2025",
+  "VOLUME": "647",
+  "ISSUE": "8088",
+  "PAGE": "248-256",
+  "Authors": "Shmatko A,Jung AW,Gaurav K,Brunak S,Mortensen LH,Birney E,Fitzgerald T,Gerstung M",
+  "ABSTRACT": "Decision-making in healthcare relies on understanding patients' past and current health states to predict and, ultimately, change their future course1-3. Artificial intelligence (AI) methods promise to aid this task by learning patterns of disease progression from large corpora of health records4,5. However, their potential has not been fully investigated at scale. Here we modify the GPT6 (generative pretrained transformer) architecture to model the progression and competing nature of human diseases. We train this model, Delphi-2M, on data from 0.4 million UK Biobank participants and validate it using external data from 1.9 million Danish individuals with no change in parameters. Delphi-2M predicts the rates of more than 1,000 diseases, conditional on each individual's past disease history, with accuracy comparable to that of existing single-disease models. Delphi-2M's generative nature also enables sampling of synthetic future health trajectories, providing meaningful estimates of potential disease burden for up to 20 years, and enabling the training of AI models that have never seen actual data. Explainable AI methods7 provide insights into Delphi-2M's predictions, revealing clusters of co-morbidities within and across disease chapters and their time-dependent consequences on future health, but also highlight biases learnt from training data. In summary, transformer-based models appear to be well suited for predictive and generative health-related tasks, are applicable to population-scale datasets and provide insights into temporal dependencies between disease events, potentially improving the understanding of personalized health risks and informing precision medicine approaches.",
+  "DOI": "10.1038/s41586-025-09529-3",
+  "PMC ID": "PMC12589094",
+  "CITATION": "Shmatko A, Jung AW, Gaurav K, Brunak S, ...&, Gerstung M. (2025) Learning the natural history of human disease with generative transformers. Nature, 647 (8088) 248-256. doi:10.1038/s41586-025-09529-3. PMID 40963019",
+  "FIRST_AUTHOR": "Shmatko A",
+  "CATEGORY": "Clinical records",
+  "GWAS_LINK": [
+    "phenotyping",
+    "prediction"
+  ]
+}

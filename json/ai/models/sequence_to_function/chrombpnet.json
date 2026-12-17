@@ -1,0 +1,37 @@
+{
+  "NAME": "ChromBPNet",
+  "SECTION": "AI",
+  "TOPIC": "Models",
+  "ADDED": "2026-12",
+  "SUBTOPIC": "Sequence_to_function",
+  "TYPE": "Model",
+  "SHORT NAME": "ChromBPNet",
+  "FULL NAME": "ChromBPNet — bias-factorized, base-resolution models of chromatin accessibility",
+  "PMID": 39829783,
+  "PREPRINT": true,
+  "URL": "https://github.com/kundajelab/chrombpnet",
+  "DESCRIPTION": "Predicts base-resolution ATAC-seq and DNase-seq profiles from local DNA sequence, separating enzyme (Tn5/DNase) bias from true sequence-driven accessibility. Reveals transcription factor footprints and cis-regulatory syntax and scores regulatory variant effects in a given cell type.",
+  "TAGS": [
+    "AI",
+    "Sequence to Function",
+    "Chromatin Accessibility",
+    "Variant Effect"
+  ],
+  "LAST_REVIEWED": "2026-12",
+  "TITLE": "ChromBPNet: bias factorized, base-resolution deep learning models of chromatin accessibility reveal cis-regulatory sequence syntax, transcription factor footprints and regulatory variants.",
+  "ISO": "bioRxiv",
+  "JOURNAL": "bioRxiv : the preprint server for biology",
+  "YEAR": "2025",
+  "VOLUME": "",
+  "ISSUE": "",
+  "PAGE": "",
+  "Authors": "Pampari A,Shcherbina A,Kvon EZ,Kosicki M,Nair S,Kundu S,Kathiria AS,Risca VI,Kuningas K,Alasoo K,Greenleaf WJ,Pennacchio LA,Kundaje A",
+  "ABSTRACT": "Despite extensive mapping of cis-regulatory elements (cREs) across cellular contexts with chromatin accessibility assays, the sequence syntax and genetic variants that regulate transcription factor (TF) binding and chromatin accessibility at context-specific cREs remain elusive. We introduce ChromBPNet, a deep learning DNA sequence model of base-resolution accessibility profiles that detects, learns and deconvolves assay-specific enzyme biases from regulatory sequence determinants of accessibility, enabling robust discovery of compact TF motif lexicons, cooperative motif syntax and precision footprints across assays and sequencing depths. Extensive benchmarks show that ChromBPNet, despite its lightweight design, is competitive with much larger contemporary models at predicting variant effects on chromatin accessibility, pioneer TF binding and reporter activity across assays, cell contexts and ancestry, while providing interpretation of disrupted regulatory syntax. ChromBPNet also helps prioritize and interpret regulatory variants that influence complex traits and rare diseases, thereby providing a powerful lens to decode regulatory DNA and genetic variation.",
+  "DOI": "10.1101/2024.12.25.630221",
+  "PMC ID": "PMC11741299",
+  "CITATION": "Pampari A, Shcherbina A, Kvon EZ, Kosicki M, ...&, Kundaje A. (2025) ChromBPNet: bias factorized, base-resolution deep learning models of chromatin accessibility reveal cis-regulatory sequence syntax, transcription factor footprints and regulatory variants. bioRxiv,  () . doi:10.1101/2024.12.25.630221. PMID 39829783",
+  "FIRST_AUTHOR": "Pampari A",
+  "GWAS_LINK": [
+    "interpretation"
+  ]
+}

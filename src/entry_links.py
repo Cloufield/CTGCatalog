@@ -31,6 +31,7 @@ GWAS_LINKS_PAGE = "AI_GWAS_links"
 # value -> (position, one-line meaning); order is the reading order on the page.
 GWAS_LINK_VALUES: dict[str, tuple[str, str]] = {
     "phenotyping": ("Upstream", "Extract or define phenotypes from images, signals or records."),
+    "analysis": ("Core", "Run the association test itself: covariate modelling, power, gene-level tests."),
     "interpretation": ("Downstream", "Explain loci with tissue, cell or clinical features; help prioritise genes."),
     "prediction": ("Downstream", "Combine polygenic scores with imaging or clinical data for risk prediction."),
     "validation": ("Downstream", "Validate scores or variant effects in clinical cohorts; PheWAS."),
@@ -77,7 +78,7 @@ def is_preprint(row) -> bool:
 
 def is_genetic_entry(ctg_id: str, section: str) -> bool:
     """Complex-trait-genetics entries, plus AI applied to GWAS."""
-    return section != "AI" or ctg_id.startswith("ai/application/gwas/")
+    return section != "AI" or ctg_id.startswith("ai/gwas/")
 
 
 # ctg_id -> (NAME, SECTION); filled by check_fields().
@@ -182,16 +183,17 @@ def write_gwas_links_page(table: pd.DataFrame) -> int:
     rows = [r for _, r in table.iterrows() if "GWAS_LINK" in r.index and as_list(r["GWAS_LINK"])]
     lines = [
         "---",
-        "title: Where AI resources meet GWAS",
+        "title: AI by GWAS step",
         "---",
         "",
-        "# Where AI resources meet GWAS",
+        "# AI by GWAS step",
         "",
         '<div class="catalog-nav-lead" markdown="block">',
         "",
-        "Resources grouped by how they connect to a genetic study: upstream as phenotypes, "
-        "downstream for interpretation, prediction, validation and translation, or throughout "
-        "as automation. **Used in genetics** means the catalog lists a genetic study or method "
+        "AI models, agents, datasets and GWAS studies grouped by the step of a genetic study "
+        "they serve: upstream as phenotypes, in the association analysis itself, downstream "
+        "for interpretation, prediction, validation and translation, or throughout as "
+        "automation. **Used in genetics** means the catalog lists a genetic study or method "
         "that uses it (see *Used with* on its card); **Potential** means none is listed yet.",
         "",
         "</div>",

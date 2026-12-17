@@ -75,11 +75,17 @@ def _resolve_internal_md_target(docs_dir: Path, src: Path, path_part: str) -> Pa
     return None
 
 
+_MD_HEADING = re.compile(r"^#{1,6}\s+(.+?)\s*#*\s*$", re.MULTILINE)
+
+
 def _fragment_defined(content: str, frag: str) -> bool:
     for m in _ID_ATTR.finditer(content):
         if m.group(1) == frag:
             return True
-    return False
+    # Markdown headings get an id from the toc extension (same slugify as the site build).
+    from markdown.extensions.toc import slugify
+
+    return any(slugify(m.group(1), "-") == frag for m in _MD_HEADING.finditer(content))
 
 
 def check_docs_internal_links(docs_dir: Path | None = None) -> list[str]:

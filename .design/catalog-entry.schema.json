@@ -98,6 +98,7 @@
       "items": {
         "enum": [
           "phenotyping",
+          "analysis",
           "interpretation",
           "prediction",
           "validation",

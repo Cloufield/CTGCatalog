@@ -214,31 +214,38 @@ _HOMEPAGE_INTRO = """# Complex Trait Genetics Catalog
 <div class="grid cards catalog-home-cards">
 <ul>
 <li>
-<a class="catalog-home-card-link" href="AI_Development_Genomic_language_model/">
-<p><span class="catalog-card-icon" aria-hidden="true">🧠</span> <strong>Development</strong></p>
+<a class="catalog-home-card-link" href="AI_Models_DNA_language_models/">
+<p><span class="catalog-card-icon" aria-hidden="true">🧠</span> <strong>Models</strong></p>
 <hr>
-<p>Models built on genomic and molecular data: DNA language models, sequence-to-function, protein, single cell, benchmarks.</p>
+<p>DNA language models, sequence-to-function, variant effect, protein, single-cell, and clinical &amp; pathology models.</p>
 </a>
 </li>
 <li>
-<a class="catalog-home-card-link" href="AI_Application_GWAS/">
-<p><span class="catalog-card-icon" aria-hidden="true">🤖</span> <strong>Application</strong></p>
+<a class="catalog-home-card-link" href="AI_GWAS/">
+<p><span class="catalog-card-icon" aria-hidden="true">🧬</span> <strong>AI for GWAS</strong></p>
 <hr>
-<p>AI that answers a genetic question: AI for GWAS, variant interpretation, biomedical agents.</p>
+<p>Studies and methods that use AI in a genetic study: imaging and EHR phenotypes, association, gene prioritisation.</p>
 </a>
 </li>
 <li>
-<a class="catalog-home-card-link" href="AI_Clinical_multimodal_Pathology/">
-<p><span class="catalog-card-icon" aria-hidden="true">🩺</span> <strong>Clinical &amp; multimodal</strong></p>
+<a class="catalog-home-card-link" href="AI_Agents/">
+<p><span class="catalog-card-icon" aria-hidden="true">🤖</span> <strong>Agents</strong></p>
 <hr>
-<p>Pathology, clinical records, signals, surveys and chemistry, each with a point where it meets GWAS.</p>
+<p>Grouped by what they do: data analysis, diagnosis, hypothesis generation, experiment design, research automation.</p>
+</a>
+</li>
+<li>
+<a class="catalog-home-card-link" href="AI_Datasets_and_benchmarks/">
+<p><span class="catalog-card-icon" aria-hidden="true">🗃️</span> <strong>Datasets &amp; benchmarks</strong></p>
+<hr>
+<p>Clinical datasets, population health surveys, and benchmarks for genomic models and agents.</p>
 </a>
 </li>
 <li>
 <a class="catalog-home-card-link" href="AI_GWAS_links/">
-<p><span class="catalog-card-icon" aria-hidden="true">🔗</span> <strong>Where AI meets GWAS</strong></p>
+<p><span class="catalog-card-icon" aria-hidden="true">🔗</span> <strong>AI by GWAS step</strong></p>
 <hr>
-<p>Clinical and AI resources grouped by where they meet GWAS, marked used in genetics or potential.</p>
+<p>Every AI resource above, listed by the step of a genetic study it serves, marked used in genetics or potential.</p>
 </a>
 </li>
 </ul>
@@ -348,7 +355,7 @@ A curated map of resources for complex trait genetics, from genotypes and phenot
 
 The two [Highlights](Highlights.md) pages are selective by design: they show the main milestones and cases, not every paper.
 
-Clinical & multimodal entries are labelled **Used in genetics** when the catalog lists a genetic study that uses them, and **Potential** otherwise. [Where AI resources meet GWAS](AI_GWAS_links.md) lists them by meeting point.
+AI entries that serve a step of a genetic study are labelled **Used in genetics** when the catalog lists a genetic study that uses them, and **Potential** otherwise. [AI by GWAS step](AI_GWAS_links.md) lists them by step.
 
 An entry also needs a primary source: a peer-reviewed paper (PubMed), or for recent AI work a preprint (bioRxiv / arXiv DOI), marked as such.
 
@@ -476,9 +483,7 @@ _JSON_DIR = Path(__file__).resolve().parent.parent / "json"
 
 # Cards whose link opens one sub-page but whose label covers a whole topic.
 _CARD_COUNT_KEY = {
-    "Development": "AI_Development",
-    "Application": "AI_Application",
-    "Clinical &amp; multimodal": "AI_Clinical_multimodal",
+    "Models": "AI_Models",
 }
 _CARD_UNIT = {
     "Projects": "projects",
@@ -513,12 +518,26 @@ def _homepage_counts(t: pd.DataFrame, extra: dict[str, int] | None = None) -> di
         counts["AI_GWAS_links"] = int(
             t["GWAS_LINK"].apply(lambda v: isinstance(v, (list, tuple)) and len(v) > 0).sum()
         )
+    # In-page groups, for links such as AI_Datasets_and_benchmarks/#clinical-datasets
+    if "CATEGORY" in t.columns:
+        for stem, cat in zip(stems, t["CATEGORY"]):
+            if isinstance(cat, str) and cat.strip():
+                key = f"{stem}#{_heading_slug(cat)}"
+                counts[key] = counts.get(key, 0) + 1
     counts.update(extra or {})
     return counts
 
 
+def _heading_slug(text: str) -> str:
+    """Anchor id the site generator gives a heading (lower case, punctuation dropped)."""
+    s = re.sub(r"[^\w\s-]", "", html.unescape(text).lower())
+    return re.sub(r"[\s-]+", "-", s).strip("-")
+
+
 def _href_key(href: str) -> str:
-    return href.strip("/").split("/")[0]
+    path, _, anchor = href.partition("#")
+    page = path.strip("/").split("/")[0]
+    return f"{page}#{anchor}" if anchor else page
 
 
 def _add_homepage_counts(page: str, counts: dict[str, int]) -> str:

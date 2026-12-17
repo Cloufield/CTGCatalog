@@ -451,10 +451,33 @@ def print_one_level(filename, df_combined, output_items):
             )
 
 
+# In-page group order where alphabetical order would not read well (AI pages); other
+# categories keep alphabetical order, after these.
+CATEGORY_ORDER = [
+    # AI › Models › Clinical & pathology
+    "Pathology", "Clinical records",
+    # AI › GWAS
+    "Imaging-derived phenotypes", "EHR & disease phenotypes",
+    "Association & gene prioritisation", "Evaluation",
+    # AI › Agents
+    "Data analysis & tool use", "Diagnosis & variant interpretation",
+    "Hypothesis generation", "Experiment design", "End-to-end research automation",
+    # AI › Datasets & benchmarks
+    "Clinical datasets", "Population health surveys", "Benchmarks",
+    "Reviews",
+]
+
+
+def _category_sort_key(category):
+    name = str(category)
+    rank = CATEGORY_ORDER.index(name) if name in CATEGORY_ORDER else len(CATEGORY_ORDER)
+    return (rank, name)
+
+
 def print_two_level(filename, df_combined, output_items):
     toggle_uid = 0
     with open(filename, "a") as file:
-        for category in df_combined["CATEGORY"].sort_values().unique():
+        for category in sorted(df_combined["CATEGORY"].unique(), key=_category_sort_key):
             file.write("\n\n")
             file.write(f"## {category}\n\n")
 

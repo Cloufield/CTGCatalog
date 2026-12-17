@@ -13,7 +13,7 @@ import pandas as pd
 import yaml
 
 from format_table import format_main
-from print_level import _badges_for_row, iter_markdown_inline_links, write_markdown
+from print_level import _badges_for_row, _category_sort_key, iter_markdown_inline_links, write_markdown
 from direction_cards import get_topic_direction, get_subtopic_direction, render_direction_card
 
 _STANDARD_CARD_OUTPUT_ITEMS = [
@@ -721,7 +721,11 @@ def overwrite_markdown(filename, df_combined, output_items):
             .drop(columns=["_entry_sort"])
         )
     else:
-        df_sorted = df_work.sort_values(by=sort_cols)
+        # CATEGORY follows the same reading order as the page's group headings.
+        df_sorted = df_work.sort_values(
+            by=sort_cols,
+            key=lambda col: col.map(_category_sort_key) if col.name == "CATEGORY" else col,
+        )
 
     section_class = _catalog_section_page_class(df_sorted, filename)
     with open(filename, "w") as file:

@@ -203,8 +203,9 @@ def _write_drugs(names: dict[str, str]) -> int:
     lines.append("</div>\n\n")
     lines.append(
         "Tools for finding genetically supported targets are listed under "
-        "[Drug discovery](Tools_Drug_discovery.md); AI resources for chemistry and drugs under "
-        "[Chemistry & drugs](AI_Clinical_multimodal_Chemistry_drug.md).\n"
+        "[Drug discovery](Tools_Drug_discovery.md); AI agents for chemistry under "
+        "[Agents › Experiment design](AI_Agents.md#experiment-design), and therapeutics "
+        "benchmarks such as TDC under [Datasets & benchmarks](AI_Datasets_and_benchmarks.md#benchmarks).\n"
     )
     (DOCS / f"{DRUG_PAGE}.md").write_text("".join(lines), encoding="utf-8")
     return len(cases)

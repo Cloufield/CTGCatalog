@@ -88,6 +88,20 @@ not_in_nav: |
   Major_Databases_ASIA.md
   Major_Databases_EUROPE.md
   Major_Databases_OCEANIA.md
+  AI_Development_Genomic_language_model.md
+  AI_Development_Sequence_to_function.md
+  AI_Development_Protein.md
+  AI_Development_Single_cell.md
+  AI_Development_Benchmark.md
+  AI_Application_GWAS.md
+  AI_Application_Variant_interpretation.md
+  AI_Application_Agents.md
+  AI_Clinical_multimodal_Pathology.md
+  AI_Clinical_multimodal_Clinical_EHR.md
+  AI_Clinical_multimodal_Physiological_signals.md
+  AI_Clinical_multimodal_Health_survey.md
+  AI_Clinical_multimodal_Chemistry_drug.md
+  AI_Clinical_multimodal_Research_automation.md
 
 nav: 
     - Home : index.md
@@ -104,7 +118,7 @@ nav:
       - Epigenetics:
         - Epigenetics: Sumstats_Epigenetics.md
         - Fetal brain: Sumstats_Epigenetics_Fetal_brain.md
-        - Single cell: Sumstats_Epigenetics_Single_cell.md
+        - Single-cell: Sumstats_Epigenetics_Single_cell.md
         - Whole Blood: Sumstats_Epigenetics_Whole_Blood.md
       - Family GWAS: Sumstats_Family_GWAS.md
       - General: Sumstats_General.md
@@ -119,7 +133,7 @@ nav:
         - Bulk tissue: Sumstats_Transcriptomics_Bulk_tissue.md
         - Long read: Sumstats_Transcriptomics_Long_read.md
         - Project: Sumstats_Transcriptomics_Project.md
-        - Single cell: Sumstats_Transcriptomics_Single_cell.md
+        - Single-cell: Sumstats_Transcriptomics_Single_cell.md
     - GWAS Tools: 
       - GWAS Tools: Tools.md 
       - Annotation: Tools_Annotation.md
@@ -207,24 +221,17 @@ nav:
       - gnomAD: Projects_gnomAD.md
     - AI: 
       - AI: AI.md 
-      - Where AI meets GWAS: AI_GWAS_links.md
-      - Development:
-        - Genomic language model: AI_Development_Genomic_language_model.md
-        - Sequence to function: AI_Development_Sequence_to_function.md
-        - Protein: AI_Development_Protein.md
-        - Single cell: AI_Development_Single_cell.md
-        - Benchmark: AI_Development_Benchmark.md
-      - Application:
-        - GWAS: AI_Application_GWAS.md
-        - Variant interpretation: AI_Application_Variant_interpretation.md
-        - Agents: AI_Application_Agents.md
-      - Clinical & multimodal:
-        - Pathology: AI_Clinical_multimodal_Pathology.md
-        - Clinical records & EHR: AI_Clinical_multimodal_Clinical_EHR.md
-        - Physiological signals: AI_Clinical_multimodal_Physiological_signals.md
-        - Health survey: AI_Clinical_multimodal_Health_survey.md
-        - Chemistry & drugs: AI_Clinical_multimodal_Chemistry_drug.md
-        - Research automation: AI_Clinical_multimodal_Research_automation.md
+      - AI by GWAS step: AI_GWAS_links.md
+      - Models:
+        - DNA language models: AI_Models_DNA_language_models.md
+        - Sequence-to-function: AI_Models_Sequence_to_function.md
+        - Variant effect: AI_Models_Variant_effect.md
+        - Protein: AI_Models_Protein.md
+        - Single-cell: AI_Models_Single_cell.md
+        - Clinical & pathology: AI_Models_Clinical_and_pathology.md
+      - GWAS: AI_GWAS.md
+      - Agents: AI_Agents.md
+      - Datasets & benchmarks: AI_Datasets_and_benchmarks.md
     - Highlights:
       - Highlights: Highlights.md
       - Sequencing & genotyping: Highlights_Sequencing.md

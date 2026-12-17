@@ -4,9 +4,10 @@ Values in the JSON stay as they are (they also build page file names); only the 
 """
 
 _OVERRIDES = {
-    "Clinical_multimodal": "Clinical & multimodal",
-    "Clinical_EHR": "Clinical records & EHR",
-    "Chemistry_drug": "Chemistry & drugs",
+    "Clinical_and_pathology": "Clinical & pathology",
+    "Datasets_and_benchmarks": "Datasets & benchmarks",
+    "Sequence_to_function": "Sequence-to-function",
+    "Single_cell": "Single-cell",
     "Gene_set_pathway_analysis": "Gene set & pathway analysis",
     "GxE_interactions": "G×E interactions",
     "Meta_and_Multi_triat": "Meta-analysis & multi-trait",

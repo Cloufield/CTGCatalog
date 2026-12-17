@@ -1,0 +1,37 @@
+{
+  "NAME": "GeneAgent",
+  "SECTION": "AI",
+  "TOPIC": "Agents",
+  "ADDED": "2026-12",
+  "TYPE": "Agent",
+  "SHORT NAME": "GeneAgent",
+  "FULL NAME": "GeneAgent — self-verifying language agent for gene-set analysis",
+  "PMID": 40721871,
+  "URL": "https://github.com/ncbi-nlp/GeneAgent",
+  "DESCRIPTION": "LLM agent that writes functional descriptions of gene sets and checks its own claims against biological databases to reduce hallucinations. More accurate than GPT-4 on 1,106 gene sets.",
+  "TAGS": [
+    "AI",
+    "Agent",
+    "Gene Set Analysis",
+    "LLM"
+  ],
+  "LAST_REVIEWED": "2026-12",
+  "TITLE": "GeneAgent: self-verification language agent for gene-set analysis using domain databases.",
+  "ISO": "Nat Methods",
+  "JOURNAL": "Nature methods",
+  "YEAR": "2025",
+  "VOLUME": "22",
+  "ISSUE": "8",
+  "PAGE": "1677-1685",
+  "Authors": "Wang Z,Jin Q,Wei CH,Tian S,Lai PT,Zhu Q,Day CP,Ross C,Leaman R,Lu Z",
+  "ABSTRACT": "Gene-set analysis seeks to identify the biological mechanisms underlying groups of genes with shared functions. Large language models (LLMs) have recently shown promise in generating functional descriptions for input gene sets but may produce factually incorrect statements, commonly referred to as hallucinations in LLMs. Here we present GeneAgent, an LLM-based AI agent for gene-set analysis that reduces hallucinations by autonomously interacting with biological databases to verify its own output. Evaluation of 1,106 gene sets collected from different sources demonstrates that GeneAgent is consistently more accurate than GPT-4 by a significant margin. We further applied GeneAgent to seven novel gene sets derived from mouse B2905 melanoma cell lines. Expert review confirmed that GeneAgent produces more relevant and comprehensive functional descriptions than GPT-4, providing valuable insights into gene functions and expediting knowledge discovery.",
+  "DOI": "10.1038/s41592-025-02748-6",
+  "PMC ID": "PMC12328209",
+  "CITATION": "Wang Z, Jin Q, Wei CH, Tian S, ...&, Lu Z. (2025) GeneAgent: self-verification language agent for gene-set analysis using domain databases. Nat Methods, 22 (8) 1677-1685. doi:10.1038/s41592-025-02748-6. PMID 40721871",
+  "FIRST_AUTHOR": "Wang Z",
+  "CATEGORY": "Data analysis & tool use",
+  "GWAS_LINK": [
+    "automation",
+    "interpretation"
+  ]
+}

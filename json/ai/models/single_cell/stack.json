@@ -1,0 +1,38 @@
+{
+  "NAME": "Stack",
+  "SECTION": "AI",
+  "TOPIC": "Models",
+  "ADDED": "2026-12",
+  "SUBTOPIC": "Single_cell",
+  "TYPE": "Model",
+  "SHORT NAME": "Stack",
+  "FULL NAME": "Stack — in-context learning of single-cell biology (Arc Institute)",
+  "PMID": 41542582,
+  "PREPRINT": true,
+  "URL": "https://github.com/ArcInstitute/stack",
+  "DESCRIPTION": "Single-cell foundation model trained on 149 million uniformly processed human cells; tabular attention lets each cell's representation draw on the other cells in its context. Learns new conditions such as a drug or a donor from unlabeled example cells at inference time, predicting perturbation effects without fine-tuning.",
+  "TAGS": [
+    "AI",
+    "Single Cell",
+    "Foundation Model",
+    "Perturbation",
+    "Virtual Cell"
+  ],
+  "RELATED": [
+    "ai/models/single_cell/state"
+  ],
+  "LAST_REVIEWED": "2026-12",
+  "TITLE": "Stack: In-Context Learning of Single-Cell Biology.",
+  "ISO": "bioRxiv",
+  "JOURNAL": "bioRxiv : the preprint server for biology",
+  "YEAR": "2026",
+  "VOLUME": "",
+  "ISSUE": "",
+  "PAGE": "",
+  "Authors": "Dong M,Adduri A,Gautam D,Carpenter C,Shah R,Ricci-Tam C,Kluger Y,Burke DP,Roohani YH",
+  "ABSTRACT": "Single-cell transcriptomics offers the promise of measuring the diversity of cellular phenotypes across species, diseases, and other biological conditions. Recently, foundation models have emerged to identify this variation, yet most methods represent each cell independently, despite technical limitations that reduce measurement precision at the single-cell level. Here, we present Stack, a foundation model trained on 149 million uniformly preprocessed human single cells that leverages tabular attention to generate representations for each cell informed by the cells in its context. Stack offers substantial improvements for downstream tasks in the zero-shot setting compared to baselines, whether they are zero-shot, fine-tuned, or trained from scratch on the target dataset. Stack can perform in-context learning from unlabeled cells representing arbitrary conditions, such as a chemical perturbation or a different donor, and predict the effect of those conditions on a target cell population without requiring data-specific fine-tuning. We apply Stack to generate Perturb Sapiens, the first human whole-organism atlas of perturbed cells, spanning 28 tissues, 40 cell classes, and 201 perturbations. We validated subsets of Perturb Sapiens using in vitro stimulation profiles. Overall, Stack presents a new modeling framework where cells themselves act as guiding examples at inference time, unlocking general-purpose in-context learning capabilities for single-cell biology.",
+  "DOI": "10.64898/2026.01.09.698608",
+  "PMC ID": "PMC12803207",
+  "CITATION": "Dong M, Adduri A, Gautam D, Carpenter C, ...&, Roohani YH. (2026) Stack: In-Context Learning of Single-Cell Biology. bioRxiv,  () . doi:10.64898/2026.01.09.698608. PMID 41542582",
+  "FIRST_AUTHOR": "Dong M"
+}
