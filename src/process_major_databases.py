@@ -30,18 +30,6 @@ _COUNTRY_ORDER = [
     "canada",
 ]
 
-_COUNTRY_HEADINGS = {
-    "international": "International",
-    "china": "China",
-    "japan": "Japan",
-    "republic_of_korea": "Republic of Korea",
-    "united_states": "United States",
-    "united_kingdom_and_europe": "United Kingdom / Europe",
-    "germany": "Germany",
-    "australia": "Australia",
-    "canada": "Canada",
-}
-
 # json/databases/<folder>/ → continent tab in the left nav (same labels as Biobanks).
 _FOLDER_TO_CONTINENT: dict[str, str] = {
     "china": "ASIA",
@@ -64,9 +52,9 @@ _NAV_LISTING_ORDER: tuple[str, ...] = (
     "OCEANIA",
 )
 
-_HUB_LEAD = """National and regional archives that host sequence reads, assemblies, variants, and related metadata—especially those that mirror or complement the [INSDC](https://www.insdc.org/) (International Nucleotide Sequence Database Collaboration). Curated as JSON under [json/databases/](https://github.com/Cloufield/CTGCatalog/tree/main/json/databases) (one file per resource, grouped by country folder). Use the **continent** links below for each listing (same grouping as **Biobanks**)."""
+_HUB_LEAD = """Omics archives that host sequence reads, assemblies, variants, and related metadata—especially those that mirror or complement the [INSDC](https://www.insdc.org/) (International Nucleotide Sequence Database Collaboration). Curated as JSON under [json/databases/](https://github.com/Cloufield/CTGCatalog/tree/main/json/databases) (one file per resource). Use the **continent** links below for each listing (same grouping as **Biobanks**)."""
 
-_HUB_FOOTER = """If a resource should be added or updated, edit the JSON under `json/databases/<country>/` or open an issue or pull request on the [CTGCatalog repository](https://github.com/Cloufield/CTGCatalog/)."""
+_HUB_FOOTER = """If a resource should be added or updated, edit the JSON under `json/databases/` or open an issue or pull request on the [CTGCatalog repository](https://github.com/Cloufield/CTGCatalog/)."""
 
 
 def _dump_front_matter(fm: dict) -> str:
@@ -135,10 +123,6 @@ def _load_by_country(root: Path) -> dict[str, list[dict]]:
         bucket.sort(key=lambda x: (x[0], x[1]))
         out[slug] = [row for _, _, row in bucket]
     return out
-
-
-def _country_heading(slug: str) -> str:
-    return tr(_COUNTRY_HEADINGS.get(slug, slug.replace("_", " ").title()))
 
 
 def _nav_key_for_folder(slug: str) -> str:
@@ -307,14 +291,12 @@ def _write_listing_page(
     }
     if IS_ZH:
         fm["title"] = f"{tr('Major databases')} · {display_label(nav_key)}"
-    folders = sorted({f for f, _ in items})
-    folder_phrase = ", ".join(f"`{s}/`" for s in folders)
     lines: list[str] = [
         _dump_front_matter(fm),
         '<div class="catalog-nav-lead" markdown="block">\n\n',
         pick(
-            f"Curation of **{nav_key}** — major databases in this region (see the [Major databases hub](Major_Databases.md)).",
-            f"**{display_label(nav_key)}** 地区的主要数据库（参见[主要数据库总览](Major_Databases.md)）。",
+            f"Curation of **{nav_key}** — major databases in this group (see the [Major databases hub](Major_Databases.md)).",
+            f"**{display_label(nav_key)}**的主要数据库（参见[主要数据库总览](Major_Databases.md)）。",
         )
         + "\n\n",
         "</div>\n\n",
@@ -322,7 +304,7 @@ def _write_listing_page(
         tr("*Click a column header to sort the table.*") + "\n\n",
         '<div class="catalog-summary-table">\n\n',
         "<table>\n<thead>\n<tr>\n"
-        + "".join(f"<th>{tr(h)}</th>\n" for h in ("NAME", "REGION", "URL"))
+        + "".join(f"<th>{tr(h)}</th>\n" for h in ("NAME", "URL"))
         + "</tr>\n</thead>\n<tbody>\n",
     ]
     for folder_slug, rec in items:
@@ -332,7 +314,6 @@ def _write_listing_page(
         nm_esc = html.escape(nm)
         ur_esc = html.escape(ur)
         ur_href = html.escape(ur, quote=True)
-        reg_esc = html.escape(_country_heading(folder_slug))
         name_zh = str(rec.get("NAME_ZH") or "").strip()
         lines.append("<tr>\n")
         lines.append(f'<td><a href="#{eid_raw}">{nm_esc}</a>')
@@ -342,7 +323,6 @@ def _write_listing_page(
                 f"{html.escape(name_zh)}</span>"
             )
         lines.append("</td>\n")
-        lines.append(f"<td>{reg_esc}</td>\n")
         lines.append(
             f'<td><a href="{ur_href}">{ur_esc}</a></td>\n'
         )
@@ -357,9 +337,8 @@ def _write_listing_page(
     lines.append("\n---\n\n")
     lines.append(
         pick(
-            f"Edit JSON under `json/databases/` (folders {folder_phrase}), then run "
-            "`python main.py` from `src/`.",
-            f"如需修改，编辑 `json/databases/` 下的 JSON（文件夹 {folder_phrase}），然后在 `src/` 中运行 `python main.py`。",
+            "Edit JSON under `json/databases/`, then run `python main.py` from `src/`.",
+            "如需修改，编辑 `json/databases/` 下的 JSON，然后在 `src/` 中运行 `python main.py`。",
         )
         + "\n\n"
     )
@@ -383,10 +362,10 @@ def _write_hub(
         '<div class="catalog-nav-lead" markdown="block">\n\n',
         pick(
             _HUB_LEAD,
-            "存放测序读段、组装、变异及相关元数据的国家级与地区级数据库，尤其是镜像或补充 "
+            "存放测序读段、组装、变异及相关元数据的组学数据库，尤其是镜像或补充 "
             "[INSDC](https://www.insdc.org/)（国际核酸序列数据库协作）的数据库。以 JSON 形式整理在 "
             "[json/databases/](https://github.com/Cloufield/CTGCatalog/tree/main/json/databases) 下"
-            "（每个资源一个文件，按国家文件夹分组）。用下面的**大洲**链接查看各地区列表（与**生物样本库**的分组相同）。",
+            "（每个资源一个文件）。用下面的**大洲**链接查看各大洲的列表（与**生物样本库**的分组相同）。",
         ),
         "\n\n</div>\n\n",
     ]
@@ -408,7 +387,7 @@ def _write_hub(
     lines.append(
         pick(
             _HUB_FOOTER,
-            "如需新增或更新资源，编辑 `json/databases/<country>/` 下的 JSON，或在 "
+            "如需新增或更新资源，编辑 `json/databases/` 下的 JSON，或在 "
             "[CTGCatalog 仓库](https://github.com/Cloufield/CTGCatalog/)提 issue 或 pull request。",
         )
     )

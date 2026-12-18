@@ -409,14 +409,6 @@ ZH.update({
     # --- Major databases -----------------------------------------------------------------
     "Major databases": "主要数据库",
     "International": "国际",
-    "China": "中国",
-    "Japan": "日本",
-    "Republic of Korea": "韩国",
-    "United States": "美国",
-    "United Kingdom / Europe": "英国 / 欧洲",
-    "Germany": "德国",
-    "Australia": "澳大利亚",
-    "Canada": "加拿大",
     # --- Catalog statistics / What's New ---------------------------------------------------
     "Catalog statistics": "目录统计",
     "The tables below summarize how many items are indexed in each part of the catalog. "
@@ -462,8 +454,8 @@ ZH.update({
         "按主题整理的重要文献与资源（基因组、变异、表型等）。",
     "Large programs (e.g. 1000 Genomes, UK Biobank, GTEx): one page per project, one card per phase.":
         "大型项目（如 1000 Genomes、UK Biobank、GTEx）：每个项目一页，每个阶段一张卡片。",
-    "National and regional omics archives by country (DDBJ, NBDC, NGDC / CNCB, INSDC partners, and similar).":
-        "按国家整理的国家级与地区级组学数据库（DDBJ、NBDC、NGDC / CNCB、INSDC 成员等）。",
+    "Omics archives that host and share genomic data (DDBJ, NBDC, NGDC / CNCB, INSDC partners, and similar).":
+        "存放与共享基因组数据的组学数据库（DDBJ、NBDC、NGDC / CNCB、INSDC 成员等）。",
     "AI in genomics": "基因组学中的 AI",
     "DNA language models, sequence-to-function, variant effect, protein, single-cell, and clinical & pathology models.":
         "DNA 语言模型、序列到功能、变异效应、蛋白、单细胞，以及临床与病理模型。",
@@ -522,7 +514,7 @@ ZH.update({
     "Main focus": "主体",
     "Analysis": "分析",
     "Major projects": "大型项目",
-    "National databases": "国家级数据库",
+    "Omics archives": "组学数据库",
     "Heritability & r": "遗传力与 r",
     "Fine-mapping": "精细定位",
     "Polygenic scores": "多基因评分",
@@ -556,7 +548,7 @@ ZH.update({
     ", and": "、",
     "in the summary table and entry cards.": "字段。",
     "Geography:": "地理数据：",
-    "(public domain), 110m countries.": "（公有领域），110m 国家边界。",
+    "(public domain), 110m, merged into continents (no national borders).": "（公有领域），110m，按大洲合并。",
     # --- More card field names --------------------------------------------------------------
     "TITLE": "标题",
     "DOI": "DOI",

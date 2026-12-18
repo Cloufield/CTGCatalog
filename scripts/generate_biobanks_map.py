@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Regenerate src/templates/biobanks_world_map.html from Natural Earth 110m countries.
+"""Regenerate src/templates/biobanks_world_map.html from Natural Earth 110m countries,
+merged into one outline per continent (no national borders are drawn).
 
 Downloads GeoJSON to a temp file if needed. Run from repo root:
   python3 scripts/generate_biobanks_map.py
@@ -33,18 +34,66 @@ def ring_to_d(ring: list) -> str:
     return d
 
 
-def geom_to_path_strings(geom: dict) -> list[str]:
-    out: list[str] = []
+def geom_polygons(geom: dict) -> list[list]:
+    """Polygons (each a list of rings) of a Polygon / MultiPolygon geometry."""
     t = geom["type"]
     if t == "Polygon":
-        rings = geom["coordinates"]
-        if rings:
-            out.append(" ".join(ring_to_d(r) for r in rings))
-    elif t == "MultiPolygon":
-        for poly in geom["coordinates"]:
-            if poly:
-                out.append(" ".join(ring_to_d(r) for r in poly))
-    return out
+        return [geom["coordinates"]] if geom["coordinates"] else []
+    if t == "MultiPolygon":
+        return [p for p in geom["coordinates"] if p]
+    return []
+
+
+def dissolve(rings: list[list]) -> list[list]:
+    """Merge rings into their outline: no internal (country) borders.
+
+    Natural Earth polygons share exact vertices along common borders, so an edge that
+    appears in both directions lies between two neighbours: drop it. The edges left are
+    coastlines and the outline of the group; chain them back into closed rings (fill is
+    even-odd, so any chaining of the same edge set fills the same area).
+    """
+
+    def key(pt) -> tuple:
+        return (round(pt[0], 6), round(pt[1], 6))
+
+    edges: dict[tuple, int] = {}
+    for ring in rings:
+        pts = [key(p) for p in ring]
+        for a, b in zip(pts, pts[1:]):
+            if a == b:
+                continue
+            rev = (b, a)
+            if edges.get(rev):
+                edges[rev] -= 1
+                if not edges[rev]:
+                    del edges[rev]
+            else:
+                edges[(a, b)] = edges.get((a, b), 0) + 1
+
+    out_from: dict[tuple, list] = {}
+    for (a, b), n in edges.items():
+        for _ in range(n):
+            out_from.setdefault(a, []).append(b)
+
+    merged: list[list] = []
+    while out_from:
+        start = next(iter(out_from))
+        ring = [start]
+        cur = start
+        while True:
+            nxt_list = out_from.get(cur)
+            if not nxt_list:
+                break
+            nxt = nxt_list.pop()
+            if not nxt_list:
+                del out_from[cur]
+            ring.append(nxt)
+            cur = nxt
+            if cur == start:
+                break
+        if len(ring) >= 4:
+            merged.append(ring)
+    return merged
 
 
 def main() -> int:
@@ -72,7 +121,17 @@ def main() -> int:
             key = cont.upper()
         else:
             continue
-        groups[key].extend(geom_to_path_strings(feat["geometry"]))
+        for poly in geom_polygons(feat["geometry"]):
+            part_key = key
+            # Overseas parts of European countries (French Guiana) sit in the Americas.
+            if key == "EUROPE" and max(lon for lon, _ in poly[0]) < -30:
+                part_key = "AMERICA"
+            groups[part_key].extend(poly)
+
+    # One outline per continent: country borders inside a continent are dropped.
+    paths = {
+        k: " ".join(ring_to_d(r) for r in dissolve(rings)) for k, rings in groups.items()
+    }
 
     hrefs = {
         "AFRICA": "../Biobanks_AFRICA/",
@@ -113,10 +172,7 @@ def main() -> int:
             f'<a class="biobanks-world-map-hit" xlink:href="{href}" href="{href}">'
         )
         lines.append(f"<title>{labels[key]}</title>")
-        for d in groups[key]:
-            lines.append(
-                f'<path class="{cls}" fill-rule="evenodd" d="{d}"/>'
-            )
+        lines.append(f'<path class="{cls}" fill-rule="evenodd" d="{paths[key]}"/>')
         lines.append("</a>")
 
     lines.append('<g class="biobanks-world-map-labels" pointer-events="none" fill="currentColor">')
@@ -129,7 +185,7 @@ def main() -> int:
     lines.append("</svg>")
     lines.append("</div>")
     lines.append(
-        '<p class="biobanks-world-map-credit">Geography: <a href="https://www.naturalearthdata.com/">Natural Earth</a> (public domain), 110m countries.</p>'
+        '<p class="biobanks-world-map-credit">Geography: <a href="https://www.naturalearthdata.com/">Natural Earth</a> (public domain), 110m, merged into continents (no national borders).</p>'
     )
     lines.append("</div>")
     lines.append("")

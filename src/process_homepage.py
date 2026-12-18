@@ -208,7 +208,7 @@ _HOMEPAGE_INTRO = """# Complex Trait Genetics Catalog
 <a class="catalog-home-card-link" href="Major_Databases/">
 <p><span class="catalog-card-icon" aria-hidden="true">🗄️</span> <strong>Major databases</strong></p>
 <hr>
-<p>National and regional omics archives by country (DDBJ, NBDC, NGDC / CNCB, INSDC partners, and similar).</p>
+<p>Omics archives that host and share genomic data (DDBJ, NBDC, NGDC / CNCB, INSDC partners, and similar).</p>
 </a>
 </li>
 </ul>
