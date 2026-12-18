@@ -1,0 +1,29 @@
+{
+  "NAME": "FAME",
+  "PMID": 41366086,
+  "SECTION": "Tools",
+  "TOPIC": "GxE_interactions",
+  "ADDED": "2026-12",
+  "TYPE": "Tools",
+  "SHORT NAME": "FAME",
+  "FULL NAME": "FAst Marginal Epistasis test",
+  "KEYWORDS": "epistasis, GxG, marginal epistasis, variance component, biobank",
+  "URL": "https://github.com/sriramlab/FAME",
+  "DESCRIPTION": "FAME (FAst Marginal Epistasis test) tests whether the effect of a SNP on a quantitative trait is modulated by genetic background (marginal epistasis) at biobank scale, using randomized variance-component estimation.",
+  "TITLE": "A biobank-scale test of marginal epistasis reveals genome-wide signals of polygenic interaction effects.",
+  "ISO": "Nat Genet",
+  "JOURNAL": "Nature genetics",
+  "YEAR": "2025",
+  "VOLUME": "57",
+  "ISSUE": "12",
+  "PAGE": "3175-3184",
+  "Authors": "Fu B,Pazokitoroudi A,Shi Z,Kar A,Xue A,Anand A,Anand P,Liu Z,Border R,Pajukanta P,Zaitlen N,Sankararaman S",
+  "ABSTRACT": "The contribution of genetic interactions (epistasis) to human complex trait variation remains poorly understood due, in part, to the statistical and computational challenges involved in testing for interaction effects. Here we introduce FAME (FAst Marginal Epistasis test), a method that can test for marginal epistasis of a single-nucleotide polymorphism (SNP) on a quantitative trait (whether the effect of an SNP on the trait is modulated by genetic background). FAME is computationally efficient, enabling tests of marginal epistasis on biobank-scale data. Applying FAME to genome-wide association study (GWAS)-significant trait-SNP associations across 53 quantitative traits and ≈300 000 unrelated White British individuals in the UK Biobank (UKBB), we identified 16 significant marginal epistasis signals across 12 traits ( P < 5 × 10 - 8   53    ). Leveraging the scalability of FAME, we further localized marginal epistasis signals across chromosomes and estimated the proportion of variance explained by marginal epistasis effects. Our study provides evidence for interactions between individual genetic variants and polygenic background influencing complex traits.",
+  "DOI": "10.1038/s41588-025-02411-y",
+  "PMC ID": "PMC12695669",
+  "CITATION": "Fu B, Pazokitoroudi A, Shi Z, Kar A, ...&, Sankararaman S. (2025) A biobank-scale test of marginal epistasis reveals genome-wide signals of polygenic interaction effects. Nat Genet, 57 (12) 3175-3184. doi:10.1038/s41588-025-02411-y. PMID 41366086",
+  "FIRST_AUTHOR": "Fu B",
+  "_meta": {
+    "source_sheet": "Tools"
+  }
+}

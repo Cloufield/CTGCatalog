@@ -5,19 +5,20 @@
   "ISO": "Nat Rev Genet",
   "JOURNAL": "Nature reviews. Genetics",
   "URL": "http://www.nature.com/nrg/",
-  "ENTRY_COUNT": 7,
+  "ENTRY_COUNT": 10,
   "CITED_BY_SECTION": {
-    "Tools": 6,
-    "Sumstats": 1
+    "Tools": 8,
+    "Sumstats": 1,
+    "AI": 1
   },
   "_meta": {
     "source_sheet": "Journals"
   },
   "EXAMPLE_ENTRIES": [
+    "Imaging Genomics Review",
     "Suhre",
     "Review-Povysil",
-    "Review",
-    "Review-Marchini",
-    "Review-Kachuri"
+    "Herrera-Luis et al. 2024",
+    "Thomas et al. 2010"
   ]
 }

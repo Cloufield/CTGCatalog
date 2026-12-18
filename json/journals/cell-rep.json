@@ -5,14 +5,16 @@
   "ISO": "Cell Rep",
   "JOURNAL": "Cell reports",
   "URL": "https://www.sciencedirect.com/journal/cell-reports",
-  "ENTRY_COUNT": 2,
+  "ENTRY_COUNT": 3,
   "CITED_BY_SECTION": {
-    "Tools": 2
+    "Tools": 2,
+    "Sumstats": 1
   },
   "_meta": {
     "source_sheet": "Journals"
   },
   "EXAMPLE_ENTRIES": [
+    "Japanese gut microbiome–host genetics (Cell Reports)",
     "Nyuwa Genome Resource Phase 1",
     "NyuWa Imputation Server"
   ]

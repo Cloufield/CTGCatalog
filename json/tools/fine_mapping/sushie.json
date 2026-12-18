@@ -1,0 +1,29 @@
+{
+  "NAME": "SuShiE",
+  "PMID": 40691406,
+  "SECTION": "Tools",
+  "TOPIC": "Fine_mapping",
+  "ADDED": "2026-12",
+  "TYPE": "Tools",
+  "SHORT NAME": "SuShiE",
+  "FULL NAME": "Sum of Shared Single Effects",
+  "KEYWORDS": "multi-ancestry fine-mapping, molQTL, cis-regulatory variants, prediction weights",
+  "URL": "https://github.com/mancusolab/sushie",
+  "DESCRIPTION": "SuShiE (Sum of Shared Single Effects) is a multi-ancestry fine-mapping model for molecular QTLs that leverages LD heterogeneity across ancestries to improve fine-mapping precision, infers cross-ancestry effect size correlations, and estimates ancestry-specific expression prediction weights for TWAS. Implemented in Python (JAX).",
+  "TITLE": "Improved multiancestry fine-mapping identifies cis-regulatory variants underlying molecular traits and disease risk.",
+  "ISO": "Nat Genet",
+  "JOURNAL": "Nature genetics",
+  "YEAR": "2025",
+  "VOLUME": "57",
+  "ISSUE": "8",
+  "PAGE": "1881-1889",
+  "Authors": "Lu Z,Wang X,Carr M,Kim A,Gazal S,Mohammadi P,Wu L,Pirruccello J,Kachuri L,Gusev A,Mancuso N",
+  "ABSTRACT": "Multiancestry statistical fine-mapping of cis-molecular quantitative trait loci (cis-molQTL) aims to improve the precision of distinguishing causal cis-molQTLs from tagging variants. Here we present the sum of shared single effects (SuShiE) model, which leverages linkage disequilibrium heterogeneity to improve fine-mapping precision, infer cross-ancestry effect size correlations and estimate ancestry-specific expression prediction weights. Through extensive simulations, we find that SuShiE consistently outperforms existing methods. We apply SuShiE to 36,907 molecular phenotypes including mRNA expression and protein levels from individuals of diverse ancestries in the TOPMed-MESA and GENOA studies. SuShiE fine-maps cis-molQTLs for 18.2% more genes compared with existing methods while prioritizing fewer variants and exhibiting greater functional enrichment. While SuShiE infers highly consistent cis-molQTL architectures across ancestries, it finds evidence of heterogeneity at genes with predicted loss-of-function intolerance. Lastly, using SuShiE-derived cis-molQTL effect sizes, we perform transcriptome- and proteome-wide association studies on six white blood cell-related traits in the All of Us biobank and identify 25.4% more genes compared with existing methods. Overall, SuShiE provides new insights into the cis-genetic architecture of molecular traits.",
+  "DOI": "10.1038/s41588-025-02262-7",
+  "PMC ID": "PMC12767540",
+  "CITATION": "Lu Z, Wang X, Carr M, Kim A, ...&, Mancuso N. (2025) Improved multiancestry fine-mapping identifies cis-regulatory variants underlying molecular traits and disease risk. Nat Genet, 57 (8) 1881-1889. doi:10.1038/s41588-025-02262-7. PMID 40691406",
+  "FIRST_AUTHOR": "Lu Z",
+  "_meta": {
+    "source_sheet": "Tools"
+  }
+}

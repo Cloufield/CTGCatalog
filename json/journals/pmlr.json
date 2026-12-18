@@ -1,0 +1,18 @@
+{
+  "NAME": "Proceedings of Machine Learning Research (ICML)",
+  "SECTION": "Journals",
+  "TOPIC": "Index",
+  "ISO": "PMLR",
+  "JOURNAL": "Proceedings of Machine Learning Research (ICML)",
+  "URL": "",
+  "ENTRY_COUNT": 1,
+  "CITED_BY_SECTION": {
+    "AI": 1
+  },
+  "_meta": {
+    "source_sheet": "Journals"
+  },
+  "EXAMPLE_ENTRIES": [
+    "Caduceus"
+  ]
+}

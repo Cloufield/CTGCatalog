@@ -1,0 +1,30 @@
+{
+  "NAME": "SPAmix",
+  "PMID": 41102819,
+  "SECTION": "Tools",
+  "TOPIC": "Association_tests",
+  "ADDED": "2026-12",
+  "CATEGORY": "Single variant association tests",
+  "TYPE": "Tools",
+  "SHORT NAME": "SPAmix",
+  "FULL NAME": "SPAmix",
+  "KEYWORDS": "admixed populations, saddlepoint approximation, individual-specific allele frequency, GRAB",
+  "URL": "https://github.com/GeneticAnalysisinBiobanks/GRAB",
+  "DESCRIPTION": "SPAmix is a scalable association framework for admixed and multi-ancestry populations that estimates individual-specific allele frequencies from genotypes and PCs and calibrates p-values with saddlepoint approximation in a retrospective analysis; it can incorporate local ancestry for ancestry-specific p-values and supports various trait types. Implemented in the GRAB R package.",
+  "TITLE": "SPAmix: a scalable, accurate, and universal analysis framework for large-scale genetic association studies in admixed populations.",
+  "ISO": "Genome Biol",
+  "JOURNAL": "Genome biology",
+  "YEAR": "2025",
+  "VOLUME": "26",
+  "ISSUE": "1",
+  "PAGE": "356",
+  "Authors": "Ma Y,Xu H,Li Y,Kim H,Xu LL,Miao L,Xu P,Mao F,Zhou XJ,Zhou W,Lee S,Zhang JF,Zhang P,Bi W",
+  "ABSTRACT": "BACKGROUND: Inclusion of individuals with diverse or admixed genetic ancestries is crucial to discover novel findings that may be missed by genomics analyses rooted solely in European population. RESULTS: Here, we present an analysis framework, SPAmix, which is scalable to a large-scale biobank data analysis including hundreds of thousands of admixed individuals and is universally applicable to various types of complex traits including quantitative traits, time-to-event traits, ordinal traits, and longitudinal traits. Since no alternative model is fitted, SPAmix primarily focuses on association p values. For each genetic variant, SPAmix uses genotype data and genetic principal components to estimate individual-specific allele frequency, which is subsequently used to calibrate p values via a retrospective analysis. A hybrid strategy including saddlepoint approximation (SPA) can greatly increase the accuracy to analyze rare genetic variants, especially if the phenotypic distribution is unbalanced or extremely unbalanced. We also propose SPAmixlocal to incorporate local ancestry to calculate ancestry-specific p values. To maximize the statistical powers, SPAmixCCT is proposed to combine the p values of SPAmix and SPAmixlocal via Cauchy combination. CONCLUSIONS: The SPAmix-based approaches are more accurate than Tractor to address phenotypic variance heterogeneity among ancestries when analyzing quantitative traits and to address an unbalanced case-control ratio when analyzing binary traits. SPAmixCCT is an optimal unified approach for various cross-ancestry genetic architectures. Extensive simulation studies and real data analyses of 369,314 UK Biobank individuals from multiple ancestries demonstrated that SPAmix is scalable and can discover novel hits while controlling type I error rates well.",
+  "DOI": "10.1186/s13059-025-03827-9",
+  "PMC ID": "PMC12533355",
+  "CITATION": "Ma Y, Xu H, Li Y, Kim H, ...&, Bi W. (2025) SPAmix: a scalable, accurate, and universal analysis framework for large-scale genetic association studies in admixed populations. Genome Biol, 26 (1) 356. doi:10.1186/s13059-025-03827-9. PMID 41102819",
+  "FIRST_AUTHOR": "Ma Y",
+  "_meta": {
+    "source_sheet": "Tools"
+  }
+}

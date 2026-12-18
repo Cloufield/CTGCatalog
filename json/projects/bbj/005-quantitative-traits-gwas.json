@@ -16,8 +16,17 @@
     "Cross-population"
   ],
   "PMID": 29403010,
-  "TITLE": "Genetic analysis of quantitative traits in the Japanese population links cell types to complex human diseases",
+  "TITLE": "Genetic analysis of quantitative traits in the Japanese population links cell types to complex human diseases.",
   "FIRST_AUTHOR": "Kanai M",
-  "JOURNAL": "Nat Genet",
-  "YEAR": 2018
+  "JOURNAL": "Nature genetics",
+  "YEAR": "2018",
+  "ISO": "Nat Genet",
+  "VOLUME": "50",
+  "ISSUE": "3",
+  "PAGE": "390-400",
+  "Authors": "Kanai M,Akiyama M,Takahashi A,Matoba N,Momozawa Y,Ikeda M,Iwata N,Ikegawa S,Hirata M,Matsuda K,Kubo M,Okada Y,Kamatani Y",
+  "ABSTRACT": "Clinical measurements can be viewed as useful intermediate phenotypes to promote understanding of complex human diseases. To acquire comprehensive insights into the underlying genetics, here we conducted a genome-wide association study (GWAS) of 58 quantitative traits in 162,255 Japanese individuals. Overall, we identified 1,407 trait-associated loci (P < 5.0 × 10-8), 679 of which were novel. By incorporating 32 additional GWAS results for complex diseases and traits in Japanese individuals, we further highlighted pleiotropy, genetic correlations, and cell-type specificity across quantitative traits and diseases, which substantially expands the current understanding of the associated genetics and biology. This study identified both shared polygenic effects and cell-type specificity, represented by the genetic links among clinical measurements, complex diseases, and relevant cell types. Our findings demonstrate that even without prior biological knowledge of cross-phenotype relationships, genetics corresponding to clinical measurements successfully recapture those measurements' relevance to diseases, and thus can contribute to the elucidation of unknown etiology and pathogenesis.",
+  "DOI": "10.1038/s41588-018-0047-6",
+  "PMC ID": "",
+  "CITATION": "Kanai M, Akiyama M, Takahashi A, Matoba N, ...&, Kamatani Y. (2018) Genetic analysis of quantitative traits in the Japanese population links cell types to complex human diseases. Nat Genet, 50 (3) 390-400. doi:10.1038/s41588-018-0047-6. PMID 29403010"
 }

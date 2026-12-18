@@ -16,8 +16,17 @@
     "Project Design"
   ],
   "PMID": 23715323,
-  "TITLE": "The Genotype-Tissue Expression (GTEx) project",
-  "FIRST_AUTHOR": "Lonsdale J",
-  "JOURNAL": "Nat Genet",
-  "YEAR": 2013
+  "TITLE": "The Genotype-Tissue Expression (GTEx) project.",
+  "FIRST_AUTHOR": "GTEx Consortium",
+  "JOURNAL": "Nature genetics",
+  "YEAR": "2013",
+  "ISO": "Nat Genet",
+  "VOLUME": "45",
+  "ISSUE": "6",
+  "PAGE": "580-5",
+  "Authors": "GTEx Consortium",
+  "ABSTRACT": "Genome-wide association studies have identified thousands of loci for common diseases, but, for the majority of these, the mechanisms underlying disease susceptibility remain unknown. Most associated variants are not correlated with protein-coding changes, suggesting that polymorphisms in regulatory regions probably contribute to many disease phenotypes. Here we describe the Genotype-Tissue Expression (GTEx) project, which will establish a resource database and associated tissue bank for the scientific community to study the relationship between genetic variation and gene expression in human tissues.",
+  "DOI": "10.1038/ng.2653",
+  "PMC ID": "PMC4010069",
+  "CITATION": "GTEx Consortium. (2013) The Genotype-Tissue Expression (GTEx) project. Nat Genet, 45 (6) 580-5. doi:10.1038/ng.2653. PMID 23715323"
 }

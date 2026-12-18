@@ -1,0 +1,29 @@
+{
+  "NAME": "RSparsePro",
+  "PMID": 42995229,
+  "SECTION": "Tools",
+  "TOPIC": "Fine_mapping",
+  "ADDED": "2026-12",
+  "TYPE": "Tools",
+  "SHORT NAME": "RSparsePro",
+  "FULL NAME": "Robust SparsePro",
+  "KEYWORDS": "fine-mapping, LD mismatch, summary statistics, variational inference",
+  "URL": "https://github.com/zhwm/RSparsePro_LD",
+  "DESCRIPTION": "RSparsePro (Robust SparsePro) is a probabilistic graphical model with efficient variational inference for fine-mapping from GWAS summary statistics in the presence of LD mismatch between the reference panel and the GWAS population, introducing a latent variable to absorb the discrepancy.",
+  "TITLE": "Robust fine-mapping in the presence of linkage disequilibrium mismatch.",
+  "ISO": "Nat Genet",
+  "JOURNAL": "Nature genetics",
+  "YEAR": "2026",
+  "VOLUME": "58",
+  "ISSUE": "11",
+  "PAGE": "2993-3003",
+  "Authors": "Zhang W,Lu T,Sladek R,Dupuis J,Lettre G",
+  "ABSTRACT": "Fine-mapping methods based on summary statistics from genome-wide association studies and linkage disequilibrium (LD) information are widely used to identify potential causal variants. However, LD mismatch between the external LD reference panel and the genome-wide association study population is common and can compromise fine-mapping accuracy. Here we developed Robust SparsePro (RSparsePro), a probabilistic graphical model with an efficient variational inference algorithm, to perform robust fine-mapping in the presence of LD mismatch. In simulation studies with varying degrees of LD mismatch, RSparsePro identified credible sets with consistently higher power and coverage than existing methods. In fine-mapping cis-protein quantitative trait loci and complex trait risk loci, RSparsePro identified credible sets with consistently higher enrichment of variants with potential functional impacts and cross-study and cross-LD-reference-panel replication rates. RSparsePro also identified biologically relevant variants in drug target genes and implicated potential regulatory mechanisms for low-density lipoprotein cholesterol.",
+  "DOI": "10.1038/s41588-026-02780-y",
+  "PMC ID": "",
+  "CITATION": "Zhang W, Lu T, Sladek R, Dupuis J, ...&, Lettre G. (2026) Robust fine-mapping in the presence of linkage disequilibrium mismatch. Nat Genet, 58 (11) 2993-3003. doi:10.1038/s41588-026-02780-y. PMID 42995229",
+  "FIRST_AUTHOR": "Zhang W",
+  "_meta": {
+    "source_sheet": "Tools"
+  }
+}

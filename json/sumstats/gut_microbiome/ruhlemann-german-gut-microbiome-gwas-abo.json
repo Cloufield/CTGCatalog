@@ -11,9 +11,23 @@
   "DESCRIPTION": "Genome-wide association analysis in 8,956 German individuals links host variation to single-taxon and overall gut microbiome composition; replicates ABO histo-blood group and FUT2 secretor associations with Bacteroides and Faecalibacterium. Includes Mendelian randomization for IBD-relevant microbial effects.",
   "URL": "https://www.nature.com/articles/s41588-020-00747-1",
   "PMID": 33462482,
-  "CITATION": "Rühlemann MC, Hermes BM, Bang C, et al. (2021) Genome-wide association study in 8,956 German individuals identifies influence of ABO histo-blood groups on gut microbiome. Nat Genet, 53:147–155. doi:10.1038/s41588-020-00747-1. PMID 33462482",
+  "CITATION": "Rühlemann MC, Hermes BM, Bang C, Doms S, ...&, Franke A. (2021) Genome-wide association study in 8,956 German individuals identifies influence of ABO histo-blood groups on gut microbiome. Nat Genet, 53 (2) 147-155. doi:10.1038/s41588-020-00747-1. PMID 33462482",
   "METAGENOME": "Gut bacteria",
-  "TAGS": ["GWAS"],
+  "TAGS": [
+    "GWAS"
+  ],
+  "TITLE": "Genome-wide association study in 8,956 German individuals identifies influence of ABO histo-blood groups on gut microbiome.",
+  "ISO": "Nat Genet",
+  "JOURNAL": "Nature genetics",
+  "YEAR": "2021",
+  "VOLUME": "53",
+  "ISSUE": "2",
+  "PAGE": "147-155",
+  "Authors": "Rühlemann MC,Hermes BM,Bang C,Doms S,Moitinho-Silva L,Thingholm LB,Frost F,Degenhardt F,Wittig M,Kässens J,Weiss FU,Peters A,Neuhaus K,Völker U,Völzke H,Homuth G,Weiss S,Grallert H,Laudes M,Lieb W,Haller D,Lerch MM,Baines JF,Franke A",
+  "ABSTRACT": "The intestinal microbiome is implicated as an important modulating factor in multiple inflammatory1,2, neurologic3 and neoplastic diseases4. Recent genome-wide association studies yielded inconsistent, underpowered and rarely replicated results such that the role of human host genetics as a contributing factor to microbiome assembly and structure remains uncertain5-11. Nevertheless, twin studies clearly suggest host genetics as a driver of microbiome composition11. In a genome-wide association analysis of 8,956 German individuals, we identified 38 genetic loci to be associated with single bacteria and overall microbiome composition. Further analyses confirm the identified associations of ABO histo-blood groups and FUT2 secretor status with Bacteroides and Faecalibacterium spp. Mendelian randomization analysis suggests causative and protective effects of gut microbes, with clade-specific effects on inflammatory bowel disease. This holistic investigative approach of the host, its genetics and its associated microbial communities as a 'metaorganism' broaden our understanding of disease etiology, and emphasize the potential for implementing microbiota in disease treatment and management.",
+  "DOI": "10.1038/s41588-020-00747-1",
+  "PMC ID": "",
+  "FIRST_AUTHOR": "Rühlemann MC",
   "_meta": {
     "source_sheet": "Gut_microbiome"
   }

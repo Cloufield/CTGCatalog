@@ -16,8 +16,17 @@
     "Trans-ancestry"
   ],
   "PMID": 34594039,
-  "TITLE": "A cross-population atlas of genetic associations for 220 human phenotypes",
+  "TITLE": "A cross-population atlas of genetic associations for 220 human phenotypes.",
   "FIRST_AUTHOR": "Sakaue S",
-  "JOURNAL": "Nat Genet",
-  "YEAR": 2021
+  "JOURNAL": "Nature genetics",
+  "YEAR": "2021",
+  "ISO": "Nat Genet",
+  "VOLUME": "53",
+  "ISSUE": "10",
+  "PAGE": "1415-1424",
+  "Authors": "Sakaue S,Kanai M,Tanigawa Y,Karjalainen J,Kurki M,Koshiba S,Narita A,Konuma T,Yamamoto K,Akiyama M,Ishigaki K,Suzuki A,Suzuki K,Obara W,Yamaji K,Takahashi K,Asai S,Takahashi Y,Suzuki T,Shinozaki N,Yamaguchi H,Minami S,Murayama S,Yoshimori K,Nagayama S,Obata D,Higashiyama M,Masumoto A,Koretsune Y,FinnGen,Ito K,Terao C,Yamauchi T,Komuro I,Kadowaki T,Tamiya G,Yamamoto M,Nakamura Y,Kubo M,Murakami Y,Yamamoto K,Kamatani Y,Palotie A,Rivas MA,Daly MJ,Matsuda K,Okada Y",
+  "ABSTRACT": "Current genome-wide association studies do not yet capture sufficient diversity in populations and scope of phenotypes. To expand an atlas of genetic associations in non-European populations, we conducted 220 deep-phenotype genome-wide association studies (diseases, biomarkers and medication usage) in BioBank Japan (n = 179,000), by incorporating past medical history and text-mining of electronic medical records. Meta-analyses with the UK Biobank and FinnGen (ntotal = 628,000) identified ~5,000 new loci, which improved the resolution of the genomic map of human traits. This atlas elucidated the landscape of pleiotropy as represented by the major histocompatibility complex locus, where we conducted HLA fine-mapping. Finally, we performed statistical decomposition of matrices of phenome-wide summary statistics, and identified latent genetic components, which pinpointed responsible variants and biological mechanisms underlying current disease classifications across populations. The decomposed components enabled genetically informed subtyping of similar diseases (for example, allergic diseases). Our study suggests a potential avenue for hypothesis-free re-investigation of human diseases through genetics.",
+  "DOI": "10.1038/s41588-021-00931-x",
+  "PMC ID": "PMC12208603",
+  "CITATION": "Sakaue S, Kanai M, Tanigawa Y, Karjalainen J, ...&, Okada Y. (2021) A cross-population atlas of genetic associations for 220 human phenotypes. Nat Genet, 53 (10) 1415-1424. doi:10.1038/s41588-021-00931-x. PMID 34594039"
 }

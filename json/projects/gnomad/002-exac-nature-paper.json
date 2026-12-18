@@ -17,8 +17,17 @@
     "Variant Interpretation"
   ],
   "PMID": 27535533,
-  "TITLE": "Analysis of protein-coding genetic variation in 60,706 humans",
+  "TITLE": "Analysis of protein-coding genetic variation in 60,706 humans.",
   "FIRST_AUTHOR": "Lek M",
   "JOURNAL": "Nature",
-  "YEAR": 2016
+  "YEAR": "2016",
+  "ISO": "Nature",
+  "VOLUME": "536",
+  "ISSUE": "7616",
+  "PAGE": "285-91",
+  "Authors": "Lek M,Karczewski KJ,Minikel EV,Samocha KE,Banks E,Fennell T,O'Donnell-Luria AH,Ware JS,Hill AJ,Cummings BB,Tukiainen T,Birnbaum DP,Kosmicki JA,Duncan LE,Estrada K,Zhao F,Zou J,Pierce-Hoffman E,Berghout J,Cooper DN,Deflaux N,DePristo M,Do R,Flannick J,Fromer M,Gauthier L,Goldstein J,Gupta N,Howrigan D,Kiezun A,Kurki MI,Moonshine AL,Natarajan P,Orozco L,Peloso GM,Poplin R,Rivas MA,Ruano-Rubio V,Rose SA,Ruderfer DM,Shakir K,Stenson PD,Stevens C,Thomas BP,Tiao G,Tusie-Luna MT,Weisburd B,Won HH,Yu D,Altshuler DM,Ardissino D,Boehnke M,Danesh J,Donnelly S,Elosua R,Florez JC,Gabriel SB,Getz G,Glatt SJ,Hultman CM,Kathiresan S,Laakso M,McCarroll S,McCarthy MI,McGovern D,McPherson R,Neale BM,Palotie A,Purcell SM,Saleheen D,Scharf JM,Sklar P,Sullivan PF,Tuomilehto J,Tsuang MT,Watkins HC,Wilson JG,Daly MJ,MacArthur DG,Exome Aggregation Consortium",
+  "ABSTRACT": "Large-scale reference data sets of human genetic variation are critical for the medical and functional interpretation of DNA sequence changes. Here we describe the aggregation and analysis of high-quality exome (protein-coding region) DNA sequence data for 60,706 individuals of diverse ancestries generated as part of the Exome Aggregation Consortium (ExAC). This catalogue of human genetic diversity contains an average of one variant every eight bases of the exome, and provides direct evidence for the presence of widespread mutational recurrence. We have used this catalogue to calculate objective metrics of pathogenicity for sequence variants, and to identify genes subject to strong selection against various classes of mutation; identifying 3,230 genes with near-complete depletion of predicted protein-truncating variants, with 72% of these genes having no currently established human disease phenotype. Finally, we demonstrate that these data can be used for the efficient filtering of candidate disease-causing variants, and for the discovery of human 'knockout' variants in protein-coding genes.",
+  "DOI": "10.1038/nature19057",
+  "PMC ID": "PMC5018207",
+  "CITATION": "Lek M, Karczewski KJ, Minikel EV, Samocha KE, ...&, Exome Aggregation Consortium. (2016) Analysis of protein-coding genetic variation in 60,706 humans. Nature, 536 (7616) 285-91. doi:10.1038/nature19057. PMID 27535533"
 }

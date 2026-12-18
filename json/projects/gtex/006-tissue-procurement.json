@@ -16,8 +16,17 @@
     "Biospecimen"
   ],
   "PMID": 26484571,
-  "TITLE": "A Novel Approach to High-Quality Postmortem Tissue Procurement: The GTEx Project",
+  "TITLE": "A Novel Approach to High-Quality Postmortem Tissue Procurement: The GTEx Project.",
   "FIRST_AUTHOR": "Carithers LJ",
-  "JOURNAL": "Biopreserv Biobank",
-  "YEAR": 2015
+  "JOURNAL": "Biopreservation and biobanking",
+  "YEAR": "2015",
+  "ISO": "Biopreserv Biobank",
+  "VOLUME": "13",
+  "ISSUE": "5",
+  "PAGE": "311-9",
+  "Authors": "Carithers LJ,Ardlie K,Barcus M,Branton PA,Britton A,Buia SA,Compton CC,DeLuca DS,Peter-Demchok J,Gelfand ET,Guan P,Korzeniewski GE,Lockhart NC,Rabiner CA,Rao AK,Robinson KL,Roche NV,Sawyer SJ,Segrè AV,Shive CE,Smith AM,Sobin LH,Undale AH,Valentino KM,Vaught J,Young TR,Moore HM,GTEx Consortium",
+  "ABSTRACT": "The Genotype-Tissue Expression (GTEx) project, sponsored by the NIH Common Fund, was established to study the correlation between human genetic variation and tissue-specific gene expression in non-diseased individuals. A significant challenge was the collection of high-quality biospecimens for extensive genomic analyses. Here we describe how a successful infrastructure for biospecimen procurement was developed and implemented by multiple research partners to support the prospective collection, annotation, and distribution of blood, tissues, and cell lines for the GTEx project. Other research projects can follow this model and form beneficial partnerships with rapid autopsy and organ procurement organizations to collect high quality biospecimens and associated clinical data for genomic studies. Biospecimens, clinical and genomic data, and Standard Operating Procedures guiding biospecimen collection for the GTEx project are available to the research community.",
+  "DOI": "10.1089/bio.2015.0032",
+  "PMC ID": "PMC4675181",
+  "CITATION": "Carithers LJ, Ardlie K, Barcus M, Branton PA, ...&, GTEx Consortium. (2015) A Novel Approach to High-Quality Postmortem Tissue Procurement: The GTEx Project. Biopreserv Biobank, 13 (5) 311-9. doi:10.1089/bio.2015.0032. PMID 26484571"
 }

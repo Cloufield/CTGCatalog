@@ -1,0 +1,19 @@
+{
+  "NAME": "Proceedings of the International Conference on Learning Representations (ICLR)",
+  "SECTION": "Journals",
+  "TOPIC": "Index",
+  "ISO": "ICLR",
+  "JOURNAL": "Proceedings of the International Conference on Learning Representations (ICLR)",
+  "URL": "",
+  "ENTRY_COUNT": 2,
+  "CITED_BY_SECTION": {
+    "AI": 2
+  },
+  "_meta": {
+    "source_sheet": "Journals"
+  },
+  "EXAMPLE_ENTRIES": [
+    "BEND",
+    "DNABERT-2"
+  ]
+}

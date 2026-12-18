@@ -1,0 +1,18 @@
+{
+  "NAME": "NEJM AI",
+  "SECTION": "Journals",
+  "TOPIC": "Index",
+  "ISO": "NEJM AI",
+  "JOURNAL": "NEJM AI",
+  "URL": "https://ai.nejm.org/",
+  "ENTRY_COUNT": 1,
+  "CITED_BY_SECTION": {
+    "AI": 1
+  },
+  "_meta": {
+    "source_sheet": "Journals"
+  },
+  "EXAMPLE_ENTRIES": [
+    "AI-MARRVEL"
+  ]
+}

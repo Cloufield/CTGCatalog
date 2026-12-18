@@ -1,0 +1,30 @@
+{
+  "NAME": "FusioMR",
+  "PMID": 41997142,
+  "SECTION": "Tools",
+  "TOPIC": "Mendelian_randomization",
+  "ADDED": "2026-12",
+  "CATEGORY": "Tools",
+  "TYPE": "Tools",
+  "SHORT NAME": "FusioMR",
+  "FULL NAME": "FusioMR",
+  "KEYWORDS": "Bayesian MR, multi-outcome, molecular exposures, pleiotropy",
+  "URL": "https://github.com/kangbw702/FusioMR",
+  "DESCRIPTION": "FusioMR is a Bayesian hierarchical MR framework for single- and multi-outcome analyses using summary statistics, tailored for molecular trait exposures and also applicable to complex traits, with optional modelling of correlated horizontal pleiotropy.",
+  "TITLE": "A flexible and unified framework for single- and multi-outcome Mendelian randomization using summary statistics.",
+  "ISO": "Am J Hum Genet",
+  "JOURNAL": "American journal of human genetics",
+  "YEAR": "2026",
+  "VOLUME": "113",
+  "ISSUE": "5",
+  "PAGE": "950-965",
+  "Authors": "Kang B,Li D,Xu K,Chen J,Feng S,Wang J,Gao G,Tasaki S,Pierce BL,Bennett DA,Chen LS",
+  "ABSTRACT": "Mendelian randomization (MR) is widely used to evaluate causal effects of complex trait exposures on disease outcomes. Recently, MR has been increasingly applied to molecular traits, such as gene expression, to map risk genes. However, transcriptome-wide MR (TWMR) faces unique challenges. The number of available cis-QTLs as instrumental variables (IVs) is often limited, and horizontal pleiotropy is pervasive, violating core MR assumptions and compromising inference validity. We introduce FusioMR, a robust MR framework tailored for molecular trait exposures while also applicable to complex trait exposures. Our single-outcome model, FusioMRs, incorporates gene-region-specific empirical priors informed by the number and strength of QTLs, linkage disequilibrium, and effect size consistency. It uses sampling-based inference to improve robustness when instruments are limited. Our multi-outcome model, FusioMRm, is motivated by the observation that many complex diseases have correlated diseases, subtypes, or comorbidities, which could be affected by shared or correlated exposures. FusioMRm jointly analyzes two correlated outcomes, leveraging shared IVs and pleiotropic effects of shared/correlated exposures to improve estimation precision and power, particularly for underpowered outcomes. We applied FusioMRs to identify cell-type-specific gene expression traits associated with Alzheimer disease using single-cell eQTL and GWAS summary data. We applied FusioMRm to detect alternative polyadenylation events affecting atrial fibrillation and ischemic stroke, and to estimate the causal effect of low-density lipoprotein on ischemic stroke in South Asian populations by borrowing information from European ancestry data. These applications highlight the generalizability of FusioMR for both molecular and complex trait exposures.",
+  "DOI": "10.1016/j.ajhg.2026.03.017",
+  "PMC ID": "PMC13094729",
+  "CITATION": "Kang B, Li D, Xu K, Chen J, ...&, Chen LS. (2026) A flexible and unified framework for single- and multi-outcome Mendelian randomization using summary statistics. Am J Hum Genet, 113 (5) 950-965. doi:10.1016/j.ajhg.2026.03.017. PMID 41997142",
+  "FIRST_AUTHOR": "Kang B",
+  "_meta": {
+    "source_sheet": "Tools"
+  }
+}

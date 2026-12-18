@@ -16,8 +16,17 @@
     "Fitbit"
   ],
   "PMID": 39030265,
-  "TITLE": "Sleep patterns and risk of chronic disease as measured by long-term monitoring with commercial wearable devices in the All of Us Research Program",
+  "TITLE": "Sleep patterns and risk of chronic disease as measured by long-term monitoring with commercial wearable devices in the All of Us Research Program.",
   "FIRST_AUTHOR": "Zheng NS",
-  "JOURNAL": "Nat Med",
-  "YEAR": 2024
+  "JOURNAL": "Nature medicine",
+  "YEAR": "2024",
+  "ISO": "Nat Med",
+  "VOLUME": "30",
+  "ISSUE": "9",
+  "PAGE": "2648-2656",
+  "Authors": "Zheng NS,Annis J,Master H,Han L,Gleichauf K,Ching JH,Nasser M,Coleman P,Desine S,Ruderfer DM,Hernandez J,Schneider LD,Brittain EL",
+  "ABSTRACT": "Poor sleep health is associated with increased all-cause mortality and incidence of many chronic conditions. Previous studies have relied on cross-sectional and self-reported survey data or polysomnograms, which have limitations with respect to data granularity, sample size and longitudinal information. Here, using objectively measured, longitudinal sleep data from commercial wearable devices linked to electronic health record data from the All of Us Research Program, we show that sleep patterns, including sleep stages, duration and regularity, are associated with chronic disease incidence. Of the 6,785 participants included in this study, 71% were female, 84% self-identified as white and 71% had a college degree; the median age was 50.2 years (interquartile range = 35.7, 61.5) and the median sleep monitoring period was 4.5 years (2.5, 6.5). We found that rapid eye movement sleep and deep sleep were inversely associated with the odds of incident atrial fibrillation and that increased sleep irregularity was associated with increased odds of incident obesity, hyperlipidemia, hypertension, major depressive disorder and generalized anxiety disorder. Moreover, J-shaped associations were observed between average daily sleep duration and hypertension, major depressive disorder and generalized anxiety disorder. These findings show that sleep stages, duration and regularity are all important factors associated with chronic disease development and may inform evidence-based recommendations on healthy sleeping habits.",
+  "DOI": "10.1038/s41591-024-03155-8",
+  "PMC ID": "PMC11405268",
+  "CITATION": "Zheng NS, Annis J, Master H, Han L, ...&, Brittain EL. (2024) Sleep patterns and risk of chronic disease as measured by long-term monitoring with commercial wearable devices in the All of Us Research Program. Nat Med, 30 (9) 2648-2656. doi:10.1038/s41591-024-03155-8. PMID 39030265"
 }

@@ -1,0 +1,18 @@
+{
+  "NAME": "Annual review of public health",
+  "SECTION": "Journals",
+  "TOPIC": "Index",
+  "ISO": "Annu Rev Public Health",
+  "JOURNAL": "Annual review of public health",
+  "URL": "http://www.annualreviews.org/loi/publhealth",
+  "ENTRY_COUNT": 1,
+  "CITED_BY_SECTION": {
+    "Tools": 1
+  },
+  "_meta": {
+    "source_sheet": "Journals"
+  },
+  "EXAMPLE_ENTRIES": [
+    "Mediation practitioner's guide"
+  ]
+}

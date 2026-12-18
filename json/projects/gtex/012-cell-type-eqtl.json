@@ -17,8 +17,17 @@
     "Deconvolution"
   ],
   "PMID": 32913075,
-  "TITLE": "Cell type-specific genetic regulation of gene expression across human tissues",
+  "TITLE": "Cell type-specific genetic regulation of gene expression across human tissues.",
   "FIRST_AUTHOR": "Kim-Hellmuth S",
-  "JOURNAL": "Science",
-  "YEAR": 2020
+  "JOURNAL": "Science (New York, N.Y.)",
+  "YEAR": "2020",
+  "ISO": "Science",
+  "VOLUME": "369",
+  "ISSUE": "6509",
+  "PAGE": "",
+  "Authors": "Kim-Hellmuth S,Aguet F,Oliva M,Muñoz-Aguirre M,Kasela S,Wucher V,Castel SE,Hamel AR,Viñuela A,Roberts AL,Mangul S,Wen X,Wang G,Barbeira AN,Garrido-Martín D,Nadel BB,Zou Y,Bonazzola R,Quan J,Brown A,Martinez-Perez A,Soria JM,GTEx Consortium,Getz G,Dermitzakis ET,Small KS,Stephens M,Xi HS,Im HK,Guigó R,Segrè AV,Stranger BE,Ardlie KG,Lappalainen T",
+  "ABSTRACT": "The Genotype-Tissue Expression (GTEx) project has identified expression and splicing quantitative trait loci in cis (QTLs) for the majority of genes across a wide range of human tissues. However, the functional characterization of these QTLs has been limited by the heterogeneous cellular composition of GTEx tissue samples. We mapped interactions between computational estimates of cell type abundance and genotype to identify cell type-interaction QTLs for seven cell types and show that cell type-interaction expression QTLs (eQTLs) provide finer resolution to tissue specificity than bulk tissue cis-eQTLs. Analyses of genetic associations with 87 complex traits show a contribution from cell type-interaction QTLs and enables the discovery of hundreds of previously unidentified colocalized loci that are masked in bulk tissue.",
+  "DOI": "10.1126/science.aaz8528",
+  "PMC ID": "PMC8051643",
+  "CITATION": "Kim-Hellmuth S, Aguet F, Oliva M, Muñoz-Aguirre M, ...&, Lappalainen T. (2020) Cell type-specific genetic regulation of gene expression across human tissues. Science, 369 (6509) . doi:10.1126/science.aaz8528. PMID 32913075"
 }

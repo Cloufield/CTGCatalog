@@ -16,8 +16,17 @@
     "Nightingale"
   ],
   "PMID": 36737450,
-  "TITLE": "Atlas of plasma NMR biomarkers for health and disease in 118,461 individuals from the UK Biobank",
+  "TITLE": "Atlas of plasma NMR biomarkers for health and disease in 118,461 individuals from the UK Biobank.",
   "FIRST_AUTHOR": "Julkunen H",
-  "JOURNAL": "Nat Commun",
-  "YEAR": 2023
+  "JOURNAL": "Nature communications",
+  "YEAR": "2023",
+  "ISO": "Nat Commun",
+  "VOLUME": "14",
+  "ISSUE": "1",
+  "PAGE": "604",
+  "Authors": "Julkunen H,Cichońska A,Tiainen M,Koskela H,Nybo K,Mäkelä V,Nokso-Koivisto J,Kristiansson K,Perola M,Salomaa V,Jousilahti P,Lundqvist A,Kangas AJ,Soininen P,Barrett JC,Würtz P",
+  "ABSTRACT": "Blood lipids and metabolites are markers of current health and future disease risk. Here, we describe plasma nuclear magnetic resonance (NMR) biomarker data for 118,461 participants in the UK Biobank. The biomarkers cover 249 measures of lipoprotein lipids, fatty acids, and small molecules such as amino acids, ketones, and glycolysis metabolites. We provide an atlas of associations of these biomarkers to prevalence, incidence, and mortality of over 700 common diseases ( nightingalehealth.com/atlas ). The results reveal a plethora of biomarker associations, including susceptibility to infectious diseases and risk of various cancers, joint disorders, and mental health outcomes, indicating that abundant circulating lipids and metabolites are risk markers beyond cardiometabolic diseases. Clustering analyses indicate similar biomarker association patterns across different disease types, suggesting latent systemic connectivity in the susceptibility to a diverse set of diseases. This work highlights the value of NMR based metabolic biomarker profiling in large biobanks for public health research and translation.",
+  "DOI": "10.1038/s41467-023-36231-7",
+  "PMC ID": "PMC9898515",
+  "CITATION": "Julkunen H, Cichońska A, Tiainen M, Koskela H, ...&, Würtz P. (2023) Atlas of plasma NMR biomarkers for health and disease in 118,461 individuals from the UK Biobank. Nat Commun, 14 (1) 604. doi:10.1038/s41467-023-36231-7. PMID 36737450"
 }

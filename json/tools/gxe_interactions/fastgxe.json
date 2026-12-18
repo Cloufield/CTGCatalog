@@ -1,0 +1,29 @@
+{
+  "NAME": "fastGxE",
+  "PMID": 42907526,
+  "SECTION": "Tools",
+  "TOPIC": "GxE_interactions",
+  "ADDED": "2026-12",
+  "TYPE": "Tools",
+  "SHORT NAME": "fastGxE",
+  "FULL NAME": "fast genotype-environment interaction analysis",
+  "KEYWORDS": "gene-environment interaction, GxE, multiple environments, linear mixed model, biobank",
+  "URL": "https://github.com/chaoning/fastGxE",
+  "DESCRIPTION": "fastGxE is a scalable genome-wide GxE method for biobank data that tests each SNP for interaction with multiple environmental factors while controlling for polygenic GxE background, combining per-environment p-values into a single test of whether the SNP interacts with at least one environment.",
+  "TITLE": "Genome-wide detection of genotype-environment interactions at biobank scale with fastGxE.",
+  "ISO": "Nat Genet",
+  "JOURNAL": "Nature genetics",
+  "YEAR": "2026",
+  "VOLUME": "58",
+  "ISSUE": "11",
+  "PAGE": "3028-3036",
+  "Authors": "Ning C,Zhou X",
+  "ABSTRACT": "Traditional genome-wide association studies have primarily focused on detecting main genotype effects, often overlooking genotype-environment interactions (GxE), which are essential for understanding context-specific genetic effects and refining disease etiology. Here we present fast genotype-environment interaction analysis (fastGxE), a scalable and effective genome-wide GxE method designed to identify genetic variants that interact with environmental factors to influence traits of interest. fastGxE controls for polygenic effects, polygenic interaction effects and noise heterogeneity; it remains robust to the number of environmental factors involved in GxE interactions; and it ensures scalability for genome-wide GxE analysis in large biobank studies, achieving speed improvements of 32.98-126.49 times over existing approaches. We illustrate the benefits of fastGxE through extensive simulations and an in-depth analysis of 32 physical traits and 67 blood biomarkers from the UK Biobank. In real-data applications, fastGxE identifies 7 genomic loci associated with physical traits, including 4 novel ones, and 18 genomic loci associated with blood biomarkers, 12 of which are novel. The new discoveries highlight the dynamic interplay between genetics and the environment, uncovering potentially clinically relevant pathways that could inform personalized interventions and treatment strategies.",
+  "DOI": "10.1038/s41588-026-02809-2",
+  "PMC ID": "PMC13754585",
+  "CITATION": "Ning C, Zhou X. (2026) Genome-wide detection of genotype-environment interactions at biobank scale with fastGxE. Nat Genet, 58 (11) 3028-3036. doi:10.1038/s41588-026-02809-2. PMID 42907526",
+  "FIRST_AUTHOR": "Ning C",
+  "_meta": {
+    "source_sheet": "Tools"
+  }
+}

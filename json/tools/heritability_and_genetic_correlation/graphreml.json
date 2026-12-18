@@ -1,0 +1,30 @@
+{
+  "NAME": "graphREML",
+  "PMID": 42386933,
+  "SECTION": "Tools",
+  "TOPIC": "Heritability_and_genetic_correlation",
+  "ADDED": "2026-12",
+  "CATEGORY": "Heritability",
+  "TYPE": "Tools",
+  "SHORT NAME": "graphREML",
+  "FULL NAME": "graphREML",
+  "KEYWORDS": "heritability partitioning, functional enrichment, LDGM, REML, summary statistics",
+  "URL": "https://github.com/huilisabrina/graphREML",
+  "DESCRIPTION": "graphREML is a likelihood-based heritability partitioning and enrichment method that uses GWAS summary statistics and sparse LD graphical models (LDGMs) to make likelihood computation tractable, yielding more powerful enrichment estimates than moment-based S-LDSC. Also available in the graphld package (https://github.com/oclb/graphld).",
+  "TITLE": "Improved heritability partitioning and enrichment analyses using summary statistics with graphREML.",
+  "ISO": "Nat Genet",
+  "JOURNAL": "Nature genetics",
+  "YEAR": "2026",
+  "VOLUME": "58",
+  "ISSUE": "7",
+  "PAGE": "1573-1582",
+  "Authors": "Li H,Kamath T,Mazumder R,Lin X,O'Connor LJ",
+  "ABSTRACT": "Heritability enrichment analysis using data from genome-wide association studies is often used to understand the functional basis of genetic architecture. Stratified linkage disequilibrium score regression (S-LDSC) is a widely used method-of-moments estimator for heritability enrichment, but S-LDSC has low statistical power compared with likelihood-based approaches. We introduce graphREML, a precise and powerful likelihood-based heritability partitioning and enrichment analysis method. It utilizes summary statistics from genome-wide association studies and sparse linkage disequilibrium graphical models, which make likelihood calculations tractable. We validate our method using extensive simulations and in analyses of a wide range of real traits. On average across traits, graphREML produces enrichment estimates that are concordant with S-LDSC, indicating that both methods are unbiased; however, graphREML identifies 2.5 times more significant trait-annotation enrichments, demonstrating greater power compared with the moment-based S-LDSC approach. Furthermore, graphREML flexibly models the relationship between the annotations of an SNP and its heritability, producing well-calibrated estimates of per-SNP heritability.",
+  "DOI": "10.1038/s41588-026-02649-0",
+  "PMC ID": "",
+  "CITATION": "Li H, Kamath T, Mazumder R, Lin X, ...&, O'Connor LJ. (2026) Improved heritability partitioning and enrichment analyses using summary statistics with graphREML. Nat Genet, 58 (7) 1573-1582. doi:10.1038/s41588-026-02649-0. PMID 42386933",
+  "FIRST_AUTHOR": "Li H",
+  "_meta": {
+    "source_sheet": "Tools"
+  }
+}

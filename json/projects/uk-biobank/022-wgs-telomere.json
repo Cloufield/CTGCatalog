@@ -16,8 +16,17 @@
     "GWAS"
   ],
   "PMID": 39192095,
-  "TITLE": "Genetic architecture of telomere length in 462,666 UK Biobank whole-genome sequences",
-  "FIRST_AUTHOR": "Codd V",
-  "JOURNAL": "Nat Genet",
-  "YEAR": 2024
+  "TITLE": "Genetic architecture of telomere length in 462,666 UK Biobank whole-genome sequences.",
+  "FIRST_AUTHOR": "Burren OS",
+  "JOURNAL": "Nature genetics",
+  "YEAR": "2024",
+  "ISO": "Nat Genet",
+  "VOLUME": "56",
+  "ISSUE": "9",
+  "PAGE": "1832-1840",
+  "Authors": "Burren OS,Dhindsa RS,Deevi SVV,Wen S,Nag A,Mitchell J,Hu F,Loesch DP,Smith KR,Razdan N,Olsson H,Platt A,Vitsios D,Wu Q,AstraZeneca Genomics Initiative,Codd V,Nelson CP,Samani NJ,March RE,Wasilewski S,Carss K,Fabre M,Wang Q,Pangalos MN,Petrovski S",
+  "ABSTRACT": "Telomeres protect chromosome ends from damage and their length is linked with human disease and aging. We developed a joint telomere length metric, combining quantitative PCR and whole-genome sequencing measurements from 462,666 UK Biobank participants. This metric increased SNP heritability, suggesting that it better captures genetic regulation of telomere length. Exome-wide rare-variant and gene-level collapsing association studies identified 64 variants and 30 genes significantly associated with telomere length, including allelic series in ACD and RTEL1. Notably, 16% of these genes are known drivers of clonal hematopoiesis-an age-related somatic mosaicism associated with myeloid cancers and several nonmalignant diseases. Somatic variant analyses revealed gene-specific associations with telomere length, including lengthened telomeres in individuals with large SRSF2-mutant clones, compared with shortened telomeres in individuals with clonal expansions driven by other genes. Collectively, our findings demonstrate the impact of rare variants on telomere length, with larger effects observed among genes also associated with clonal hematopoiesis.",
+  "DOI": "10.1038/s41588-024-01884-7",
+  "PMC ID": "PMC11387196",
+  "CITATION": "Burren OS, Dhindsa RS, Deevi SVV, Wen S, ...&, Petrovski S. (2024) Genetic architecture of telomere length in 462,666 UK Biobank whole-genome sequences. Nat Genet, 56 (9) 1832-1840. doi:10.1038/s41588-024-01884-7. PMID 39192095"
 }

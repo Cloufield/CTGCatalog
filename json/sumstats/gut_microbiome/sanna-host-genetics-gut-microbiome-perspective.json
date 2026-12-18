@@ -10,8 +10,22 @@
   "DESCRIPTION": "Perspective on microbial GWAS (mbGWAS): state of the art, heterogeneity of microbiome assays, power, and directions for genetic analysis of the gut microbiome.",
   "URL": "https://www.nature.com/articles/s41588-021-00983-z",
   "PMID": 35115688,
-  "CITATION": "Sanna S, Kurilshikov A, van der Graaf A, et al. (2022) Challenges and future directions for studying effects of host genetics on the gut microbiome. Nat Genet, 54:100–106. doi:10.1038/s41588-021-00983-z. PMID 35115688",
-  "TAGS": ["GWAS"],
+  "CITATION": "Sanna S, Kurilshikov A, van der Graaf A, Fu J, ...&, Zhernakova A. (2022) Challenges and future directions for studying effects of host genetics on the gut microbiome. Nat Genet, 54 (2) 100-106. doi:10.1038/s41588-021-00983-z. PMID 35115688",
+  "TAGS": [
+    "GWAS"
+  ],
+  "TITLE": "Challenges and future directions for studying effects of host genetics on the gut microbiome.",
+  "ISO": "Nat Genet",
+  "JOURNAL": "Nature genetics",
+  "YEAR": "2022",
+  "VOLUME": "54",
+  "ISSUE": "2",
+  "PAGE": "100-106",
+  "Authors": "Sanna S,Kurilshikov A,van der Graaf A,Fu J,Zhernakova A",
+  "ABSTRACT": "The human gut microbiome is a complex ecosystem that is involved in its host's metabolism, immunity and health. Although interindividual variations in gut microbial composition are mainly driven by environmental factors, some gut microorganisms are heritable and thus can be influenced by host genetics. In the past 5 years, 12 microbial genome-wide association studies (mbGWAS) with >1,000 participants have been published, yet only a few genetic loci have been consistently confirmed across multiple studies. Here we discuss the state of the art for mbGWAS, focusing on current challenges such as the heterogeneity of microbiome measurements and power issues, and we elaborate on potential future directions for genetic analysis of the microbiome.",
+  "DOI": "10.1038/s41588-021-00983-z",
+  "PMC ID": "",
+  "FIRST_AUTHOR": "Sanna S",
   "_meta": {
     "source_sheet": "Gut_microbiome"
   }

@@ -1,0 +1,31 @@
+{
+  "NAME": "Japan Birth Cohort Consortium",
+  "SHORT NAME": "JBiCC",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "SAMPLE SIZE": "~56k mother–child pairs",
+  "URL": "https://www.ncchd.go.jp/center/activity/jbicc/",
+  "DESCRIPTION": "Consortium formed in 2019 that harmonises nine Japanese birth cohorts recruited from 2001 onward (including the Hokkaido Study and ToMMo BirThree), covering over 56,000 mother–child pairs from Hokkaido to Okinawa. Children are followed from infancy into adolescence. Six cohorts hold DNA, and blood, cord blood and stool samples are banked. Access is through collaboration coordinated by the National Center for Child Health and Development.",
+  "PMID": 42849128,
+  "MAIN_ANCESTRY": "EAS",
+  "PARTICIPANTS": "Japanese mothers and children (nine birth cohorts)",
+  "RELATED_BIOBANK": "Tohoku Medical Megabank",
+  "ADDED": "2026-12",
+  "TITLE": "Cohort profile: the Japan Birth Cohort Consortium.",
+  "ISO": "Int J Epidemiol",
+  "JOURNAL": "International journal of epidemiology",
+  "YEAR": "2026",
+  "VOLUME": "55",
+  "ISSUE": "5",
+  "PAGE": "",
+  "Authors": "Aoyama T,Ishitsuka K,Kishi R,Iwata H,Tamura N,Tojo M,Makino K,Ait Bamai Y,Yamaguchi T,Itoh S,Ikeda A,Suyama S,Itoh M,Yamamoto R,Obara T,Ishikuro M,Iwama N,Shinoda G,Noda A,Murakami K,Orui M,Kuriyama S,Izumi S,Nobayashi H,Metoki H,Sakurai K,Yamamoto M,Hisada A,Tsuchiya KJ,Nagata A,Nishimura T,Rahman MS,Miyake Y,Tanaka K,Ihara Y,Yamashita N,Haruna M,Fujita M,Shiraishi M,Hikita N,Yoshii K,Kashimada K,Kobayashi S,Morisaki N",
+  "ABSTRACT": "",
+  "DOI": "10.1093/ije/dyag213",
+  "PMC ID": "PMC13649184",
+  "CITATION": "Aoyama T, Ishitsuka K, Kishi R, Iwata H, ...&, Morisaki N. (2026) Cohort profile: the Japan Birth Cohort Consortium. Int J Epidemiol, 55 (5) . doi:10.1093/ije/dyag213. PMID 42849128",
+  "FIRST_AUTHOR": "Aoyama T",
+  "_meta": {
+    "source_sheet": "Biobanks"
+  }
+}

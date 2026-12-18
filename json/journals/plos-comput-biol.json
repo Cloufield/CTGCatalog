@@ -5,15 +5,17 @@
   "ISO": "PLoS Comput Biol",
   "JOURNAL": "PLoS computational biology",
   "URL": "http://www.ploscompbiol.org/",
-  "ENTRY_COUNT": 5,
+  "ENTRY_COUNT": 6,
   "CITED_BY_SECTION": {
     "Tools": 4,
-    "Sumstats": 1
+    "Sumstats": 1,
+    "AI": 1
   },
   "_meta": {
     "source_sheet": "Journals"
   },
   "EXAMPLE_ENTRIES": [
+    "Basenji2",
     "Ruffieux",
     "MAGMA",
     "PASCAL",

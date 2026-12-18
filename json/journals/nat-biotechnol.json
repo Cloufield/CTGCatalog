@@ -5,17 +5,20 @@
   "ISO": "Nat Biotechnol",
   "JOURNAL": "Nature biotechnology",
   "URL": "http://www.nature.com/nbt/",
-  "ENTRY_COUNT": 3,
+  "ENTRY_COUNT": 7,
   "CITED_BY_SECTION": {
     "Tools": 2,
-    "References": 1
+    "References": 1,
+    "AI": 4
   },
   "_meta": {
     "source_sheet": "Journals"
   },
   "EXAMPLE_ENTRIES": [
-    "ROADMAP 2010",
-    "scPRS",
-    "SCAVENGE"
+    "BioContextAI",
+    "Open Problems",
+    "GPN-MSA",
+    "GEARS",
+    "ROADMAP 2010"
   ]
 }

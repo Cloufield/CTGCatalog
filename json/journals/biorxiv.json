@@ -5,14 +5,20 @@
   "ISO": "bioRxiv",
   "JOURNAL": "bioRxiv : the preprint server for biology",
   "URL": "http://www.biorxiv.org/",
-  "ENTRY_COUNT": 1,
+  "ENTRY_COUNT": 10,
   "CITED_BY_SECTION": {
-    "References": 1
+    "Tools": 1,
+    "References": 1,
+    "AI": 8
   },
   "_meta": {
     "source_sheet": "Journals"
   },
   "EXAMPLE_ENTRIES": [
-    "MutationAssessor"
+    "ProteinGym",
+    "Sequence-to-function Benchmark",
+    "TraitGym",
+    "Bass AJ",
+    "hEVO"
   ]
 }

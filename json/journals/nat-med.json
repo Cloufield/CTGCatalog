@@ -1,0 +1,22 @@
+{
+  "NAME": "Nature Medicine",
+  "SECTION": "Journals",
+  "TOPIC": "Index",
+  "ISO": "Nat Med",
+  "JOURNAL": "Nature Medicine",
+  "URL": "http://www.nature.com/nm/index.html",
+  "ENTRY_COUNT": 5,
+  "CITED_BY_SECTION": {
+    "AI": 5
+  },
+  "_meta": {
+    "source_sheet": "Journals"
+  },
+  "EXAMPLE_ENTRIES": [
+    "SPARK",
+    "CONCH",
+    "TITAN",
+    "UNI",
+    "Virchow"
+  ]
+}

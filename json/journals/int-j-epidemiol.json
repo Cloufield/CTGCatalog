@@ -5,16 +5,20 @@
   "ISO": "Int J Epidemiol",
   "JOURNAL": "International journal of epidemiology",
   "URL": "https://academic.oup.com/ije",
-  "ENTRY_COUNT": 6,
+  "ENTRY_COUNT": 11,
   "CITED_BY_SECTION": {
-    "Tools": 6
+    "Tools": 6,
+    "Sumstats": 1,
+    "Biobanks": 4
   },
   "_meta": {
     "source_sheet": "Journals"
   },
   "EXAMPLE_ENTRIES": [
-    "Concepts&Principals",
-    "Reviews&Tutorials",
-    "mRnd"
+    "Japan Birth Cohort Consortium",
+    "Zhejiang Healthy Aging Cohort Study",
+    "Our Future Health",
+    "Girona Heart Registry",
+    "China Kadoorie Biobank (CKB)"
   ]
 }

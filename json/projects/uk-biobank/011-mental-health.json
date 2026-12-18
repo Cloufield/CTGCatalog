@@ -15,8 +15,17 @@
     "Mental Health"
   ],
   "PMID": 29971151,
-  "TITLE": "Mental health in UK Biobank: development, implementation and results from an online questionnaire completed by 157,366 participants",
+  "TITLE": "Mental health in UK Biobank: development, implementation and results from an online questionnaire completed by 157 366 participants.",
   "FIRST_AUTHOR": "Davis KAS",
-  "JOURNAL": "BJPsych Open",
-  "YEAR": 2018
+  "JOURNAL": "BJPsych open",
+  "YEAR": "2018",
+  "ISO": "BJPsych Open",
+  "VOLUME": "4",
+  "ISSUE": "3",
+  "PAGE": "83-90",
+  "Authors": "Davis KAS,Coleman JRI,Adams M,Allen N,Breen G,Cullen B,Dickens C,Fox E,Graham N,Holliday J,Howard LM,John A,Lee W,McCabe R,McIntosh A,Pearsall R,Smith DJ,Sudlow C,Ward J,Zammit S,Hotopf M",
+  "ABSTRACT": "BACKGROUND: UK Biobank is a well-characterised cohort of over 500 000 participants that offers unique opportunities to investigate multiple diseases and risk factors. AIMS: An online mental health questionnaire completed by UK Biobank participants was expected to expand the potential for research into mental disorders. METHOD: An expert working group designed the questionnaire, using established measures where possible, and consulting with a patient group regarding acceptability. Case definitions were defined using operational criteria for lifetime depression, mania, anxiety disorder, psychotic-like experiences and self-harm, as well as current post-traumatic stress and alcohol use disorders. RESULTS: 157 366 completed online questionnaires were available by August 2017. Comparison of self-reported diagnosed mental disorder with a contemporary study shows a similar prevalence, despite respondents being of higher average socioeconomic status than the general population across a range of indicators. Thirty-five per cent (55 750) of participants had at least one defined syndrome, of which lifetime depression was the most common at 24% (37 434). There was extensive comorbidity among the syndromes. Mental disorders were associated with high neuroticism score, adverse life events and long-term illness; addiction and bipolar affective disorder in particular were associated with measures of deprivation. CONCLUSIONS: The questionnaire represents a very large mental health survey in itself, and the results presented here show high face validity, although caution is needed owing to selection bias. Built into UK Biobank, these data intersect with other health data to offer unparalleled potential for crosscutting biomedical research involving mental health. DECLARATION OF INTEREST: G.B. received grants from the National Institute for Health Research during the study; and support from Illumina Ltd. and the European Commission outside the submitted work. B.C. received grants from the Scottish Executive Chief Scientist Office and from The Dr Mortimer and Theresa Sackler Foundation during the study. C.S. received grants from the Medical Research Council and Wellcome Trust during the study, and is the Chief Scientist for UK Biobank. M.H. received grants from the Innovative Medicines Initiative via the RADAR-CNS programme and personal fees as an expert witness outside the submitted work.",
+  "DOI": "10.1192/bjo.2018.12",
+  "PMC ID": "PMC6020276",
+  "CITATION": "Davis KAS, Coleman JRI, Adams M, Allen N, ...&, Hotopf M. (2018) Mental health in UK Biobank: development, implementation and results from an online questionnaire completed by 157 366 participants. BJPsych Open, 4 (3) 83-90. doi:10.1192/bjo.2018.12. PMID 29971151"
 }

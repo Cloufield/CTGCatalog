@@ -16,8 +16,17 @@
     "Guide"
   ],
   "PMID": 21526222,
-  "TITLE": "A User's Guide to the Encyclopedia of DNA Elements (ENCODE)",
+  "TITLE": "A user's guide to the encyclopedia of DNA elements (ENCODE).",
   "FIRST_AUTHOR": "ENCODE Project Consortium",
-  "JOURNAL": "PLoS Biol",
-  "YEAR": 2011
+  "JOURNAL": "PLoS biology",
+  "YEAR": "2011",
+  "ISO": "PLoS Biol",
+  "VOLUME": "9",
+  "ISSUE": "4",
+  "PAGE": "e1001046",
+  "Authors": "ENCODE Project Consortium",
+  "ABSTRACT": "The mission of the Encyclopedia of DNA Elements (ENCODE) Project is to enable the scientific and medical communities to interpret the human genome sequence and apply it to understand human biology and improve health. The ENCODE Consortium is integrating multiple technologies and approaches in a collective effort to discover and define the functional elements encoded in the human genome, including genes, transcripts, and transcriptional regulatory regions, together with their attendant chromatin states and DNA methylation patterns. In the process, standards to ensure high-quality data have been implemented, and novel algorithms have been developed to facilitate analysis. Data and derived results are made available through a freely accessible database. Here we provide an overview of the project and the resources it is generating and illustrate the application of ENCODE data to interpret the human genome.",
+  "DOI": "10.1371/journal.pbio.1001046",
+  "PMC ID": "PMC3079585",
+  "CITATION": "ENCODE Project Consortium. (2011) A user's guide to the encyclopedia of DNA elements (ENCODE). PLoS Biol, 9 (4) e1001046. doi:10.1371/journal.pbio.1001046. PMID 21526222"
 }

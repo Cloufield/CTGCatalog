@@ -16,8 +16,17 @@
     "Database"
   ],
   "PMID": 30407557,
-  "TITLE": "Update of the FANTOM web resource: expansion to provide additional transcriptome atlases",
+  "TITLE": "Update of the FANTOM web resource: expansion to provide additional transcriptome atlases.",
   "FIRST_AUTHOR": "Lizio M",
-  "JOURNAL": "Nucleic Acids Res",
-  "YEAR": 2018
+  "JOURNAL": "Nucleic acids research",
+  "YEAR": "2019",
+  "ISO": "Nucleic Acids Res",
+  "VOLUME": "47",
+  "ISSUE": "D1",
+  "PAGE": "D752-D758",
+  "Authors": "Lizio M,Abugessaisa I,Noguchi S,Kondo A,Hasegawa A,Hon CC,de Hoon M,Severin J,Oki S,Hayashizaki Y,Carninci P,Kasukawa T,Kawaji H",
+  "ABSTRACT": "The FANTOM web resource (http://fantom.gsc.riken.jp/) was developed to provide easy access to the data produced by the FANTOM project. It contains the most complete and comprehensive sets of actively transcribed enhancers and promoters in the human and mouse genomes. We determined the transcription activities of these regulatory elements by CAGE (Cap Analysis of Gene Expression) for both steady and dynamic cellular states in all major and some rare cell types, consecutive stages of differentiation and responses to stimuli. We have expanded the resource by employing different assays, such as RNA-seq, short RNA-seq and a paired-end protocol for CAGE (CAGEscan), to provide new angles to study the transcriptome. That yielded additional atlases of long noncoding RNAs, miRNAs and their promoters. We have also expanded the CAGE analysis to cover rat, dog, chicken, and macaque species for a limited number of cell types. The CAGE data obtained from human and mouse were reprocessed to make them available on the latest genome assemblies. Here, we report the recent updates of both data and interfaces in the FANTOM web resource.",
+  "DOI": "10.1093/nar/gky1099",
+  "PMC ID": "PMC6323950",
+  "CITATION": "Lizio M, Abugessaisa I, Noguchi S, Kondo A, ...&, Kawaji H. (2019) Update of the FANTOM web resource: expansion to provide additional transcriptome atlases. Nucleic Acids Res, 47 (D1) D752-D758. doi:10.1093/nar/gky1099. PMID 30407557"
 }

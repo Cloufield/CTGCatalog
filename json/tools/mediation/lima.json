@@ -1,0 +1,30 @@
+{
+  "NAME": "LiMA",
+  "PMID": 41512839,
+  "SECTION": "Tools",
+  "TOPIC": "Mediation",
+  "ADDED": "2026-12",
+  "CATEGORY": "Methods",
+  "TYPE": "Tools",
+  "SHORT NAME": "LiMA",
+  "FULL NAME": "Likelihood-based Mediation Analysis",
+  "KEYWORDS": "mediation, Mendelian randomization, molecular mediators, summary statistics, likelihood",
+  "URL": "https://github.com/kaidolepik/LiMA",
+  "DESCRIPTION": "LiMA (Likelihood-based Mediation Analysis) estimates how much of the causal effect of a risk factor on an outcome is mediated by molecular traits (e.g. metabolites, proteins) using MR summary statistics, jointly modelling the variability of all estimates to reduce bias and control type I error when studies differ in sample size and when many mediators are tested.",
+  "TITLE": "LiMA: Robust inference of molecular mediation from summary statistics.",
+  "ISO": "Am J Hum Genet",
+  "JOURNAL": "American journal of human genetics",
+  "YEAR": "2026",
+  "VOLUME": "113",
+  "ISSUE": "1",
+  "PAGE": "202-220",
+  "Authors": "Lepik K,Auwerx C,Sadler MC,van der Graaf A,Ojavee SE,Kutalik Z",
+  "ABSTRACT": "Understanding the molecular mechanisms mediating the causal effects of epidemiological risk factors on complex traits can advance targeted disease interventions. Statistical mediation analysis facilitates this by disentangling direct and indirect causal effects. Current approaches to causal mediation leverage Mendelian randomization, using summary statistics from the exposure, mediator, and outcome studies that estimate the genetic effects of instruments. However, differences in study sample sizes (measurement errors) lead to substantial biases and poorly controlled type I error rates for these methods, which become especially pronounced when simultaneously estimating the mediation proportion of numerous mediators. To address these limitations, we introduce Likelihood-based Mediation Analysis (LiMA), which estimates molecular mediation more accurately and robustly by jointly modeling the variability in all estimates involved. Through extensive simulation studies and benchmarking, we demonstrate that our approach achieves several-fold lower bias and improved control for type I error than state-of-the-art methods. Applying our method to real data highlighted several plausible metabolites-such as glutamate and carnitine-as well as proteins mediating the causal effects of obesity-related risk factors on cardiometabolic outcomes. These findings underscore the potential of our framework to reveal promising molecular pathways underlying complex diseases. By accommodating the variability inherent to summary statistics of varying precision, LiMA enables robust mediation analyses across large sets of mediators.",
+  "DOI": "10.1016/j.ajhg.2025.12.005",
+  "PMC ID": "PMC12824626",
+  "CITATION": "Lepik K, Auwerx C, Sadler MC, van der Graaf A, ...&, Kutalik Z. (2026) LiMA: Robust inference of molecular mediation from summary statistics. Am J Hum Genet, 113 (1) 202-220. doi:10.1016/j.ajhg.2025.12.005. PMID 41512839",
+  "FIRST_AUTHOR": "Lepik K",
+  "_meta": {
+    "source_sheet": "Tools"
+  }
+}

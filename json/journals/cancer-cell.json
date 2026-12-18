@@ -1,0 +1,18 @@
+{
+  "NAME": "Cancer Cell",
+  "SECTION": "Journals",
+  "TOPIC": "Index",
+  "ISO": "Cancer Cell",
+  "JOURNAL": "Cancer Cell",
+  "URL": "http://www.sciencedirect.com/science/journal/15356108",
+  "ENTRY_COUNT": 1,
+  "CITED_BY_SECTION": {
+    "AI": 1
+  },
+  "_meta": {
+    "source_sheet": "Journals"
+  },
+  "EXAMPLE_ENTRIES": [
+    "KEEP"
+  ]
+}

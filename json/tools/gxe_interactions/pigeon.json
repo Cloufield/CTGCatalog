@@ -1,0 +1,29 @@
+{
+  "NAME": "PIGEON",
+  "PMID": 40410536,
+  "SECTION": "Tools",
+  "TOPIC": "GxE_interactions",
+  "ADDED": "2026-12",
+  "TYPE": "Tools",
+  "SHORT NAME": "PIGEON",
+  "FULL NAME": "PIGEON",
+  "KEYWORDS": "polygenic GxE, summary statistics, GWIS, variance component",
+  "URL": "https://github.com/qlu-lab/PIGEON",
+  "DESCRIPTION": "PIGEON is a variance-component framework for quantifying polygenic gene-environment interaction (GxE) using only GWAS and GWIS summary statistics, applicable to quasi-experimental designs, gene-by-sex analyses, and treatment-effect heterogeneity in clinical trials.",
+  "TITLE": "PIGEON: a statistical framework for estimating gene-environment interaction for polygenic traits.",
+  "ISO": "Nat Hum Behav",
+  "JOURNAL": "Nature human behaviour",
+  "YEAR": "2025",
+  "VOLUME": "9",
+  "ISSUE": "8",
+  "PAGE": "1654-1668",
+  "Authors": "Miao J,Song G,Wu Y,Hu J,Wu Y,Basu S,Andrews JS,Schaumberg K,Fletcher JM,Schmitz LL,Lu Q",
+  "ABSTRACT": "Understanding gene-environment interaction (GxE) is crucial for deciphering the genetic architecture of human complex traits. However, current statistical methods for GxE inference face challenges in both scalability and interpretability. Here we introduce PIGEON-a unified statistical framework for quantifying polygenic GxE using a variance component analytical approach. Based on this framework, we outline the main objectives in GxE studies and introduce an estimation procedure that requires only summary statistics data as input. We demonstrate the effectiveness of PIGEON through theoretical and empirical analyses, including a quasi-experimental gene-by-education study of health outcomes and gene-by-sex interaction for 530 traits using UK Biobank. We also identify genetic interactors that explain the treatment effect heterogeneity in a clinical trial on smoking cessation. PIGEON suggests a path towards polygenic, summary statistics-based inference in future GxE studies.",
+  "DOI": "10.1038/s41562-025-02202-9",
+  "PMC ID": "PMC12496094",
+  "CITATION": "Miao J, Song G, Wu Y, Hu J, ...&, Lu Q. (2025) PIGEON: a statistical framework for estimating gene-environment interaction for polygenic traits. Nat Hum Behav, 9 (8) 1654-1668. doi:10.1038/s41562-025-02202-9. PMID 40410536",
+  "FIRST_AUTHOR": "Miao J",
+  "_meta": {
+    "source_sheet": "Tools"
+  }
+}

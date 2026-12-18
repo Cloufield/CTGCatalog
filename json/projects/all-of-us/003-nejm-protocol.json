@@ -15,8 +15,17 @@
     "Design"
   ],
   "PMID": 31412182,
-  "TITLE": "The \"All of Us\" Research Program",
-  "FIRST_AUTHOR": "The All of Us Research Program Investigators",
-  "JOURNAL": "N Engl J Med",
-  "YEAR": 2019
+  "TITLE": "The \"All of Us\" Research Program.",
+  "FIRST_AUTHOR": "All of Us Research Program Investigators",
+  "JOURNAL": "The New England journal of medicine",
+  "YEAR": "2019",
+  "ISO": "N Engl J Med",
+  "VOLUME": "381",
+  "ISSUE": "7",
+  "PAGE": "668-676",
+  "Authors": "All of Us Research Program Investigators,Denny JC,Rutter JL,Goldstein DB,Philippakis A,Smoller JW,Jenkins G,Dishman E",
+  "ABSTRACT": "Knowledge gained from observational cohort studies has dramatically advanced the prevention and treatment of diseases. Many of these cohorts, however, are small, lack diversity, or do not provide comprehensive phenotype data. The All of Us Research Program plans to enroll a diverse group of at least 1 million persons in the United States in order to accelerate biomedical research and improve health. The program aims to make the research results accessible to participants, and it is developing new approaches to generate, access, and make data broadly available to approved researchers. All of Us opened for enrollment in May 2018 and currently enrolls participants 18 years of age or older from a network of more than 340 recruitment sites. Elements of the program protocol include health questionnaires, electronic health records (EHRs), physical measurements, the use of digital health technology, and the collection and analysis of biospecimens. As of July 2019, more than 175,000 participants had contributed biospecimens. More than 80% of these participants are from groups that have been historically underrepresented in biomedical research. EHR data on more than 112,000 participants from 34 sites have been collected. The All of Us data repository should permit researchers to take into account individual differences in lifestyle, socioeconomic factors, environment, and biologic characteristics in order to advance precision diagnosis, prevention, and treatment.",
+  "DOI": "10.1056/NEJMsr1809937",
+  "PMC ID": "PMC8291101",
+  "CITATION": "All of Us Research Program Investigators, Denny JC, Rutter JL, Goldstein DB, ...&, Dishman E. (2019) The \"All of Us\" Research Program. N Engl J Med, 381 (7) 668-676. doi:10.1056/NEJMsr1809937. PMID 31412182"
 }

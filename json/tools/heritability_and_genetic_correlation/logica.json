@@ -1,5 +1,6 @@
 {
   "NAME": "Logica",
+  "PMID": 41135515,
   "SECTION": "Tools",
   "TOPIC": "Heritability_and_genetic_correlation",
   "CATEGORY": "Local heritability/genetic correlation",
@@ -8,7 +9,20 @@
   "FULL NAME": "LOcal GenetIc Correlation across Ancestries",
   "URL": "https://github.com/borangao/Logica",
   "DESCRIPTION": "Logica (LOcal GenetIc Correlation across Ancestries), a new method specifically designed to estimate local genetic correlations across ancestries. Logica employs a bivariate linear mixed model that explicitly accounts for diverse LD patterns across ancestries, operates on GWAS summary statistics, and utilizes a maximum likelihood framework for robust inference. Logica is implemented as an open-source R package。",
-  "MANUAL_CITATION": "\nGao, B., Li, Z. & Zhou, X. Logica: A likelihood framework for cross-ancestry local genetic correlation estimation using summary statistics. Am. J. Hum. Genet. 0, (2025).\n  \n",
+  "MANUAL_CITATION": "Gao, B., Li, Z. & Zhou, X. Logica: A likelihood framework for cross-ancestry local genetic correlation estimation using summary statistics. Am. J. Hum. Genet. (2025).",
+  "TITLE": "Logica: A likelihood framework for cross-ancestry local genetic correlation estimation using summary statistics.",
+  "ISO": "Am J Hum Genet",
+  "JOURNAL": "American journal of human genetics",
+  "YEAR": "2025",
+  "VOLUME": "112",
+  "ISSUE": "11",
+  "PAGE": "2789-2804",
+  "Authors": "Gao B,Li Z,Zhou X",
+  "ABSTRACT": "Understanding genetic architecture across ancestries through genetic correlation analysis is critical for determining the degree to which genetic factors underlying diseases or complex traits are shared or differ among populations. Current methods for genetic correlation analysis primarily rely on method of moments approaches and focus on estimating the global genetic correlation across the entire genome. However, these methods often overlook important local genomic complexities and inadequately model the intricate linkage disequilibrium (LD) structures that vary substantially across ancestries. Here, we present Logica (local genetic correlation across ancestries), a method specifically designed to estimate local genetic correlations across ancestries and in admixed populations. Logica employs a bivariate linear mixed model that explicitly accounts for diverse LD patterns across ancestries, operates on genome-wide association study summary statistics, and utilizes a maximum-likelihood framework for robust inference. An important by-product of Logica is a joint heritability test across ancestries that yields well-calibrated p values-an aspect that existing approaches often struggle with. We conducted comprehensive evaluations of Logica through realistic simulations and analyses of 13 complex traits from multiple biobanks. Simulations showed that Logica achieves improved accuracy in local genetic correlation estimation (with mean squared errors 2.23-4.13 times lower) and enhanced power for detecting genetically correlated regions (8%-40% increase with controlled false discovery rate [FDR] at 5%). In real data, Logica produced valid genetic correlation estimates across all genomic regions, whereas existing methods failed in 23%-39% of regions. Additionally, Logica exhibited better FDR control (14%-58% improvement), identifying genetically correlated regions with greater functional relevance.",
+  "DOI": "10.1016/j.ajhg.2025.10.001",
+  "PMC ID": "PMC12739644",
+  "CITATION": "Gao B, Li Z, Zhou X. (2025) Logica: A likelihood framework for cross-ancestry local genetic correlation estimation using summary statistics. Am J Hum Genet, 112 (11) 2789-2804. doi:10.1016/j.ajhg.2025.10.001. PMID 41135515",
+  "FIRST_AUTHOR": "Gao B",
   "_meta": {
     "source_sheet": "Tools"
   }

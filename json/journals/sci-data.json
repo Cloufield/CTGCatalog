@@ -1,0 +1,23 @@
+{
+  "NAME": "Scientific Data",
+  "SECTION": "Journals",
+  "TOPIC": "Index",
+  "ISO": "Sci Data",
+  "JOURNAL": "Scientific Data",
+  "URL": "http://www.nature.com/sdata/",
+  "ENTRY_COUNT": 5,
+  "CITED_BY_SECTION": {
+    "Tools": 1,
+    "AI": 4
+  },
+  "_meta": {
+    "source_sheet": "Journals"
+  },
+  "EXAMPLE_ENTRIES": [
+    "eICU Collaborative Research Database",
+    "MIMIC-CXR",
+    "MIMIC-IV",
+    "PTB-XL",
+    "AADR"
+  ]
+}

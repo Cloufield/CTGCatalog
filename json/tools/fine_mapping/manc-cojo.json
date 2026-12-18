@@ -1,0 +1,29 @@
+{
+  "NAME": "Manc-COJO",
+  "PMID": 42901984,
+  "SECTION": "Tools",
+  "TOPIC": "Fine_mapping",
+  "ADDED": "2026-12",
+  "TYPE": "Tools",
+  "SHORT NAME": "Manc-COJO",
+  "FULL NAME": "Multi-ancestry conditional and joint analysis",
+  "KEYWORDS": "COJO, conditional analysis, multi-ancestry, independent signals, summary statistics",
+  "URL": "https://github.com/light156/multi-ancestry-COJO",
+  "DESCRIPTION": "Manc-COJO extends conditional and joint (COJO) analysis to multiple ancestries, using population-specific LD to identify independent association signals from multi-ancestry GWAS summary statistics. It can also run single-ancestry COJO consistent with GCTA-COJO, and is substantially faster. Available via Bioconda (manc_cojo).",
+  "TITLE": "Multiancestry conditional and joint analysis applied to GWAS summary statistics.",
+  "ISO": "Nat Genet",
+  "JOURNAL": "Nature genetics",
+  "YEAR": "2026",
+  "VOLUME": "58",
+  "ISSUE": "11",
+  "PAGE": "3019-3027",
+  "Authors": "Wang X,Wang Y,Yang J,Visscher PM,Wray NR,Yengo L",
+  "ABSTRACT": "Conditional and joint (COJO) analysis of genome-wide association study (GWAS) data is a standard post-GWAS analysis for identifying statistically independent associations. Although GWAS meta-analyses are increasingly conducted across multiple ancestry groups, the optimal strategy for multiancestry COJO analysis remains unclear. Here we introduce Manc-COJO, a method for multiancestry COJO analysis. Simulations and real-data analyses show that Manc-COJO improves detection of independent association signals while reducing false positives compared with single-ancestry COJO implemented in genome-wide complex trait analysis (GCTA) and its ad-hoc multiancestry adaptations. We also introduce Manc-COJO:FIX, a follow-up algorithm to identify ancestry-specific independent associations. The C++ implementation of Manc-COJO is over 120-fold faster than GCTA-COJO and supports linkage disequilibrium references derived from either individual-level genotype data or pre-computed matrices, facilitating analyses when data sharing is limited.",
+  "DOI": "10.1038/s41588-026-02799-1",
+  "PMC ID": "PMC13754604",
+  "CITATION": "Wang X, Wang Y, Yang J, Visscher PM, ...&, Yengo L. (2026) Multiancestry conditional and joint analysis applied to GWAS summary statistics. Nat Genet, 58 (11) 3019-3027. doi:10.1038/s41588-026-02799-1. PMID 42901984",
+  "FIRST_AUTHOR": "Wang X",
+  "_meta": {
+    "source_sheet": "Tools"
+  }
+}

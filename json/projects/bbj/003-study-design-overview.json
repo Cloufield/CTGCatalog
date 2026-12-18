@@ -16,8 +16,17 @@
     "Protocol"
   ],
   "PMID": 28189464,
-  "TITLE": "Overview of the BioBank Japan Project: Study design and profile",
+  "TITLE": "Overview of the BioBank Japan Project: Study design and profile.",
   "FIRST_AUTHOR": "Nagai A",
-  "JOURNAL": "J Epidemiol",
-  "YEAR": 2017
+  "JOURNAL": "Journal of epidemiology",
+  "YEAR": "2017",
+  "ISO": "J Epidemiol",
+  "VOLUME": "27",
+  "ISSUE": "3S",
+  "PAGE": "S2-S8",
+  "Authors": "Nagai A,Hirata M,Kamatani Y,Muto K,Matsuda K,Kiyohara Y,Ninomiya T,Tamakoshi A,Yamagata Z,Mushiroda T,Murakami Y,Yuji K,Furukawa Y,Zembutsu H,Tanaka T,Ohnishi Y,Nakamura Y,BioBank Japan Cooperative Hospital Group,Kubo M",
+  "ABSTRACT": "BACKGROUND: The BioBank Japan (BBJ) Project was launched in 2003 with the aim of providing evidence for the implementation of personalized medicine by constructing a large, patient-based biobank (BBJ). This report describes the study design and profile of BBJ participants who were registered during the first 5-year period of the project. METHODS: The BBJ is a registry of patients diagnosed with any of 47 target common diseases. Patients were enrolled at 12 cooperative medical institutes all over Japan from June 2003 to March 2008. Clinical information was collected annually via interviews and medical record reviews until 2013. We collected DNA from all participants at baseline and collected annual serum samples until 2013. In addition, we followed patients who reported a history of 32 of the 47 target diseases to collect survival data, including cause of death. RESULTS: During the 5-year period, 200,000 participants were registered in the study. The total number of cases was 291,274 at baseline. Baseline data for 199,982 participants (53.1% male) were available for analysis. The average age at entry was 62.7 years for men and 61.5 years for women. Follow-up surveys were performed for participants with any of 32 diseases, and survival time data for 141,612 participants were available for analysis. CONCLUSIONS: The BBJ Project has constructed the infrastructure for genomic research for various common diseases. This clinical information, coupled with genomic data, will provide important clues for the implementation of personalized medicine.",
+  "DOI": "10.1016/j.je.2016.12.005",
+  "PMC ID": "PMC5350590",
+  "CITATION": "Nagai A, Hirata M, Kamatani Y, Muto K, ...&, Kubo M. (2017) Overview of the BioBank Japan Project: Study design and profile. J Epidemiol, 27 (3S) S2-S8. doi:10.1016/j.je.2016.12.005. PMID 28189464"
 }

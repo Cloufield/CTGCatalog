@@ -1,0 +1,18 @@
+{
+  "NAME": "Nature Cancer",
+  "SECTION": "Journals",
+  "TOPIC": "Index",
+  "ISO": "Nat Cancer",
+  "JOURNAL": "Nature Cancer",
+  "URL": "https://www.nature.com/natcancer/",
+  "ENTRY_COUNT": 1,
+  "CITED_BY_SECTION": {
+    "AI": 1
+  },
+  "_meta": {
+    "source_sheet": "Journals"
+  },
+  "EXAMPLE_ENTRIES": [
+    "ENLIGHT-DeepPT"
+  ]
+}

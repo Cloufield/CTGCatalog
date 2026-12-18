@@ -14,8 +14,21 @@
   "URL": "https://www.nature.com/articles/s41586-025-10054-6 https://humandbs.dbcls.jp/en https://www.ebi.ac.uk/gwas",
   "PMID": 41606330,
   "DOI": "10.1038/s41586-025-10054-6",
-  "CITATION": "Namba S, Sonehara K, Koyanagi YN, et al. (2026) A cross-population compendium of gene-environment interactions. Nature, 651:688-697. doi:10.1038/s41586-025-10054-6. PMID 41606330",
-  "TAGS": ["GWAS"],
+  "CITATION": "Namba S, Sonehara K, Koyanagi YN, Kikuchi T, ...&, Okada Y. (2026) A cross-population compendium of gene-environment interactions. Nature, 651 (8106) 688-697. doi:10.1038/s41586-025-10054-6. PMID 41606330",
+  "TAGS": [
+    "GWAS"
+  ],
+  "TITLE": "A cross-population compendium of gene-environment interactions.",
+  "ISO": "Nature",
+  "JOURNAL": "Nature",
+  "YEAR": "2026",
+  "VOLUME": "651",
+  "ISSUE": "8106",
+  "PAGE": "688-697",
+  "Authors": "Namba S,Sonehara K,Koyanagi YN,Kikuchi T,Ojima T,Edahiro R,Sato G,Yamaji T,Tomofuji Y,Ueda H,Yamamoto K,Ogawa Y,Suzuki K,Kanai A,Higashiue S,Kobayashi S,Yamaguchi H,Nagata Y,Okazaki Y,Matsumoto N,Motomura K,Koga H,Hishida A,Ikezaki H,Hara M,Nagayoshi M,Oze I,Nakano S,BioBank Japan Project,Oda Y,Suzuki Y,Iwasaki M,Sawada N,Matsuo K,Morisaki T,Yamauchi T,Kadowaki T,Matsuda K,Okada Y",
+  "ABSTRACT": "Environmental differences in genetic effect sizes, namely, gene-environment interactions, may uncover the genetic encoding of phenotypic plasticity1-3. We provide a cross-population atlas of gene-environment interactions comprising 440,210 individuals from European and Japanese populations, with replication in 539,794 individuals from diverse populations. By decomposing the contributions from age, sex and lifestyles, we delineate the aetiology of these gene-environment interactions, including a reverse-causality from a disease-related dietary change. Genome-wide analyses uncovered missing heritability and trait-trait relationships connected by the synergistic effects of genome and environments, which systematically affected polygenic prediction accuracy and cross-population portability. Single-cell projection revealed aging shift of pathways and cell types responsible for genetic regulation. Omics-level gene-environment analyses identified multiple sex-discordant genetic effects in lipid metabolism, informing clinical trial failures for genetically supported drug development. Our comprehensive gene-environment study decodes the dynamics of genetic associations, offering insights into complex trait biology, personalized medicine and drug development.",
+  "PMC ID": "PMC12999510",
+  "FIRST_AUTHOR": "Namba S",
   "_meta": {
     "source_sheet": "GxE"
   }

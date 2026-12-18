@@ -1,0 +1,18 @@
+{
+  "NAME": "Journal of Statistical Software",
+  "SECTION": "Journals",
+  "TOPIC": "Index",
+  "ISO": "J Stat Softw",
+  "JOURNAL": "Journal of Statistical Software",
+  "URL": "https://www.jstatsoft.org/",
+  "ENTRY_COUNT": 1,
+  "CITED_BY_SECTION": {
+    "Tools": 1
+  },
+  "_meta": {
+    "source_sheet": "Journals"
+  },
+  "EXAMPLE_ENTRIES": [
+    "mediation (JSS)"
+  ]
+}

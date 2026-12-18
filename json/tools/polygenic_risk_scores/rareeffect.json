@@ -1,0 +1,30 @@
+{
+  "NAME": "RareEffect",
+  "PMID": 42608548,
+  "SECTION": "Tools",
+  "TOPIC": "Polygenic_risk_scores",
+  "ADDED": "2026-12",
+  "CATEGORY": "Single-trait",
+  "TYPE": "Tools",
+  "SHORT NAME": "RareEffect",
+  "FULL NAME": "RareEffect",
+  "KEYWORDS": "rare variants, effect size estimation, rare-variant PRS, empirical Bayes, SAIGE",
+  "URL": "https://saigegit.github.io/SAIGE-doc/docs/rareEffect.html",
+  "DESCRIPTION": "RareEffect first estimates gene- or region-based heritability and then variant-level effect sizes of rare variants with an empirical Bayes variance-component approach (with fast Firth correction for binary traits); the effects can be used to build rare-variant polygenic scores. Implemented in SAIGE (v1.3+).",
+  "TITLE": "Rare variant effect estimation and polygenic risk prediction.",
+  "ISO": "Nat Genet",
+  "JOURNAL": "Nature genetics",
+  "YEAR": "2026",
+  "VOLUME": "58",
+  "ISSUE": "9",
+  "PAGE": "2381-2388",
+  "Authors": "Nam K,Kho M,Zhou W,Mukherjee B,Lee S",
+  "ABSTRACT": "Due to their low frequency, estimating the effects of rare variants is challenging. Here we propose RareEffect, a method that first estimates gene-based or region-based heritability and then each variant effect size using an empirical Bayes approach. Our method uses a variance component model, which is popular in rare variant tests, and is designed to provide two levels of effect sizes-gene/region level and variant level-that can provide better interpretation. To adjust for the case-control imbalance in phenotypes, our approach uses a fast implementation of the Firth bias correction. We demonstrate the accuracy and computational efficiency of our method through extensive simulations and analysis of UK Biobank whole-exome sequencing data for 100 traits. Additionally, we show that the effect sizes obtained from our model can be leveraged to improve polygenic score performance, thereby outperforming recently developed methods for rare variant polygenic scoring.",
+  "DOI": "10.1038/s41588-026-02705-9",
+  "PMC ID": "PMC13553284",
+  "CITATION": "Nam K, Kho M, Zhou W, Mukherjee B, ...&, Lee S. (2026) Rare variant effect estimation and polygenic risk prediction. Nat Genet, 58 (9) 2381-2388. doi:10.1038/s41588-026-02705-9. PMID 42608548",
+  "FIRST_AUTHOR": "Nam K",
+  "_meta": {
+    "source_sheet": "Tools"
+  }
+}

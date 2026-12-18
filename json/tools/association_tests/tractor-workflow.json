@@ -1,0 +1,30 @@
+{
+  "NAME": "Tractor workflow",
+  "PMID": 41838407,
+  "SECTION": "Tools",
+  "TOPIC": "Association_tests",
+  "ADDED": "2026-12",
+  "CATEGORY": "Single variant association tests",
+  "TYPE": "Tools",
+  "SHORT NAME": "Tractor workflow",
+  "FULL NAME": "Tractor workflow",
+  "KEYWORDS": "Tractor, Nextflow, local ancestry inference, admixed GWAS, pipeline",
+  "URL": "https://github.com/Atkinson-Lab/TractorWorkflow",
+  "DESCRIPTION": "A scalable Nextflow workflow for local-ancestry-aware GWAS with Tractor, covering phasing, local ancestry inference, ancestry deconvolution, and Tractor association testing, with provided local ancestry reference panels.",
+  "TITLE": "Tractor workflow: a scalable Nextflow framework for local ancestry-aware genome-wide association studies.",
+  "ISO": "Bioinformatics",
+  "JOURNAL": "Bioinformatics (Oxford, England)",
+  "YEAR": "2026",
+  "VOLUME": "42",
+  "ISSUE": "5",
+  "PAGE": "",
+  "Authors": "Shah NN,Tan T,Honorato-Mauer J,Lin YS,Maihofer AX,Zai CC,PGC-PTSD ancestry working group,Santoro M,Nievergelt CM,Atkinson EG",
+  "ABSTRACT": "MOTIVATION: The routine exclusion of admixed individuals from traditional genome-wide association studies (GWAS) due to concerns about spurious associations has limited multi-ancestry genetic discovery. Tractor addresses this issue by incorporating local ancestry into association testing, enabling the identification of ancestry-enriched signals and generating ancestry-specific summary statistics. However, adoption has been constrained by the complexity of prerequisite steps, including phasing and local ancestry inference, which require substantial bioinformatics expertise and introduce key analytical decision points. RESULTS: We developed a scalable, automated Nextflow workflow that integrates phasing, local ancestry inference, and Tractor association testing into a reproducible end-to-end pipeline. To demonstrate its utility, we applied the workflow to 32 blood biomarkers in 6245 two-way African-European admixed individuals from the UK Biobank. This pipeline performed efficiently at scale, replicating known associations and uncovering key ancestry-specific loci. These associations were largely driven by variants present on African ancestral tracts but absent from European tracts, underscoring the value of local ancestry-aware methods in uncovering previously masked genetic signals. AVAILABILITY AND IMPLEMENTATION: The workflow is modular, customizable, and compatible with commonly used phasing and local ancestry tools, minimizing manual intervention while preserving analytical flexibility. By lowering technical barriers to implementation, this framework facilitates broader adoption of local ancestry-aware GWAS, paving the way for expanded genetic discovery.",
+  "DOI": "10.1093/bioinformatics/btag124",
+  "PMC ID": "PMC13197121",
+  "CITATION": "Shah NN, Tan T, Honorato-Mauer J, Lin YS, ...&, Atkinson EG. (2026) Tractor workflow: a scalable Nextflow framework for local ancestry-aware genome-wide association studies. Bioinformatics, 42 (5) . doi:10.1093/bioinformatics/btag124. PMID 41838407",
+  "FIRST_AUTHOR": "Shah NN",
+  "_meta": {
+    "source_sheet": "Tools"
+  }
+}

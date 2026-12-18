@@ -14,8 +14,21 @@
   "URL": "https://www.nature.com/articles/s41562-021-01182-w https://www.kp4cd.org/dataset_downloads/t2d",
   "PMID": 34426670,
   "DOI": "10.1038/s41562-021-01182-w",
-  "CITATION": "Merino J, Dashti HS, Sarnowski C, et al. (2022) Genetic analysis of dietary intake identifies new loci and functional links with metabolic traits. Nat Hum Behav, 6 (1) 155-163. doi:10.1038/s41562-021-01182-w. PMID 34426670",
-  "TAGS": ["GWAS"],
+  "CITATION": "Merino J, Dashti HS, Sarnowski C, Lane JM, ...&, Saxena R. (2022) Genetic analysis of dietary intake identifies new loci and functional links with metabolic traits. Nat Hum Behav, 6 (1) 155-163. doi:10.1038/s41562-021-01182-w. PMID 34426670",
+  "TAGS": [
+    "GWAS"
+  ],
+  "TITLE": "Genetic analysis of dietary intake identifies new loci and functional links with metabolic traits.",
+  "ISO": "Nat Hum Behav",
+  "JOURNAL": "Nature human behaviour",
+  "YEAR": "2022",
+  "VOLUME": "6",
+  "ISSUE": "1",
+  "PAGE": "155-163",
+  "Authors": "Merino J,Dashti HS,Sarnowski C,Lane JM,Todorov PV,Udler MS,Song Y,Wang H,Kim J,Tucker C,Campbell J,Tanaka T,Chu AY,Tsai L,Pers TH,Chasman DI,Rutter MK,Dupuis J,Florez JC,Saxena R",
+  "ABSTRACT": "Dietary intake is a major contributor to the global obesity epidemic and represents a complex behavioural phenotype that is partially affected by innate biological differences. Here, we present a multivariate genome-wide association analysis of overall variation in dietary intake to account for the correlation between dietary carbohydrate, fat and protein in 282,271 participants of European ancestry from the UK Biobank (n = 191,157) and Cohorts for Heart and Aging Research in Genomic Epidemiology Consortium (n = 91,114), and identify 26 distinct genome-wide significant loci. Dietary intake signals map exclusively to specific brain regions and are enriched for genes expressed in specialized subtypes of GABAergic, dopaminergic and glutamatergic neurons. We identified two main clusters of genetic variants for overall variation in dietary intake that were differently associated with obesity and coronary artery disease. These results enhance the biological understanding of interindividual differences in dietary intake by highlighting neural mechanisms, supporting functional follow-up experiments and possibly providing new avenues for the prevention and treatment of prevalent complex metabolic diseases.",
+  "PMC ID": "PMC8799527",
+  "FIRST_AUTHOR": "Merino J",
   "_meta": {
     "source_sheet": "Behaviour"
   }

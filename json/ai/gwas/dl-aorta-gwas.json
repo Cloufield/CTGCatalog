@@ -23,19 +23,20 @@
   ],
   "TITLE": "Deep learning enables genetic analysis of the human thoracic aorta.",
   "ISO": "Nat Genet",
-  "JOURNAL": "Nature Genetics",
+  "JOURNAL": "Nature genetics",
   "YEAR": "2022",
   "VOLUME": "54",
   "ISSUE": "1",
   "PAGE": "40-51",
   "Authors": "Pirruccello JP,Chaffin MD,Chou EL,Fleming SJ,Lin H,Nekoui M,Khurshid S,Friedman SF,Bick AG,Arduini A,Weng LC,Choi SH,Akkad AD,Batra P,Tucker NR,Hall AW,Roselli C,Benjamin EJ,Vellarikkal SK,Gupta RM,Stegmann CM,Juric D,Stone JR,Vasan RS,Ho JE,Hoffmann U,Lubitz SA,Philippakis AA,Lindsay ME,Ellinor PT",
-  "ABSTRACT": "Enlargement or aneurysm of the aorta predisposes to dissection, an important cause of sudden death. We trained a deep learning model to evaluate the dimensions of the ascending and descending thoracic aorta in 4.6 million cardiac magnetic resonance images from the UK Biobank. We then conducted genome-wide association studies in 39,688 individuals, identifying 82 loci associated with ascending and 47 with descending thoracic aortic diameter. Transcriptome-wide analyses, rare-variant burden tests and human aortic single nucleus RNA sequencing prioritized genes including FBN1 and MFAP5.",
+  "ABSTRACT": "Enlargement or aneurysm of the aorta predisposes to dissection, an important cause of sudden death. We trained a deep learning model to evaluate the dimensions of the ascending and descending thoracic aorta in 4.6 million cardiac magnetic resonance images from the UK Biobank. We then conducted genome-wide association studies in 39,688 individuals, identifying 82 loci associated with ascending and 47 with descending thoracic aortic diameter, of which 14 loci overlapped. Transcriptome-wide analyses, rare-variant burden tests and human aortic single nucleus RNA sequencing prioritized genes including SVIL, which was strongly associated with descending aortic diameter. A polygenic score for ascending aortic diameter was associated with thoracic aortic aneurysm in 385,621 UK Biobank participants (hazard ratio = 1.43 per s.d., confidence interval 1.32-1.54, P = 3.3 × 10-20). Our results illustrate the potential for rapidly defining quantitative traits with deep learning, an approach that can be broadly applied to biomedical images.",
   "FIRST_AUTHOR": "Pirruccello JP",
-  "_meta": {
-    "source_sheet": "AI"
-  },
   "CATEGORY": "Imaging-derived phenotypes",
   "GWAS_LINK": [
     "phenotyping"
-  ]
+  ],
+  "CITATION": "Pirruccello JP, Chaffin MD, Chou EL, Fleming SJ, ...&, Ellinor PT. (2022) Deep learning enables genetic analysis of the human thoracic aorta. Nat Genet, 54 (1) 40-51. doi:10.1038/s41588-021-00962-4. PMID 34837083",
+  "_meta": {
+    "source_sheet": "AI"
+  }
 }

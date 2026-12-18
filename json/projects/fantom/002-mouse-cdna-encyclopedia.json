@@ -17,8 +17,17 @@
     "Encyclopedia"
   ],
   "PMID": 12819125,
-  "TITLE": "Targeting a Complex Transcriptome: The Construction of the Mouse Full-Length cDNA Encyclopedia",
+  "TITLE": "Targeting a complex transcriptome: the construction of the mouse full-length cDNA encyclopedia.",
   "FIRST_AUTHOR": "Carninci P",
-  "JOURNAL": "Genome Res",
-  "YEAR": 2003
+  "JOURNAL": "Genome research",
+  "YEAR": "2003",
+  "ISO": "Genome Res",
+  "VOLUME": "13",
+  "ISSUE": "6B",
+  "PAGE": "1273-89",
+  "Authors": "Carninci P,Waki K,Shiraki T,Konno H,Shibata K,Itoh M,Aizawa K,Arakawa T,Ishii Y,Sasaki D,Bono H,Kondo S,Sugahara Y,Saito R,Osato N,Fukuda S,Sato K,Watahiki A,Hirozane-Kishikawa T,Nakamura M,Shibata Y,Yasunishi A,Kikuchi N,Yoshiki A,Kusakabe M,Gustincich S,Beisel K,Pavan W,Aidinis V,Nakagawara A,Held WA,Iwata H,Kono T,Nakauchi H,Lyons P,Wells C,Hume DA,Fagiolini M,Hensch TK,Brinkmeier M,Camper S,Hirota J,Mombaerts P,Muramatsu M,Okazaki Y,Kawai J,Hayashizaki Y",
+  "ABSTRACT": "We report the construction of the mouse full-length cDNA encyclopedia,the most extensive view of a complex transcriptome,on the basis of preparing and sequencing 246 libraries. Before cloning,cDNAs were enriched in full-length by Cap-Trapper,and in most cases,aggressively subtracted/normalized. We have produced 1,442,236 successful 3'-end sequences clustered into 171,144 groups, from which 60,770 clones were fully sequenced cDNAs annotated in the FANTOM-2 annotation. We have also produced 547,149 5' end reads,which clustered into 124,258 groups. Altogether, these cDNAs were further grouped in 70,000 transcriptional units (TU),which represent the best coverage of a transcriptome so far. By monitoring the extent of normalization/subtraction, we define the tentative equivalent coverage (TEC),which was estimated to be equivalent to >12,000,000 ESTs derived from standard libraries. High coverage explains discrepancies between the very large numbers of clusters (and TUs) of this project,which also include non-protein-coding RNAs,and the lower gene number estimation of genome annotations. Altogether,5'-end clusters identify regions that are potential promoters for 8637 known genes and 5'-end clusters suggest the presence of almost 63,000 transcriptional starting points. An estimate of the frequency of polyadenylation signals suggests that at least half of the singletons in the EST set represent real mRNAs. Clones accounting for about half of the predicted TUs await further sequencing. The continued high-discovery rate suggests that the task of transcriptome discovery is not yet complete.",
+  "DOI": "10.1101/gr.1119703",
+  "PMC ID": "PMC403712",
+  "CITATION": "Carninci P, Waki K, Shiraki T, Konno H, ...&, Hayashizaki Y. (2003) Targeting a complex transcriptome: the construction of the mouse full-length cDNA encyclopedia. Genome Res, 13 (6B) 1273-89. doi:10.1101/gr.1119703. PMID 12819125"
 }

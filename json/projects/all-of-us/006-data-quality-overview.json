@@ -16,8 +16,17 @@
     "Platform"
   ],
   "PMID": 36033590,
-  "TITLE": "The All of Us Research Program: Data quality, utility, and diversity",
+  "TITLE": "The",
   "FIRST_AUTHOR": "Ramirez AH",
-  "JOURNAL": "Patterns",
-  "YEAR": 2022
+  "JOURNAL": "Patterns (New York, N.Y.)",
+  "YEAR": "2022",
+  "ISO": "Patterns (N Y)",
+  "VOLUME": "3",
+  "ISSUE": "8",
+  "PAGE": "100570",
+  "Authors": "Ramirez AH,Sulieman L,Schlueter DJ,Halvorson A,Qian J,Ratsimbazafy F,Loperena R,Mayo K,Basford M,Deflaux N,Muthuraman KN,Natarajan K,Kho A,Xu H,Wilkins C,Anton-Culver H,Boerwinkle E,Cicek M,Clark CR,Cohn E,Ohno-Machado L,Schully SD,Ahmedani BK,Argos M,Cronin RM,O'Donnell C,Fouad M,Goldstein DB,Greenland P,Hebbring SJ,Karlson EW,Khatri P,Korf B,Smoller JW,Sodeke S,Wilbanks J,Hentges J,Mockrin S,Lunt C,Devaney SA,Gebo K,Denny JC,Carroll RJ,Glazer D,Harris PA,Hripcsak G,Philippakis A,Roden DM,All of Us Research Program",
+  "ABSTRACT": "The All of Us Research Program seeks to engage at least one million diverse participants to advance precision medicine and improve human health. We describe here the cloud-based Researcher Workbench that uses a data passport model to democratize access to analytical tools and participant information including survey, physical measurement, and electronic health record (EHR) data. We also present validation study findings for several common complex diseases to demonstrate use of this novel platform in 315,000 participants, 78% of whom are from groups historically underrepresented in biomedical research, including 49% self-reporting non-White races. Replication findings include medication usage pattern differences by race in depression and type 2 diabetes, validation of known cancer associations with smoking, and calculation of cardiovascular risk scores by reported race effects. The cloud-based Researcher Workbench represents an important advance in enabling secure access for a broad range of researchers to this large resource and analytical tools.",
+  "DOI": "10.1016/j.patter.2022.100570",
+  "PMC ID": "PMC9403360",
+  "CITATION": "Ramirez AH, Sulieman L, Schlueter DJ, Halvorson A, ...&, All of Us Research Program. (2022) The Patterns (N Y), 3 (8) 100570. doi:10.1016/j.patter.2022.100570. PMID 36033590"
 }

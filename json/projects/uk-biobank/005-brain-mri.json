@@ -15,8 +15,17 @@
     "MRI"
   ],
   "PMID": 27643430,
-  "TITLE": "Multimodal population brain imaging in the UK Biobank prospective epidemiological study",
+  "TITLE": "Multimodal population brain imaging in the UK Biobank prospective epidemiological study.",
   "FIRST_AUTHOR": "Miller KL",
-  "JOURNAL": "Nat Neurosci",
-  "YEAR": 2016
+  "JOURNAL": "Nature neuroscience",
+  "YEAR": "2016",
+  "ISO": "Nat Neurosci",
+  "VOLUME": "19",
+  "ISSUE": "11",
+  "PAGE": "1523-1536",
+  "Authors": "Miller KL,Alfaro-Almagro F,Bangerter NK,Thomas DL,Yacoub E,Xu J,Bartsch AJ,Jbabdi S,Sotiropoulos SN,Andersson JL,Griffanti L,Douaud G,Okell TW,Weale P,Dragonu I,Garratt S,Hudson S,Collins R,Jenkinson M,Matthews PM,Smith SM",
+  "ABSTRACT": "Medical imaging has enormous potential for early disease prediction, but is impeded by the difficulty and expense of acquiring data sets before symptom onset. UK Biobank aims to address this problem directly by acquiring high-quality, consistently acquired imaging data from 100,000 predominantly healthy participants, with health outcomes being tracked over the coming decades. The brain imaging includes structural, diffusion and functional modalities. Along with body and cardiac imaging, genetics, lifestyle measures, biological phenotyping and health records, this imaging is expected to enable discovery of imaging markers of a broad range of diseases at their earliest stages, as well as provide unique insight into disease mechanisms. We describe UK Biobank brain imaging and present results derived from the first 5,000 participants' data release. Although this covers just 5% of the ultimate cohort, it has already yielded a rich range of associations between brain imaging and other measures collected by UK Biobank.",
+  "DOI": "10.1038/nn.4393",
+  "PMC ID": "PMC5086094",
+  "CITATION": "Miller KL, Alfaro-Almagro F, Bangerter NK, Thomas DL, ...&, Smith SM. (2016) Multimodal population brain imaging in the UK Biobank prospective epidemiological study. Nat Neurosci, 19 (11) 1523-1536. doi:10.1038/nn.4393. PMID 27643430"
 }

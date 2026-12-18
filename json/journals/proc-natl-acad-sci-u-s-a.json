@@ -5,17 +5,19 @@
   "ISO": "Proc Natl Acad Sci U S A",
   "JOURNAL": "Proceedings of the National Academy of Sciences of the United States of America",
   "URL": "https://www.pnas.org/",
-  "ENTRY_COUNT": 4,
+  "ENTRY_COUNT": 5,
   "CITED_BY_SECTION": {
     "Tools": 3,
-    "Sumstats": 1
+    "Sumstats": 1,
+    "AI": 1
   },
   "_meta": {
     "source_sheet": "Journals"
   },
   "EXAMPLE_ENTRIES": [
+    "GPN",
     "Johansson",
-    "Review",
+    "Boyce et al. 2020",
     "ALL-Sum",
     "GMRM"
   ]

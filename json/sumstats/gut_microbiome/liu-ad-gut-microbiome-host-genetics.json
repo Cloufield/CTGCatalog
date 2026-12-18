@@ -11,9 +11,23 @@
   "DESCRIPTION": "Joint host whole-genome sequencing and gut microbiome profiling in 252 Chinese individuals with graded cognitive disability. Microbiome GWAS for latent enterosignature (Anaerostipes-enriched) abundance; integrates AD polygenic risk and brain cell-type expression context. Open-access report in Microbiome.",
   "URL": "https://link.springer.com/article/10.1186/s40168-026-02342-8",
   "PMID": 41782023,
-  "CITATION": "Liu J, Cao J, Jia L, et al. (2026) Impacts of host genetics on gut microbiome composition in Alzheimer's disease. Microbiome. doi:10.1186/s40168-026-02342-8. PMID 41782023",
+  "CITATION": "Liu J, Cao J, Jia L, Gan Z, ...&, Zhao XM. (2026) Impacts of host genetics on gut microbiome composition in Alzheimer's disease. Microbiome, 14 (1) . doi:10.1186/s40168-026-02342-8. PMID 41782023",
   "METAGENOME": "Gut bacteria",
-  "TAGS": ["GWAS"],
+  "TAGS": [
+    "GWAS"
+  ],
+  "TITLE": "Impacts of host genetics on gut microbiome composition in Alzheimer's disease.",
+  "ISO": "Microbiome",
+  "JOURNAL": "Microbiome",
+  "YEAR": "2026",
+  "VOLUME": "14",
+  "ISSUE": "1",
+  "PAGE": "",
+  "Authors": "Liu J,Cao J,Jia L,Gan Z,Zhao X,Yang A,Lai S,Chen F,Yang YT,Zhao XM",
+  "ABSTRACT": "BACKGROUND: Host-microbiome interactions play essential roles in the development of Alzheimer's disease (AD), yet the host genetic impacts on gut microbial alterations in AD remain poorly understood. RESULTS: Here, we simultaneously profiled host genotype and gut microbiome in 252 Chinese individuals with varying degrees of cognitive disability. Using the latent Dirichlet allocation topic model, we identified the Anaerostipes-enriched enterosignature (ES-Ana) at the microbial subgroup level as significantly negatively associated with cognitive disability, which could be recapitulated in external cohorts. With the whole-genome sequencing data, we performed microbiome genome-wide association studies for the ES-Ana relative abundance. We prioritized 41 lead genetic variants and confirmed that the high ES-Ana relative abundance showed a negative correlation with the polygenic risk score of AD, indicating its protective effect against AD. Furthermore, we identified 174 ES-Ana-associated genes, which are enriched in AD-related biological functions and phenotypes, and exhibite pervasive underexpression in glial cells during brain aging. CONCLUSIONS: In summary, our study reveals the complex genetic effects on the gut microbiota in AD, and provides novel evidence for the roles of the gut-brain axis in AD. Video Abstract.",
+  "DOI": "10.1186/s40168-026-02342-8",
+  "PMC ID": "PMC13069797",
+  "FIRST_AUTHOR": "Liu J",
   "_meta": {
     "source_sheet": "Gut_microbiome"
   }

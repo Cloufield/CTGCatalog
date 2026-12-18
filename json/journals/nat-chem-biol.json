@@ -1,0 +1,18 @@
+{
+  "NAME": "Nature Chemical Biology",
+  "SECTION": "Journals",
+  "TOPIC": "Index",
+  "ISO": "Nat Chem Biol",
+  "JOURNAL": "Nature Chemical Biology",
+  "URL": "",
+  "ENTRY_COUNT": 1,
+  "CITED_BY_SECTION": {
+    "AI": 1
+  },
+  "_meta": {
+    "source_sheet": "Journals"
+  },
+  "EXAMPLE_ENTRIES": [
+    "TDC"
+  ]
+}

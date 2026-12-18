@@ -7,7 +7,7 @@
   "SHORT NAME": "Causal ML sc",
   "FULL NAME": "Causal Machine Learning for Single-Cell Genomics",
   "PMID": 40164735,
-  "PMC ID": "PMC8828480",
+  "PMC ID": "",
   "DOI": "10.1038/s41588-025-02124-2",
   "URL": "",
   "DESCRIPTION": "A Perspective from Nature Genetics delineating the application of causal machine learning to single-cell genomics. Discusses causal models, challenges in inferring causative roles of genes from single-cell omics data combined with perturbation screens, and the potential for integrating causal ML with GWAS to understand disease mechanisms at single-cell resolution.",
@@ -22,20 +22,21 @@
   ],
   "TITLE": "Causal machine learning for single-cell genomics.",
   "ISO": "Nat Genet",
-  "JOURNAL": "Nature Genetics",
+  "JOURNAL": "Nature genetics",
   "YEAR": "2025",
   "VOLUME": "57",
   "ISSUE": "4",
   "PAGE": "797-808",
   "Authors": "Tejada-Lapuerta A,Bertin P,Bauer S,Aliee H,Bengio Y,Theis FJ",
-  "ABSTRACT": "Advances in single-cell '-omics' allow unprecedented insights into the transcriptional profiles of individual cells and, when combined with large-scale perturbation screens, enable measuring of the effect of targeted perturbations on the whole transcriptome. In this Perspective, we delineate the application of causal machine learning to single-cell genomics and its associated challenges, presenting the causal model most commonly applied to single-cell biology.",
+  "ABSTRACT": "Advances in single-cell '-omics' allow unprecedented insights into the transcriptional profiles of individual cells and, when combined with large-scale perturbation screens, enable measuring of the effect of targeted perturbations on the whole transcriptome. These advances provide an opportunity to better understand the causative role of genes in complex biological processes. In this Perspective, we delineate the application of causal machine learning to single-cell genomics and its associated challenges. We first present the causal model that is most commonly applied to single-cell biology and then identify and discuss potential approaches to three open problems: the lack of generalization of models to novel experimental conditions, the complexity of interpreting learned models, and the difficulty of learning cell dynamics.",
   "FIRST_AUTHOR": "Tejada-Lapuerta A",
-  "_meta": {
-    "source_sheet": "AI"
-  },
   "SUBTOPIC": "Single_cell",
   "GWAS_LINK": [
     "interpretation"
   ],
-  "CATEGORY": "Reviews & critiques"
+  "CATEGORY": "Reviews & critiques",
+  "CITATION": "Tejada-Lapuerta A, Bertin P, Bauer S, Aliee H, ...&, Theis FJ. (2025) Causal machine learning for single-cell genomics. Nat Genet, 57 (4) 797-808. doi:10.1038/s41588-025-02124-2. PMID 40164735",
+  "_meta": {
+    "source_sheet": "AI"
+  }
 }

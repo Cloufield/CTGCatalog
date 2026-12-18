@@ -4,14 +4,15 @@
   "SECTION": "Biobanks",
   "TOPIC": "ASIA",
   "CONTINENT": "ASIA",
-  "SAMPLE SIZE": "~210k (across sub-cohorts)",
-  "DESCRIPTION": "Korean Genome and Epidemiology Study: prospective population-based cohorts (Ansan–Ansung, etc.) with biosamples and follow-up; genome-wide data widely used in Korean and trans-ethnic GWAS.",
+  "SAMPLE SIZE": "~212k at baseline (>245k enrolled)",
+  "DESCRIPTION": "Korean Genome and Epidemiology Study: prospective population-based cohorts run by the Korea National Institute of Health since 2001, with biosamples and follow-up. The three main cohorts (Ansan–Ansung, HEXA, CAVAS) enrolled 211,562 adults at baseline, and more than 245,000 people have joined in total. Participants are genotyped on the Affymetrix 5.0, exome chip and Korea Biobank Array; follow-up adds metabolomics, proteomics, epigenomics, brain MRI and gut microbiome data in subsets. Genome-wide data are widely used in Korean and trans-ethnic GWAS. Biosamples and genotypes are distributed by the National Biobank of Korea; epidemiological data through CODA. A Cohort Profile Update was published in 2026 (Int J Epidemiol 55(5): dyag192, PMID 42753719).",
   "MANUAL_CITATION": "Kim, Y. J., Han, B. G., Ko, H. M., Oh, J. Y., Lee, E. K., Moon, S., ... & Cho, Y. S. (2017). Cohort profile: The Korean Genome and Epidemiology Study (KoGES) consortium. International Journal of Epidemiology, 46(2), e20.",
   "URL": "https://koges.leelabsg.org/about",
   "NOTE": "Official program pages: Korea National Institute of Health (NIH). PheWeb hosts summary association results.",
+  "MAIN_ANCESTRY": "EAS",
+  "PARTICIPANTS": "Korean adults (population-based sub-cohorts)",
+  "LAST_REVIEWED": "2026-12",
   "_meta": {
     "source_sheet": "Biobanks"
-  },
-  "MAIN_ANCESTRY": "EAS",
-  "PARTICIPANTS": "Korean adults (population-based sub-cohorts)"
+  }
 }

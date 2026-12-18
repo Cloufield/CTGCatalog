@@ -1,0 +1,30 @@
+{
+  "NAME": "SPLENDID",
+  "PMID": 42736360,
+  "SECTION": "Tools",
+  "TOPIC": "Polygenic_risk_scores",
+  "ADDED": "2026-12",
+  "CATEGORY": "Cross-population",
+  "TYPE": "Tools",
+  "SHORT NAME": "SPLENDID",
+  "FULL NAME": "Sparse Linear ENsembleD Interaction model with Differential ancestry genetic effects",
+  "KEYWORDS": "continuous ancestry, penalized regression, L0L1, admixed populations, individual-level PRS",
+  "URL": "https://github.com/chen-tony/SPLENDID",
+  "DESCRIPTION": "SPLENDID (Sparse Linear ENsembleD Interaction model with Differential ancestry genetic effects) is a penalized regression framework (group-L0L1) for large-scale individual-level data that models genetic ancestry as a continuum via variant-by-ancestry-PC interactions, producing a single PRS model without ancestry labels.",
+  "TITLE": "SPLENDID incorporates continuous genetic ancestry in biobank-scale data to improve polygenic risk prediction across diverse populations.",
+  "ISO": "Nat Methods",
+  "JOURNAL": "Nature methods",
+  "YEAR": "2026",
+  "VOLUME": "23",
+  "ISSUE": "10",
+  "PAGE": "1994-2002",
+  "Authors": "Chen T,Zhang H,Mazumder R,Lin X",
+  "ABSTRACT": "Polygenic risk scores are widely used in disease risk stratification, but their accuracy varies across different ancestries. Recent methods leverage multi-ancestry data to improve accuracy in under-represented populations but require the labeling of individuals by ancestry. This poses practical challenges, given that clinical decisions are typically not based on ancestry, and many individuals may not fit into a pre-specified ancestry group. Here we propose SPLENDID, a penalized regression framework for large-scale individual-level data that models genetic ancestry as a continuum to produce a single prediction model without any ancestry labels. In extensive simulations and analyses in the All of Us Research Program (n = 224,364) and UK Biobank (n = 340,140), we show that SPLENDID significantly improved prediction accuracy over existing methods, particularly for non-European and admixed ancestries. SPLENDID stands as a valuable tool for robust risk prediction across diverse populations, reduced health disparities in genetic research, and fairer clinical implementation.",
+  "DOI": "10.1038/s41592-026-03235-2",
+  "PMC ID": "",
+  "CITATION": "Chen T, Zhang H, Mazumder R, Lin X. (2026) SPLENDID incorporates continuous genetic ancestry in biobank-scale data to improve polygenic risk prediction across diverse populations. Nat Methods, 23 (10) 1994-2002. doi:10.1038/s41592-026-03235-2. PMID 42736360",
+  "FIRST_AUTHOR": "Chen T",
+  "_meta": {
+    "source_sheet": "Tools"
+  }
+}

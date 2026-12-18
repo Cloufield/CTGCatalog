@@ -5,14 +5,19 @@
   "ISO": "Brief Bioinform",
   "JOURNAL": "Briefings in bioinformatics",
   "URL": "https://academic.oup.com/bib",
-  "ENTRY_COUNT": 1,
+  "ENTRY_COUNT": 6,
   "CITED_BY_SECTION": {
-    "Tools": 1
+    "Tools": 1,
+    "AI": 5
   },
   "_meta": {
     "source_sheet": "Journals"
   },
   "EXAMPLE_ENTRIES": [
-    "Benchmark-Wang"
+    "MRAgent",
+    "GeneTuring",
+    "DL for PRS Survey",
+    "GWANN",
+    "MixEHR-SAGE"
   ]
 }

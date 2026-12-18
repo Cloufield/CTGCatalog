@@ -1,0 +1,30 @@
+{
+  "NAME": "ARG-RHE",
+  "PMID": 41380687,
+  "SECTION": "Tools",
+  "TOPIC": "Heritability_and_genetic_correlation",
+  "ADDED": "2026-12",
+  "CATEGORY": "Heritability",
+  "TYPE": "Tools",
+  "SHORT NAME": "ARG-RHE",
+  "FULL NAME": "ARG-RHE",
+  "KEYWORDS": "ancestral recombination graph, heritability, randomized Haseman-Elston, region-based association",
+  "URL": "https://github.com/PalamaraLab/ARG-LMM",
+  "DESCRIPTION": "ARG-RHE performs genotype-matrix multiplications on ancestral recombination graphs (ARGs) in sublinear time and uses randomized Haseman-Elston regression to estimate narrow-sense heritability and perform region-based association tests, complementing genotype imputation in biobank-scale mixed-model analyses. Part of the ARG-LMM package.",
+  "TITLE": "Leveraging ancestral recombination graphs for scalable mixed-model analysis of complex traits.",
+  "ISO": "Cell Genom",
+  "JOURNAL": "Cell genomics",
+  "YEAR": "2026",
+  "VOLUME": "6",
+  "ISSUE": "2",
+  "PAGE": "101072",
+  "Authors": "Zhu J,Kalantzis G,Pazokitoroudi A,Gunnarsson ÁF,Loya H,Chen H,Sankararaman S,Palamara PF",
+  "ABSTRACT": "Recent algorithmic advances have enabled the inference of genome-wide ancestral recombination graphs (ARGs) from large genomic cohorts, providing detailed models of genealogical relatedness along the genome. These inferred ARGs can complement genotype imputation by capturing the effects of unobserved variants, but their use in large-scale linear mixed-model analyses has been computationally prohibitive. Here, we develop methods that leverage the ARG to perform genotype-matrix multiplications in sublinear time and implement scalable randomized algorithms for mixed-model analyses. We introduce ARG-RHE, a randomized Haseman-Elston approach for estimating narrow-sense heritability and performing region-based association testing using ARGs, enabling parallel analysis of multiple quantitative traits. Through extensive simulations, we demonstrate the computational efficiency and statistical power of this approach. Applied to 21,159 genes and 52 blood traits in 337,464 UK Biobank participants, ARG-RHE identifies 8% more gene-trait associations than imputation alone, demonstrating that genome-wide genealogies may be leveraged to complement genotype imputation in complex trait analyses.",
+  "DOI": "10.1016/j.xgen.2025.101072",
+  "PMC ID": "PMC12903391",
+  "CITATION": "Zhu J, Kalantzis G, Pazokitoroudi A, Gunnarsson ÁF, ...&, Palamara PF. (2026) Leveraging ancestral recombination graphs for scalable mixed-model analysis of complex traits. Cell Genom, 6 (2) 101072. doi:10.1016/j.xgen.2025.101072. PMID 41380687",
+  "FIRST_AUTHOR": "Zhu J",
+  "_meta": {
+    "source_sheet": "Tools"
+  }
+}

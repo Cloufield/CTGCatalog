@@ -1,0 +1,18 @@
+{
+  "NAME": "Current opinion in genetics & development",
+  "SECTION": "Journals",
+  "TOPIC": "Index",
+  "ISO": "Curr Opin Genet Dev",
+  "JOURNAL": "Current opinion in genetics & development",
+  "URL": "https://www.sciencedirect.com/journal/current-opinion-in-genetics-and-development",
+  "ENTRY_COUNT": 1,
+  "CITED_BY_SECTION": {
+    "Tools": 1
+  },
+  "_meta": {
+    "source_sheet": "Journals"
+  },
+  "EXAMPLE_ENTRIES": [
+    "Mathieson 2025"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "NAME": "SAIGE-GPU",
+  "PMID": 41572430,
+  "SECTION": "Tools",
+  "TOPIC": "Association_tests",
+  "ADDED": "2026-12",
+  "CATEGORY": "Single variant association tests",
+  "TYPE": "Tools",
+  "SHORT NAME": "SAIGE-GPU",
+  "FULL NAME": "SAIGE-GPU",
+  "KEYWORDS": "GPU, mixed model, PheWAS, SAIGE, biobank",
+  "URL": "https://github.com/saigegit/SAIGE",
+  "DESCRIPTION": "SAIGE-GPU is a GPU-accelerated implementation of SAIGE that replaces CPU-intensive matrix operations with GPU kernels and distributes GRM computations across GPUs, speeding up genome- and phenome-wide mixed-model association studies (released under the SAIGE-GPU tags of the SAIGE repository; containerized).",
+  "TITLE": "SAIGE-GPU: accelerating genome- and phenome-wide association studies using GPUs.",
+  "ISO": "Bioinformatics",
+  "JOURNAL": "Bioinformatics (Oxford, England)",
+  "YEAR": "2026",
+  "VOLUME": "42",
+  "ISSUE": "3",
+  "PAGE": "",
+  "Authors": "Rodriguez A,Kim Y,Nandi TN,Keat K,Kumar R,Conery M,Bhukar R,Liu M,Hessington J,Maheshwari K,VA Million Veteran Program,Begoli E,Tourassi G,Muralidhar S,Natarajan P,Voight BF,Cho K,Gaziano JM,Damrauer SM,Liao KP,Zhou W,Huffman JE,Verma A,Madduri RK",
+  "ABSTRACT": "MOTIVATION: Genome-wide association studies (GWAS) at biobank scale are computationally intensive, especially for admixed populations requiring robust statistical models. SAIGE is a widely used method for generalized linear mixed-model GWAS but is limited by its CPU-based implementation, making phenome-wide association studies impractical for many research groups. RESULTS: We developed SAIGE-GPU, a GPU-accelerated version of SAIGE that replaces CPU-intensive matrix operations with GPU-optimized kernels. The core innovation is distributing genetic relationship matrix calculations across GPUs and communication layers. Applied to 2068 phenotypes from 635 969 participants in the Million Veteran Program, including diverse and admixed populations, SAIGE-GPU achieved a 5-fold speedup in mixed model fitting on supercomputing infrastructure and cloud platforms. We further optimized the variant association testing step through multi-core and multi-trait parallelization. Deployed on Google Cloud Platform and Azure, the method provided substantial cost and time savings. AVAILABILITY AND IMPLEMENTATION: Source code and binaries are available for download at https://github.com/saigegit/SAIGE/tree/SAIGE-GPU-1.3.3. A code snapshot is archived at Zenodo for reproducibility (DOI: [10.5281/zenodo.17642591]). SAIGE-GPU is available in a containerized format for use across HPC and cloud environments and is implemented in R/C++ and runs on Linux systems.",
+  "DOI": "10.1093/bioinformatics/btag032",
+  "PMC ID": "PMC12960912",
+  "CITATION": "Rodriguez A, Kim Y, Nandi TN, Keat K, ...&, Madduri RK. (2026) SAIGE-GPU: accelerating genome- and phenome-wide association studies using GPUs. Bioinformatics, 42 (3) . doi:10.1093/bioinformatics/btag032. PMID 41572430",
+  "FIRST_AUTHOR": "Rodriguez A",
+  "_meta": {
+    "source_sheet": "Tools"
+  }
+}

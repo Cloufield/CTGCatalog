@@ -5,16 +5,19 @@
   "ISO": "Cell",
   "JOURNAL": "Cell",
   "URL": "https://www.sciencedirect.com/journal/cell",
-  "ENTRY_COUNT": 3,
+  "ENTRY_COUNT": 10,
   "CITED_BY_SECTION": {
-    "Sumstats": 3
+    "Sumstats": 3,
+    "AI": 7
   },
   "_meta": {
     "source_sheet": "Journals"
   },
   "EXAMPLE_ENTRIES": [
-    "Deng",
-    "AIDA",
-    "Ota"
+    "AI Agents in Biomedicine (Cell Review)",
+    "Genome-wide Perturb-seq (Replogle)",
+    "TCGA Pan-Cancer Atlas",
+    "Virtual Cell Challenge",
+    "SpliceAI"
   ]
 }

@@ -16,8 +16,17 @@
     "Zenbu"
   ],
   "PMID": 28850107,
-  "TITLE": "The FANTOM5 collection, a data series underpinning mammalian transcriptome atlases in diverse cell types",
+  "TITLE": "The FANTOM5 collection, a data series underpinning mammalian transcriptome atlases in diverse cell types.",
   "FIRST_AUTHOR": "Kawaji H",
-  "JOURNAL": "Sci Data",
-  "YEAR": 2017
+  "JOURNAL": "Scientific data",
+  "YEAR": "2017",
+  "ISO": "Sci Data",
+  "VOLUME": "4",
+  "ISSUE": "",
+  "PAGE": "170113",
+  "Authors": "Kawaji H,Kasukawa T,Forrest A,Carninci P,Hayashizaki Y",
+  "ABSTRACT": "The latest project from the FANTOM consortium, an international collaborative effort initiated by RIKEN, generated atlases of transcriptomes, in particular promoters, transcribed enhancers, and long-noncoding RNAs, across a diverse set of mammalian cell types. Here, we introduce the FANTOM5 collection, bringing together data descriptors, articles and analyses of FANTOM5 data published across the Nature Research journals. Associated data are openly available for reuse by all.",
+  "DOI": "10.1038/sdata.2017.113",
+  "PMC ID": "PMC5574373",
+  "CITATION": "Kawaji H, Kasukawa T, Forrest A, Carninci P, ...&, Hayashizaki Y. (2017) The FANTOM5 collection, a data series underpinning mammalian transcriptome atlases in diverse cell types. Sci Data, 4 () 170113. doi:10.1038/sdata.2017.113. PMID 28850107"
 }

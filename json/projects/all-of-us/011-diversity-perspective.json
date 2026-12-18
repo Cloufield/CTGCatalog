@@ -16,8 +16,17 @@
     "Health Equity"
   ],
   "PMID": 38374344,
-  "TITLE": "The All of Us Research Program is an opportunity to enhance the diversity of US biomedical research",
+  "TITLE": "The All of Us Research Program is an opportunity to enhance the diversity of US biomedical research.",
   "FIRST_AUTHOR": "Bianchi DW",
-  "JOURNAL": "Nat Med",
-  "YEAR": 2024
+  "JOURNAL": "Nature medicine",
+  "YEAR": "2024",
+  "ISO": "Nat Med",
+  "VOLUME": "30",
+  "ISSUE": "2",
+  "PAGE": "330-333",
+  "Authors": "Bianchi DW,Brennan PF,Chiang MF,Criswell LA,D'Souza RN,Gibbons GH,Gilman JK,Gordon JA,Green ED,Gregurick S,Hodes RJ,Kilmarx PH,Koob GF,Koroshetz WJ,Langevin HM,Lorsch JR,Marrazzo JM,Pérez-Stable EJ,Rathmell WK,Rodgers GP,Rutter JL,Simoni JM,Tromberg BJ,Tucci DL,Volkow ND,Woychik R,Zenk SN,Kozlowski E,Peterson RS,Ginsburg GS,Denny JC",
+  "ABSTRACT": "The All of Us Research Program has prioritized the enrollment of people from backgrounds historically underrepresented in medical research to bring precision medicine to the full diversity of the US population and to improve health outcomes for all.",
+  "DOI": "10.1038/s41591-023-02744-3",
+  "PMC ID": "PMC11835384",
+  "CITATION": "Bianchi DW, Brennan PF, Chiang MF, Criswell LA, ...&, Denny JC. (2024) The All of Us Research Program is an opportunity to enhance the diversity of US biomedical research. Nat Med, 30 (2) 330-333. doi:10.1038/s41591-023-02744-3. PMID 38374344"
 }

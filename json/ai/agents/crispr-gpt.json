@@ -23,19 +23,20 @@
   ],
   "TITLE": "CRISPR-GPT for agentic automation of gene-editing experiments.",
   "ISO": "Nat Biomed Eng",
-  "JOURNAL": "Nature Biomedical Engineering",
+  "JOURNAL": "Nature biomedical engineering",
   "YEAR": "2026",
   "VOLUME": "10",
   "ISSUE": "2",
   "PAGE": "245-258",
   "Authors": "Qu Y,Huang K,Yin M,Zhan K,Liu D,Yin D,Cousins HC,Johnson WA,Wang X,Shah M,Altman RB,Zhou D,Wang M,Cong L",
-  "ABSTRACT": "Performing effective gene-editing experiments requires a deep understanding of both the CRISPR technology and the biological system involved. Meanwhile, despite their versatility and promise, large language models have not been fully leveraged for automated experimental design in molecular biology. Here we present CRISPR-GPT, an LLM-based agent system for automating gene-editing experiments across the entire CRISPR workflow, including guide RNA design, off-target prediction, experimental protocol generation, and result interpretation.",
+  "ABSTRACT": "Performing effective gene-editing experiments requires a deep understanding of both the CRISPR technology and the biological system involved. Meanwhile, despite their versatility and promise, large language models (LLMs) often lack domain-specific knowledge and struggle to accurately solve biological design problems. We present CRISPR-GPT, an LLM agent system to automate and enhance CRISPR-based gene-editing design and data analysis. CRISPR-GPT leverages the reasoning capabilities of LLMs for complex task decomposition, decision-making and interactive human-artificial intelligence (AI) collaboration. This system incorporates domain expertise, retrieval techniques, external tools and a specialized LLM fine tuned with open-forum discussions among scientists. CRISPR-GPT assists users in selecting CRISPR systems, experiment planning, designing guide RNAs, choosing delivery methods, drafting protocols, designing assays and analysing data. We showcase the potential of CRISPR-GPT by knocking out four genes with CRISPR-Cas12a in a human lung adenocarcinoma cell line and epigenetically activating two genes using CRISPR-dCas9 in a human melanoma cell line. CRISPR-GPT enables fully AI-guided gene-editing experiment design and analysis across different modalities, validating its effectiveness as an AI co-pilot in genome engineering.",
   "FIRST_AUTHOR": "Qu Y",
-  "_meta": {
-    "source_sheet": "AI"
-  },
   "CATEGORY": "Experiment design & lab automation",
   "GWAS_LINK": [
     "translation"
-  ]
+  ],
+  "CITATION": "Qu Y, Huang K, Yin M, Zhan K, ...&, Cong L. (2026) CRISPR-GPT for agentic automation of gene-editing experiments. Nat Biomed Eng, 10 (2) 245-258. doi:10.1038/s41551-025-01463-z. PMID 40738974",
+  "_meta": {
+    "source_sheet": "AI"
+  }
 }

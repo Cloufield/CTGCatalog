@@ -11,9 +11,23 @@
   "DESCRIPTION": "16S rRNA amplicon-based GWAS of salivary microbiota traits in unrelated Danish adults from the ADDITION-PRO cohort (n = 610). Identifies host SNPs associated with oral bacterial abundance and beta diversity; several variants link to metabolic traits. Oral (not gut) microbiota — listed here for host–microbiome genetics.",
   "URL": "https://www.nature.com/articles/s41598-024-65538-8",
   "PMID": 38926497,
-  "CITATION": "Stankevic E, Kern T, Borisevich D, et al. (2024) Genome-wide association study identifies host genetic variants influencing oral microbiota diversity and metabolic health. Sci Rep, 14:14738. doi:10.1038/s41598-024-65538-8. PMID 38926497",
+  "CITATION": "Stankevic E, Kern T, Borisevich D, Poulsen CS, ...&, Hansen T. (2024) Genome-wide association study identifies host genetic variants influencing oral microbiota diversity and metabolic health. Sci Rep, 14 (1) 14738. doi:10.1038/s41598-024-65538-8. PMID 38926497",
   "METAGENOME": "Oral (salivary)",
-  "TAGS": ["GWAS"],
+  "TAGS": [
+    "GWAS"
+  ],
+  "TITLE": "Genome-wide association study identifies host genetic variants influencing oral microbiota diversity and metabolic health.",
+  "ISO": "Sci Rep",
+  "JOURNAL": "Scientific reports",
+  "YEAR": "2024",
+  "VOLUME": "14",
+  "ISSUE": "1",
+  "PAGE": "14738",
+  "Authors": "Stankevic E,Kern T,Borisevich D,Poulsen CS,Madsen AL,Hansen TH,Jonsson A,Schubert M,Nygaard N,Nielsen T,Belstrøm D,Ahluwalia TS,Witte DR,Grarup N,Arumugam M,Pedersen O,Hansen T",
+  "ABSTRACT": "The microbial communities of the oral cavity are important elements of oral and systemic health. With emerging evidence highlighting the heritability of oral bacterial microbiota, this study aimed to identify host genome variants that influence oral microbial traits. Using data from 16S rRNA gene amplicon sequencing, we performed genome-wide association studies with univariate and multivariate traits of the salivary microbiota from 610 unrelated adults from the Danish ADDITION-PRO cohort. We identified six single nucleotide polymorphisms (SNPs) in human genomes that showed associations with abundance of bacterial taxa at different taxonomical tiers (P < 5 × 10-8). Notably, SNP rs17793860 surpassed our study-wide significance threshold (P < 1.19 × 10-9). Additionally, rs4530093 was linked to bacterial beta diversity (P < 5 × 10-8). Out of these seven SNPs identified, six exerted effects on metabolic traits, including glycated hemoglobin A1c, triglyceride and high-density lipoprotein cholesterol levels, the risk of type 2 diabetes and stroke. Our findings highlight the impact of specific host SNPs on the composition and diversity of the oral bacterial community. Importantly, our results indicate an intricate interplay between host genetics, the oral microbiota, and metabolic health. We emphasize the need for integrative approaches considering genetic, microbial, and metabolic factors.",
+  "DOI": "10.1038/s41598-024-65538-8",
+  "PMC ID": "PMC11208528",
+  "FIRST_AUTHOR": "Stankevic E",
   "_meta": {
     "source_sheet": "Gut_microbiome"
   }

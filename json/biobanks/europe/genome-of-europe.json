@@ -1,0 +1,18 @@
+{
+  "NAME": "Genome of Europe",
+  "SHORT NAME": "GoE",
+  "SECTION": "Biobanks",
+  "TOPIC": "EUROPE",
+  "CONTINENT": "EUROPE",
+  "SAMPLE SIZE": "≥100k WGS (in progress)",
+  "URL": "https://genomeofeurope.eu/",
+  "DESCRIPTION": "EU-funded project under the 1+ Million Genomes initiative, launched in late 2024 with partners in 27 countries. It is sequencing at least 100,000 genomes from national population cohorts (e.g. Estonian Biobank, SCAPIS in Sweden, with long-read sequencing for a subset) to build a pan-European reference of genetic variation, as the first step toward a network of national reference cohorts of at least 500,000 people. Sequencing is ongoing; no data have been released yet.",
+  "NOTE": "Sequencing started in October 2024; data release pending.",
+  "MAIN_ANCESTRY": "EUR",
+  "PARTICIPANTS": "Citizens of participating European countries (national reference cohorts)",
+  "RELATED_BIOBANK": "Estonian Biobank",
+  "ADDED": "2026-12",
+  "_meta": {
+    "source_sheet": "Biobanks"
+  }
+}

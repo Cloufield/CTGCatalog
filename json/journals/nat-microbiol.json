@@ -1,0 +1,18 @@
+{
+  "NAME": "Nature microbiology",
+  "SECTION": "Journals",
+  "TOPIC": "Index",
+  "ISO": "Nat Microbiol",
+  "JOURNAL": "Nature microbiology",
+  "URL": "http://www.nature.com/nmicrobiol/",
+  "ENTRY_COUNT": 1,
+  "CITED_BY_SECTION": {
+    "Sumstats": 1
+  },
+  "_meta": {
+    "source_sheet": "Journals"
+  },
+  "EXAMPLE_ENTRIES": [
+    "Host transcriptome–gut microbiome integration (CRC / IBD / IBS)"
+  ]
+}

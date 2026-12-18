@@ -1,0 +1,29 @@
+{
+  "NAME": "GenomeIndia",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "SAMPLE SIZE": "~10k (WGS)",
+  "URL": "https://genomeindia.in/",
+  "DESCRIPTION": "National whole-genome sequencing project funded by India's Department of Biotechnology. It sequenced 9,768 healthy individuals from 83 populations across India, including tribal and non-tribal groups. The project found 44 million variants absent from gnomAD, 1000 Genomes and GenomeAsia, and built an Indian imputation reference panel. Completion was announced in January 2025; data are held at the Indian Biological Data Centre (IBDC) and accessed by application.",
+  "PMID": 40200122,
+  "MAIN_ANCESTRY": "SAS",
+  "PARTICIPANTS": "Healthy Indians from 83 populations (tribal and non-tribal)",
+  "ADDED": "2026-12",
+  "TITLE": "Mapping genetic diversity with the GenomeIndia project.",
+  "ISO": "Nat Genet",
+  "JOURNAL": "Nature genetics",
+  "YEAR": "2025",
+  "VOLUME": "57",
+  "ISSUE": "4",
+  "PAGE": "767-773",
+  "Authors": "Bhattacharyya C,Subramanian K,Uppili B,Biswas NK,Ramdas S,Tallapaka KB,Arvind P,Rupanagudi KV,Maitra A,Nagabandi T,De T,Singh K,Sharma P,Sharma N,Raghav SK,Prasad P,Soniya EV,Jaleel A,Nelson Sathi S,Joshi M,Joshi C,Lahiri M,Dixit S,Shashidhara LS,Senthil Kumar N,Lalhruaitluanga H,Nundanga L,Shivakumar V,Venkatasubramanian G,Rao NP,Ganie MA,Wani IA,Jha G,Dalal A,Bashyam MD,Varadwaj PK,Bs S,Simmhan Y,Jain C,Sundar D,Gupta I,Yadav P,Sinha H,Narayanan M,Raman K,Padinjat R,Sabarinathan R,GenomeIndia Consortium,Narahari Y,Ravindranath V,Thangaraj K,Sowpati DT,Faruq M,Basu A,Kahali B",
+  "ABSTRACT": "",
+  "DOI": "10.1038/s41588-025-02153-x",
+  "PMC ID": "",
+  "CITATION": "Bhattacharyya C, Subramanian K, Uppili B, Biswas NK, ...&, Kahali B. (2025) Mapping genetic diversity with the GenomeIndia project. Nat Genet, 57 (4) 767-773. doi:10.1038/s41588-025-02153-x. PMID 40200122",
+  "FIRST_AUTHOR": "Bhattacharyya C",
+  "_meta": {
+    "source_sheet": "Biobanks"
+  }
+}

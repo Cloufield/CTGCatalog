@@ -1,0 +1,19 @@
+{
+  "NAME": "Advances in Neural Information Processing Systems (NeurIPS)",
+  "SECTION": "Journals",
+  "TOPIC": "Index",
+  "ISO": "NeurIPS",
+  "JOURNAL": "Advances in Neural Information Processing Systems (NeurIPS)",
+  "URL": "",
+  "ENTRY_COUNT": 2,
+  "CITED_BY_SECTION": {
+    "AI": 2
+  },
+  "_meta": {
+    "source_sheet": "Journals"
+  },
+  "EXAMPLE_ENTRIES": [
+    "BioReason",
+    "HyenaDNA"
+  ]
+}

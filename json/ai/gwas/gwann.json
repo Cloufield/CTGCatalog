@@ -22,19 +22,20 @@
   ],
   "TITLE": "Genome-wide association neural networks identify genes linked to family history of Alzheimer's disease.",
   "ISO": "Brief Bioinform",
-  "JOURNAL": "Briefings in Bioinformatics",
+  "JOURNAL": "Briefings in bioinformatics",
   "YEAR": "2024",
   "VOLUME": "26",
   "ISSUE": "1",
   "PAGE": "",
   "Authors": "Ghose U,Sproviero W,Winchester L,Amin N,Zhu T,Newby D,Ulm BS,Papathanasiou A,Shi L,Liu Q,Fernandes M,Adams C,Albukhari A,Almansouri M,Choudhry H,van Duijn C,Nevado-Holgado A",
-  "ABSTRACT": "Augmenting traditional genome-wide association studies (GWAS) with advanced machine learning algorithms can allow the detection of novel signals in available cohorts. We introduce \"genome-wide association neural networks (GWANN)\", a novel approach that uses neural networks (NNs) to perform a gene-level association study with family history of Alzheimer's disease (AD) in UK Biobank.",
+  "ABSTRACT": "Augmenting traditional genome-wide association studies (GWAS) with advanced machine learning algorithms can allow the detection of novel signals in available cohorts. We introduce \"genome-wide association neural networks (GWANN)\" a novel approach that uses neural networks (NNs) to perform a gene-level association study with family history of Alzheimer's disease (AD). In UK Biobank, we defined cases (n = 42 110) as those with AD or family history of AD and sampled an equal number of controls. The data was split into an 80:20 ratio of training and testing samples, and GWANN was trained on the former followed by identifying associated genes using its performance on the latter. Our method identified 18 genes to be associated with family history of AD. APOE, BIN1, SORL1, ADAM10, APH1B, and SPI1 have been identified by previous AD GWAS. Among the 12 new genes, PCDH9, NRG3, ROR1, LINGO2, SMYD3, and LRRC7 have been associated with neurofibrillary tangles or phosphorylated tau in previous studies. Furthermore, there is evidence for differential transcriptomic or proteomic expression between AD and healthy brains for 10 of the 12 new genes. A series of post hoc analyses resulted in a significantly enriched protein-protein interaction network (P-value < 1 × 10-16), and enrichment of relevant disease and biological pathways such as focal adhesion (P-value = 1 × 10-4), extracellular matrix organization (P-value = 1 × 10-4), Hippo signaling (P-value = 7 × 10-4), Alzheimer's disease (P-value = 3 × 10-4), and impaired cognition (P-value = 4 × 10-3). Applying NNs for GWAS illustrates their potential to complement existing algorithms and methods and enable the discovery of new associations without the need to expand existing cohorts.",
   "FIRST_AUTHOR": "Ghose U",
-  "_meta": {
-    "source_sheet": "AI"
-  },
   "CATEGORY": "Association testing",
   "GWAS_LINK": [
     "analysis"
-  ]
+  ],
+  "CITATION": "Ghose U, Sproviero W, Winchester L, Amin N, ...&, Nevado-Holgado A. (2024) Genome-wide association neural networks identify genes linked to family history of Alzheimer's disease. Brief Bioinform, 26 (1) . doi:10.1093/bib/bbae704. PMID 39775791",
+  "_meta": {
+    "source_sheet": "AI"
+  }
 }

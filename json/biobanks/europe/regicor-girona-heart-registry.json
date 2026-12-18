@@ -1,0 +1,30 @@
+{
+  "NAME": "Girona Heart Registry",
+  "SHORT NAME": "REGICOR",
+  "SECTION": "Biobanks",
+  "TOPIC": "EUROPE",
+  "CONTINENT": "EUROPE",
+  "SAMPLE SIZE": "~12k",
+  "URL": "https://www.regicor.cat/en/",
+  "DESCRIPTION": "Population-based cardiovascular cohort from Girona province, north-eastern Spain, built from surveys in 1995, 2000, 2005 and 2018 (11,631 participants aged 25–81) with long-term follow-up for cardiovascular events. The whole cohort is genotyped on the Axiom Spain Biobank Array; subsets have DNA methylation, microRNA, proteomics and circulating biomarker data. Data are shared through collaboration with the study team.",
+  "PMID": 40611603,
+  "MAIN_ANCESTRY": "EUR",
+  "PARTICIPANTS": "Adults from Girona province, Spain (population surveys)",
+  "ADDED": "2026-12",
+  "TITLE": "Cohort Profile: The Girona Heart Registry.",
+  "ISO": "Int J Epidemiol",
+  "JOURNAL": "International journal of epidemiology",
+  "YEAR": "2025",
+  "VOLUME": "54",
+  "ISSUE": "4",
+  "PAGE": "",
+  "Authors": "Dégano IR,Herrera-Marín N,Subirana I,Camps-Vilaró A,Hernáez Á,Sala J,Masià R,Ramos R,Elosua R,Marrugat J",
+  "ABSTRACT": "",
+  "DOI": "10.1093/ije/dyaf116",
+  "PMC ID": "PMC12231538",
+  "CITATION": "Dégano IR, Herrera-Marín N, Subirana I, Camps-Vilaró A, ...&, Marrugat J. (2025) Cohort Profile: The Girona Heart Registry. Int J Epidemiol, 54 (4) . doi:10.1093/ije/dyaf116. PMID 40611603",
+  "FIRST_AUTHOR": "Dégano IR",
+  "_meta": {
+    "source_sheet": "Biobanks"
+  }
+}

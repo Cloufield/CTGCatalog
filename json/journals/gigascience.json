@@ -5,16 +5,20 @@
   "ISO": "Gigascience",
   "JOURNAL": "GigaScience",
   "URL": "https://academic.oup.com/gigascience",
-  "ENTRY_COUNT": 5,
+  "ENTRY_COUNT": 7,
   "CITED_BY_SECTION": {
     "Tools": 4,
-    "Single_Cell": 1
+    "Sumstats": 1,
+    "Single_Cell": 1,
+    "AI": 1
   },
   "_meta": {
     "source_sheet": "Journals"
   },
   "EXAMPLE_ENTRIES": [
+    "Genos",
     "SoupX",
+    "Taiwan BioBank Pheweb",
     "PLINK2",
     "PRSice-2"
   ]

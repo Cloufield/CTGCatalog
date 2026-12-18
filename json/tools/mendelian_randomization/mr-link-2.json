@@ -1,0 +1,30 @@
+{
+  "NAME": "MR-link-2",
+  "PMID": 40610416,
+  "SECTION": "Tools",
+  "TOPIC": "Mendelian_randomization",
+  "ADDED": "2026-12",
+  "CATEGORY": "Tools",
+  "TYPE": "Tools",
+  "SHORT NAME": "MR-link-2",
+  "FULL NAME": "MR-link-2",
+  "KEYWORDS": "cis-MR, pleiotropy, molecular exposures, summary statistics, LD",
+  "URL": "https://github.com/adriaan-vd-graaf/mrlink2",
+  "DESCRIPTION": "MR-link-2 is a pleiotropy-robust cis-MR method that uses summary statistics and LD to jointly estimate causal effects and pleiotropy within a single genomic region, designed for molecular exposures (e.g. gene expression, proteins, metabolites) with instruments limited to one locus.",
+  "TITLE": "MR-link-2: pleiotropy robust cis Mendelian randomization validated in three independent reference datasets of causality.",
+  "ISO": "Nat Commun",
+  "JOURNAL": "Nature communications",
+  "YEAR": "2025",
+  "VOLUME": "16",
+  "ISSUE": "1",
+  "PAGE": "6112",
+  "Authors": "van der Graaf A,Warmerdam R,Auwerx C,eQTLGen Consortium,Võsa U,Borges MC,Franke L,Kutalik Z",
+  "ABSTRACT": "Mendelian randomization (MR) identifies causal relationships from observational data but has increased Type 1 error rates (T1E) when genetic instruments are limited to a single associated region, a typical scenario for molecular exposures. We developed MR-link-2, which leverages summary statistics and linkage disequilibrium (LD) to estimate causal effects and pleiotropy in a single region. We compare MR-link-2 to other cis MR methods: i) In simulations, MR-link-2 has calibrated T1E and high power. ii) We reidentify metabolic reactions from three metabolic pathway references using four independent metabolite quantitative trait locus studies. MR-link-2 often (76%) outperforms other methods in area under the receiver operator characteristic curve (AUC) (up to 0.80). iii) For canonical causal relationships between complex traits, MR-link-2 has lower per-locus T1E (0.096 vs. min. 0.142, at 5% level), identifying all but one of the true causal links, reducing cross-locus causal effect heterogeneity to almost half. iv) Testing causal direction between blood cell compositions and marker gene expression shows MR-link-2 has superior AUC (0.82 vs. 0.68). Finally, analyzing causality between metabolites not directly connected by canonical reactions, only MR-link-2 identifies the causal relationship between pyruvate and citrate (  α ̂    = 0.11, P =  7.2⋅10-7), a key citric acid cycle reaction. Overall, MR-link-2 identifies pleiotropy-robust causality from summary statistics in single associated regions, making it well suited for applications to molecular phenotypes.",
+  "DOI": "10.1038/s41467-025-60868-1",
+  "PMC ID": "PMC12229666",
+  "CITATION": "van der Graaf A, Warmerdam R, Auwerx C, eQTLGen Consortium, ...&, Kutalik Z. (2025) MR-link-2: pleiotropy robust cis Mendelian randomization validated in three independent reference datasets of causality. Nat Commun, 16 (1) 6112. doi:10.1038/s41467-025-60868-1. PMID 40610416",
+  "FIRST_AUTHOR": "van der Graaf A",
+  "_meta": {
+    "source_sheet": "Tools"
+  }
+}

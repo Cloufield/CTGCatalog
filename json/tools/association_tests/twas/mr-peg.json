@@ -1,0 +1,30 @@
+{
+  "NAME": "Mr. PEG",
+  "PMID": 43139040,
+  "SECTION": "Tools",
+  "TOPIC": "Association_tests",
+  "SUBTOPIC": "TWAS",
+  "ADDED": "2026-12",
+  "TYPE": "Tools",
+  "SHORT NAME": "Mr. PEG",
+  "FULL NAME": "Mr. PEG",
+  "KEYWORDS": "perturb-seq, trans-eQTL, mediating genes, GWAS integration",
+  "URL": "https://github.com/gusevlab/mrpeg",
+  "DESCRIPTION": "Mr. PEG integrates perturbational screens (gene-to-gene trans effects), cis-eQTLs, and GWAS summary statistics to identify mediating genes of complex traits, including trans-acting genes missed by cis-eQTL-based approaches.",
+  "TITLE": "Integrating perturbational screens, eQTLs, and GWAS data identifies mediating genes for complex traits.",
+  "ISO": "Cell Genom",
+  "JOURNAL": "Cell genomics",
+  "YEAR": "2026",
+  "VOLUME": "",
+  "ISSUE": "",
+  "PAGE": "101429",
+  "Authors": "Lu Z,Ding Y,LaPierre N,Wang L,Yao DW,Mancuso N,Gusev A",
+  "ABSTRACT": "Current genome-wide association study-expression quantitative trait locus (GWAS-eQTL) approaches prioritize genes whose mediating effects act through cis-regulation, while trans-acting genes remain underexplored. Perturbational screening can provide trans-effect estimates, but its integration with GWASs remains unexamined. We introduce Mr. PEG, a framework that integrates perturbational screens, eQTLs, and GWAS summary data to identify mediating genes of complex traits. Across 40 complex traits, Mr. PEG identifies 546 significant mediating genes. These genes are more constrained than background genes and exhibit longer enhancers on average and stronger co-expression than genes identified by cis-eQTL-based approaches. Mr. PEG effects estimated from common non-coding variants are associated with rare coding burden effects, highlighting its ability to capture mechanisms missed by cis-eQTL-based approaches. We highlight PTGS2, a mediating gene uniquely identified by Mr. PEG for gout, which suggests opportunities for drug repurposing. Our findings demonstrate the value of integrating experimental perturbation screens and population-scale GWASs and cis-eQTLs to identify disease-relevant genes.",
+  "DOI": "10.1016/j.xgen.2026.101429",
+  "PMC ID": "",
+  "CITATION": "Lu Z, Ding Y, LaPierre N, Wang L, ...&, Gusev A. (2026) Integrating perturbational screens, eQTLs, and GWAS data identifies mediating genes for complex traits. Cell Genom,  () 101429. doi:10.1016/j.xgen.2026.101429. PMID 43139040",
+  "FIRST_AUTHOR": "Lu Z",
+  "_meta": {
+    "source_sheet": "Tools"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "NAME": "RovHer",
+  "PMID": 42834204,
+  "SECTION": "Tools",
+  "TOPIC": "Association_tests",
+  "ADDED": "2026-12",
+  "CATEGORY": "Gene-based analysis (rare variant)",
+  "TYPE": "Tools",
+  "SHORT NAME": "RovHer",
+  "FULL NAME": "Rare variant heritability-optimized scores",
+  "KEYWORDS": "rare variants, variant prioritization, heritability, missense, gene-based tests",
+  "URL": "https://github.com/GMELab/RovHer",
+  "DESCRIPTION": "RovHer (rare variant heritability-optimized scores) uses multivariate adaptive regression splines over 75 variant- and gene-level features, trained on exome-wide association statistics, to estimate each rare coding variant's probability of being functional (its contribution to trait variance), for prioritizing variants in rare-variant analyses. Precomputed scores on Zenodo.",
+  "TITLE": "A heritability-optimized method for functional prioritization of rare coding variants in complex traits.",
+  "ISO": "Nat Genet",
+  "JOURNAL": "Nature genetics",
+  "YEAR": "2026",
+  "VOLUME": "58",
+  "ISSUE": "10",
+  "PAGE": "2502-2513",
+  "Authors": "Pang K,Pathan N,Le A,Man A,Graf J,Li Y,da Rocha GL,Shemesh E,Grafodatskaya D,Chong MR,Paré G",
+  "ABSTRACT": "Population sequencing studies are uncovering millions of missense rare variants (RVs) implicated in the 'missing heritability' of complex diseases, yet distinguishing functional from neutral variation remains challenging. Here we present rare variant heritability-optimized scores (RovHer), a heritability-optimized method for inferring a variant's probability of being functional (that is, its contribution to trait variance). RovHer leverages exome-wide association statistics across 4,927,334 RVs and uses multivariate adaptive regression splines to integrate 75 variant- and gene-level features without a priori constraints. Across 21 traits in up to 357,086 UK Biobank European individuals, the top 1% of RovHer-prioritized missense RVs (m = 13,410) explained, on average, 16.1% of total RV heritability, a 10-fold gain over 7 alternative methods (average 1.5%; range 1.2-2.3%). RovHer's predictions are independent of allele frequency, generalize in a multi-ancestry replication and effectively identify high-risk carriers of severe clinical outcomes across 17 monogenic gene-trait pairs. Our tool showcases the value of missense RVs in population risk stratification.",
+  "DOI": "10.1038/s41588-026-02766-w",
+  "PMC ID": "",
+  "CITATION": "Pang K, Pathan N, Le A, Man A, ...&, Paré G. (2026) A heritability-optimized method for functional prioritization of rare coding variants in complex traits. Nat Genet, 58 (10) 2502-2513. doi:10.1038/s41588-026-02766-w. PMID 42834204",
+  "FIRST_AUTHOR": "Pang K",
+  "_meta": {
+    "source_sheet": "Tools"
+  }
+}

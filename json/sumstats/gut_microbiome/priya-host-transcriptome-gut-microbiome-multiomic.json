@@ -10,10 +10,24 @@
   "DESCRIPTION": "Paired colonic mucosal RNA-seq and 16S gut microbiome data (208 sample pairs) across colorectal cancer, IBD, and IBS; machine-learning integration (sparse CCA, lasso) maps shared and disease-specific host gene–microbe associations—not SNP-based GWAS.",
   "URL": "https://www.nature.com/articles/s41564-022-01121-z",
   "PMID": 35577971,
-  "CITATION": "Priya S, Burns MB, Ward T, et al. (2022) Identification of shared and disease-specific host gene–microbiome associations across human diseases using multi-omic integration. Nat Microbiol, 7:780–795. doi:10.1038/s41564-022-01121-z. PMID 35577971",
+  "CITATION": "Priya S, Burns MB, Ward T, Mars RAT, ...&, Blekhman R. (2022) Identification of shared and disease-specific host gene-microbiome associations across human diseases using multi-omic integration. Nat Microbiol, 7 (6) 780-795. doi:10.1038/s41564-022-01121-z. PMID 35577971",
   "METAGENOME": "Gut mucosa (16S)",
   "TRANSCRIPTOME": "Colonic mucosa RNA-seq",
-  "TAGS": ["Multi-omics"],
+  "TAGS": [
+    "Multi-omics"
+  ],
+  "TITLE": "Identification of shared and disease-specific host gene-microbiome associations across human diseases using multi-omic integration.",
+  "ISO": "Nat Microbiol",
+  "JOURNAL": "Nature microbiology",
+  "YEAR": "2022",
+  "VOLUME": "7",
+  "ISSUE": "6",
+  "PAGE": "780-795",
+  "Authors": "Priya S,Burns MB,Ward T,Mars RAT,Adamowicz B,Lock EF,Kashyap PC,Knights D,Blekhman R",
+  "ABSTRACT": "While gut microbiome and host gene regulation independently contribute to gastrointestinal disorders, it is unclear how the two may interact to influence host pathophysiology. Here we developed a machine learning-based framework to jointly analyse paired host transcriptomic (n = 208) and gut microbiome (n = 208) profiles from colonic mucosal samples of patients with colorectal cancer, inflammatory bowel disease and irritable bowel syndrome. We identified associations between gut microbes and host genes that depict shared as well as disease-specific patterns. We found that a common set of host genes and pathways implicated in gastrointestinal inflammation, gut barrier protection and energy metabolism are associated with disease-specific gut microbes. Additionally, we also found that mucosal gut microbes that have been implicated in all three diseases, such as Streptococcus, are associated with different host pathways in each disease, suggesting that similar microbes can affect host pathophysiology in a disease-specific manner through regulation of different host genes. Our framework can be applied to other diseases for the identification of host gene-microbiome associations that may influence disease outcomes.",
+  "DOI": "10.1038/s41564-022-01121-z",
+  "PMC ID": "PMC9159953",
+  "FIRST_AUTHOR": "Priya S",
   "_meta": {
     "source_sheet": "Gut_microbiome"
   }

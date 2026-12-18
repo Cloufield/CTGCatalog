@@ -5,14 +5,18 @@
   "ISO": "Nat Hum Behav",
   "JOURNAL": "Nature human behaviour",
   "URL": "https://www.nature.com/nathumbehav/articles",
-  "ENTRY_COUNT": 1,
+  "ENTRY_COUNT": 4,
   "CITED_BY_SECTION": {
-    "Tools": 1
+    "Tools": 2,
+    "Sumstats": 2
   },
   "_meta": {
     "source_sheet": "Journals"
   },
   "EXAMPLE_ENTRIES": [
+    "Matoba N",
+    "Merino J",
+    "PIGEON",
     "Genomic-SEM"
   ]
 }

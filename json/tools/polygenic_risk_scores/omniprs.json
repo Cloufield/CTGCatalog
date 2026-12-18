@@ -1,0 +1,30 @@
+{
+  "NAME": "OmniPRS",
+  "PMID": 40239655,
+  "SECTION": "Tools",
+  "TOPIC": "Polygenic_risk_scores",
+  "ADDED": "2026-12",
+  "CATEGORY": "Single-trait",
+  "TYPE": "Tools",
+  "SHORT NAME": "OmniPRS",
+  "FULL NAME": "OmniPRS",
+  "KEYWORDS": "functional annotations, PRS, summary statistics",
+  "URL": "https://github.com/biostatShao/OmniPRS",
+  "DESCRIPTION": "OmniPRS is a scalable framework that integrates GWAS summary statistics with multiple tissue-specific and non-tissue-specific functional annotations, combining annotation-category-specific polygenic scores to improve genetic risk prediction.",
+  "TITLE": "Incorporating multiple functional annotations to improve polygenic risk prediction accuracy.",
+  "ISO": "Cell Genom",
+  "JOURNAL": "Cell genomics",
+  "YEAR": "2025",
+  "VOLUME": "5",
+  "ISSUE": "6",
+  "PAGE": "100850",
+  "Authors": "Shao Z,Tang W,Wu H,Kong Y,Hao X",
+  "ABSTRACT": "We present OmniPRS, a scalable biobank-scale framework that improves genetic risk prediction for complex traits by integrating genome-wide association study (GWAS) summary statistics and functional annotations. It employs a mixed model incorporating tissue-specific genetic variance components from annotations to re-estimate single-nucleotide polymorphism (SNP) effects and constructs tissue-specific polygenic risk scores (PRSs) and aggregates them into the final OmniPRS. Our experiments, encompassing 135 simulation scenarios and 11 representative traits, demonstrate that OmniPRS is flexible and robust, delivering efficient and accurate predictions comparable to ten leading PRS methods. For quantitative (binary) traits, OmniPRS achieved an average improvement of 52.31% (19.83%) versus the clumping and thresholding (C+T) method, 3.92% (1.31%) versus the annotation-integrated PRSs (LDpred-funct), and 8.44% (2.27%) versus the Bayesian-based PRSs (PRScs). Notably, it achieved 35× faster computation than the PRScs. This rapid, precise framework enables efficient polygenic risk scoring with multi-annotation integration for large-scale genomic studies.",
+  "DOI": "10.1016/j.xgen.2025.100850",
+  "PMC ID": "PMC12230236",
+  "CITATION": "Shao Z, Tang W, Wu H, Kong Y, ...&, Hao X. (2025) Incorporating multiple functional annotations to improve polygenic risk prediction accuracy. Cell Genom, 5 (6) 100850. doi:10.1016/j.xgen.2025.100850. PMID 40239655",
+  "FIRST_AUTHOR": "Shao Z",
+  "_meta": {
+    "source_sheet": "Tools"
+  }
+}

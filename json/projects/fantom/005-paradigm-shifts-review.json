@@ -16,8 +16,17 @@
     "Genomics"
   ],
   "PMID": 26253466,
-  "TITLE": "Paradigm shifts in genomics through the FANTOM projects",
+  "TITLE": "Paradigm shifts in genomics through the FANTOM projects.",
   "FIRST_AUTHOR": "de Hoon M",
-  "JOURNAL": "Mamm Genome",
-  "YEAR": 2015
+  "JOURNAL": "Mammalian genome : official journal of the International Mammalian Genome Society",
+  "YEAR": "2015",
+  "ISO": "Mamm Genome",
+  "VOLUME": "26",
+  "ISSUE": "9-10",
+  "PAGE": "391-402",
+  "Authors": "de Hoon M,Shin JW,Carninci P",
+  "ABSTRACT": "Big leaps in science happen when scientists from different backgrounds interact. In the past 15 years, the FANTOM Consortium has brought together scientists from different fields to analyze and interpret genomic data produced with novel technologies, including mouse full-length cDNAs and, more recently, expression profiling at single-nucleotide resolution by cap-analysis gene expression. The FANTOM Consortium has provided the most comprehensive mouse cDNA collection for functional studies and extensive maps of the human and mouse transcriptome comprising promoters, enhancers, as well as the network of their regulatory interactions. More importantly, serendipitous observations of the FANTOM dataset led us to realize that the mammalian genome is pervasively transcribed, even from retrotransposon elements, which were previously considered junk DNA. The majority of products from the mammalian genome are long non-coding RNAs (lncRNAs), including sense-antisense, intergenic, and enhancer RNAs. While the biological function has been elucidated for some lncRNAs, more than 98 % of them remain without a known function. We argue that large-scale studies are urgently needed to address the functional role of lncRNAs.",
+  "DOI": "10.1007/s00335-015-9593-8",
+  "PMC ID": "PMC4602071",
+  "CITATION": "de Hoon M, Shin JW, Carninci P. (2015) Paradigm shifts in genomics through the FANTOM projects. Mamm Genome, 26 (9-10) 391-402. doi:10.1007/s00335-015-9593-8. PMID 26253466"
 }

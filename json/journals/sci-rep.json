@@ -5,16 +5,19 @@
   "ISO": "Sci Rep",
   "JOURNAL": "Scientific reports",
   "URL": "http://www.nature.com/srep/index.html",
-  "ENTRY_COUNT": 3,
+  "ENTRY_COUNT": 5,
   "CITED_BY_SECTION": {
-    "Tools": 3
+    "Tools": 3,
+    "Sumstats": 2
   },
   "_meta": {
     "source_sheet": "Journals"
   },
   "EXAMPLE_ENTRIES": [
+    "KoreanChip",
+    "Oral microbiota GWAS (ADDITION-PRO)",
     "PES",
     "Porter",
-    "SOMAmer"
+    "SOMAscan (Candia et al. 2017)"
   ]
 }

@@ -16,8 +16,17 @@
     "Splicing"
   ],
   "PMID": 33526779,
-  "TITLE": "Identification and analysis of splicing quantitative trait loci across multiple tissues in the human genome",
+  "TITLE": "Identification and analysis of splicing quantitative trait loci across multiple tissues in the human genome.",
   "FIRST_AUTHOR": "Garrido-Martín D",
-  "JOURNAL": "Nat Commun",
-  "YEAR": 2021
+  "JOURNAL": "Nature communications",
+  "YEAR": "2021",
+  "ISO": "Nat Commun",
+  "VOLUME": "12",
+  "ISSUE": "1",
+  "PAGE": "727",
+  "Authors": "Garrido-Martín D,Borsari B,Calvo M,Reverter F,Guigó R",
+  "ABSTRACT": "Alternative splicing (AS) is a fundamental step in eukaryotic mRNA biogenesis. Here, we develop an efficient and reproducible pipeline for the discovery of genetic variants that affect AS (splicing QTLs, sQTLs). We use it to analyze the GTEx dataset, generating a comprehensive catalog of sQTLs in the human genome. Downstream analysis of this catalog provides insight into the mechanisms underlying splicing regulation. We report that a core set of sQTLs is shared across multiple tissues. sQTLs often target the global splicing pattern of genes, rather than individual splicing events. Many also affect the expression of the same or other genes, uncovering regulatory loci that act through different mechanisms. sQTLs tend to be located in post-transcriptionally spliced introns, which would function as hotspots for splicing regulation. While many variants affect splicing patterns by altering the sequence of splice sites, many more modify the binding sites of RNA-binding proteins. Genetic variants affecting splicing can have a stronger phenotypic impact than those affecting gene expression.",
+  "DOI": "10.1038/s41467-020-20578-2",
+  "PMC ID": "PMC7851174",
+  "CITATION": "Garrido-Martín D, Borsari B, Calvo M, Reverter F, ...&, Guigó R. (2021) Identification and analysis of splicing quantitative trait loci across multiple tissues in the human genome. Nat Commun, 12 (1) 727. doi:10.1038/s41467-020-20578-2. PMID 33526779"
 }

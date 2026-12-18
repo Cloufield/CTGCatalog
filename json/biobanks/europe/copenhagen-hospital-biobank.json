@@ -1,0 +1,31 @@
+{
+  "NAME": "Copenhagen Hospital Biobank",
+  "SHORT NAME": "CHB",
+  "SECTION": "Biobanks",
+  "TOPIC": "EUROPE",
+  "CONTINENT": "EUROPE",
+  "SAMPLE SIZE": "~327k genotyped",
+  "URL": "https://doi.org/10.1007/s10654-025-01239-4",
+  "DESCRIPTION": "Hospital-based Danish biobank that keeps leftover blood samples from patients, linked to the national health registers. Its chronic inflammatory disease cohort (CHB-CID) has 327,084 genotyped individuals; the IBD sub-cohort (CHB-CID:IBD, 2025 profile) includes 10,626 people with Crohn's disease or ulcerative colitis, with patients without IBD and Danish Blood Donor Study participants as controls. Recruitment and clinical updates are continuous.",
+  "PMID": 40488802,
+  "MAIN_ANCESTRY": "EUR",
+  "PARTICIPANTS": "Danish hospital patients and blood donors",
+  "RELATED_BIOBANK": "Danish Blood Donor Study",
+  "ADDED": "2026-12",
+  "TITLE": "Cohort profile: Copenhagen Hospital Biobank-chronic inflammatory disease-inflammatory bowel disease (CHB-CID:IBD) genetic cohort.",
+  "ISO": "Eur J Epidemiol",
+  "JOURNAL": "European journal of epidemiology",
+  "YEAR": "2025",
+  "VOLUME": "40",
+  "ISSUE": "6",
+  "PAGE": "721-734",
+  "Authors": "Darbani B,Brodersen T,Liljensøe A,Sørensen SB,Olsson-Svendsen JB,Buil A,Kamal A,Schork AJ,Poulsen A,Kjerulff BD,Aagaard B,Lund BØ,Rittig CS,Mikkelsen C,Larsen DM,Westergaard D,Rudbeck-Resdal D,Mikkelsen DH,Randers E,Schiødt FV,Hoffmann HJ,Jørgensen IF,Brandslund I,Brodersen JB,von Stemann JH,Bay JT,Nissen J,Sørensen J,Boldsen JK,Dowsett J,Gladov J,Banasik K,Kaspersen KA,Carlsen K,Dinh KM,Kellermann L,Christoffersen LAN,Quinn LJE,Thørner LW,Larsen L,Aamann L,Andersen MR,Didriksen M,Alexandraki MJ,Thomsen MK,Julsgaard M,Nyegaard M,Schwinn M,Topholm-Bruun M,Leite MN,Halling ML,Pedersen N,Bonderup OK,Rohde PD,Ovesen PD,Dessau RB,Saboori S,Holm-Christensen S,Bank S,Mikkelsen S,Hansen TF,Werge T,Qvist N,Sørensen E,Burisch J,Hetland ML,Glintborg B,Erikstrup C,Brunak S,Ullum H,Ostrowski SR,Pedersen OBV,Andersen V",
+  "ABSTRACT": "The Copenhagen Hospital Biobank-chronic inflammatory disease-inflammatory bowel disease (CHB-CID: IBD) cohort contributes to genetic research in inflammatory bowel disease, including Crohn's disease and ulcerative colitis. Of the 327,084 enrolled and genotyped individuals in the cohort, 10,626 have been diagnosed with IBD as of May 2023. The CHB-CID: IBD cohort includes both patients without IBD and healthy blood donors as control groups. Clinical data is collected from Danish registries and patient records, including details on hospital contacts, co-morbidities, medication, surgical procedures, and laboratory investigations. The cohort features a wide age range (> 18 years), extensive population coverage representative of Danish adults, and validated IBD diagnoses. Finally, the cohort benefits from continuous recruitment and regular updates of clinical information. The aim is to enhance IBD management and ultimately improve patients' quality of life.",
+  "DOI": "10.1007/s10654-025-01239-4",
+  "PMC ID": "PMC12263709",
+  "CITATION": "Darbani B, Brodersen T, Liljensøe A, Sørensen SB, ...&, Andersen V. (2025) Cohort profile: Copenhagen Hospital Biobank-chronic inflammatory disease-inflammatory bowel disease (CHB-CID:IBD) genetic cohort. Eur J Epidemiol, 40 (6) 721-734. doi:10.1007/s10654-025-01239-4. PMID 40488802",
+  "FIRST_AUTHOR": "Darbani B",
+  "_meta": {
+    "source_sheet": "Biobanks"
+  }
+}

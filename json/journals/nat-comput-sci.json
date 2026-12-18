@@ -1,19 +1,22 @@
 {
-  "NAME": "Nature computational science",
+  "NAME": "Nature Computational Science",
   "SECTION": "Journals",
   "TOPIC": "Index",
   "ISO": "Nat Comput Sci",
-  "JOURNAL": "Nature computational science",
+  "JOURNAL": "Nature Computational Science",
   "URL": "https://www.nature.com/natcomputsci",
-  "ENTRY_COUNT": 2,
+  "ENTRY_COUNT": 4,
   "CITED_BY_SECTION": {
-    "Tools": 2
+    "Tools": 3,
+    "AI": 1
   },
   "_meta": {
     "source_sheet": "Journals"
   },
   "EXAMPLE_ENTRIES": [
+    "SciToolAgent",
     "MultiSTAAR",
+    "SAGELD",
     "RESHAPE"
   ]
 }

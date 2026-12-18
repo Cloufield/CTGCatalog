@@ -7,7 +7,7 @@
   "SHORT NAME": "Virtual Lab",
   "FULL NAME": "Virtual Lab - AI Agent Teams for Scientific Discovery",
   "PMID": 40730228,
-  "PMC ID": "PMC9707800",
+  "PMC ID": "",
   "DOI": "10.1038/s41586-025-09442-9",
   "URL": "https://github.com/kyle-swanson/virtual-lab",
   "DESCRIPTION": "The Virtual Lab is an AI agent framework that uses LLM-powered researchers in a simulated laboratory environment to collaboratively design and test scientific hypotheses. It was demonstrated by successfully designing new SARS-CoV-2 nanobodies, with AI agents specializing in different scientific roles working together to propose, evaluate, and refine experimental designs.",
@@ -29,13 +29,14 @@
   "ISSUE": "8085",
   "PAGE": "716-723",
   "Authors": "Swanson K,Wu W,Bulaong NL,Pak JE,Zou J",
-  "ABSTRACT": "Science frequently benefits from teams of interdisciplinary researchers, but many scientists do not have easy access to experts from multiple fields. Although large language models (LLMs) have shown an impressive ability to aid researchers across diverse domains, their uses have been largely limited to answering specific scientific questions rather than performing open-ended research. Here we expand the capabilities of LLMs for science by introducing the Virtual Lab, a framework where LLM-powered AI agents collaborate in a simulated laboratory to design and test scientific hypotheses. The Virtual Lab successfully designed new SARS-CoV-2 nanobodies, demonstrating the potential of multi-agent AI systems for open-ended scientific discovery.",
+  "ABSTRACT": "Science frequently benefits from teams of interdisciplinary researchers1-3, but many scientists do not have easy access to experts from multiple fields4,5. Although large language models (LLMs) have shown an impressive ability to aid researchers across diverse domains, their uses have been largely limited to answering specific scientific questions rather than performing open-ended research6-11. Here we expand the capabilities of LLMs for science by introducing the Virtual Lab, an artificial intelligence (AI)-human research collaboration to perform sophisticated, interdisciplinary science research. The Virtual Lab consists of an LLM Principal Investigator agent guiding a team of LLM scientist agents through a series of research meetings, with a human researcher providing high-level feedback. We applied the Virtual Lab to design nanobody binders to recent variants of SARS-CoV-2. The Virtual Lab created a novel computational nanobody design pipeline that incorporates the protein language model ESM, the protein folding model AlphaFold-Multimer and the computational biology software Rosetta and designed 92 new nanobodies. Experimental validation reveals a range of functional nanobodies with promising binding profiles across SARS-CoV-2 variants. In particular, two new nanobodies exhibit improved binding to the recent JN.1 or KP.3 variants12,13 while maintaining strong binding to the ancestral viral spike protein, suggesting that these are suitable candidates for further investigation. This work demonstrates how the Virtual Lab can rapidly make an impactful, real-world scientific discovery.",
   "FIRST_AUTHOR": "Swanson K",
-  "_meta": {
-    "source_sheet": "AI"
-  },
   "CATEGORY": "Hypothesis generation",
   "GWAS_LINK": [
     "automation"
-  ]
+  ],
+  "CITATION": "Swanson K, Wu W, Bulaong NL, Pak JE, ...&, Zou J. (2025) The Virtual Lab of AI agents designs new SARS-CoV-2 nanobodies. Nature, 646 (8085) 716-723. doi:10.1038/s41586-025-09442-9. PMID 40730228",
+  "_meta": {
+    "source_sheet": "AI"
+  }
 }

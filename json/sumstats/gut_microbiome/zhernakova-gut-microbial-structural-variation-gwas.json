@@ -12,9 +12,23 @@
   "DESCRIPTION": "Meta-analysis of genome-wide associations between host genotypes and gut microbial structural variants (deletion dSVs and variable vSVs) from metagenomes in four Dutch cohorts (n = 9,015), with replication in Tanzania (n = 279). After frequency filters, GWAS used 3,552 common SV phenotypes aggregated across 49 bacterial species with sufficient metagenomic coverage. Highlights ABO/FUT2–GalNAc pathways and Faecalibacterium prausnitzii SVs.",
   "URL": "https://www.nature.com/articles/s41586-023-06893-w",
   "PMID": 38172637,
-  "CITATION": "Zhernakova DV, Wang D, Liu L, et al. (2024) Host genetic regulation of human gut microbial structural variation. Nature, 625:813–821. doi:10.1038/s41586-023-06893-w. PMID 38172637",
+  "CITATION": "Zhernakova DV, Wang D, Liu L, Andreu-Sánchez S, ...&, Fu J. (2024) Host genetic regulation of human gut microbial structural variation. Nature, 625 (7996) 813-821. doi:10.1038/s41586-023-06893-w. PMID 38172637",
   "METAGENOME": "Gut bacteria (metagenomic SVs)",
-  "TAGS": ["GWAS"],
+  "TAGS": [
+    "GWAS"
+  ],
+  "TITLE": "Host genetic regulation of human gut microbial structural variation.",
+  "ISO": "Nature",
+  "JOURNAL": "Nature",
+  "YEAR": "2024",
+  "VOLUME": "625",
+  "ISSUE": "7996",
+  "PAGE": "813-821",
+  "Authors": "Zhernakova DV,Wang D,Liu L,Andreu-Sánchez S,Zhang Y,Ruiz-Moreno AJ,Peng H,Plomp N,Del Castillo-Izquierdo Á,Gacesa R,Lopera-Maya EA,Temba GS,Kullaya VI,van Leeuwen SS,Lifelines Cohort Study,Xavier RJ,de Mast Q,Joosten LAB,Riksen NP,Rutten JHW,Netea MG,Sanna S,Wijmenga C,Weersma RK,Zhernakova A,Harmsen HJM,Fu J",
+  "ABSTRACT": "Although the impact of host genetics on gut microbial diversity and the abundance of specific taxa is well established1-6, little is known about how host genetics regulates the genetic diversity of gut microorganisms. Here we conducted a meta-analysis of associations between human genetic variation and gut microbial structural variation in 9,015 individuals from four Dutch cohorts. Strikingly, the presence rate of a structural variation segment in Faecalibacterium prausnitzii that harbours an N-acetylgalactosamine (GalNAc) utilization gene cluster is higher in individuals who secrete the type A oligosaccharide antigen terminating in GalNAc, a feature that is jointly determined by human ABO and FUT2 genotypes, and we could replicate this association in a Tanzanian cohort. In vitro experiments demonstrated that GalNAc can be used as the sole carbohydrate source for F. prausnitzii strains that carry the GalNAc-metabolizing pathway. Further in silico and in vitro studies demonstrated that other ABO-associated species can also utilize GalNAc, particularly Collinsella aerofaciens. The GalNAc utilization genes are also associated with the host's cardiometabolic health, particularly in individuals with mucosal A-antigen. Together, the findings of our study demonstrate that genetic associations across the human genome and bacterial metagenome can provide functional insights into the reciprocal host-microbiome relationship.",
+  "DOI": "10.1038/s41586-023-06893-w",
+  "PMC ID": "PMC10808065",
+  "FIRST_AUTHOR": "Zhernakova DV",
   "_meta": {
     "source_sheet": "Gut_microbiome"
   }

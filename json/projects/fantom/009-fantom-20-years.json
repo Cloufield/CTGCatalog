@@ -17,8 +17,17 @@
     "lncRNA"
   ],
   "PMID": 33211864,
-  "TITLE": "FANTOM enters 20th year: expansion of transcriptomic atlases and functional annotation of non-coding RNAs",
+  "TITLE": "FANTOM enters 20th year: expansion of transcriptomic atlases and functional annotation of non-coding RNAs.",
   "FIRST_AUTHOR": "Abugessaisa I",
-  "JOURNAL": "Nucleic Acids Res",
-  "YEAR": 2020
+  "JOURNAL": "Nucleic acids research",
+  "YEAR": "2021",
+  "ISO": "Nucleic Acids Res",
+  "VOLUME": "49",
+  "ISSUE": "D1",
+  "PAGE": "D892-D898",
+  "Authors": "Abugessaisa I,Ramilowski JA,Lizio M,Severin J,Hasegawa A,Harshbarger J,Kondo A,Noguchi S,Yip CW,Ooi JLC,Tagami M,Hori F,Agrawal S,Hon CC,Cardon M,Ikeda S,Ono H,Bono H,Kato M,Hashimoto K,Bonetti A,Kato M,Kobayashi N,Shin J,de Hoon M,Hayashizaki Y,Carninci P,Kawaji H,Kasukawa T",
+  "ABSTRACT": "The Functional ANnoTation Of the Mammalian genome (FANTOM) Consortium has continued to provide extensive resources in the pursuit of understanding the transcriptome, and transcriptional regulation, of mammalian genomes for the last 20 years. To share these resources with the research community, the FANTOM web-interfaces and databases are being regularly updated, enhanced and expanded with new data types. In recent years, the FANTOM Consortium's efforts have been mainly focused on creating new non-coding RNA datasets and resources. The existing FANTOM5 human and mouse miRNA atlas was supplemented with rat, dog, and chicken datasets. The sixth (latest) edition of the FANTOM project was launched to assess the function of human long non-coding RNAs (lncRNAs). From its creation until 2020, FANTOM6 has contributed to the research community a large dataset generated from the knock-down of 285 lncRNAs in human dermal fibroblasts; this is followed with extensive expression profiling and cellular phenotyping. Other updates to the FANTOM resource includes the reprocessing of the miRNA and promoter atlases of human, mouse and chicken with the latest reference genome assemblies. To facilitate the use and accessibility of all above resources we further enhanced FANTOM data viewers and web interfaces. The updated FANTOM web resource is publicly available at https://fantom.gsc.riken.jp/.",
+  "DOI": "10.1093/nar/gkaa1054",
+  "PMC ID": "PMC7779024",
+  "CITATION": "Abugessaisa I, Ramilowski JA, Lizio M, Severin J, ...&, Kasukawa T. (2021) FANTOM enters 20th year: expansion of transcriptomic atlases and functional annotation of non-coding RNAs. Nucleic Acids Res, 49 (D1) D892-D898. doi:10.1093/nar/gkaa1054. PMID 33211864"
 }

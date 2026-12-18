@@ -1,0 +1,30 @@
+{
+  "NAME": "SIQReg",
+  "PMID": 43058210,
+  "SECTION": "Tools",
+  "TOPIC": "Association_tests",
+  "ADDED": "2026-12",
+  "CATEGORY": "Single variant association tests",
+  "TYPE": "Tools",
+  "SHORT NAME": "SIQReg",
+  "FULL NAME": "SIQReg",
+  "KEYWORDS": "phenotype transformation, quantile regression, scale, vQTL, biobank",
+  "URL": "https://github.com/zhenhong7/SIQReg",
+  "DESCRIPTION": "SIQReg learns a data-driven phenotype scale (Box-Cox family) by minimizing heterogeneity across phenotype quantiles; analysing traits on the optimized scale reduces spurious non-additive signals (e.g. vQTLs, GxE) and increases GWAS loci and TWAS genes in biobanks.",
+  "TITLE": "Optimizing phenotype scale improves genetic analyses in large-scale biobanks.",
+  "ISO": "Nat Genet",
+  "JOURNAL": "Nature genetics",
+  "YEAR": "2026",
+  "VOLUME": "58",
+  "ISSUE": "12",
+  "PAGE": "3168-3177",
+  "Authors": "Huang Z,Costantino M,Dahl A",
+  "ABSTRACT": "Large-scale biobanks have enabled increasingly complicated genetic analyses across thousands of phenotypes. However, studies rarely consider the appropriateness of the phenotype scale, which can drastically affect inference on genetic architecture. Here we introduce SIQReg, which learns a data-driven phenotype scale by minimizing heterogeneity across phenotype quantiles. Across 25 UK Biobank complex traits, SIQReg rejects the default scale for 24. Generally, SIQReg scales lie between default and logarithmic, indicating that traits are neither purely additive nor purely multiplicative. SIQReg improves both nonadditive and additive genetic analyses. It eliminates most nonadditive signals, including 97% of variance quantitative trait loci, indicating that they may be scale-induced, while preserving biologically plausible nonadditive signals. It simultaneously improves power for additive signals, increasing identification of genome-wide association loci and transcriptome-wide association genes by 11% and 13%, respectively, improving polygenic prediction accuracy by 10%, and identifying 50% more high-risk individuals. These gains are replicated across ancestry groups. Our results establish SIQReg as a principled phenotype scale transformation approach that improves genetic analyses of complex traits.",
+  "DOI": "10.1038/s41588-026-02826-1",
+  "PMC ID": "PMC13851597",
+  "CITATION": "Huang Z, Costantino M, Dahl A. (2026) Optimizing phenotype scale improves genetic analyses in large-scale biobanks. Nat Genet, 58 (12) 3168-3177. doi:10.1038/s41588-026-02826-1. PMID 43058210",
+  "FIRST_AUTHOR": "Huang Z",
+  "_meta": {
+    "source_sheet": "Tools"
+  }
+}

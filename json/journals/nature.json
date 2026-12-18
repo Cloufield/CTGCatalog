@@ -5,20 +5,22 @@
   "ISO": "Nature",
   "JOURNAL": "Nature",
   "URL": "http://www.nature.com/nature",
-  "ENTRY_COUNT": 41,
+  "ENTRY_COUNT": 67,
   "CITED_BY_SECTION": {
-    "Tools": 9,
-    "Sumstats": 21,
-    "References": 11
+    "Tools": 10,
+    "Sumstats": 29,
+    "References": 9,
+    "Biobanks": 1,
+    "AI": 18
   },
   "_meta": {
     "source_sheet": "Journals"
   },
   "EXAMPLE_ENTRIES": [
-    "ROADMAP 2015",
-    "AlphaFold 2",
-    "AlphaFold 3",
-    "AlphaFold",
-    "EVE"
+    "AI Scientist",
+    "Co-Scientist",
+    "DeepRare",
+    "MIRA",
+    "Paper2Agent"
   ]
 }

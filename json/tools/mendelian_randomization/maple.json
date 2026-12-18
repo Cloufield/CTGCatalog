@@ -1,0 +1,30 @@
+{
+  "NAME": "MAPLE",
+  "PMID": 40645184,
+  "SECTION": "Tools",
+  "TOPIC": "Mendelian_randomization",
+  "ADDED": "2026-12",
+  "CATEGORY": "Tools",
+  "TYPE": "Tools",
+  "SHORT NAME": "MAPLE",
+  "FULL NAME": "MAPLE",
+  "KEYWORDS": "MR, sample structure, sample overlap, pleiotropy, correlated instruments",
+  "URL": "https://github.com/yuanzhongshang/MAPLE",
+  "DESCRIPTION": "MAPLE is a summary-statistics MR method using correlated SNPs that self-adaptively accounts for sample structure (e.g. sample overlap, population stratification) and multiple correlated and uncorrelated pleiotropic effects, with a scalable sampling-based algorithm for calibrated p-values.",
+  "TITLE": "Efficient Mendelian randomization analysis with self-adaptive determination of sample structure and multiple pleiotropic effects.",
+  "ISO": "Am J Hum Genet",
+  "JOURNAL": "American journal of human genetics",
+  "YEAR": "2025",
+  "VOLUME": "112",
+  "ISSUE": "8",
+  "PAGE": "1962-1978",
+  "Authors": "Zhang L,Liu L,Ji J,Yan R,Guo P,Gong W,Xue F,Zhou X,Yuan Z",
+  "ABSTRACT": "Mendelian randomization (MR) has emerged as a highly valuable tool for inferring the causal effects of exposures on outcomes in observational studies using genetic variants, typically single-nucleotide polymorphisms (SNPs), as instrumental variables (IVs). Standard MR typically involves three steps: inputs of genome-wide association studies (GWASs) for both exposure and outcome, determination of IVs, and inference of causal effects. However, existing methods fail to simultaneously account for characteristics of GWAS data, uncertainty surrounding the validity of SNPs as IVs, and efficiency of estimating and testing the causal effect. Here, we developed MR method with self-adaptive determination of sample structure and multiple pleiotropic effects (MAPLE), a method for effective MR analysis. MAPLE utilizes correlated SNPs, self-adaptively accounts for the sample structure and the uncertainty that these correlated SNPs may exhibit multiple pleiotropic effects, and relies on a maximum-likelihood framework to infer the causal effects and obtain calibrated p values. We illustrate the advantage of MAPLE through comprehensively realistic simulations, where MAPLE, compared with another eight MR methods, shows calibrated type I error control and reduces false positives while being more powerful. In three types of lipid-trait-centric MR analyses in UK Biobank, MAPLE produces the most accurate causal-effect estimates in positive-control analyses evaluating the causal effect of each lipid trait on itself; reduces the false positives by 12.5% on average compared with existing methods in negative-control analyses investigating the causal effects of lipid traits on hair color and skin color; and highlights the causal effects of physical activity, alcohol, and smoking on lipid profiles in factor-screening analyses involving 412 trait pairs.",
+  "DOI": "10.1016/j.ajhg.2025.06.002",
+  "PMC ID": "PMC12414679",
+  "CITATION": "Zhang L, Liu L, Ji J, Yan R, ...&, Yuan Z. (2025) Efficient Mendelian randomization analysis with self-adaptive determination of sample structure and multiple pleiotropic effects. Am J Hum Genet, 112 (8) 1962-1978. doi:10.1016/j.ajhg.2025.06.002. PMID 40645184",
+  "FIRST_AUTHOR": "Zhang L",
+  "_meta": {
+    "source_sheet": "Tools"
+  }
+}

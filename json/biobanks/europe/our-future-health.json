@@ -1,0 +1,30 @@
+{
+  "NAME": "Our Future Health",
+  "SHORT NAME": "OFH",
+  "SECTION": "Biobanks",
+  "TOPIC": "EUROPE",
+  "CONTINENT": "EUROPE",
+  "SAMPLE SIZE": "~1.4M full participants (target 5M)",
+  "URL": "https://ourfuturehealth.org.uk/ https://research.ourfuturehealth.org.uk/",
+  "DESCRIPTION": "UK-wide prospective cohort that opened recruitment in October 2022, aiming for 5 million adults aged 18 and over. As of June 2025, 2.46 million people had consented and 1.42 million were full participants with questionnaire data and a usable blood sample. Participants are genotyped on a custom Illumina Infinium array of about 700,000 variants (Excalibur), and genetic data for more than 650,000 participants are available. Data are linked to NHS health records. Over 600,000 participants are aged 18–40, a group under-represented in earlier biobanks. Proteomics, whole-genome sequencing and methylation are planned. Approved researchers access data in a trusted research environment.",
+  "PMID": 41092131,
+  "MAIN_ANCESTRY": "EUR,SAS,AFR",
+  "PARTICIPANTS": "UK adults aged 18+ (national volunteer cohort)",
+  "ADDED": "2026-12",
+  "TITLE": "Cohort Profile: Our Future Health.",
+  "ISO": "Int J Epidemiol",
+  "JOURNAL": "International journal of epidemiology",
+  "YEAR": "2025",
+  "VOLUME": "54",
+  "ISSUE": "6",
+  "PAGE": "",
+  "Authors": "Cook MB,Adams N,Adjetey A,Arathimos R,Balabanovic M,Blackwood R,Booth A,Cairns BJ,Connell A,Ellis S,Elsworth B,Evans K,Forman A,Gradovich E,Gretton C,Grimm F,Hunter DJ,Lipinski K,Lord J,Luff J,Maleady-Crowe F,Moran R,North S,Peel A,van der Plaat D,Purves K,Reddington F,Roddam A,Sanderson SC,Sprosen T,Steventon A,Turnbull I,Vestesson E,Ali R",
+  "ABSTRACT": "",
+  "DOI": "10.1093/ije/dyaf171",
+  "PMC ID": "PMC12527338",
+  "CITATION": "Cook MB, Adams N, Adjetey A, Arathimos R, ...&, Ali R. (2025) Cohort Profile: Our Future Health. Int J Epidemiol, 54 (6) . doi:10.1093/ije/dyaf171. PMID 41092131",
+  "FIRST_AUTHOR": "Cook MB",
+  "_meta": {
+    "source_sheet": "Biobanks"
+  }
+}

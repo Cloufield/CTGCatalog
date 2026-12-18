@@ -1,0 +1,30 @@
+{
+  "NAME": "Mexican Biobank",
+  "SHORT NAME": "MXB",
+  "SECTION": "Biobanks",
+  "TOPIC": "AMERICA",
+  "CONTINENT": "AMERICA",
+  "SAMPLE SIZE": "~6k",
+  "URL": "https://doi.org/10.1038/s41586-023-06560-0",
+  "DESCRIPTION": "Nationwide genomic biobank of 6,057 individuals from 898 rural and urban localities in all 32 states of Mexico, built on the National Health Survey (ENSA 2000) samples and genotyped at about 1.8 million markers, with biomarker and lifestyle data. It resolves fine-scale Indigenous ancestry (e.g. Nahua, Zapotec, Maya) and supports GWAS of complex traits in admixed populations. A 2026 Nature Medicine follow-up released MexVar, a public browser of 42,769 clinically relevant and pharmacogenomic variants with regional and local-ancestry frequencies (PMID 41566040).",
+  "PMID": 37821706,
+  "MAIN_ANCESTRY": "AMR",
+  "PARTICIPANTS": "Mexican adults from all 32 states (national health survey)",
+  "ADDED": "2026-12",
+  "TITLE": "Mexican Biobank advances population and medical genomics of diverse ancestries.",
+  "ISO": "Nature",
+  "JOURNAL": "Nature",
+  "YEAR": "2023",
+  "VOLUME": "622",
+  "ISSUE": "7984",
+  "PAGE": "775-783",
+  "Authors": "Sohail M,Palma-Martínez MJ,Chong AY,Quinto-Cortés CD,Barberena-Jonas C,Medina-Muñoz SG,Ragsdale A,Delgado-Sánchez G,Cruz-Hervert LP,Ferreyra-Reyes L,Ferreira-Guerrero E,Mongua-Rodríguez N,Canizales-Quintero S,Jimenez-Kaufmann A,Moreno-Macías H,Aguilar-Salinas CA,Auckland K,Cortés A,Acuña-Alonzo V,Gignoux CR,Wojcik GL,Ioannidis AG,Fernández-Valverde SL,Hill AVS,Tusié-Luna MT,Mentzer AJ,Novembre J,García-García L,Moreno-Estrada A",
+  "ABSTRACT": "Latin America continues to be severely underrepresented in genomics research, and fine-scale genetic histories and complex trait architectures remain hidden owing to insufficient data1. To fill this gap, the Mexican Biobank project genotyped 6,057 individuals from 898 rural and urban localities across all 32 states in Mexico at a resolution of 1.8 million genome-wide markers with linked complex trait and disease information creating a valuable nationwide genotype-phenotype database. Here, using ancestry deconvolution and inference of identity-by-descent segments, we inferred ancestral population sizes across Mesoamerican regions over time, unravelling Indigenous, colonial and postcolonial demographic dynamics2-6. We observed variation in runs of homozygosity among genomic regions with different ancestries reflecting distinct demographic histories and, in turn, different distributions of rare deleterious variants. We conducted genome-wide association studies (GWAS) for 22 complex traits and found that several traits are better predicted using the Mexican Biobank GWAS compared to the UK Biobank GWAS7,8. We identified genetic and environmental factors associating with trait variation, such as the length of the genome in runs of homozygosity as a predictor for body mass index, triglycerides, glucose and height. This study provides insights into the genetic histories of individuals in Mexico and dissects their complex trait architectures, both crucial for making precision and preventive medicine initiatives accessible worldwide.",
+  "DOI": "10.1038/s41586-023-06560-0",
+  "PMC ID": "PMC10600006",
+  "CITATION": "Sohail M, Palma-Martínez MJ, Chong AY, Quinto-Cortés CD, ...&, Moreno-Estrada A. (2023) Mexican Biobank advances population and medical genomics of diverse ancestries. Nature, 622 (7984) 775-783. doi:10.1038/s41586-023-06560-0. PMID 37821706",
+  "FIRST_AUTHOR": "Sohail M",
+  "_meta": {
+    "source_sheet": "Biobanks"
+  }
+}

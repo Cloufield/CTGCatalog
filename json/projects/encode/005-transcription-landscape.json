@@ -16,8 +16,17 @@
     "RNA-seq"
   ],
   "PMID": 22955620,
-  "TITLE": "Landscape of transcription in human cells",
+  "TITLE": "Landscape of transcription in human cells.",
   "FIRST_AUTHOR": "Djebali S",
   "JOURNAL": "Nature",
-  "YEAR": 2012
+  "YEAR": "2012",
+  "ISO": "Nature",
+  "VOLUME": "489",
+  "ISSUE": "7414",
+  "PAGE": "101-8",
+  "Authors": "Djebali S,Davis CA,Merkel A,Dobin A,Lassmann T,Mortazavi A,Tanzer A,Lagarde J,Lin W,Schlesinger F,Xue C,Marinov GK,Khatun J,Williams BA,Zaleski C,Rozowsky J,Röder M,Kokocinski F,Abdelhamid RF,Alioto T,Antoshechkin I,Baer MT,Bar NS,Batut P,Bell K,Bell I,Chakrabortty S,Chen X,Chrast J,Curado J,Derrien T,Drenkow J,Dumais E,Dumais J,Duttagupta R,Falconnet E,Fastuca M,Fejes-Toth K,Ferreira P,Foissac S,Fullwood MJ,Gao H,Gonzalez D,Gordon A,Gunawardena H,Howald C,Jha S,Johnson R,Kapranov P,King B,Kingswood C,Luo OJ,Park E,Persaud K,Preall JB,Ribeca P,Risk B,Robyr D,Sammeth M,Schaffer L,See LH,Shahab A,Skancke J,Suzuki AM,Takahashi H,Tilgner H,Trout D,Walters N,Wang H,Wrobel J,Yu Y,Ruan X,Hayashizaki Y,Harrow J,Gerstein M,Hubbard T,Reymond A,Antonarakis SE,Hannon G,Giddings MC,Ruan Y,Wold B,Carninci P,Guigó R,Gingeras TR",
+  "ABSTRACT": "Eukaryotic cells make many types of primary and processed RNAs that are found either in specific subcellular compartments or throughout the cells. A complete catalogue of these RNAs is not yet available and their characteristic subcellular localizations are also poorly understood. Because RNA represents the direct output of the genetic information encoded by genomes and a significant proportion of a cell's regulatory capabilities are focused on its synthesis, processing, transport, modification and translation, the generation of such a catalogue is crucial for understanding genome function. Here we report evidence that three-quarters of the human genome is capable of being transcribed, as well as observations about the range and levels of expression, localization, processing fates, regulatory regions and modifications of almost all currently annotated and thousands of previously unannotated RNAs. These observations, taken together, prompt a redefinition of the concept of a gene.",
+  "DOI": "10.1038/nature11233",
+  "PMC ID": "PMC3684276",
+  "CITATION": "Djebali S, Davis CA, Merkel A, Dobin A, ...&, Gingeras TR. (2012) Landscape of transcription in human cells. Nature, 489 (7414) 101-8. doi:10.1038/nature11233. PMID 22955620"
 }

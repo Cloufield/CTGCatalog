@@ -1,0 +1,30 @@
+{
+  "NAME": "Tractor",
+  "PMID": 33462486,
+  "SECTION": "Tools",
+  "TOPIC": "Association_tests",
+  "ADDED": "2026-12",
+  "CATEGORY": "Single variant association tests",
+  "TYPE": "Tools",
+  "SHORT NAME": "Tractor",
+  "FULL NAME": "Tractor",
+  "KEYWORDS": "local ancestry, admixed populations, ancestry-specific effect sizes",
+  "URL": "https://github.com/Atkinson-Lab/Tractor",
+  "DESCRIPTION": "Tractor is a local-ancestry-aware GWAS framework for admixed individuals that deconvolves genotypes into ancestry-specific tracts and estimates ancestry-specific effect sizes, improving power and resolution in admixed cohorts.",
+  "TITLE": "Tractor uses local ancestry to enable the inclusion of admixed individuals in GWAS and to boost power.",
+  "ISO": "Nat Genet",
+  "JOURNAL": "Nature genetics",
+  "YEAR": "2021",
+  "VOLUME": "53",
+  "ISSUE": "2",
+  "PAGE": "195-204",
+  "Authors": "Atkinson EG,Maihofer AX,Kanai M,Martin AR,Karczewski KJ,Santoro ML,Ulirsch JC,Kamatani Y,Okada Y,Finucane HK,Koenen KC,Nievergelt CM,Daly MJ,Neale BM",
+  "ABSTRACT": "Admixed populations are routinely excluded from genomic studies due to concerns over population structure. Here, we present a statistical framework and software package, Tractor, to facilitate the inclusion of admixed individuals in association studies by leveraging local ancestry. We test Tractor with simulated and empirical two-way admixed African-European cohorts. Tractor generates accurate ancestry-specific effect-size estimates and P values, can boost genome-wide association study (GWAS) power and improves the resolution of association signals. Using a local ancestry-aware regression model, we replicate known hits for blood lipids, discover novel hits missed by standard GWAS and localize signals closer to putative causal variants.",
+  "DOI": "10.1038/s41588-020-00766-y",
+  "PMC ID": "PMC7867648",
+  "CITATION": "Atkinson EG, Maihofer AX, Kanai M, Martin AR, ...&, Neale BM. (2021) Tractor uses local ancestry to enable the inclusion of admixed individuals in GWAS and to boost power. Nat Genet, 53 (2) 195-204. doi:10.1038/s41588-020-00766-y. PMID 33462486",
+  "FIRST_AUTHOR": "Atkinson EG",
+  "_meta": {
+    "source_sheet": "Tools"
+  }
+}

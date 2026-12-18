@@ -1,0 +1,30 @@
+{
+  "NAME": "Zhejiang Healthy Aging Cohort Study",
+  "SHORT NAME": "ZHACS",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "SAMPLE SIZE": "~17k",
+  "URL": "https://doi.org/10.1093/ije/dyag050",
+  "DESCRIPTION": "Open, representative cohort of adults aged 60 and over in Zhejiang Province, eastern China, started in 2014 and run by Zhejiang CDC. 17,317 people were enrolled in three phases (2014–2015, 2018, 2021) across 12 sites, with repeated surveys of health, function and cognition. Blood samples are banked, and the profile reports biological and genetic data collection; the genotyping platform is not described. Access is by contacting the study team.",
+  "PMID": 41955495,
+  "MAIN_ANCESTRY": "EAS",
+  "PARTICIPANTS": "Older adults (60+) in Zhejiang, China",
+  "ADDED": "2026-12",
+  "TITLE": "Cohort profile: Zhejiang Healthy Aging Cohort Study (ZHACS).",
+  "ISO": "Int J Epidemiol",
+  "JOURNAL": "International journal of epidemiology",
+  "YEAR": "2026",
+  "VOLUME": "55",
+  "ISSUE": "2",
+  "PAGE": "",
+  "Authors": "Gu X,Wu C,Zhang T,Xu L,Li F,Zhai Y,Wang X,Wu M,Xiao Y,He F,Lin J",
+  "ABSTRACT": "",
+  "DOI": "10.1093/ije/dyag050",
+  "PMC ID": "PMC13069897",
+  "CITATION": "Gu X, Wu C, Zhang T, Xu L, ...&, Lin J. (2026) Cohort profile: Zhejiang Healthy Aging Cohort Study (ZHACS). Int J Epidemiol, 55 (2) . doi:10.1093/ije/dyag050. PMID 41955495",
+  "FIRST_AUTHOR": "Gu X",
+  "_meta": {
+    "source_sheet": "Biobanks"
+  }
+}

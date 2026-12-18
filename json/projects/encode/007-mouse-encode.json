@@ -16,8 +16,17 @@
     "Comparative Genomics"
   ],
   "PMID": 25409824,
-  "TITLE": "A comparative encyclopedia of DNA elements in the mouse genome",
+  "TITLE": "A comparative encyclopedia of DNA elements in the mouse genome.",
   "FIRST_AUTHOR": "Yue F",
   "JOURNAL": "Nature",
-  "YEAR": 2014
+  "YEAR": "2014",
+  "ISO": "Nature",
+  "VOLUME": "515",
+  "ISSUE": "7527",
+  "PAGE": "355-64",
+  "Authors": "Yue F,Cheng Y,Breschi A,Vierstra J,Wu W,Ryba T,Sandstrom R,Ma Z,Davis C,Pope BD,Shen Y,Pervouchine DD,Djebali S,Thurman RE,Kaul R,Rynes E,Kirilusha A,Marinov GK,Williams BA,Trout D,Amrhein H,Fisher-Aylor K,Antoshechkin I,DeSalvo G,See LH,Fastuca M,Drenkow J,Zaleski C,Dobin A,Prieto P,Lagarde J,Bussotti G,Tanzer A,Denas O,Li K,Bender MA,Zhang M,Byron R,Groudine MT,McCleary D,Pham L,Ye Z,Kuan S,Edsall L,Wu YC,Rasmussen MD,Bansal MS,Kellis M,Keller CA,Morrissey CS,Mishra T,Jain D,Dogan N,Harris RS,Cayting P,Kawli T,Boyle AP,Euskirchen G,Kundaje A,Lin S,Lin Y,Jansen C,Malladi VS,Cline MS,Erickson DT,Kirkup VM,Learned K,Sloan CA,Rosenbloom KR,Lacerda de Sousa B,Beal K,Pignatelli M,Flicek P,Lian J,Kahveci T,Lee D,Kent WJ,Ramalho Santos M,Herrero J,Notredame C,Johnson A,Vong S,Lee K,Bates D,Neri F,Diegel M,Canfield T,Sabo PJ,Wilken MS,Reh TA,Giste E,Shafer A,Kutyavin T,Haugen E,Dunn D,Reynolds AP,Neph S,Humbert R,Hansen RS,De Bruijn M,Selleri L,Rudensky A,Josefowicz S,Samstein R,Eichler EE,Orkin SH,Levasseur D,Papayannopoulou T,Chang KH,Skoultchi A,Gosh S,Disteche C,Treuting P,Wang Y,Weiss MJ,Blobel GA,Cao X,Zhong S,Wang T,Good PJ,Lowdon RF,Adams LB,Zhou XQ,Pazin MJ,Feingold EA,Wold B,Taylor J,Mortazavi A,Weissman SM,Stamatoyannopoulos JA,Snyder MP,Guigo R,Gingeras TR,Gilbert DM,Hardison RC,Beer MA,Ren B,Mouse ENCODE Consortium",
+  "ABSTRACT": "The laboratory mouse shares the majority of its protein-coding genes with humans, making it the premier model organism in biomedical research, yet the two mammals differ in significant ways. To gain greater insights into both shared and species-specific transcriptional and cellular regulatory programs in the mouse, the Mouse ENCODE Consortium has mapped transcription, DNase I hypersensitivity, transcription factor binding, chromatin modifications and replication domains throughout the mouse genome in diverse cell and tissue types. By comparing with the human genome, we not only confirm substantial conservation in the newly annotated potential functional sequences, but also find a large degree of divergence of sequences involved in transcriptional regulation, chromatin state and higher order chromatin organization. Our results illuminate the wide range of evolutionary forces acting on genes and their regulatory regions, and provide a general resource for research into mammalian biology and mechanisms of human diseases.",
+  "DOI": "10.1038/nature13992",
+  "PMC ID": "PMC4266106",
+  "CITATION": "Yue F, Cheng Y, Breschi A, Vierstra J, ...&, Mouse ENCODE Consortium. (2014) A comparative encyclopedia of DNA elements in the mouse genome. Nature, 515 (7527) 355-64. doi:10.1038/nature13992. PMID 25409824"
 }

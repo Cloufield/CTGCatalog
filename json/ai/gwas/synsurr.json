@@ -22,19 +22,20 @@
   ],
   "TITLE": "Synthetic surrogates improve power for genome-wide association studies of partially missing phenotypes in population biobanks.",
   "ISO": "Nat Genet",
-  "JOURNAL": "Nature Genetics",
+  "JOURNAL": "Nature genetics",
   "YEAR": "2024",
   "VOLUME": "56",
   "ISSUE": "7",
   "PAGE": "1527-1536",
   "Authors": "McCaw ZR,Gao J,Lin X,Gronsbell J",
-  "ABSTRACT": "Within population biobanks, incomplete measurement of certain traits limits the power for genetic discovery. Machine learning is increasingly used to impute the missing values from the available data. However, performing GWAS on imputed traits can introduce spurious associations. Here we introduce SynSurr analysis, which makes GWAS on imputed phenotypes robust to imputation errors by jointly analyzing observed and imputed data.",
+  "ABSTRACT": "Within population biobanks, incomplete measurement of certain traits limits the power for genetic discovery. Machine learning is increasingly used to impute the missing values from the available data. However, performing genome-wide association studies (GWAS) on imputed traits can introduce spurious associations, identifying genetic variants that are not associated with the original trait. Here we introduce a new method, synthetic surrogate (SynSurr) analysis, which makes GWAS on imputed phenotypes robust to imputation errors. Rather than replacing missing values, SynSurr jointly analyzes the original and imputed traits. We show that SynSurr estimates the same genetic effect as standard GWAS and improves power in proportion to the quality of the imputations. SynSurr requires a commonly made missing-at-random assumption but relaxes the requirements of existing imputation methods by not requiring correct model specification. We present extensive simulations and ablation analyses to validate SynSurr and apply it to empower the GWAS of dual-energy X-ray absorptiometry traits within the UK Biobank.",
   "FIRST_AUTHOR": "McCaw ZR",
-  "_meta": {
-    "source_sheet": "AI"
-  },
   "CATEGORY": "EHR & disease phenotypes",
   "GWAS_LINK": [
     "phenotyping"
-  ]
+  ],
+  "CITATION": "McCaw ZR, Gao J, Lin X, Gronsbell J. (2024) Synthetic surrogates improve power for genome-wide association studies of partially missing phenotypes in population biobanks. Nat Genet, 56 (7) 1527-1536. doi:10.1038/s41588-024-01793-9. PMID 38872030",
+  "_meta": {
+    "source_sheet": "AI"
+  }
 }

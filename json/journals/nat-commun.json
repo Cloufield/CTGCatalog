@@ -1,24 +1,25 @@
 {
-  "NAME": "Nature communications",
+  "NAME": "Nature Communications",
   "SECTION": "Journals",
   "TOPIC": "Index",
   "ISO": "Nat Commun",
-  "JOURNAL": "Nature communications",
+  "JOURNAL": "Nature Communications",
   "URL": "http://www.nature.com/ncomms/index.html",
-  "ENTRY_COUNT": 58,
+  "ENTRY_COUNT": 82,
   "CITED_BY_SECTION": {
-    "Tools": 35,
-    "Sumstats": 21,
-    "References": 2
+    "Tools": 45,
+    "Sumstats": 26,
+    "References": 2,
+    "AI": 9
   },
   "_meta": {
     "source_sheet": "Journals"
   },
   "EXAMPLE_ENTRIES": [
-    "MVP",
-    "ENCODE portal",
-    "GENOA",
-    "Hatton",
-    "Biobank Russia"
+    "DNA Foundation Benchmark",
+    "DNALongBench",
+    "DeepNull",
+    "InsightGWAS (Migraine)",
+    "Khurshid S"
   ]
 }

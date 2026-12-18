@@ -15,8 +15,17 @@
     "Phenotypes"
   ],
   "PMID": 31045611,
-  "TITLE": "Development of the Initial Surveys for the All of Us Research Program",
+  "TITLE": "Development of the Initial Surveys for the All of Us Research Program.",
   "FIRST_AUTHOR": "Cronin RM",
-  "JOURNAL": "Epidemiology",
-  "YEAR": 2019
+  "JOURNAL": "Epidemiology (Cambridge, Mass.)",
+  "YEAR": "2019",
+  "ISO": "Epidemiology",
+  "VOLUME": "30",
+  "ISSUE": "4",
+  "PAGE": "597-608",
+  "Authors": "Cronin RM,Jerome RN,Mapes B,Andrade R,Johnston R,Ayala J,Schlundt D,Bonnet K,Kripalani S,Goggins K,Wallston KA,Couper MP,Elliott MR,Harris P,Begale M,Munoz F,Lopez-Class M,Cella D,Condon D,AuYoung M,Mazor KM,Mikita S,Manganiello M,Borselli N,Fowler S,Rutter JL,Denny JC,Karlson EW,Ahmedani BK,O'Donnell CJ,Vanderbilt University Medical Center Pilot Team, and the Participant Provided Information Committee",
+  "ABSTRACT": "BACKGROUND: The All of Us Research Program is building a national longitudinal cohort and collecting data from multiple information sources (e.g., biospecimens, electronic health records, and mobile/wearable technologies) to advance precision medicine. Participant-provided information, collected via surveys, will complement and augment these information sources. We report the process used to develop and refine the initial three surveys for this program. METHODS: The All of Us survey development process included: (1) prioritization of domains for scientific needs, (2) examination of existing validated instruments, (3) content creation, (4) evaluation and refinement via cognitive interviews and online testing, (5) content review by key stakeholders, and (6) launch in the All of Us electronic participant portal. All content was translated into Spanish. RESULTS: We conducted cognitive interviews in English and Spanish with 169 participants, and 573 individuals completed online testing. Feedback led to over 40 item content changes. Lessons learned included: (1) validated survey instruments performed well in diverse populations reflective of All of Us; (2) parallel evaluation of multiple languages can ensure optimal survey deployment; (3) recruitment challenges in diverse populations required multiple strategies; and (4) key stakeholders improved integration of surveys into larger Program context. CONCLUSIONS: This efficient, iterative process led to successful testing, refinement, and launch of three All of Us surveys. Reuse of All of Us surveys, available at http://researchallofus.org, may facilitate large consortia targeting diverse populations in English and Spanish to capture participant-provided information to supplement other data, such as genetic, physical measurements, or data from electronic health records.",
+  "DOI": "10.1097/EDE.0000000000001028",
+  "PMC ID": "PMC6548672",
+  "CITATION": "Cronin RM, Jerome RN, Mapes B, Andrade R, ...&,  and the Participant Provided Information Committee. (2019) Development of the Initial Surveys for the All of Us Research Program. Epidemiology, 30 (4) 597-608. doi:10.1097/EDE.0000000000001028. PMID 31045611"
 }

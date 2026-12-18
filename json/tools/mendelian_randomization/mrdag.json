@@ -1,0 +1,30 @@
+{
+  "NAME": "MrDAG",
+  "PMID": 40179887,
+  "SECTION": "Tools",
+  "TOPIC": "Mendelian_randomization",
+  "ADDED": "2026-12",
+  "CATEGORY": "Tools",
+  "TYPE": "Tools",
+  "SHORT NAME": "MrDAG",
+  "FULL NAME": "MrDAG",
+  "KEYWORDS": "multivariable MR, multiple outcomes, DAG, Bayesian graphical model",
+  "URL": "https://github.com/lb664/MrDAG",
+  "DESCRIPTION": "MrDAG is a Bayesian causal graphical model for summary-level MR with multiple exposures and outcomes, exploring directed acyclic graphs among traits and reporting posterior edge inclusion probabilities and model-averaged causal effects.",
+  "TITLE": "Bayesian causal graphical model for joint Mendelian randomization analysis of multiple exposures and outcomes.",
+  "ISO": "Am J Hum Genet",
+  "JOURNAL": "American journal of human genetics",
+  "YEAR": "2025",
+  "VOLUME": "112",
+  "ISSUE": "5",
+  "PAGE": "1173-1198",
+  "Authors": "Zuber V,Cronjé T,Cai N,Gill D,Bottolo L",
+  "ABSTRACT": "Current Mendelian randomization (MR) methods do not reflect complex relationships among multiple exposures and outcomes as is typical for real-life applications. We introduce MrDAG, a Bayesian causal graphical model for summary-level MR analysis to detect dependency relations within the exposures, the outcomes, and between them to improve causal effects estimation. MrDAG combines three causal inference strategies. It uses genetic variation as instrumental variables to account for unobserved confounders. It performs structure learning to detect and orientate the direction of the dependencies within the exposures and the outcomes. Finally, interventional calculus is employed to derive principled causal effect estimates. In MrDAG the directionality of the causal effects between the exposures and the outcomes is assumed known, i.e., the exposures can only be potential causes of the outcomes, and no reverse causation is allowed. In the simulation study, MrDAG outperforms recently proposed one-outcome-at-a-time and multi-response multi-variable Bayesian MR methods as well as causal graphical models under the constraint on edges' orientation from the exposures to the outcomes. MrDAG was motivated to unravel how lifestyle and behavioral exposures impact mental health. It highlights first, education and second, smoking as effective points of intervention given their important downstream effects on mental health. It also enables the identification of a novel path between smoking and the genetic liability to schizophrenia and cognition, demonstrating the complex pathways toward mental health. These insights would have been impossible to delineate without modeling the paths between multiple exposures and outcomes at once.",
+  "DOI": "10.1016/j.ajhg.2025.03.005",
+  "PMC ID": "PMC12120189",
+  "CITATION": "Zuber V, Cronjé T, Cai N, Gill D, ...&, Bottolo L. (2025) Bayesian causal graphical model for joint Mendelian randomization analysis of multiple exposures and outcomes. Am J Hum Genet, 112 (5) 1173-1198. doi:10.1016/j.ajhg.2025.03.005. PMID 40179887",
+  "FIRST_AUTHOR": "Zuber V",
+  "_meta": {
+    "source_sheet": "Tools"
+  }
+}

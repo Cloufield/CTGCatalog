@@ -5,14 +5,16 @@
   "ISO": "Circulation",
   "JOURNAL": "Circulation",
   "URL": "https://ovidsp.ovid.com/ovidweb.cgi?T=JS&NEWS=n&CSC=Y&PAGE=toc&D=yrovft&AN=00003017-000000000-00000",
-  "ENTRY_COUNT": 1,
+  "ENTRY_COUNT": 2,
   "CITED_BY_SECTION": {
-    "Sumstats": 1
+    "Sumstats": 1,
+    "AI": 1
   },
   "_meta": {
     "source_sheet": "Journals"
   },
   "EXAMPLE_ENTRIES": [
+    "Zekavat SM",
     "Katz"
   ]
 }

@@ -4,7 +4,7 @@
   "TOPIC": "Index",
   "ISO": "BMJ",
   "JOURNAL": "BMJ (Clinical research ed.)",
-  "URL": "http://www.bmj.com/thebmj",
+  "URL": "https://www.bmj.com/archive",
   "ENTRY_COUNT": 1,
   "CITED_BY_SECTION": {
     "Tools": 1
@@ -13,6 +13,6 @@
     "source_sheet": "Journals"
   },
   "EXAMPLE_ENTRIES": [
-    "Reviews&Tutorials"
+    "Davies et al. 2018"
   ]
 }

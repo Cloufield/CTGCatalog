@@ -17,8 +17,17 @@
     "Annotation"
   ],
   "PMID": 28241135,
-  "TITLE": "An atlas of human long non-coding RNAs with accurate 5' ends",
+  "TITLE": "An atlas of human long non-coding RNAs with accurate 5' ends.",
   "FIRST_AUTHOR": "Hon CC",
   "JOURNAL": "Nature",
-  "YEAR": 2017
+  "YEAR": "2017",
+  "ISO": "Nature",
+  "VOLUME": "543",
+  "ISSUE": "7644",
+  "PAGE": "199-204",
+  "Authors": "Hon CC,Ramilowski JA,Harshbarger J,Bertin N,Rackham OJ,Gough J,Denisenko E,Schmeier S,Poulsen TM,Severin J,Lizio M,Kawaji H,Kasukawa T,Itoh M,Burroughs AM,Noma S,Djebali S,Alam T,Medvedeva YA,Testa AC,Lipovich L,Yip CW,Abugessaisa I,Mendez M,Hasegawa A,Tang D,Lassmann T,Heutink P,Babina M,Wells CA,Kojima S,Nakamura Y,Suzuki H,Daub CO,de Hoon MJ,Arner E,Hayashizaki Y,Carninci P,Forrest AR",
+  "ABSTRACT": "Long non-coding RNAs (lncRNAs) are largely heterogeneous and functionally uncharacterized. Here, using FANTOM5 cap analysis of gene expression (CAGE) data, we integrate multiple transcript collections to generate a comprehensive atlas of 27,919 human lncRNA genes with high-confidence 5' ends and expression profiles across 1,829 samples from the major human primary cell types and tissues. Genomic and epigenomic classification of these lncRNAs reveals that most intergenic lncRNAs originate from enhancers rather than from promoters. Incorporating genetic and expression data, we show that lncRNAs overlapping trait-associated single nucleotide polymorphisms are specifically expressed in cell types relevant to the traits, implicating these lncRNAs in multiple diseases. We further demonstrate that lncRNAs overlapping expression quantitative trait loci (eQTL)-associated single nucleotide polymorphisms of messenger RNAs are co-expressed with the corresponding messenger RNAs, suggesting their potential roles in transcriptional regulation. Combining these findings with conservation data, we identify 19,175 potentially functional lncRNAs in the human genome.",
+  "DOI": "10.1038/nature21374",
+  "PMC ID": "PMC6857182",
+  "CITATION": "Hon CC, Ramilowski JA, Harshbarger J, Bertin N, ...&, Forrest AR. (2017) An atlas of human long non-coding RNAs with accurate 5' ends. Nature, 543 (7644) 199-204. doi:10.1038/nature21374. PMID 28241135"
 }

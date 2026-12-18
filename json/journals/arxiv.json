@@ -1,0 +1,22 @@
+{
+  "NAME": "arXiv",
+  "SECTION": "Journals",
+  "TOPIC": "Index",
+  "ISO": "",
+  "JOURNAL": "arXiv",
+  "URL": "https://arxiv.org",
+  "ENTRY_COUNT": 5,
+  "CITED_BY_SECTION": {
+    "AI": 5
+  },
+  "_meta": {
+    "source_sheet": "Journals"
+  },
+  "EXAMPLE_ENTRIES": [
+    "Kosmos",
+    "PaperQA2",
+    "GenoTEX",
+    "LAB-Bench",
+    "CineMA"
+  ]
+}

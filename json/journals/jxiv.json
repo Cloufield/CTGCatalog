@@ -1,0 +1,18 @@
+{
+  "NAME": "Jxiv, JST Preprint Server",
+  "SECTION": "Journals",
+  "TOPIC": "Index",
+  "ISO": "Jxiv",
+  "JOURNAL": "Jxiv, JST Preprint Server",
+  "URL": "",
+  "ENTRY_COUNT": 1,
+  "CITED_BY_SECTION": {
+    "Tools": 1
+  },
+  "_meta": {
+    "source_sheet": "Journals"
+  },
+  "EXAMPLE_ENTRIES": [
+    "GWASLab"
+  ]
+}

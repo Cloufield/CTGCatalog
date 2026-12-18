@@ -5,20 +5,21 @@
   "ISO": "Nucleic Acids Res",
   "JOURNAL": "Nucleic acids research",
   "URL": "https://academic.oup.com/nar",
-  "ENTRY_COUNT": 18,
+  "ENTRY_COUNT": 20,
   "CITED_BY_SECTION": {
     "Tools": 7,
-    "Sumstats": 1,
-    "References": 10
+    "Sumstats": 2,
+    "References": 10,
+    "AI": 1
   },
   "_meta": {
     "source_sheet": "Journals"
   },
   "EXAMPLE_ENTRIES": [
+    "EIR",
     "CADD v1.4",
     "CADD v1.7",
     "ClinVar",
-    "SIFT",
-    "NCBI-Gene"
+    "SIFT"
   ]
 }

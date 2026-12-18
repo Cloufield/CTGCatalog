@@ -5,19 +5,21 @@
   "ISO": "Nat Methods",
   "JOURNAL": "Nature methods",
   "URL": "http://www.nature.com/nmeth/index.html",
-  "ENTRY_COUNT": 8,
+  "ENTRY_COUNT": 26,
   "CITED_BY_SECTION": {
-    "Tools": 3,
-    "Single_Cell": 5
+    "Tools": 7,
+    "Sumstats": 1,
+    "Single_Cell": 5,
+    "AI": 13
   },
   "_meta": {
     "source_sheet": "Journals"
   },
   "EXAMPLE_ENTRIES": [
-    "Squidpy",
-    "Harmony",
-    "SCENIC",
-    "SCENIC+",
-    "CellRank"
+    "CellVoyager",
+    "GeneAgent",
+    "ToolUniverse",
+    "scPerturb",
+    "Nucleotide Transformer"
   ]
 }

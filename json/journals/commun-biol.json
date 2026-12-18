@@ -1,0 +1,18 @@
+{
+  "NAME": "Communications biology",
+  "SECTION": "Journals",
+  "TOPIC": "Index",
+  "ISO": "Commun Biol",
+  "JOURNAL": "Communications biology",
+  "URL": "http://www.nature.com/commsbio/",
+  "ENTRY_COUNT": 1,
+  "CITED_BY_SECTION": {
+    "AI": 1
+  },
+  "_meta": {
+    "source_sheet": "Journals"
+  },
+  "EXAMPLE_ENTRIES": [
+    "UDIP"
+  ]
+}

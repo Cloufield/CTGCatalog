@@ -1,0 +1,30 @@
+{
+  "NAME": "MIXPRS",
+  "PMID": 42265311,
+  "SECTION": "Tools",
+  "TOPIC": "Polygenic_risk_scores",
+  "ADDED": "2026-12",
+  "CATEGORY": "Cross-population",
+  "TYPE": "Tools",
+  "SHORT NAME": "MIXPRS",
+  "FULL NAME": "MIXPRS",
+  "KEYWORDS": "multi-population PRS, data fission, ensemble, summary statistics",
+  "URL": "https://github.com/LeqiXu/MIXPRS",
+  "DESCRIPTION": "MIXPRS combines multiple multi-population PRS methods using only GWAS summary statistics, based on the data fission paradigm: it splits GWAS into training and tuning subsets, estimates combination weights by non-negative least squares (with SNP pruning to mitigate LD mismatch), and builds an integrated score.",
+  "TITLE": "MIXPRS enables multi-population and multi-method polygenic risk scores using summary statistics.",
+  "ISO": "Nat Genet",
+  "JOURNAL": "Nature genetics",
+  "YEAR": "2026",
+  "VOLUME": "58",
+  "ISSUE": "7",
+  "PAGE": "1583-1594",
+  "Authors": "Xu L,Dong Y,Zeng X,Bian Z,Zhou G,Guan L,Zhao H",
+  "ABSTRACT": "Many multi-population polygenic risk score (PRS) methods have been proposed to improve prediction in underrepresented populations; however, no single method performs best across all scenarios. Although integrating PRSs across multiple methods and populations may improve prediction, this approach is often limited by the need for individual-level tuning data. Here we introduce MIXPRS, a robust framework based on the data fission paradigm for combining multiple multi-population PRS methods using only genome-wide association study summary statistics. MIXPRS uses single nucleotide polymorphism pruning to mitigate linkage disequilibrium mismatch and non-negative least squares regression to estimate combination weights. Across simulations and real-data analyses spanning up to 26 traits, MIXPRS consistently improves prediction accuracy over existing methods. We further extend this framework to MIXPRS+, incorporating functional annotations and clinical PRSs, yielding additional gains in non-European populations. MIXPRS relies only on summary statistics, thus offering broad accessibility and robustness for underrepresented populations.",
+  "DOI": "10.1038/s41588-026-02637-4",
+  "PMC ID": "PMC13364660",
+  "CITATION": "Xu L, Dong Y, Zeng X, Bian Z, ...&, Zhao H. (2026) MIXPRS enables multi-population and multi-method polygenic risk scores using summary statistics. Nat Genet, 58 (7) 1583-1594. doi:10.1038/s41588-026-02637-4. PMID 42265311",
+  "FIRST_AUTHOR": "Xu L",
+  "_meta": {
+    "source_sheet": "Tools"
+  }
+}

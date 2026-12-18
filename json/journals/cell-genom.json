@@ -5,19 +5,21 @@
   "ISO": "Cell Genom",
   "JOURNAL": "Cell genomics",
   "URL": "https://www.sciencedirect.com/journal/cell-genomics",
-  "ENTRY_COUNT": 9,
+  "ENTRY_COUNT": 20,
   "CITED_BY_SECTION": {
-    "Tools": 2,
-    "Sumstats": 7
+    "Tools": 9,
+    "Sumstats": 8,
+    "References": 1,
+    "AI": 2
   },
   "_meta": {
     "source_sheet": "Journals"
   },
   "EXAMPLE_ENTRIES": [
-    "Global Biobank",
-    "MANE PheWeb",
-    "UKB gene-based (Genebass)",
+    "Agentic genomics",
     "Haas ME",
-    "Suhre"
+    "ClinGen",
+    "Global Biobank",
+    "MANE PheWeb"
   ]
 }

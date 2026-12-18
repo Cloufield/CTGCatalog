@@ -1,0 +1,30 @@
+{
+  "NAME": "scPrediXcan",
+  "PMID": 40373737,
+  "SECTION": "Tools",
+  "TOPIC": "Association_tests",
+  "SUBTOPIC": "TWAS",
+  "ADDED": "2026-12",
+  "TYPE": "Tools",
+  "SHORT NAME": "scPrediXcan",
+  "FULL NAME": "scPrediXcan",
+  "KEYWORDS": "cell-type-specific TWAS, deep learning, single-cell, PrediXcan",
+  "URL": "https://github.com/hakyimlab/scPrediXcan",
+  "DESCRIPTION": "scPrediXcan integrates deep learning models that predict epigenetic features from DNA sequence with single-cell data to train cell-type-specific gene expression predictors (ctPred), enabling cell-type-specific TWAS with GWAS summary statistics.",
+  "TITLE": "scPrediXcan integrates deep learning methods and single-cell data into a cell-type-specific transcriptome-wide association study framework.",
+  "ISO": "Cell Genom",
+  "JOURNAL": "Cell genomics",
+  "YEAR": "2025",
+  "VOLUME": "5",
+  "ISSUE": "5",
+  "PAGE": "100875",
+  "Authors": "Zhou Y,Adeluwa T,Zhu L,Salazar-Magaña S,Sumner S,Kim H,Gona S,Nyasimi F,Kulkarni R,Powell JE,Madduri R,Liu B,Chen M,Im HK",
+  "ABSTRACT": "Transcriptome-wide association studies (TWASs) help identify disease-causing genes but often fail to pinpoint disease mechanisms at the cellular level because of the limited sample sizes and sparsity of cell-type-specific expression data. Here, we propose scPrediXcan, which integrates state-of-the-art deep learning approaches that predict epigenetic features from DNA sequences with the canonical TWAS framework. Our prediction approach, ctPred, predicts cell-type-specific expression with high accuracy and captures complex gene-regulatory grammar that linear models overlook. Applied to type 2 diabetes (T2D) and systemic lupus erythematosus (SLE), scPrediXcan outperformed the canonical TWAS framework by identifying more candidate causal genes, explaining more genome-wide association study (GWAS) loci and providing insights into the cellular specificity of TWAS hits. Overall, our results demonstrate that scPrediXcan represents a significant advance, promising to deepen our understanding of the cellular mechanisms underlying complex diseases.",
+  "DOI": "10.1016/j.xgen.2025.100875",
+  "PMC ID": "PMC12143334",
+  "CITATION": "Zhou Y, Adeluwa T, Zhu L, Salazar-Magaña S, ...&, Im HK. (2025) scPrediXcan integrates deep learning methods and single-cell data into a cell-type-specific transcriptome-wide association study framework. Cell Genom, 5 (5) 100875. doi:10.1016/j.xgen.2025.100875. PMID 40373737",
+  "FIRST_AUTHOR": "Zhou Y",
+  "_meta": {
+    "source_sheet": "Tools"
+  }
+}

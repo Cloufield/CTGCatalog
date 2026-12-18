@@ -17,8 +17,17 @@
     "Data Release"
   ],
   "PMID": 38374255,
-  "TITLE": "Genomic data in the All of Us Research Program",
+  "TITLE": "Genomic data in the All of Us Research Program.",
   "FIRST_AUTHOR": "All of Us Research Program Genomics Investigators",
   "JOURNAL": "Nature",
-  "YEAR": 2024
+  "YEAR": "2024",
+  "ISO": "Nature",
+  "VOLUME": "627",
+  "ISSUE": "8003",
+  "PAGE": "340-346",
+  "Authors": "All of Us Research Program Genomics Investigators",
+  "ABSTRACT": "Comprehensively mapping the genetic basis of human disease across diverse individuals is a long-standing goal for the field of human genetics1-4. The All of Us Research Program is a longitudinal cohort study aiming to enrol a diverse group of at least one million individuals across the USA to accelerate biomedical research and improve human health5,6. Here we describe the programme's genomics data release of 245,388 clinical-grade genome sequences. This resource is unique in its diversity as 77% of participants are from communities that are historically under-represented in biomedical research and 46% are individuals from under-represented racial and ethnic minorities. All of Us identified more than 1 billion genetic variants, including more than 275 million previously unreported genetic variants, more than 3.9 million of which had coding consequences. Leveraging linkage between genomic data and the longitudinal electronic health record, we evaluated 3,724 genetic variants associated with 117 diseases and found high replication rates across both participants of European ancestry and participants of African ancestry. Summary-level data are publicly available, and individual-level data can be accessed by researchers through the All of Us Researcher Workbench using a unique data passport model with a median time from initial researcher registration to data access of 29 hours. We anticipate that this diverse dataset will advance the promise of genomic medicine for all.",
+  "DOI": "10.1038/s41586-023-06957-x",
+  "PMC ID": "PMC10937371",
+  "CITATION": "All of Us Research Program Genomics Investigators. (2024) Genomic data in the All of Us Research Program. Nature, 627 (8003) 340-346. doi:10.1038/s41586-023-06957-x. PMID 38374255"
 }

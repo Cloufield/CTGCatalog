@@ -1,0 +1,31 @@
+{
+  "NAME": "UK Biobank — WGS of 490,640 participants",
+  "SECTION": "Projects",
+  "TOPIC": "UK Biobank",
+  "ADDED": "2026-12",
+  "TYPE": "Project",
+  "CATEGORY": "Genomics",
+  "CATEGORY_ORDER": 4,
+  "STAGE_PERIOD": "2025",
+  "STAGE_ORDER": 2025.6,
+  "URL": "https://www.ukbiobank.ac.uk/",
+  "DESCRIPTION": "Flagship paper for the full WGS release: 490,640 participants sequenced at an average 32.5x on Illumina NovaSeq 6000 (deCODE Genetics and Wellcome Sanger Institute). Within- and cross-ancestry association scans gave new signals, including in participants of African and Asian ancestry, and better calling of structural variants and coding/UTR variation strengthened results relative to exome sequencing.",
+  "TAGS": [
+    "WGS",
+    "Whole Genome"
+  ],
+  "PMID": 40770095,
+  "TITLE": "Whole-genome sequencing of 490,640 UK Biobank participants.",
+  "ISO": "Nature",
+  "JOURNAL": "Nature",
+  "YEAR": "2025",
+  "VOLUME": "645",
+  "ISSUE": "8081",
+  "PAGE": "692-701",
+  "Authors": "UK Biobank Whole-Genome Sequencing Consortium",
+  "ABSTRACT": "Whole-genome sequencing provides an unbiased and complete view of the human genome and enables the discovery of genetic variation without the technical limitations of other genotyping technologies. Here we report on whole-genome sequencing of 490,640 UK Biobank participants, building on previous genotyping effort1. This advance deepens our understanding of how genetics associates with disease biology and further enhances the value of this open resource for the study of human biology and health. Coupling this dataset with rich phenotypic data, we surveyed within- and cross-ancestry genomic associations and identified novel genetic and clinical insights. Although most associations with disease traits were primarily observed in individuals of European ancestries, strong or novel signals were also identified in individuals of African and Asian ancestries. With the improved ability to accurately genotype structural variants and exonic variation in both coding and UTR sequences, we strengthened and revealed novel insights relative to whole-exome sequencing2,3 analyses. This dataset, representing a large collection of whole-genome sequencing data that is available to the UK Biobank research community, will enable advances of our understanding of the human genome, facilitate the discovery of diagnostics and therapeutics with higher efficacy and improved safety profile, and enable precision medicine strategies with the potential to improve global health.",
+  "DOI": "10.1038/s41586-025-09272-9",
+  "PMC ID": "PMC12443626",
+  "CITATION": "UK Biobank Whole-Genome Sequencing Consortium. (2025) Whole-genome sequencing of 490,640 UK Biobank participants. Nature, 645 (8081) 692-701. doi:10.1038/s41586-025-09272-9. PMID 40770095",
+  "FIRST_AUTHOR": "UK Biobank Whole-Genome Sequencing Consortium"
+}

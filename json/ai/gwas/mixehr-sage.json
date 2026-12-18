@@ -24,19 +24,20 @@
   ],
   "TITLE": "PheCode-guided multi-modal topic modeling of electronic health records improves disease incidence prediction and GWAS discovery from UK Biobank.",
   "ISO": "Brief Bioinform",
-  "JOURNAL": "Briefings in Bioinformatics",
+  "JOURNAL": "Briefings in bioinformatics",
   "YEAR": "2026",
   "VOLUME": "27",
   "ISSUE": "1",
   "PAGE": "",
   "Authors": "Yang Z,Song Z,Zabad S,Legault MA,Li Y",
-  "ABSTRACT": "Phenome-wide association studies rely on disease definitions derived from diagnostic codes, often failing to leverage the full richness of electronic health records (EHR). We present MixEHR-SAGE, a PheCode-guided multi-modal topic model that integrates diagnoses, procedures, and medications to enhance phenotyping from large-scale EHRs. Applied to 350,000 individuals with high-quality genetic data, MixEHR-SAGE-derived risk scores accurately predicted disease incidence and improved GWAS discovery.",
+  "ABSTRACT": "Phenome-wide association studies rely on disease definitions derived from diagnostic codes, often failing to leverage the full richness of electronic health records (EHR). We present MixEHR-SAGE, a PheCode-guided multi-modal topic model that integrates diagnoses, procedures, and medications to enhance phenotyping from large-scale EHRs. By combining expert-informed priors with probabilistic inference, MixEHR-SAGE identifies over 1000 interpretable phenotype topics from UK Biobank data. Applied to 350 000 individuals with high-quality genetic data, MixEHR-SAGE-derived risk scores accurately predict incident type 2 diabetes (T2D) and leukemia diagnoses. Subsequent genome-wide association studies using these continuous risk scores uncovered novel disease-associated loci, including PPP1R15A for T2D and JMJD6/SRSF2 for leukemia, that were missed by traditional binary case definitions. These results highlight the potential of probabilistic phenotyping from multi-modal EHRs to improve genetic discovery. The MixEHR-SAGE software is publicly available at: https://github.com/li-lab-mcgill/MixEHR-SAGE.",
   "FIRST_AUTHOR": "Yang Z",
-  "_meta": {
-    "source_sheet": "AI"
-  },
   "CATEGORY": "EHR & disease phenotypes",
   "GWAS_LINK": [
     "phenotyping"
-  ]
+  ],
+  "CITATION": "Yang Z, Song Z, Zabad S, Legault MA, ...&, Li Y. (2026) PheCode-guided multi-modal topic modeling of electronic health records improves disease incidence prediction and GWAS discovery from UK Biobank. Brief Bioinform, 27 (1) . doi:10.1093/bib/bbag030. PMID 41627341",
+  "_meta": {
+    "source_sheet": "AI"
+  }
 }

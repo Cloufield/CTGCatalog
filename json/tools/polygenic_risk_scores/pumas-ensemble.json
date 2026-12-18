@@ -1,0 +1,30 @@
+{
+  "NAME": "PUMAS-ensemble",
+  "PMID": 43052484,
+  "SECTION": "Tools",
+  "TOPIC": "Polygenic_risk_scores",
+  "ADDED": "2026-12",
+  "CATEGORY": "Single-trait",
+  "TYPE": "Tools",
+  "SHORT NAME": "PUMAS-ensemble",
+  "FULL NAME": "PUMAS-ensemble",
+  "KEYWORDS": "ensemble PRS, summary statistics, fine-tuning, benchmarking, elastic net, super learning",
+  "URL": "https://github.com/qlu-lab/PUMAS",
+  "DESCRIPTION": "PUMAS-ensemble constructs regularized ensemble PRS (elastic net PUMAS-EN and super learning PUMAS-SL) that integrate a large number of candidate PRS models using only GWAS summary statistics and an LD reference, by subsampling summary statistics into training, ensemble-learning, and testing sets.",
+  "TITLE": "Regularized ensemble polygenic risk prediction with GWAS summary statistics.",
+  "ISO": "Nat Genet",
+  "JOURNAL": "Nature genetics",
+  "YEAR": "2026",
+  "VOLUME": "58",
+  "ISSUE": "12",
+  "PAGE": "3187-3196",
+  "Authors": "Zhao Z,Dorn S,Wu Y,Yang X,Beckerman A,Jin J,Lu Q",
+  "ABSTRACT": "Ensemble learning has become a cornerstone for im proving the predictive accuracy of polygenic risk scores (PRSs), and nearly all recent multi-ancestry PRS methods incorporate ensemble learning as a final step. However, existing ensemble approaches require individual-level genotype data for model training, limiting their real-world applications, especially in non-European populations with insufficient genomic samples. Here we introduce a statistical framework for constructing regularized ensemble PRS that integrates a large number of candidate PRS models using only genome-wide association study summary statistics. Through extensive analyses across multiple traits and populations, we demonstrate that our method consistently outperforms state-of-the-art PRS approaches within and across ancestries. This framework enables seamless integration of newly developed PRS models with existing ones, providing a scalable and general solution for future PRS development and application.",
+  "DOI": "10.1038/s41588-026-02844-z",
+  "PMC ID": "",
+  "CITATION": "Zhao Z, Dorn S, Wu Y, Yang X, ...&, Lu Q. (2026) Regularized ensemble polygenic risk prediction with GWAS summary statistics. Nat Genet, 58 (12) 3187-3196. doi:10.1038/s41588-026-02844-z. PMID 43052484",
+  "FIRST_AUTHOR": "Zhao Z",
+  "_meta": {
+    "source_sheet": "Tools"
+  }
+}

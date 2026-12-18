@@ -5,18 +5,18 @@
   "ISO": "Genet Epidemiol",
   "JOURNAL": "Genetic epidemiology",
   "URL": "http://onlinelibrary.wiley.com/journal/10.1002/(ISSN)1098-2272",
-  "ENTRY_COUNT": 6,
+  "ENTRY_COUNT": 8,
   "CITED_BY_SECTION": {
-    "Tools": 6
+    "Tools": 8
   },
   "_meta": {
     "source_sheet": "Journals"
   },
   "EXAMPLE_ENTRIES": [
     "JAM",
+    "GEE-adaptive / GEE-joint",
+    "G×Escan",
     "MACH / minimach",
-    "MANTRA",
-    "metaUSAT/metaMANOVA",
-    "PCHAT"
+    "MANTRA"
   ]
 }

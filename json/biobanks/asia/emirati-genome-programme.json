@@ -1,0 +1,16 @@
+{
+  "NAME": "Emirati Genome Programme",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "SAMPLE SIZE": "~1M (~950k WGS)",
+  "URL": "https://www.wam.ae/en/article/c3ncxnm-emirati-genome-programme-launches-personalised",
+  "DESCRIPTION": "National whole-genome sequencing programme of the United Arab Emirates, run by the Department of Health – Abu Dhabi with M42. It reached one million Emirati participants in 2026. A trusted research environment on the UAE sovereign cloud, launched in October 2026, links about 950,000 whole genomes with more than two billion clinical records and insurance claims; approved institutions work with de-identified data. Participants receive personalised reports on 214 conditions, and newborn WGS screening is planned from 2027. No cohort profile has been published yet.",
+  "NOTE": "Information from official announcements (2026); no peer-reviewed cohort description yet.",
+  "MAIN_ANCESTRY": "Middle Eastern (Emirati Arab)",
+  "PARTICIPANTS": "Emirati citizens (national programme)",
+  "ADDED": "2026-12",
+  "_meta": {
+    "source_sheet": "Biobanks"
+  }
+}

@@ -16,8 +16,17 @@
     "Rare Variant"
   ],
   "PMID": 33087929,
-  "TITLE": "Exome sequencing and characterization of 49,960 individuals in the UK Biobank",
+  "TITLE": "Exome sequencing and characterization of 49,960 individuals in the UK Biobank.",
   "FIRST_AUTHOR": "Van Hout CV",
   "JOURNAL": "Nature",
-  "YEAR": 2020
+  "YEAR": "2020",
+  "ISO": "Nature",
+  "VOLUME": "586",
+  "ISSUE": "7831",
+  "PAGE": "749-756",
+  "Authors": "Van Hout CV,Tachmazidou I,Backman JD,Hoffman JD,Liu D,Pandey AK,Gonzaga-Jauregui C,Khalid S,Ye B,Banerjee N,Li AH,O'Dushlaine C,Marcketta A,Staples J,Schurmann C,Hawes A,Maxwell E,Barnard L,Lopez A,Penn J,Habegger L,Blumenfeld AL,Bai X,O'Keeffe S,Yadav A,Praveen K,Jones M,Salerno WJ,Chung WK,Surakka I,Willer CJ,Hveem K,Leader JB,Carey DJ,Ledbetter DH,Geisinger-Regeneron DiscovEHR Collaboration,Cardon L,Yancopoulos GD,Economides A,Coppola G,Shuldiner AR,Balasubramanian S,Cantor M,Regeneron Genetics Center,Nelson MR,Whittaker J,Reid JG,Marchini J,Overton JD,Scott RA,Abecasis GR,Yerges-Armstrong L,Baras A",
+  "ABSTRACT": "The UK Biobank is a prospective study of 502,543 individuals, combining extensive phenotypic and genotypic data with streamlined access for researchers around the world1. Here we describe the release of exome-sequence data for the first 49,960 study participants, revealing approximately 4 million coding variants (of which around 98.6% have a frequency of less than 1%). The data include 198,269 autosomal predicted loss-of-function (LOF) variants, a more than 14-fold increase compared to the imputed sequence. Nearly all genes (more than 97%) had at least one carrier with a LOF variant, and most genes (more than 69%) had at least ten carriers with a LOF variant. We illustrate the power of characterizing LOF variants in this population through association analyses across 1,730 phenotypes. In addition to replicating established associations, we found novel LOF variants with large effects on disease traits, including PIEZO1 on varicose veins, COL6A1 on corneal resistance, MEPE on bone density, and IQGAP2 and GMPR on blood cell traits. We further demonstrate the value of exome sequencing by surveying the prevalence of pathogenic variants of clinical importance, and show that 2% of this population has a medically actionable variant. Furthermore, we characterize the penetrance of cancer in carriers of pathogenic BRCA1 and BRCA2 variants. Exome sequences from the first 49,960 participants highlight the promise of genome sequencing in large population-based studies and are now accessible to the scientific community.",
+  "DOI": "10.1038/s41586-020-2853-0",
+  "PMC ID": "PMC7759458",
+  "CITATION": "Van Hout CV, Tachmazidou I, Backman JD, Hoffman JD, ...&, Baras A. (2020) Exome sequencing and characterization of 49,960 individuals in the UK Biobank. Nature, 586 (7831) 749-756. doi:10.1038/s41586-020-2853-0. PMID 33087929"
 }

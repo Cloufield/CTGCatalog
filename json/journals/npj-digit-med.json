@@ -1,0 +1,20 @@
+{
+  "NAME": "npj Digital Medicine",
+  "SECTION": "Journals",
+  "TOPIC": "Index",
+  "ISO": "npj Digit Med",
+  "JOURNAL": "npj Digital Medicine",
+  "URL": "https://www.nature.com/npjdigitalmed/",
+  "ENTRY_COUNT": 3,
+  "CITED_BY_SECTION": {
+    "AI": 3
+  },
+  "_meta": {
+    "source_sheet": "Journals"
+  },
+  "EXAMPLE_ENTRIES": [
+    "Deep EHR",
+    "PathOrchestra",
+    "SSL wearables (UK Biobank)"
+  ]
+}
