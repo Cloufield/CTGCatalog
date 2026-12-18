@@ -49,6 +49,7 @@ copyright: >-
   CTGCatalog is licensed under the MIT license ·
   Also from GWASLab: <a href="https://cloufield.github.io/gwaslab-agent/">GWASLab</a> ·
   <a href="https://cloufield.github.io/GWASTutorial/">GWASTutorial</a> ·
+  <a href="https://wm4life.gwaslab.org/">WM4Life</a> ·
   <a href="https://catalog.gwaslab.org/About/">About</a>
 
 extra:
@@ -144,6 +145,7 @@ def _part1_base() -> str:
             "site_dir: site/zh\n",
         )
         base = base.replace("  name: material\n", "  name: material\n  language: zh\n")
+        base = base.replace('href="https://wm4life.gwaslab.org/"', 'href="https://wm4life.gwaslab.org/zh/"')
         base = base.replace("  - md_in_html\n", "  - md_in_html\n  - attr_list\n")
     return base
 
@@ -233,7 +235,8 @@ _SECTION_HUB_LEADS: dict[str, str] = {
         "molecular or clinical data; **AI for GWAS**, studies and methods that use AI in a "
         "genetic study; **Agents**, grouped by what they do; and **Datasets & benchmarks**. "
         "[AI by GWAS step](AI_GWAS_links.md) lists all of them by the step of a genetic "
-        "study they serve."
+        "study they serve. For general AI models of life across scales, from molecules to "
+        "populations, see [WM4Life](https://wm4life.gwaslab.org/)."
     ),
 }
 

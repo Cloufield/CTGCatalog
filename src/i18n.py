@@ -300,11 +300,13 @@ ZH: dict[str, str] = {
     "molecular or clinical data; **AI for GWAS**, studies and methods that use AI in a "
     "genetic study; **Agents**, grouped by what they do; and **Datasets & benchmarks**. "
     "[AI by GWAS step](AI_GWAS_links.md) lists all of them by the step of a genetic "
-    "study they serve.":
+    "study they serve. For general AI models of life across scales, from molecules to "
+    "populations, see [WM4Life](https://wm4life.gwaslab.org/).":
         "基因组学中的 AI，按资源类型分组：基于基因组、分子或临床数据的**模型**；"
         "在遗传研究中使用 AI 的研究与方法（**AI for GWAS**）；按用途分组的**智能体**；"
         "以及**数据集与基准**。[按 GWAS 步骤查看 AI](AI_GWAS_links.md) "
-        "把它们按服务于遗传研究的哪一步列出。",
+        "把它们按服务于遗传研究的哪一步列出。从分子到群体、各个尺度上的通用生命 AI 模型，"
+        "见 [WM4Life](https://wm4life.gwaslab.org/zh/)。",
 }
 
 
