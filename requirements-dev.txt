@@ -14,4 +14,4 @@ rcssmin>=1.1.0
 # Static site: zensical build / zensical serve (reads repo-root mkdocs.yml; Material theme
 # and plugins like meta/tags/search/mkdocs-jupyter are provided by Zensical — no separate
 # mkdocs-material / mkdocs-jupyter pip install required).
-zensical
+zensical==0.1.6  # 0.1.7 fails on the mkdocs-jupyter plugin; last good CI build used 0.1.6
