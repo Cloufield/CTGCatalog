@@ -1,0 +1,30 @@
+{
+  "NAME": "MRBEE-TL",
+  "PMID": 41913286,
+  "SECTION": "Tools",
+  "TOPIC": "Mendelian_randomization",
+  "ADDED": "2026-12",
+  "CATEGORY": "Tools",
+  "TYPE": "Tools",
+  "SHORT NAME": "MRBEE-TL",
+  "FULL NAME": "MRBEE-TL",
+  "KEYWORDS": "multivariable MR, multi-ancestry, transfer learning, bias correction",
+  "URL": "https://github.com/harryyiheyang/MRBEEX",
+  "DESCRIPTION": "MRBEE-TL is a multi-ancestry multivariable Mendelian randomization method that combines transfer learning with bias-corrected estimating equations (MRBEE) to improve power in underpowered ancestries and to assess cross-ancestry heterogeneity of causal effects. Implemented in the MRBEEX R package.",
+  "TITLE": "MRBEE-TL: improving causal effect estimation in multi-ancestry multivariable Mendelian randomization with transfer learning.",
+  "ISO": "Genome Biol",
+  "JOURNAL": "Genome biology",
+  "YEAR": "2026",
+  "VOLUME": "27",
+  "ISSUE": "1",
+  "PAGE": "",
+  "Authors": "Yang Y,Zhu X",
+  "ABSTRACT": "Multivariable Mendelian randomization has been largely applied to individuals of European ancestry, due to the larger sample sizes available in European GWAS. We introduce MRBEE-TL, one of the first multi-ancestry multivariable Mendelian randomization methods, which combines transfer learning with bias-corrected estimating equations to improve power in underpowered ancestries and to assess cross-ancestry heterogeneity of disease risk factors. In simulations, MRBEE-TL consistently outperforms MR methods that rely solely on ancestry-specific GWAS data. In real data analyses, MRBEE-TL not only identifies ancestry-consistent and ancestry-specific causal effects missed by conventional methods, but also improves power in underpowered ancestries.",
+  "DOI": "10.1186/s13059-026-04051-9",
+  "PMC ID": "PMC13159297",
+  "CITATION": "Yang Y, Zhu X. (2026) MRBEE-TL: improving causal effect estimation in multi-ancestry multivariable Mendelian randomization with transfer learning. Genome Biol, 27 (1) . doi:10.1186/s13059-026-04051-9. PMID 41913286",
+  "FIRST_AUTHOR": "Yang Y",
+  "_meta": {
+    "source_sheet": "Tools"
+  }
+}

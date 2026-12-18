@@ -5,9 +5,9 @@
   "ISO": "Bioinformatics",
   "JOURNAL": "Bioinformatics (Oxford, England)",
   "URL": "https://academic.oup.com/bioinformatics",
-  "ENTRY_COUNT": 40,
+  "ENTRY_COUNT": 43,
   "CITED_BY_SECTION": {
-    "Tools": 31,
+    "Tools": 34,
     "Sumstats": 1,
     "References": 1,
     "Single_Cell": 1,

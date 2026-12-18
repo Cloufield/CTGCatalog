@@ -5,14 +5,15 @@
   "ISO": "HGG Adv",
   "JOURNAL": "HGG advances",
   "URL": "https://www.sciencedirect.com/journal/human-genetics-and-genomics-advances",
-  "ENTRY_COUNT": 1,
+  "ENTRY_COUNT": 2,
   "CITED_BY_SECTION": {
-    "Tools": 1
+    "Tools": 2
   },
   "_meta": {
     "source_sheet": "Journals"
   },
   "EXAMPLE_ENTRIES": [
-    "lassosum2"
+    "lassosum2",
+    "GrafAnc"
   ]
 }

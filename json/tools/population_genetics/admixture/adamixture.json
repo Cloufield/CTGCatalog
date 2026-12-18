@@ -1,0 +1,30 @@
+{
+  "NAME": "ADAMIXTURE",
+  "PMID": 42412790,
+  "SECTION": "Tools",
+  "TOPIC": "Population_Genetics",
+  "SUBTOPIC": "Admixture",
+  "ADDED": "2026-12",
+  "TYPE": "Tools",
+  "SHORT NAME": "ADAMIXTURE",
+  "FULL NAME": "ADAMIXTURE",
+  "KEYWORDS": "genetic clustering, ADMIXTURE, Adam optimizer, biobank scale, ancestry",
+  "URL": "https://github.com/AI-sandbox/ADAMIXTURE",
+  "DESCRIPTION": "ADAMIXTURE accelerates ADMIXTURE-style model-based genetic clustering by combining the EM algorithm with Adam (adaptive moment estimation) first-order optimization, scaling to biobank-sized data without loss of accuracy.",
+  "TITLE": "ADAMIXTURE: adaptive first-order optimization for biobank-scale genetic clustering.",
+  "ISO": "Bioinformatics",
+  "JOURNAL": "Bioinformatics (Oxford, England)",
+  "YEAR": "2026",
+  "VOLUME": "42",
+  "ISSUE": "1",
+  "PAGE": "",
+  "Authors": "Saurina-I-Ricos J,Mas Montserrat D,Ioannidis AG",
+  "ABSTRACT": "MOTIVATION: Estimating genetic clusters from sequencing data is a fundamental task in population and medical genetics, enabling demographic inference and adjustment for population structure in association studies. ADMIXTURE, a widely used model-based clustering method, employs an accelerated Expectation-Maximization (EM) algorithm to infer population parameters; however, its computational demands scale poorly, limiting its usefulness for modern biobank-sized datasets. While recent EM acceleration strategies employing second-order quasi-Newton schemes preserve accuracy, they remain computationally intensive. Conversely, EM-free approaches that prioritize speed often compromise solution quality. RESULTS: We introduce ADAMIXTURE, a novel optimization framework that integrates the EM algorithm with Adaptive Moment Estimation (Adam). Unlike traditional acceleration methods, ADAMIXTURE utilizes first-order gradients with adaptive learning rates derived from raw and squared moments to approximate curvature information, bypassing the computational overhead of Hessian approximations. This approach surpasses the convergence efficiency of second-order methods while maintaining the low computational complexity of first-order updates. Across simulated and large-scale empirical datasets, ADAMIXTURE demonstrates substantial reductions in wall-clock runtime and enhanced scalability compared to state-of-the-art methods, while maintaining comparable or improved inference accuracy. Its GPU implementation runs in under 2 h on half a million samples and variants, a two order of magnitude speedup over current state-of-the-art. AVAILABILITY AND IMPLEMENTATION: Source code is available at: https://github.com/AI-sandbox/ADAMIXTURE.",
+  "DOI": "10.1093/bioinformatics/btag236",
+  "PMC ID": "PMC13340229",
+  "CITATION": "Saurina-I-Ricos J, Mas Montserrat D, Ioannidis AG. (2026) ADAMIXTURE: adaptive first-order optimization for biobank-scale genetic clustering. Bioinformatics, 42 (1) . doi:10.1093/bioinformatics/btag236. PMID 42412790",
+  "FIRST_AUTHOR": "Saurina-I-Ricos J",
+  "_meta": {
+    "source_sheet": "Tools"
+  }
+}

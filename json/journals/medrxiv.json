@@ -5,9 +5,9 @@
   "ISO": "medRxiv",
   "JOURNAL": "medRxiv : the preprint server for health sciences",
   "URL": "https://www.medrxiv.org/",
-  "ENTRY_COUNT": 7,
+  "ENTRY_COUNT": 6,
   "CITED_BY_SECTION": {
-    "Tools": 4,
+    "Tools": 3,
     "Sumstats": 3
   },
   "_meta": {
@@ -17,7 +17,7 @@
     "MVP-Finngen-UKBB meta-analysis",
     "PLATLAS",
     "TenK10k",
-    "SAIGE-QTL",
-    "Diet-Inflammation-Insomnia MR"
+    "Diet-Inflammation-Insomnia MR",
+    "GRPa-PRS"
   ]
 }

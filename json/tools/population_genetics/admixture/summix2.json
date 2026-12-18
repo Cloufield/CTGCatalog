@@ -1,0 +1,30 @@
+{
+  "NAME": "Summix2",
+  "PMID": 39824191,
+  "SECTION": "Tools",
+  "TOPIC": "Population_Genetics",
+  "SUBTOPIC": "Admixture",
+  "ADDED": "2026-12",
+  "TYPE": "Tools",
+  "SHORT NAME": "Summix2",
+  "FULL NAME": "Summix2",
+  "KEYWORDS": "allele frequency, ancestry substructure, summary statistics, mixture model, gnomAD",
+  "URL": "https://github.com/hendriau/summix",
+  "DESCRIPTION": "Summix2 estimates and adjusts for genetic ancestry substructure in summary-level allele frequency data (e.g., gnomAD) using mixture modelling of reference ancestry groups, and can detect local substructure along the genome. Available as the Summix Bioconductor package.",
+  "TITLE": "Characterizing substructure via mixture modeling in large-scale genetic summary statistics.",
+  "ISO": "Am J Hum Genet",
+  "JOURNAL": "American journal of human genetics",
+  "YEAR": "2025",
+  "VOLUME": "112",
+  "ISSUE": "2",
+  "PAGE": "235-253",
+  "Authors": "Stoneman HR,Price AM,Trout NS,Lamont R,Tifour S,Pozdeyev N,Colorado Center for Personalized Medicine,Crooks K,Lin M,Rafaels N,Gignoux CR,Marker KM,Hendricks AE",
+  "ABSTRACT": "Genetic summary data are broadly accessible and highly useful, including for risk prediction, causal inference, fine mapping, and incorporation of external controls. However, collapsing individual-level data into summary data, such as allele frequencies, masks intra- and inter-sample heterogeneity, leading to confounding, reduced power, and bias. Ultimately, unaccounted-for substructure limits summary data usability, especially for understudied or admixed populations. There is a need for methods to enable the harmonization of summary data where the underlying substructure is matched between datasets. Here, we present Summix2, a comprehensive set of methods and software based on a computationally efficient mixture model to enable the harmonization of genetic summary data by estimating and adjusting for substructure. In extensive simulations and application to public data, we show that Summix2 characterizes finer-scale population structure, identifies ascertainment bias, and scans for potential regions of selection due to local substructure deviation. Summix2 increases the robust use of diverse, publicly available summary data, resulting in improved and more equitable research.",
+  "DOI": "10.1016/j.ajhg.2024.12.007",
+  "PMC ID": "PMC11866976",
+  "CITATION": "Stoneman HR, Price AM, Trout NS, Lamont R, ...&, Hendricks AE. (2025) Characterizing substructure via mixture modeling in large-scale genetic summary statistics. Am J Hum Genet, 112 (2) 235-253. doi:10.1016/j.ajhg.2024.12.007. PMID 39824191",
+  "FIRST_AUTHOR": "Stoneman HR",
+  "_meta": {
+    "source_sheet": "Tools"
+  }
+}

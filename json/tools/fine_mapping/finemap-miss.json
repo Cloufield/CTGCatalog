@@ -1,0 +1,29 @@
+{
+  "NAME": "FINEMAP-miss",
+  "PMID": 41206934,
+  "SECTION": "Tools",
+  "TOPIC": "Fine_mapping",
+  "ADDED": "2026-12",
+  "TYPE": "Tools",
+  "SHORT NAME": "FINEMAP-miss",
+  "FULL NAME": "FINEMAP-miss",
+  "KEYWORDS": "fine-mapping, meta-analysis, missing genotypes, variable sample size, FINEMAP",
+  "URL": "https://github.com/JoonasKartau/finemapmiss",
+  "DESCRIPTION": "FINEMAP-miss extends the FINEMAP model to account for variant-specific missingness (varying sample size across variants) in GWAS meta-analyses, giving well-calibrated fine-mapping where standard fine-mapping and summary-statistics imputation fail, especially when causal variants are poorly imputed.",
+  "TITLE": "FINEMAP-miss: fine-mapping genome-wide association studies with missing genotype information.",
+  "ISO": "Bioinformatics",
+  "JOURNAL": "Bioinformatics (Oxford, England)",
+  "YEAR": "2025",
+  "VOLUME": "41",
+  "ISSUE": "12",
+  "PAGE": "",
+  "Authors": "Kartau J,Pirinen M",
+  "ABSTRACT": "MOTIVATION: The most informative genome-wide association studies (GWAS) are meta-analyses that have combined multiple studies to increase the GWAS sample size. Statistical fine-mapping is a key downstream analysis of GWAS to jointly evaluate the probability of causality of all variants in a genomic region of interest. Current fine-mapping methods are miscalibrated in the meta-analysis setting due to variation in sample size across the variants. RESULTS: We introduce FINEMAP-miss, a new fine-mapping method that extends the FINEMAP model to account for variant-specific missingness. We show that FINEMAP-miss is well-calibrated in meta-analysis simulations where the standard fine-mapping fails. Compared to the summary statistics imputation approach, FINEMAP-miss provides clear improvement when the causal variants have low imputation information or when the sample size or complexity of the meta-analysis setting increase. We successfully apply FINEMAP-miss on a breast cancer GWAS meta-analysis where neither the standard fine-mapping nor the summary statistics imputation are applicable. AVAILABILITY: An open source implementation of FINEMAP-miss as an R package (\"finemapmiss\") is available at https://github.com/JoonasKartau/finemapmiss. The archived version of FINEMAP-miss used for this publication can be found on Zenodo at https://doi.org/10.5281/zenodo.17492622. SUPPLEMENTARY INFORMATION: is available at the journal's web site.",
+  "DOI": "10.1093/bioinformatics/btaf616",
+  "PMC ID": "PMC12668598",
+  "CITATION": "Kartau J, Pirinen M. (2025) FINEMAP-miss: fine-mapping genome-wide association studies with missing genotype information. Bioinformatics, 41 (12) . doi:10.1093/bioinformatics/btaf616. PMID 41206934",
+  "FIRST_AUTHOR": "Kartau J",
+  "_meta": {
+    "source_sheet": "Tools"
+  }
+}

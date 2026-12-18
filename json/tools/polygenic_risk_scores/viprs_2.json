@@ -1,0 +1,33 @@
+{
+  "NAME": "VIPRS",
+  "PMID": 40425013,
+  "SECTION": "Tools",
+  "TOPIC": "Polygenic_risk_scores",
+  "ADDED": "2026-12",
+  "CATEGORY": "Single-trait",
+  "TYPE": "Tools",
+  "SHORT NAME": "VIPRS",
+  "FULL NAME": "Variational inference of polygenic risk scores (v0.1)",
+  "KEYWORDS": "Variational Inference (VI), whole-genome, memory-efficient, LD compression",
+  "URL": "https://github.com/shz9/viprs",
+  "DESCRIPTION": "Follow-up to VIPRS with fast and memory-efficient algorithms (compressed LD matrices, parallelized coordinate-ascent updates) that scale variational Bayesian polygenic score inference to whole-genome sets of millions of variants.",
+  "RELATED": [
+    "tools/polygenic_risk_scores/viprs"
+  ],
+  "TITLE": "Toward whole-genome inference of polygenic scores with fast and memory-efficient algorithms.",
+  "ISO": "Am J Hum Genet",
+  "JOURNAL": "American journal of human genetics",
+  "YEAR": "2025",
+  "VOLUME": "112",
+  "ISSUE": "7",
+  "PAGE": "1528-1546",
+  "Authors": "Zabad S,Haryan CA,Gravel S,Misra S,Li Y",
+  "ABSTRACT": "With improved whole-genome sequencing and variant imputation techniques, modern genome-wide association studies (GWASs) have enriched our understanding of the landscape of genetic associations for thousands of disease phenotypes. However, translating the marginal associations for millions of genetic variants to integrated polygenic risk scores (PRSs) that capture their joint effects on the phenotype remains a major challenge. Due to technical and statistical constraints, commonly used PRS methods in this setting either perform heuristic pruning and thresholding or overlook most genetic association signals by restricting inference to small variant sets, such as HapMap3. Here, we present a set of algorithmic improvements and compact data structures that enable scaling summary-statistics-based PRS inference to tens of millions of variants while avoiding numerical instabilities common in such high-dimensional settings. These enhancements consist of highly compressed linkage-disequilibrium (LD) matrix format, which integrates with streamlined and parallel coordinate-ascent updating schemes. When incorporated into our existing PRS method (VIPRS), the proposed algorithms yield over 50-fold reductions in storage requirements and lead to orders-of-magnitude improvements in runtime and memory efficiency. The updated VIPRS software can now perform variational Bayesian regression over 1.1 million HapMap3 variants in under a minute. Using this scalable implementation, we applied VIPRS to 75 of the most heritable, continuous phenotypes in the UK Biobank, leveraging marginal associations for up to 18 million bi-allelic variants. These experiments demonstrated that VIPRS is 1-2 orders of magnitude more efficient than popular baselines while being competitive with the best-performing methods in terms of prediction accuracy.",
+  "DOI": "10.1016/j.ajhg.2025.05.002",
+  "PMC ID": "PMC12256920",
+  "CITATION": "Zabad S, Haryan CA, Gravel S, Misra S, ...&, Li Y. (2025) Toward whole-genome inference of polygenic scores with fast and memory-efficient algorithms. Am J Hum Genet, 112 (7) 1528-1546. doi:10.1016/j.ajhg.2025.05.002. PMID 40425013",
+  "FIRST_AUTHOR": "Zabad S",
+  "_meta": {
+    "source_sheet": "Tools"
+  }
+}

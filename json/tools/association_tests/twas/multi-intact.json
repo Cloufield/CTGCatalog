@@ -1,0 +1,30 @@
+{
+  "NAME": "Multi-INTACT",
+  "PMID": 39901160,
+  "SECTION": "Tools",
+  "TOPIC": "Association_tests",
+  "SUBTOPIC": "TWAS",
+  "ADDED": "2026-12",
+  "TYPE": "Tools",
+  "SHORT NAME": "Multi-INTACT",
+  "FULL NAME": "Multi-INTACT",
+  "KEYWORDS": "integrative analysis, TWAS, PWAS, colocalization, eQTL, pQTL, causal gene",
+  "URL": "https://github.com/jokamoto97/INTACT",
+  "DESCRIPTION": "Multi-INTACT integrates GWAS with eQTL and pQTL data by combining TWAS/PWAS-style association evidence with colocalization probabilities across multiple molecular phenotypes, to prioritize putative causal genes and infer whether a gene acts on the trait through its transcript, its protein, or both. Implemented in the INTACT R package.",
+  "TITLE": "Multi-INTACT: integrative analysis of the genome, transcriptome, and proteome identifies causal mechanisms of complex traits.",
+  "ISO": "Genome Biol",
+  "JOURNAL": "Genome biology",
+  "YEAR": "2025",
+  "VOLUME": "26",
+  "ISSUE": "1",
+  "PAGE": "19",
+  "Authors": "Okamoto J,Yin X,Ryan B,Chiou J,Luca F,Pique-Regi R,Im HK,Morrison J,Burant C,Fauman EB,Laakso M,Boehnke M,Wen X",
+  "ABSTRACT": "We present multi-integration of transcriptome-wide association studies and colocalization (Multi-INTACT), an algorithm that models multiple \"gene products\" (e.g., encoded RNA transcript and protein levels) to implicate causal genes and relevant gene products. In simulations, Multi-INTACT achieves higher power than existing methods, maintains calibrated false discovery rates, and detects the true causal gene product(s). We apply Multi-INTACT to GWAS on 1408 metabolites, integrating the GTEx expression and UK Biobank protein QTL datasets. Multi-INTACT infers 52 to 109% more metabolite causal genes than protein-alone or expression-alone analyses and indicates both gene products are relevant for most gene nominations.",
+  "DOI": "10.1186/s13059-025-03480-2",
+  "PMC ID": "PMC11789355",
+  "CITATION": "Okamoto J, Yin X, Ryan B, Chiou J, ...&, Wen X. (2025) Multi-INTACT: integrative analysis of the genome, transcriptome, and proteome identifies causal mechanisms of complex traits. Genome Biol, 26 (1) 19. doi:10.1186/s13059-025-03480-2. PMID 39901160",
+  "FIRST_AUTHOR": "Okamoto J",
+  "_meta": {
+    "source_sheet": "Tools"
+  }
+}

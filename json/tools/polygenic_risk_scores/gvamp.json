@@ -1,0 +1,30 @@
+{
+  "NAME": "gVAMP",
+  "PMID": 41713425,
+  "SECTION": "Tools",
+  "TOPIC": "Polygenic_risk_scores",
+  "ADDED": "2026-12",
+  "CATEGORY": "Single-trait",
+  "TYPE": "Tools",
+  "SHORT NAME": "gVAMP",
+  "FULL NAME": "genomic Vector Approximate Message Passing",
+  "KEYWORDS": "approximate message passing, WGS, joint modelling, Bayesian, polygenic prediction, fine-mapping",
+  "URL": "https://github.com/medical-genomics-group/gVAMP",
+  "DESCRIPTION": "gVAMP (genomic vector approximate message passing) jointly models tens of millions of WGS variants (and gene burden scores) for a trait in biobank-scale data, localizing associations to variants of the correct frequency and position and producing genome-wide effect estimates for polygenic prediction.",
+  "TITLE": "Joint modeling of whole-genome sequencing data for human height via approximate message passing.",
+  "ISO": "Cell Genom",
+  "JOURNAL": "Cell genomics",
+  "YEAR": "2026",
+  "VOLUME": "6",
+  "ISSUE": "5",
+  "PAGE": "101162",
+  "Authors": "Depope A,Bajzik J,Mondelli M,Robinson MR",
+  "ABSTRACT": "Human height is a model for the genetic analysis of complex traits, and recent studies suggest the presence of thousands of common genetic variant associations and hundreds of low-frequency/rare variants. Here, we develop a new algorithmic paradigm based on approximate message passing (genomic vector approximate message passing [gVAMP]) for identifying DNA sequence variants associated with complex traits and common diseases in large-scale whole-genome sequencing (WGS) data. We show that gVAMP accurately localizes associations to variants with the correct frequency and position in the DNA, outperforming existing fine-mapping methods in selecting the appropriate genetic variants within WGS data. We then apply gVAMP to jointly model the relationship of tens of millions of WGS variants with human height in hundreds of thousands of UK Biobank individuals. We identify 59 rare variants and gene burden scores alongside many hundreds of DNA regions containing common variant associations and show that understanding the genetic basis of complex traits will require the joint analysis of hundreds of millions of variables measured on millions of people. The polygenic risk scores obtained from gVAMP have high accuracy (including a prediction accuracy of ∼46% for human height) and outperform current methods for downstream tasks such as mixed linear model association testing across 13 UK Biobank traits. In conclusion, gVAMP offers a scalable foundation for a wider range of analyses in WGS data.",
+  "DOI": "10.1016/j.xgen.2026.101162",
+  "PMC ID": "PMC13174228",
+  "CITATION": "Depope A, Bajzik J, Mondelli M, Robinson MR. (2026) Joint modeling of whole-genome sequencing data for human height via approximate message passing. Cell Genom, 6 (5) 101162. doi:10.1016/j.xgen.2026.101162. PMID 41713425",
+  "FIRST_AUTHOR": "Depope A",
+  "_meta": {
+    "source_sheet": "Tools"
+  }
+}

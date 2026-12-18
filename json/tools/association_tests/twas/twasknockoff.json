@@ -1,0 +1,30 @@
+{
+  "NAME": "TWASKnockoff",
+  "PMID": 40902598,
+  "SECTION": "Tools",
+  "TOPIC": "Association_tests",
+  "SUBTOPIC": "TWAS",
+  "ADDED": "2026-12",
+  "TYPE": "Tools",
+  "SHORT NAME": "TWASKnockoff",
+  "FULL NAME": "TWASKnockoff",
+  "KEYWORDS": "conditional TWAS, knockoff, FDR control, GhostKnockoff, summary statistics",
+  "URL": "https://github.com/YCSGP/TWASKnockoff",
+  "DESCRIPTION": "TWASKnockoff is a knockoff-based conditional TWAS framework that uses GWAS summary statistics and eQTL data to test the conditional independence of each gene-trait pair, accounting for correlations among cis-predicted expression of nearby genes and with nearby variants, and applies GhostKnockoff to control FDR when identifying susceptibility genes.",
+  "TITLE": "Knockoff procedure improves susceptibility gene identifications in conditional transcriptome-wide association studies.",
+  "ISO": "Am J Hum Genet",
+  "JOURNAL": "American journal of human genetics",
+  "YEAR": "2025",
+  "VOLUME": "112",
+  "ISSUE": "10",
+  "PAGE": "2476-2492",
+  "Authors": "Zhang X,Wang L,Zhao J,Zhao H",
+  "ABSTRACT": "Transcriptome-wide association studies (TWASs) have been developed to identify candidate genes associated with complex traits by integrating genome-wide association studies (GWASs) with expression quantitative trait loci (eQTL) data. However, most existing TWAS methods assess the marginal association between a single gene and a trait of interest, ignoring the influence of other genes in the same genomic region. Furthermore, false-positive gene-trait associations may arise due to correlations between eQTLs and nearby causal genetic variants. We introduce TWASKnockoff, a knockoff-based framework for detecting susceptibility genes using GWAS summary statistics and eQTL data. Unlike traditional TWAS approaches that rely on marginal testing, TWASKnockoff evaluates the conditional independence of each gene-trait pair, accounting for both cis-predicted expression correlations across genes and correlations between gene expression levels and genetic variants. TWASKnockoff estimates the correlation matrix of all genetic elements (including cis-predicted gene expression levels and genetic variant genotypes) by averaging estimations from parametric bootstrap samples, then applies knockoff-based inference to identify susceptibility genes while controlling the false discovery rate (FDR). Through simulations and an application to type 2 diabetes mellitus (T2D) data, we demonstrate that TWASKnockoff achieves superior FDR control and enhances power in detecting relevant gene-trait pairs at a fixed FDR level.",
+  "DOI": "10.1016/j.ajhg.2025.08.007",
+  "PMC ID": "PMC12412983",
+  "CITATION": "Zhang X, Wang L, Zhao J, Zhao H. (2025) Knockoff procedure improves susceptibility gene identifications in conditional transcriptome-wide association studies. Am J Hum Genet, 112 (10) 2476-2492. doi:10.1016/j.ajhg.2025.08.007. PMID 40902598",
+  "FIRST_AUTHOR": "Zhang X",
+  "_meta": {
+    "source_sheet": "Tools"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "NAME": "MR-EILLS",
+  "PMID": 40826001,
+  "SECTION": "Tools",
+  "TOPIC": "Mendelian_randomization",
+  "ADDED": "2026-12",
+  "CATEGORY": "Tools",
+  "TYPE": "Tools",
+  "SHORT NAME": "MR-EILLS",
+  "FULL NAME": "Environment Invariant Linear Least Squares Mendelian randomization",
+  "KEYWORDS": "Mendelian randomization, invariance, heterogeneous populations, invalid instruments, multivariable MR",
+  "URL": "https://github.com/hhoulei/MREILLS",
+  "DESCRIPTION": "MR-EILLS uses environment invariant linear least squares to integrate multiple heterogeneous GWAS summary datasets (e.g., from different populations) and estimate causal effects that are invariant across populations, in univariable and multivariable settings, while allowing invalid instruments.",
+  "TITLE": "MR-EILLS: an invariance-based Mendelian randomization method integrating multiple heterogeneous GWAS summary datasets.",
+  "ISO": "Nat Commun",
+  "JOURNAL": "Nature communications",
+  "YEAR": "2025",
+  "VOLUME": "16",
+  "ISSUE": "1",
+  "PAGE": "7668",
+  "Authors": "Hou L,Chen H,Zhou XH",
+  "ABSTRACT": "Diverse genetic structures can lead to heterogeneity among GWAS summary datasets from distinct populations. This makes it more difficult to infer causal effects of exposures on the outcome when multiple GWAS summary datasets are integrated. Here, we propose a Mendelian randomization method called MR-EILLS, which leverages environment invariant linear least squares to establish whether there is a causal relationship that is invariant in all heterogeneous populations. The MR-EILLS model works in both univariate and multivariate scenarios and allows for invalid instrumental variables that violate the exchangeability and exclusion restriction assumptions. In addition, MR-EILLS shows the unbiased causal effect estimations of one or multiple exposures on the outcome, whether there are valid or invalid instrumental variables. Compared to traditional Mendelian randomization and meta methods, MR-EILLS yields the highest estimation accuracy, the most stable type I error rates, and the highest statistical power. Finally, we apply MR-EILLS to explore the independent causal relationships between 11 blood cells and 20 disease-related outcomes, using GWAS summary statistics from five ancestries (African, East Asian, South Asian, Hispanic/Latino and European). The results cover most of the expected causal links that have biological interpretations as well as additional links supported by previous observational studies.",
+  "DOI": "10.1038/s41467-025-62823-6",
+  "PMC ID": "PMC12361485",
+  "CITATION": "Hou L, Chen H, Zhou XH. (2025) MR-EILLS: an invariance-based Mendelian randomization method integrating multiple heterogeneous GWAS summary datasets. Nat Commun, 16 (1) 7668. doi:10.1038/s41467-025-62823-6. PMID 40826001",
+  "FIRST_AUTHOR": "Hou L",
+  "_meta": {
+    "source_sheet": "Tools"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "NAME": "COAST-SS",
+  "PMID": 41086816,
+  "SECTION": "Tools",
+  "TOPIC": "Association_tests",
+  "ADDED": "2026-12",
+  "TYPE": "Tools",
+  "SHORT NAME": "COAST-SS",
+  "FULL NAME": "Coding-variant Allelic Series Test - Summary Statistics",
+  "KEYWORDS": "allelic series, rare variants, gene-based test, summary statistics, drug targets",
+  "URL": "https://github.com/insitro/AllelicSeries",
+  "DESCRIPTION": "COAST-SS extends the rare coding-variant allelic series test (COAST) to standard single-variant summary statistics, identifying genes with a dose-response relationship between variant deleteriousness and phenotypic effect without individual-level data; p values are effectively equivalent to the original COAST. Implemented in the AllelicSeries R package.",
+  "TITLE": "A scalable framework for identifying allelic series from summary statistics.",
+  "ISO": "Am J Hum Genet",
+  "JOURNAL": "American journal of human genetics",
+  "YEAR": "2025",
+  "VOLUME": "112",
+  "ISSUE": "11",
+  "PAGE": "2772-2788",
+  "Authors": "McCaw ZR,Gao J,Dey R,Tucker S,Zhang Y,insitro Research Team,Gronsbell J,Li X,Fox E,O'Dushlaine C,Soare TW",
+  "ABSTRACT": "Genes where a dose-response relationship exists between functionality and phenotypic impact are appealing therapeutic targets, as the effects of pharmacological modulation can be predicted from natural genetic variation. We refer to such genes as harboring allelic series and have introduced the rare coding-variant allelic series test (COAST) for their identification. The original COAST required access to individual-level data. However, these data are often unavailable due to privacy or logistical constraints. Meanwhile, single-variant summary statistics of the type produced by genome-wide association studies are plentiful. Here, we introduce COAST-SS, an extension of COAST that accepts standard summary statistics as input. As a running example, we consider identifying allelic series for circulating lipid traits, drawing on data from the UK Biobank, the Million Veteran Program, and the Trans-Omics of Precision Medicine Program. Through extensive analyses of real and simulated data, we demonstrate that COAST-SS provides p values effectively equivalent to those from the original COAST. Interestingly, we find that when linkage disequilibrium (LD) is low, as is expected among rare variants, COAST-SS is robust to misspecification of the LD matrix. We explore several strategies for annotating the pathogenicity of variants supplied to COAST-SS, finding that they often yield similar power for detecting candidate allelic series. Lastly, we employ COAST-SS to screen for lipid-trait allelic series in a meta-analyzed cohort of up to 840,000 subjects. COAST-SS has been incorporated into the publicly available AllelicSeries R package.",
+  "DOI": "10.1016/j.ajhg.2025.09.012",
+  "PMC ID": "PMC12808971",
+  "CITATION": "McCaw ZR, Gao J, Dey R, Tucker S, ...&, Soare TW. (2025) A scalable framework for identifying allelic series from summary statistics. Am J Hum Genet, 112 (11) 2772-2788. doi:10.1016/j.ajhg.2025.09.012. PMID 41086816",
+  "FIRST_AUTHOR": "McCaw ZR",
+  "_meta": {
+    "source_sheet": "Tools"
+  }
+}
