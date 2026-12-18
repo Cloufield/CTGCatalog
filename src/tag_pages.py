@@ -151,6 +151,9 @@ def write_tag_pages(
             "tags": ["Catalog"],
             "title": f"{tr('Tag')}: {tag}",
             "class": "catalog-tag-page",
+            # Cards here duplicate the listing pages, which are already indexed; the
+            # largest tag pages also exceed zensical's per-field search index limit.
+            "search": {"exclude": True},
         }
         body: list[str] = [
             "---",
