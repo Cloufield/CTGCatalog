@@ -1,0 +1,39 @@
+{
+  "NAME": "Kun E",
+  "SECTION": "AI",
+  "TOPIC": "GWAS",
+  "ADDED": "2026-12",
+  "TYPE": "Study",
+  "SHORT NAME": "Kun E",
+  "FULL NAME": "Genetics of human skeletal proportions",
+  "PMID": 37471560,
+  "DESCRIPTION": "Deep learning measures 23 skeletal proportions from 31,000 full-body DXA scans in UK Biobank; the GWAS finds 145 loci, with links to human evolution and to arthritis risk.",
+  "TAGS": [
+    "AI",
+    "GWAS",
+    "DXA",
+    "Skeleton",
+    "UK Biobank"
+  ],
+  "CATEGORY": "Imaging-derived phenotypes",
+  "GWAS_LINK": [
+    "phenotyping"
+  ],
+  "LAST_REVIEWED": "2026-12",
+  "TITLE": "The genetic architecture and evolution of the human skeletal form.",
+  "ISO": "Science",
+  "JOURNAL": "Science (New York, N.Y.)",
+  "YEAR": "2023",
+  "VOLUME": "381",
+  "ISSUE": "6655",
+  "PAGE": "eadf8009",
+  "Authors": "Kun E,Javan EM,Smith O,Gulamali F,de la Fuente J,Flynn BI,Vajrala K,Trutner Z,Jayakumar P,Tucker-Drob EM,Sohail M,Singh T,Narasimhan VM",
+  "ABSTRACT": "The human skeletal form underlies bipedalism, but the genetic basis of skeletal proportions (SPs) is not well characterized. We applied deep-learning models to 31,221 x-rays from the UK Biobank to extract a comprehensive set of SPs, which were associated with 145 independent loci genome-wide. Structural equation modeling suggested that limb proportions exhibited strong genetic sharing but were independent of width and torso proportions. Polygenic score analysis identified specific associations between osteoarthritis and hip and knee SPs. In contrast to other traits, SP loci were enriched in human accelerated regions and in regulatory elements of genes that are differentially expressed between humans and great apes. Combined, our work identifies specific genetic variants that affect the skeletal form and ties a major evolutionary facet of human anatomical change to pathogenesis.",
+  "DOI": "10.1126/science.adf8009",
+  "PMC ID": "PMC11075689",
+  "CITATION": "Kun E, Javan EM, Smith O, Gulamali F, ...&, Narasimhan VM. (2023) The genetic architecture and evolution of the human skeletal form. Science, 381 (6655) eadf8009. doi:10.1126/science.adf8009. PMID 37471560",
+  "FIRST_AUTHOR": "Kun E",
+  "_meta": {
+    "source_sheet": "AI"
+  }
+}

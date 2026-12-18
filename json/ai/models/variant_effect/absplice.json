@@ -1,0 +1,42 @@
+{
+  "NAME": "AbSplice",
+  "SECTION": "AI",
+  "TOPIC": "Models",
+  "SUBTOPIC": "Variant_effect",
+  "ADDED": "2026-12",
+  "TYPE": "Model",
+  "SHORT NAME": "AbSplice",
+  "PMID": 37142848,
+  "URL": "https://github.com/gagneurlab/absplice",
+  "DESCRIPTION": "Predicts aberrant splicing caused by rare variants in 49 GTEx tissues by combining SpliceAI and MMSplice with tissue-specific splice maps; adds RNA-seq evidence from accessible tissues when available. Precomputed genome-wide scores per tissue are provided.",
+  "TAGS": [
+    "AI",
+    "Splicing",
+    "Variant Effect",
+    "Rare Variants",
+    "Tissue-specific"
+  ],
+  "GWAS_LINK": [
+    "interpretation"
+  ],
+  "RELATED": [
+    "ai/models/sequence_to_function/spliceai"
+  ],
+  "LAST_REVIEWED": "2026-12",
+  "TITLE": "Aberrant splicing prediction across human tissues.",
+  "ISO": "Nat Genet",
+  "JOURNAL": "Nature genetics",
+  "YEAR": "2023",
+  "VOLUME": "55",
+  "ISSUE": "5",
+  "PAGE": "861-870",
+  "Authors": "Wagner N,Çelik MH,Hölzlwimmer FR,Mertes C,Prokisch H,Yépez VA,Gagneur J",
+  "ABSTRACT": "Aberrant splicing is a major cause of genetic disorders but its direct detection in transcriptomes is limited to clinically accessible tissues such as skin or body fluids. While DNA-based machine learning models can prioritize rare variants for affecting splicing, their performance in predicting tissue-specific aberrant splicing remains unassessed. Here we generated an aberrant splicing benchmark dataset, spanning over 8.8 million rare variants in 49 human tissues from the Genotype-Tissue Expression (GTEx) dataset. At 20% recall, state-of-the-art DNA-based models achieve maximum 12% precision. By mapping and quantifying tissue-specific splice site usage transcriptome-wide and modeling isoform competition, we increased precision by threefold at the same recall. Integrating RNA-sequencing data of clinically accessible tissues into our model, AbSplice, brought precision to 60%. These results, replicated in two independent cohorts, substantially contribute to noncoding loss-of-function variant identification and to genetic diagnostics design and analytics.",
+  "DOI": "10.1038/s41588-023-01373-3",
+  "PMC ID": "",
+  "CITATION": "Wagner N, Çelik MH, Hölzlwimmer FR, Mertes C, ...&, Gagneur J. (2023) Aberrant splicing prediction across human tissues. Nat Genet, 55 (5) 861-870. doi:10.1038/s41588-023-01373-3. PMID 37142848",
+  "FIRST_AUTHOR": "Wagner N",
+  "_meta": {
+    "source_sheet": "AI"
+  }
+}

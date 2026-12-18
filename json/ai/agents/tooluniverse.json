@@ -1,0 +1,38 @@
+{
+  "NAME": "ToolUniverse",
+  "SECTION": "AI",
+  "TOPIC": "Agents",
+  "ADDED": "2026-12",
+  "TYPE": "Method",
+  "SHORT NAME": "ToolUniverse",
+  "PMID": 43149759,
+  "URL": "https://github.com/mims-harvard/ToolUniverse",
+  "DESCRIPTION": "Standard Find Tool / Call Tool protocol over more than 600 biomedical tools, models and APIs (including Open Targets, GWAS and gene resources), for building AI scientist systems with any LLM.",
+  "TAGS": [
+    "AI",
+    "Agent",
+    "Tools",
+    "MCP"
+  ],
+  "CATEGORY": "Tool ecosystems & MCP",
+  "GWAS_LINK": [
+    "automation"
+  ],
+  "LAST_REVIEWED": "2026-12",
+  "TITLE": "ToolUniverse: an open platform for democratizing AI scientists.",
+  "ISO": "Nat Methods",
+  "JOURNAL": "Nature methods",
+  "YEAR": "2026",
+  "VOLUME": "",
+  "ISSUE": "",
+  "PAGE": "",
+  "Authors": "Gao S,Zhu R,Sui P,Kong Z,Aldogom S,Huang Y,Noori A,Shamji RMAV,Parvataneni K,Tsiligkaridis T,Zitnik M",
+  "ABSTRACT": "",
+  "DOI": "10.1038/s41592-026-03412-3",
+  "PMC ID": "",
+  "CITATION": "Gao S, Zhu R, Sui P, Kong Z, ...&, Zitnik M. (2026) ToolUniverse: an open platform for democratizing AI scientists. Nat Methods,  () . doi:10.1038/s41592-026-03412-3. PMID 43149759",
+  "FIRST_AUTHOR": "Gao S",
+  "_meta": {
+    "source_sheet": "AI"
+  }
+}

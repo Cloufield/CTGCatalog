@@ -1,0 +1,34 @@
+{
+  "NAME": "DNALongBench",
+  "SECTION": "AI",
+  "TOPIC": "Datasets_and_benchmarks",
+  "ADDED": "2026-12",
+  "TYPE": "Benchmark",
+  "SHORT NAME": "DNALongBench",
+  "PMID": 41253815,
+  "DESCRIPTION": "Five long-range DNA tasks with inputs up to 1 Mb: enhancer–target gene links, eQTL effects, 3D genome contacts, regulatory activity and transcription initiation. Task-specific expert models beat DNA foundation models.",
+  "TAGS": [
+    "AI",
+    "Benchmark",
+    "DNA Language Model",
+    "Long-range"
+  ],
+  "CATEGORY": "Benchmarks: genomic models",
+  "LAST_REVIEWED": "2026-12",
+  "TITLE": "DNALONGBENCH: a benchmark suite for long-range DNA prediction tasks.",
+  "ISO": "Nat Commun",
+  "JOURNAL": "Nature communications",
+  "YEAR": "2025",
+  "VOLUME": "16",
+  "ISSUE": "1",
+  "PAGE": "10108",
+  "Authors": "Cheng W,Song Z,Zhang Y,Wang S,Wang D,Yang M,Li L,Ma J",
+  "ABSTRACT": "Modeling long-range DNA dependencies is crucial for understanding genome structure and function across diverse biological contexts. However, effectively capturing these dependencies, which may span millions of base pairs in tasks such as three-dimensional (3D) chromatin folding prediction, remains a major challenge. A comprehensive benchmark suite for evaluating tasks that rely on long-range dependencies is notably absent. To address this gap, we introduce DNALONGBENCH, a benchmark dataset covering five key genomics tasks with long-range dependencies up to 1 million base pairs: enhancer-target gene interaction, expression quantitative trait loci, 3D genome organization, regulatory sequence activity, and transcription initiation signals. We assess DNALONGBENCH using five methods: a task-specific expert model, a convolutional neural network (CNN)-based model, and three fine-tuned DNA foundation models - HyenaDNA, Caduceus-Ph, and Caduceus-PS. We envision DNALONGBENCH as a standardized resource to enable comprehensive comparisons and rigorous evaluations of emerging DNA sequence-based deep learning models that account for long-range dependencies.",
+  "DOI": "10.1038/s41467-025-65077-4",
+  "PMC ID": "PMC12627797",
+  "CITATION": "Cheng W, Song Z, Zhang Y, Wang S, ...&, Ma J. (2025) DNALONGBENCH: a benchmark suite for long-range DNA prediction tasks. Nat Commun, 16 (1) 10108. doi:10.1038/s41467-025-65077-4. PMID 41253815",
+  "FIRST_AUTHOR": "Cheng W",
+  "_meta": {
+    "source_sheet": "AI"
+  }
+}

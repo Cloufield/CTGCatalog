@@ -1,0 +1,29 @@
+{
+  "NAME": "Tahoe-100M",
+  "SECTION": "AI",
+  "TOPIC": "Datasets_and_benchmarks",
+  "ADDED": "2026-12",
+  "TYPE": "Dataset",
+  "SHORT NAME": "Tahoe-100M",
+  "PREPRINT": true,
+  "URL": "https://huggingface.co/datasets/tahoebio/Tahoe-100M",
+  "DESCRIPTION": "Single-cell perturbation atlas of about 100 million transcriptomes from 50 cancer cell lines exposed to 1,100 small molecules, released openly (CC0); the largest public resource for training virtual cell models.",
+  "TAGS": [
+    "AI",
+    "Dataset",
+    "Single Cell",
+    "Perturbation",
+    "Drug"
+  ],
+  "CATEGORY": "Benchmarks: single-cell & perturbation",
+  "LAST_REVIEWED": "2026-12",
+  "DOI": "10.1101/2025.02.20.639398",
+  "TITLE": "Tahoe-100M: A Giga-Scale Single-Cell Perturbation Atlas for Context-Dependent Gene Function and Cellular Modeling",
+  "CITATION": "Zhang J, Ubas AA, de Borja R, Svensson V, ...&, Yu J. (2025) Tahoe-100M: A Giga-Scale Single-Cell Perturbation Atlas for Context-Dependent Gene Function and Cellular Modeling. bioRxiv. doi:10.1101/2025.02.20.639398",
+  "FIRST_AUTHOR": "Zhang J",
+  "MANUAL_CITATION": "Zhang J, Ubas AA, de Borja R, Svensson V, ...&, Yu J. (2025) Tahoe-100M: A Giga-Scale Single-Cell Perturbation Atlas for Context-Dependent Gene Function and Cellular Modeling. bioRxiv. doi:10.1101/2025.02.20.639398",
+  "YEAR": "2025",
+  "_meta": {
+    "source_sheet": "AI"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "NAME": "REGLE",
+  "SECTION": "AI",
+  "TOPIC": "GWAS",
+  "ADDED": "2026-12",
+  "TYPE": "Method",
+  "SHORT NAME": "REGLE",
+  "PMID": 38977853,
+  "URL": "https://github.com/Google-Health/genomics-research/tree/main/regle",
+  "DESCRIPTION": "Representation learning for genetic discovery on low-dimensional embeddings: a variational autoencoder compresses spirograms and PPG signals, and a GWAS is run on each embedding coordinate. Finds new loci and better polygenic scores for COPD, asthma and hypertension without labelled phenotypes.",
+  "TAGS": [
+    "AI",
+    "GWAS",
+    "Representation Learning",
+    "Spirometry",
+    "PPG",
+    "UK Biobank"
+  ],
+  "CATEGORY": "Physiological-signal phenotypes",
+  "GWAS_LINK": [
+    "phenotyping",
+    "prediction"
+  ],
+  "LAST_REVIEWED": "2026-12",
+  "TITLE": "Unsupervised representation learning on high-dimensional clinical data improves genomic discovery and prediction.",
+  "ISO": "Nat Genet",
+  "JOURNAL": "Nature genetics",
+  "YEAR": "2024",
+  "VOLUME": "56",
+  "ISSUE": "8",
+  "PAGE": "1604-1613",
+  "Authors": "Yun T,Cosentino J,Behsaz B,McCaw ZR,Hill D,Luben R,Lai D,Bates J,Yang H,Schwantes-An TH,Zhou Y,Khawaja AP,Carroll A,Hobbs BD,Cho MH,McLean CY,Hormozdiari F",
+  "ABSTRACT": "Although high-dimensional clinical data (HDCD) are increasingly available in biobank-scale datasets, their use for genetic discovery remains challenging. Here we introduce an unsupervised deep learning model, Representation Learning for Genetic Discovery on Low-Dimensional Embeddings (REGLE), for discovering associations between genetic variants and HDCD. REGLE leverages variational autoencoders to compute nonlinear disentangled embeddings of HDCD, which become the inputs to genome-wide association studies (GWAS). REGLE can uncover features not captured by existing expert-defined features and enables the creation of accurate disease-specific polygenic risk scores (PRSs) in datasets with very few labeled data. We apply REGLE to perform GWAS on respiratory and circulatory HDCD-spirograms measuring lung function and photoplethysmograms measuring blood volume changes. REGLE replicates known loci while identifying others not previously detected. REGLE are predictive of overall survival, and PRSs constructed from REGLE loci improve disease prediction across multiple biobanks. Overall, REGLE contain clinically relevant information beyond that captured by existing expert-defined features, leading to improved genetic discovery and disease prediction.",
+  "DOI": "10.1038/s41588-024-01831-6",
+  "PMC ID": "PMC11319202",
+  "CITATION": "Yun T, Cosentino J, Behsaz B, McCaw ZR, ...&, Hormozdiari F. (2024) Unsupervised representation learning on high-dimensional clinical data improves genomic discovery and prediction. Nat Genet, 56 (8) 1604-1613. doi:10.1038/s41588-024-01831-6. PMID 38977853",
+  "FIRST_AUTHOR": "Yun T",
+  "_meta": {
+    "source_sheet": "AI"
+  }
+}

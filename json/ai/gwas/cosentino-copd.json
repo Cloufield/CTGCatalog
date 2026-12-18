@@ -1,0 +1,41 @@
+{
+  "NAME": "Cosentino J",
+  "SECTION": "AI",
+  "TOPIC": "GWAS",
+  "ADDED": "2026-12",
+  "TYPE": "Study",
+  "SHORT NAME": "Cosentino J",
+  "FULL NAME": "ML-based COPD liability GWAS",
+  "PMID": 37069358,
+  "URL": "https://github.com/Google-Health/genomics-research/tree/main/ml-based-copd",
+  "DESCRIPTION": "A CNN trained on raw spirograms with noisy labels gives a COPD liability score in UK Biobank; its GWAS finds 67 new loci and improves COPD risk prediction.",
+  "TAGS": [
+    "AI",
+    "GWAS",
+    "Spirometry",
+    "COPD",
+    "UK Biobank"
+  ],
+  "CATEGORY": "Physiological-signal phenotypes",
+  "GWAS_LINK": [
+    "phenotyping",
+    "prediction"
+  ],
+  "LAST_REVIEWED": "2026-12",
+  "TITLE": "Inference of chronic obstructive pulmonary disease with deep learning on raw spirograms identifies new genetic loci and improves risk models.",
+  "ISO": "Nat Genet",
+  "JOURNAL": "Nature genetics",
+  "YEAR": "2023",
+  "VOLUME": "55",
+  "ISSUE": "5",
+  "PAGE": "787-795",
+  "Authors": "Cosentino J,Behsaz B,Alipanahi B,McCaw ZR,Hill D,Schwantes-An TH,Lai D,Carroll A,Hobbs BD,Cho MH,McLean CY,Hormozdiari F",
+  "ABSTRACT": "Chronic obstructive pulmonary disease (COPD), the third leading cause of death worldwide, is highly heritable. While COPD is clinically defined by applying thresholds to summary measures of lung function, a quantitative liability score has more power to identify genetic signals. Here we train a deep convolutional neural network on noisy self-reported and International Classification of Diseases labels to predict COPD case-control status from high-dimensional raw spirograms and use the model's predictions as a liability score. The machine-learning-based (ML-based) liability score accurately discriminates COPD cases and controls, and predicts COPD-related hospitalization without any domain-specific knowledge. Moreover, the ML-based liability score is associated with overall survival and exacerbation events. A genome-wide association study on the ML-based liability score replicates existing COPD and lung function loci and also identifies 67 new loci. Lastly, our method provides a general framework to use ML methods and medical-record-based labels that does not require domain knowledge or expert curation to improve disease prediction and genomic discovery for drug design.",
+  "DOI": "10.1038/s41588-023-01372-4",
+  "PMC ID": "",
+  "CITATION": "Cosentino J, Behsaz B, Alipanahi B, McCaw ZR, ...&, Hormozdiari F. (2023) Inference of chronic obstructive pulmonary disease with deep learning on raw spirograms identifies new genetic loci and improves risk models. Nat Genet, 55 (5) 787-795. doi:10.1038/s41588-023-01372-4. PMID 37069358",
+  "FIRST_AUTHOR": "Cosentino J",
+  "_meta": {
+    "source_sheet": "AI"
+  }
+}

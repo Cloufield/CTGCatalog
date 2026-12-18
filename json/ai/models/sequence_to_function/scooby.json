@@ -1,0 +1,42 @@
+{
+  "NAME": "scooby",
+  "SECTION": "AI",
+  "TOPIC": "Models",
+  "SUBTOPIC": "Sequence_to_function",
+  "ADDED": "2026-12",
+  "TYPE": "Model",
+  "SHORT NAME": "scooby",
+  "PMID": 41125796,
+  "URL": "https://github.com/gagneurlab/scooby",
+  "DESCRIPTION": "Fine-tunes Borzoi to predict single-cell RNA and ATAC profiles from DNA sequence, so that variant effects can be read out per cell type or cell state rather than per bulk tissue.",
+  "TAGS": [
+    "AI",
+    "Sequence-to-function",
+    "Single Cell",
+    "Variant Effect"
+  ],
+  "CATEGORY": "Regulatory activity & expression",
+  "GWAS_LINK": [
+    "interpretation"
+  ],
+  "RELATED": [
+    "ai/models/sequence_to_function/borzoi"
+  ],
+  "LAST_REVIEWED": "2026-12",
+  "TITLE": "scooby: modeling multimodal genomic profiles from DNA sequence at single-cell resolution.",
+  "ISO": "Nat Methods",
+  "JOURNAL": "Nature methods",
+  "YEAR": "2025",
+  "VOLUME": "22",
+  "ISSUE": "11",
+  "PAGE": "2275-2285",
+  "Authors": "Hingerl JC,Martens LD,Karollus A,Manz T,Buenrostro JD,Theis FJ,Gagneur J",
+  "ABSTRACT": "Understanding how regulatory sequences shape gene expression across individual cells is a fundamental challenge in genomics. Joint RNA sequencing and epigenomic profiling provides opportunities to build models capturing sequence determinants across steps of gene expression. However, current models, developed primarily for bulk omics data, fail to capture the cellular heterogeneity and dynamic processes revealed by single-cell multimodal technologies. Here, we introduce scooby, a framework to model genomic profiles of single-cell RNA-sequencing coverage and single-cell assay for transposase-accessible chromatin using sequencing insertions from sequence at single-cell resolution. For this, we leverage the pretrained multiomics profile predictor Borzoi and equip it with a cell-specific decoder. Scooby recapitulates cell-specific expression levels of held-out genes and identifies regulators and their putative target genes. Moreover, scooby allows resolving single-cell effects of bulk expression quantitative trait loci and delineating their impact on chromatin accessibility and gene expression. We anticipate scooby to aid unraveling the complexities of gene regulation at the resolution of individual cells.",
+  "DOI": "10.1038/s41592-025-02854-5",
+  "PMC ID": "PMC12615262",
+  "CITATION": "Hingerl JC, Martens LD, Karollus A, Manz T, ...&, Gagneur J. (2025) scooby: modeling multimodal genomic profiles from DNA sequence at single-cell resolution. Nat Methods, 22 (11) 2275-2285. doi:10.1038/s41592-025-02854-5. PMID 41125796",
+  "FIRST_AUTHOR": "Hingerl JC",
+  "_meta": {
+    "source_sheet": "AI"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "NAME": "FLAMES",
+  "SECTION": "AI",
+  "TOPIC": "GWAS",
+  "ADDED": "2026-12",
+  "TYPE": "Method",
+  "SHORT NAME": "FLAMES",
+  "PMID": 39930082,
+  "URL": "https://github.com/Marijn-Schipper/FLAMES",
+  "DESCRIPTION": "Combines XGBoost SNP-to-gene scores trained on known effector genes with PoPS-style network convergence to pick the effector gene at each GWAS locus.",
+  "TAGS": [
+    "AI",
+    "Gene Prioritization",
+    "Post-GWAS",
+    "Machine Learning"
+  ],
+  "CATEGORY": "Gene prioritisation",
+  "GWAS_LINK": [
+    "interpretation"
+  ],
+  "RELATED": [
+    "ai/gwas/pops"
+  ],
+  "LAST_REVIEWED": "2026-12",
+  "TITLE": "Prioritizing effector genes at trait-associated loci using multimodal evidence.",
+  "ISO": "Nat Genet",
+  "JOURNAL": "Nature genetics",
+  "YEAR": "2025",
+  "VOLUME": "57",
+  "ISSUE": "2",
+  "PAGE": "323-333",
+  "Authors": "Schipper M,de Leeuw CA,Maciel BAPC,Wightman DP,Hubers N,Boomsma DI,O'Donovan MC,Posthuma D",
+  "ABSTRACT": "Genome-wide association studies (GWAS) yield large numbers of genetic loci associated with traits and diseases. Predicting the effector genes that mediate these locus-trait associations remains challenging. Here we present the FLAMES (fine-mapped locus assessment model of effector genes) framework, which predicts the most likely effector gene in a locus. FLAMES creates machine learning predictions from biological data linking single-nucleotide polymorphisms to genes, and then evaluates these scores together with gene-centric evidence of convergence of the GWAS signal in functional networks. We benchmark FLAMES on gene-locus pairs derived by expert curation, rare variant implication and domain knowledge of molecular traits. We demonstrate that combining single-nucleotide-polymorphism-based and convergence-based modalities outperforms prioritization strategies using a single line of evidence. Applying FLAMES, we resolve the FSHB locus in the GWAS for dizygotic twinning and further leverage this framework to find schizophrenia risk genes that converge with rare coding evidence and are relevant in different stages of life.",
+  "DOI": "10.1038/s41588-025-02084-7",
+  "PMC ID": "",
+  "CITATION": "Schipper M, de Leeuw CA, Maciel BAPC, Wightman DP, ...&, Posthuma D. (2025) Prioritizing effector genes at trait-associated loci using multimodal evidence. Nat Genet, 57 (2) 323-333. doi:10.1038/s41588-025-02084-7. PMID 39930082",
+  "FIRST_AUTHOR": "Schipper M",
+  "_meta": {
+    "source_sheet": "AI"
+  }
+}

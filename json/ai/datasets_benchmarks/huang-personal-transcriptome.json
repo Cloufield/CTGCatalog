@@ -1,0 +1,36 @@
+{
+  "NAME": "Huang C",
+  "SECTION": "AI",
+  "TOPIC": "Datasets_and_benchmarks",
+  "ADDED": "2026-12",
+  "TYPE": "Benchmark",
+  "SHORT NAME": "Huang C",
+  "FULL NAME": "Personal transcriptome variation is poorly explained by current genomic deep learning models",
+  "PMID": 38036790,
+  "DESCRIPTION": "Shows that Enformer, Basenji2, ExPecto and Xpresso often predict the wrong direction of cis-eQTL effects on expression across individuals (Geuvadis). A key caveat when using sequence-to-function models to interpret GWAS or eQTL variants; see also Sasse et al., Nat Genet 2023 (doi:10.1038/s41588-023-01524-6).",
+  "TAGS": [
+    "AI",
+    "Benchmark",
+    "Sequence-to-function",
+    "eQTL",
+    "Personal Genomes"
+  ],
+  "CATEGORY": "Benchmarks: variant effect",
+  "LAST_REVIEWED": "2026-12",
+  "TITLE": "Personal transcriptome variation is poorly explained by current genomic deep learning models.",
+  "ISO": "Nat Genet",
+  "JOURNAL": "Nature genetics",
+  "YEAR": "2023",
+  "VOLUME": "55",
+  "ISSUE": "12",
+  "PAGE": "2056-2059",
+  "Authors": "Huang C,Shuai RW,Baokar P,Chung R,Rastogi R,Kathail P,Ioannidis NM",
+  "ABSTRACT": "Genomic deep learning models can predict genome-wide epigenetic features and gene expression levels directly from DNA sequence. While current models perform well at predicting gene expression levels across genes in different cell types from the reference genome, their ability to explain expression variation between individuals due to cis-regulatory genetic variants remains largely unexplored. Here, we evaluate four state-of-the-art models on paired personal genome and transcriptome data and find limited performance when explaining variation in expression across individuals. In addition, models often fail to predict the correct direction of effect of cis-regulatory genetic variation on expression.",
+  "DOI": "10.1038/s41588-023-01574-w",
+  "PMC ID": "PMC10703684",
+  "CITATION": "Huang C, Shuai RW, Baokar P, Chung R, ...&, Ioannidis NM. (2023) Personal transcriptome variation is poorly explained by current genomic deep learning models. Nat Genet, 55 (12) 2056-2059. doi:10.1038/s41588-023-01574-w. PMID 38036790",
+  "FIRST_AUTHOR": "Huang C",
+  "_meta": {
+    "source_sheet": "AI"
+  }
+}

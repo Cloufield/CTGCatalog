@@ -1,0 +1,42 @@
+{
+  "NAME": "CALDERA",
+  "SECTION": "AI",
+  "TOPIC": "GWAS",
+  "ADDED": "2026-12",
+  "TYPE": "Method",
+  "SHORT NAME": "CALDERA",
+  "PMID": 41843578,
+  "URL": "https://github.com/kheilbron/caldera",
+  "DESCRIPTION": "Simple, calibrated L1-penalised logistic model of the causal gene at a GWAS locus; matches or beats FLAMES, L2G and cS2G while giving well-calibrated probabilities.",
+  "TAGS": [
+    "AI",
+    "Gene Prioritization",
+    "Post-GWAS",
+    "Machine Learning"
+  ],
+  "CATEGORY": "Gene prioritisation",
+  "GWAS_LINK": [
+    "interpretation"
+  ],
+  "RELATED": [
+    "ai/gwas/flames",
+    "ai/gwas/pops"
+  ],
+  "LAST_REVIEWED": "2026-12",
+  "TITLE": "Simplifying causal gene identification in GWAS loci.",
+  "ISO": "PLoS Genet",
+  "JOURNAL": "PLoS genetics",
+  "YEAR": "2026",
+  "VOLUME": "22",
+  "ISSUE": "3",
+  "PAGE": "e1012079",
+  "Authors": "Schipper M,Ulirsch J,Posthuma D,Ripke S,Heilbron K",
+  "ABSTRACT": "Genome-wide association studies (GWAS) help to identify disease-linked genetic variants, but pinpointing the most likely causal genes in GWAS loci remains challenging. Existing GWAS gene prioritization tools are powerful but often use complex black box models trained on datasets containing biases. Here, we used a data-driven approach to construct a truth set of causal genes in 200 GWAS loci. We found that a simple logistic regression model performed as well as a more complex XGBoost model, and that many commonly-used gene prioritization features could be removed without meaningfully affecting performance (e.g., expression quantitative trait locus colocalization and Mendelian randomization). We present CALDERA, a gene prioritization tool that uses a logistic regression model and uses just four input features. In independent benchmarking datasets of resolved GWAS loci, CALDERA achieved state-of-the-art performance in comparison with other methods (FLAMES, L2G, and cS2G). CALDERA outputs causal gene probabilities for all genes in a given GWAS locus and we show that these probabilities are well-calibrated. Applying CALDERA to 93 UK Biobank traits, we predicted 11,956 putative causal genes, potentially resolving up to 52% of loci. Overall, CALDERA provides a powerful solution for prioritizing potentially causal genes in GWAS loci that minimizes the data processing required to construct input features and generates an easily-interpretable output score.",
+  "DOI": "10.1371/journal.pgen.1012079",
+  "PMC ID": "PMC13012518",
+  "CITATION": "Schipper M, Ulirsch J, Posthuma D, Ripke S, ...&, Heilbron K. (2026) Simplifying causal gene identification in GWAS loci. PLoS Genet, 22 (3) e1012079. doi:10.1371/journal.pgen.1012079. PMID 41843578",
+  "FIRST_AUTHOR": "Schipper M",
+  "_meta": {
+    "source_sheet": "AI"
+  }
+}

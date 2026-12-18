@@ -29,5 +29,6 @@
   "DOI": "10.1038/s41592-025-02814-z",
   "PMC ID": "PMC12695652",
   "CITATION": "Tejada-Lapuerta A, Schaar AC, Gutgesell R, Palla G, ...&, Theis FJ. (2025) Nicheformer: a foundation model for single-cell and spatial omics. Nat Methods, 22 (12) 2525-2538. doi:10.1038/s41592-025-02814-z. PMID 41168487",
-  "FIRST_AUTHOR": "Tejada-Lapuerta A"
+  "FIRST_AUTHOR": "Tejada-Lapuerta A",
+  "CATEGORY": "Foundation models"
 }

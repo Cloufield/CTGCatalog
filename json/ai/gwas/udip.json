@@ -1,0 +1,40 @@
+{
+  "NAME": "UDIP",
+  "SECTION": "AI",
+  "TOPIC": "GWAS",
+  "ADDED": "2026-12",
+  "TYPE": "Method",
+  "SHORT NAME": "UDIP",
+  "FULL NAME": "UDIP — unsupervised deep learning imaging phenotypes of the brain (Patel et al.)",
+  "PMID": 38580839,
+  "URL": "https://github.com/ZhiGroup/DeepENDO",
+  "DESCRIPTION": "Unsupervised deep-learning-derived imaging phenotypes: a 3D convolutional autoencoder learns brain MRI features whose GWAS finds 97 loci, 26 not found by earlier imaging-derived phenotype GWAS; includes a perturbation-based method to interpret them.",
+  "TAGS": [
+    "AI",
+    "GWAS",
+    "Brain MRI",
+    "Unsupervised",
+    "UK Biobank"
+  ],
+  "CATEGORY": "Imaging-derived phenotypes",
+  "GWAS_LINK": [
+    "phenotyping"
+  ],
+  "LAST_REVIEWED": "2026-12",
+  "TITLE": "Unsupervised deep representation learning enables phenotype discovery for genetic association studies of brain imaging.",
+  "ISO": "Commun Biol",
+  "JOURNAL": "Communications biology",
+  "YEAR": "2024",
+  "VOLUME": "7",
+  "ISSUE": "1",
+  "PAGE": "414",
+  "Authors": "Patel K,Xie Z,Yuan H,Islam SMS,Xie Y,He W,Zhang W,Gottlieb A,Chen H,Giancardo L,Knaack A,Fletcher E,Fornage M,Ji S,Zhi D",
+  "ABSTRACT": "Understanding the genetic architecture of brain structure is challenging, partly due to difficulties in designing robust, non-biased descriptors of brain morphology. Until recently, brain measures for genome-wide association studies (GWAS) consisted of traditionally expert-defined or software-derived image-derived phenotypes (IDPs) that are often based on theoretical preconceptions or computed from limited amounts of data. Here, we present an approach to derive brain imaging phenotypes using unsupervised deep representation learning. We train a 3-D convolutional autoencoder model with reconstruction loss on 6130 UK Biobank (UKBB) participants' T1 or T2-FLAIR (T2) brain MRIs to create a 128-dimensional representation known as Unsupervised Deep learning derived Imaging Phenotypes (UDIPs). GWAS of these UDIPs in held-out UKBB subjects (n = 22,880 discovery and n = 12,359/11,265 replication cohorts for T1/T2) identified 9457 significant SNPs organized into 97 independent genetic loci of which 60 loci were replicated. Twenty-six loci were not reported in earlier T1 and T2 IDP-based UK Biobank GWAS. We developed a perturbation-based decoder interpretation approach to show that these loci are associated with UDIPs mapped to multiple relevant brain regions. Our results established unsupervised deep learning can derive robust, unbiased, heritable, and interpretable brain imaging phenotypes.",
+  "DOI": "10.1038/s42003-024-06096-7",
+  "PMC ID": "PMC10997628",
+  "CITATION": "Patel K, Xie Z, Yuan H, Islam SMS, ...&, Zhi D. (2024) Unsupervised deep representation learning enables phenotype discovery for genetic association studies of brain imaging. Commun Biol, 7 (1) 414. doi:10.1038/s42003-024-06096-7. PMID 38580839",
+  "FIRST_AUTHOR": "Patel K",
+  "_meta": {
+    "source_sheet": "AI"
+  }
+}

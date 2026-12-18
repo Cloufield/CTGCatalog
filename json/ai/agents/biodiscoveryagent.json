@@ -1,0 +1,32 @@
+{
+  "NAME": "BioDiscoveryAgent",
+  "SECTION": "AI",
+  "TOPIC": "Agents",
+  "ADDED": "2026-12",
+  "TYPE": "Agent",
+  "SHORT NAME": "BioDiscoveryAgent",
+  "URL": "https://github.com/snap-stanford/BioDiscoveryAgent",
+  "DESCRIPTION": "LLM agent that designs successive rounds of genetic perturbation (CRISPR) screens, using literature and tools; finds about 21% more hits than Bayesian-optimisation baselines.",
+  "TAGS": [
+    "AI",
+    "Agent",
+    "CRISPR Screen",
+    "Experiment Design"
+  ],
+  "CATEGORY": "Experiment design & lab automation",
+  "GWAS_LINK": [
+    "translation"
+  ],
+  "LAST_REVIEWED": "2026-12",
+  "TITLE": "BioDiscoveryAgent: An AI Agent for Designing Genetic Perturbation Experiments",
+  "CITATION": "Roohani Y, Lee A, Huang Q, Vora J, ...&, Leskovec J. (2025) BioDiscoveryAgent: An AI Agent for Designing Genetic Perturbation Experiments. ICLR 2025. arXiv:2405.17631. doi:10.48550/arXiv.2405.17631",
+  "MANUAL_CITATION": "Roohani Y, Lee A, Huang Q, Vora J, ...&, Leskovec J. (2025) BioDiscoveryAgent: An AI Agent for Designing Genetic Perturbation Experiments. ICLR 2025. arXiv:2405.17631. doi:10.48550/arXiv.2405.17631",
+  "FIRST_AUTHOR": "Roohani Y",
+  "ABSTRACT": "Agents based on large language models have shown great potential in accelerating scientific discovery by leveraging their rich background knowledge and reasoning capabilities. In this paper, we introduce BioDiscoveryAgent, an agent that designs new experiments, reasons about their outcomes, and efficiently navigates the hypothesis space to reach desired solutions. We demonstrate our agent on the problem of designing genetic perturbation experiments, where the aim is to find a small subset out of many possible genes that, when perturbed, result in a specific phenotype (e.g., cell growth). Utilizing its biological knowledge, BioDiscoveryAgent can uniquely design new experiments without the need to train a machine learning model or explicitly design an acquisition function as in Bayesian optimization. Moreover, BioDiscoveryAgent, using Claude 3.5 Sonnet, achieves an average of 21% improvement in predicting relevant genetic perturbations across six datasets, and a 46% improvement in the harder task of non-essential gene perturbation, compared to existing Bayesian optimization baselines specifically trained for this task. Our evaluation includes one dataset that is unpublished, ensuring it is not part of the language model's training data. Additionally, BioDiscoveryAgent predicts gene combinations to perturb more than twice as accurately as a random baseline, a task so far not explored in the context of closed-loop experiment design. The agent also has access to tools for searching the biomedical literature, executing code to analyze biological datasets, and prompting another agent to critically evaluate its predictions. Overall, BioDiscoveryAgent is interpretable at every stage, representing an accessible new paradigm in the computational design of biological experiments with the potential to augment scientists' efficacy.",
+  "DOI": "10.48550/arXiv.2405.17631",
+  "JOURNAL": "ICLR 2025",
+  "YEAR": "2025",
+  "_meta": {
+    "source_sheet": "AI"
+  }
+}

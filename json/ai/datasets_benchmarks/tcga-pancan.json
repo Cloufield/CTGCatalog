@@ -1,0 +1,36 @@
+{
+  "NAME": "TCGA Pan-Cancer Atlas",
+  "SECTION": "AI",
+  "TOPIC": "Datasets_and_benchmarks",
+  "ADDED": "2026-12",
+  "TYPE": "Dataset",
+  "SHORT NAME": "TCGA Pan-Cancer Atlas",
+  "PMID": 29625048,
+  "URL": "https://gdc.cancer.gov/about-data/publications/pancanatlas",
+  "DESCRIPTION": "About 11,000 tumours across 33 cancer types with multi-omics, whole-slide images and clinical data; the default training and evaluation data for pathology and multi-omics AI models.",
+  "TAGS": [
+    "AI",
+    "Dataset",
+    "Cancer",
+    "Multi-omics",
+    "Pathology"
+  ],
+  "CATEGORY": "Clinical datasets",
+  "LAST_REVIEWED": "2026-12",
+  "TITLE": "Cell-of-Origin Patterns Dominate the Molecular Classification of 10,000 Tumors from 33 Types of Cancer.",
+  "ISO": "Cell",
+  "JOURNAL": "Cell",
+  "YEAR": "2018",
+  "VOLUME": "173",
+  "ISSUE": "2",
+  "PAGE": "291-304.e6",
+  "Authors": "Hoadley KA,Yau C,Hinoue T,Wolf DM,Lazar AJ,Drill E,Shen R,Taylor AM,Cherniack AD,Thorsson V,Akbani R,Bowlby R,Wong CK,Wiznerowicz M,Sanchez-Vega F,Robertson AG,Schneider BG,Lawrence MS,Noushmehr H,Malta TM,Cancer Genome Atlas Network,Stuart JM,Benz CC,Laird PW",
+  "ABSTRACT": "We conducted comprehensive integrative molecular analyses of the complete set of tumors in The Cancer Genome Atlas (TCGA), consisting of approximately 10,000 specimens and representing 33 types of cancer. We performed molecular clustering using data on chromosome-arm-level aneuploidy, DNA hypermethylation, mRNA, and miRNA expression levels and reverse-phase protein arrays, of which all, except for aneuploidy, revealed clustering primarily organized by histology, tissue type, or anatomic origin. The influence of cell type was evident in DNA-methylation-based clustering, even after excluding sites with known preexisting tissue-type-specific methylation. Integrative clustering further emphasized the dominant role of cell-of-origin patterns. Molecular similarities among histologically or anatomically related cancer types provide a basis for focused pan-cancer analyses, such as pan-gastrointestinal, pan-gynecological, pan-kidney, and pan-squamous cancers, and those related by stemness features, which in turn may inform strategies for future therapeutic development.",
+  "DOI": "10.1016/j.cell.2018.03.022",
+  "PMC ID": "PMC5957518",
+  "CITATION": "Hoadley KA, Yau C, Hinoue T, Wolf DM, ...&, Laird PW. (2018) Cell-of-Origin Patterns Dominate the Molecular Classification of 10,000 Tumors from 33 Types of Cancer. Cell, 173 (2) 291-304.e6. doi:10.1016/j.cell.2018.03.022. PMID 29625048",
+  "FIRST_AUTHOR": "Hoadley KA",
+  "_meta": {
+    "source_sheet": "AI"
+  }
+}

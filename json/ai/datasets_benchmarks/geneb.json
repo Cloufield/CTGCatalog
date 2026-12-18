@@ -1,0 +1,28 @@
+{
+  "NAME": "GENEB",
+  "SECTION": "AI",
+  "TOPIC": "Datasets_and_benchmarks",
+  "ADDED": "2026-12",
+  "TYPE": "Benchmark",
+  "SHORT NAME": "GENEB",
+  "URL": "https://github.com/darlednik/GENEB",
+  "DESCRIPTION": "Probes 40 genomic foundation models on 100 tasks in 13 categories under full-data, 10-shot and 1-shot settings; shows that aggregate leaderboards are unstable and depend on task choice.",
+  "TAGS": [
+    "AI",
+    "Benchmark",
+    "DNA Language Model"
+  ],
+  "CATEGORY": "Benchmarks: genomic models",
+  "LAST_REVIEWED": "2026-12",
+  "TITLE": "GENEB: Why Genomic Models Are Hard to Compare",
+  "CITATION": "Ledneva D, Nuridinov M, Kuznetsov D. (2026) GENEB: Why Genomic Models Are Hard to Compare. ICML 2026 (PMLR 306). arXiv:2606.04525. doi:10.48550/arXiv.2606.04525",
+  "MANUAL_CITATION": "Ledneva D, Nuridinov M, Kuznetsov D. (2026) GENEB: Why Genomic Models Are Hard to Compare. ICML 2026 (PMLR 306). arXiv:2606.04525. doi:10.48550/arXiv.2606.04525",
+  "FIRST_AUTHOR": "Ledneva D",
+  "ABSTRACT": "Progress in genomic foundation models is difficult to assess due to fragmented benchmarks, incompatible evaluation protocols, and task-specific reporting. As a result, claims of superiority or generality across models are often not directly comparable. We introduce GENEB, a large-scale diagnostic benchmark that evaluates frozen representations from 40 genomic foundation models across 100 tasks spanning 13 functional categories under a unified probing-based protocol, including few-shot regimes. GENEB enables controlled comparison across model scale, architecture, tokenization, and pretraining data while explicitly exposing task-level trade-offs. Our analysis shows that aggregate leaderboards are unstable: model rankings vary sharply across task categories, scale provides only modest and inconsistent gains, and architectural and pretraining alignment frequently outweigh parameter count. These results highlight limitations of current evaluation practices and position GENEB as a reference framework for principled comparison and category-aware model selection in genomic machine learning.",
+  "DOI": "10.48550/arXiv.2606.04525",
+  "JOURNAL": "ICML 2026 (PMLR 306)",
+  "YEAR": "2026",
+  "_meta": {
+    "source_sheet": "AI"
+  }
+}

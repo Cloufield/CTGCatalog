@@ -1,0 +1,38 @@
+{
+  "NAME": "BioContextAI",
+  "SECTION": "AI",
+  "TOPIC": "Agents",
+  "ADDED": "2026-12",
+  "TYPE": "Method",
+  "SHORT NAME": "BioContextAI",
+  "PMID": 41199021,
+  "URL": "https://github.com/biocontext-ai",
+  "DESCRIPTION": "Community registry of biomedical Model Context Protocol (MCP) servers, plus a knowledge-base MCP server that exposes UniProt, Open Targets, Reactome, STRING and other resources to LLM agents.",
+  "TAGS": [
+    "AI",
+    "Agent",
+    "MCP",
+    "Knowledge Base"
+  ],
+  "CATEGORY": "Tool ecosystems & MCP",
+  "GWAS_LINK": [
+    "automation"
+  ],
+  "LAST_REVIEWED": "2026-12",
+  "TITLE": "BioContextAI is a community hub for agentic biomedical systems.",
+  "ISO": "Nat Biotechnol",
+  "JOURNAL": "Nature biotechnology",
+  "YEAR": "2025",
+  "VOLUME": "43",
+  "ISSUE": "11",
+  "PAGE": "1755-1757",
+  "Authors": "Kuehl M,Schaub DP,Carli F,Heumos L,Hellmig M,Fernández-Zapata C,Kaiser N,Schaul J,Kulaga A,Usanov N,Scverse Community,Krebs CF,Panzer U,Bonn S,Lobentanzer S,Saez-Rodriguez J,Puelles VG",
+  "ABSTRACT": "",
+  "DOI": "10.1038/s41587-025-02900-9",
+  "PMC ID": "",
+  "CITATION": "Kuehl M, Schaub DP, Carli F, Heumos L, ...&, Puelles VG. (2025) BioContextAI is a community hub for agentic biomedical systems. Nat Biotechnol, 43 (11) 1755-1757. doi:10.1038/s41587-025-02900-9. PMID 41199021",
+  "FIRST_AUTHOR": "Kuehl M",
+  "_meta": {
+    "source_sheet": "AI"
+  }
+}

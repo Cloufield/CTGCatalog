@@ -1,0 +1,40 @@
+{
+  "NAME": "Zekavat SM",
+  "SECTION": "AI",
+  "TOPIC": "GWAS",
+  "ADDED": "2026-12",
+  "TYPE": "Study",
+  "SHORT NAME": "Zekavat SM",
+  "FULL NAME": "Retinal microvasculature GWAS and PheWAS",
+  "PMID": 34743558,
+  "DESCRIPTION": "Deep learning segmentation of retinal vessels gives fractal dimension and vascular density phenotypes in UK Biobank, used for a PheWAS of systemic disease and a GWAS that finds new loci.",
+  "TAGS": [
+    "AI",
+    "GWAS",
+    "Retina",
+    "Vasculature",
+    "UK Biobank"
+  ],
+  "CATEGORY": "Imaging-derived phenotypes",
+  "GWAS_LINK": [
+    "phenotyping",
+    "validation"
+  ],
+  "LAST_REVIEWED": "2026-12",
+  "TITLE": "Deep Learning of the Retina Enables Phenome- and Genome-Wide Analyses of the Microvasculature.",
+  "ISO": "Circulation",
+  "JOURNAL": "Circulation",
+  "YEAR": "2022",
+  "VOLUME": "145",
+  "ISSUE": "2",
+  "PAGE": "134-150",
+  "Authors": "Zekavat SM,Raghu VK,Trinder M,Ye Y,Koyama S,Honigberg MC,Yu Z,Pampana A,Urbut S,Haidermota S,O'Regan DP,Zhao H,Ellinor PT,Segrè AV,Elze T,Wiggs JL,Martone J,Adelman RA,Zebardast N,Del Priore L,Wang JC,Natarajan P",
+  "ABSTRACT": "BACKGROUND: The microvasculature, the smallest blood vessels in the body, has key roles in maintenance of organ health and tumorigenesis. The retinal fundus is a window for human in vivo noninvasive assessment of the microvasculature. Large-scale complementary machine learning-based assessment of the retinal vasculature with phenome-wide and genome-wide analyses may yield new insights into human health and disease. METHODS: We used 97 895 retinal fundus images from 54 813 UK Biobank participants. Using convolutional neural networks to segment the retinal microvasculature, we calculated vascular density and fractal dimension as a measure of vascular branching complexity. We associated these indices with 1866 incident International Classification of Diseases-based conditions (median 10-year follow-up) and 88 quantitative traits, adjusting for age, sex, smoking status, and ethnicity. RESULTS: Low retinal vascular fractal dimension and density were significantly associated with higher risks for incident mortality, hypertension, congestive heart failure, renal failure, type 2 diabetes, sleep apnea, anemia, and multiple ocular conditions, as well as corresponding quantitative traits. Genome-wide association of vascular fractal dimension and density identified 7 and 13 novel loci, respectively, that were enriched for pathways linked to angiogenesis (eg, vascular endothelial growth factor, platelet-derived growth factor receptor, angiopoietin, and WNT signaling pathways) and inflammation (eg, interleukin, cytokine signaling). CONCLUSIONS: Our results indicate that the retinal vasculature may serve as a biomarker for future cardiometabolic and ocular disease and provide insights into genes and biological pathways influencing microvascular indices. Moreover, such a framework highlights how deep learning of images can quantify an interpretable phenotype for integration with electronic health record, biomarker, and genetic data to inform risk prediction and risk modification.",
+  "DOI": "10.1161/CIRCULATIONAHA.121.057709",
+  "PMC ID": "PMC8746912",
+  "CITATION": "Zekavat SM, Raghu VK, Trinder M, Ye Y, ...&, Natarajan P. (2022) Deep Learning of the Retina Enables Phenome- and Genome-Wide Analyses of the Microvasculature. Circulation, 145 (2) 134-150. doi:10.1161/CIRCULATIONAHA.121.057709. PMID 34743558",
+  "FIRST_AUTHOR": "Zekavat SM",
+  "_meta": {
+    "source_sheet": "AI"
+  }
+}

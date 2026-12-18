@@ -1,0 +1,35 @@
+{
+  "NAME": "scPerturb",
+  "SECTION": "AI",
+  "TOPIC": "Datasets_and_benchmarks",
+  "ADDED": "2026-12",
+  "TYPE": "Dataset",
+  "SHORT NAME": "scPerturb",
+  "PMID": 38279009,
+  "URL": "https://scperturb.org",
+  "DESCRIPTION": "44 harmonised single-cell perturbation datasets (CRISPR and drug), with E-distance statistics for comparing perturbation effects; a common source of training and evaluation data.",
+  "TAGS": [
+    "AI",
+    "Dataset",
+    "Single Cell",
+    "Perturbation"
+  ],
+  "CATEGORY": "Benchmarks: single-cell & perturbation",
+  "LAST_REVIEWED": "2026-12",
+  "TITLE": "scPerturb: harmonized single-cell perturbation data.",
+  "ISO": "Nat Methods",
+  "JOURNAL": "Nature methods",
+  "YEAR": "2024",
+  "VOLUME": "21",
+  "ISSUE": "3",
+  "PAGE": "531-540",
+  "Authors": "Peidli S,Green TD,Shen C,Gross T,Min J,Garda S,Yuan B,Schumacher LJ,Taylor-King JP,Marks DS,Luna A,Blüthgen N,Sander C",
+  "ABSTRACT": "Analysis across a growing number of single-cell perturbation datasets is hampered by poor data interoperability. To facilitate development and benchmarking of computational methods, we collect a set of 44 publicly available single-cell perturbation-response datasets with molecular readouts, including transcriptomics, proteomics and epigenomics. We apply uniform quality control pipelines and harmonize feature annotations. The resulting information resource, scPerturb, enables development and testing of computational methods, and facilitates comparison and integration across datasets. We describe energy statistics (E-statistics) for quantification of perturbation effects and significance testing, and demonstrate E-distance as a general distance measure between sets of single-cell expression profiles. We illustrate the application of E-statistics for quantifying similarity and efficacy of perturbations. The perturbation-response datasets and E-statistics computation software are publicly available at scperturb.org. This work provides an information resource for researchers working with single-cell perturbation data and recommendations for experimental design, including optimal cell counts and read depth.",
+  "DOI": "10.1038/s41592-023-02144-y",
+  "PMC ID": "PMC12220817",
+  "CITATION": "Peidli S, Green TD, Shen C, Gross T, ...&, Sander C. (2024) scPerturb: harmonized single-cell perturbation data. Nat Methods, 21 (3) 531-540. doi:10.1038/s41592-023-02144-y. PMID 38279009",
+  "FIRST_AUTHOR": "Peidli S",
+  "_meta": {
+    "source_sheet": "AI"
+  }
+}

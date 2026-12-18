@@ -1,0 +1,36 @@
+{
+  "NAME": "CAGI",
+  "SECTION": "AI",
+  "TOPIC": "Datasets_and_benchmarks",
+  "ADDED": "2026-12",
+  "TYPE": "Benchmark",
+  "SHORT NAME": "CAGI",
+  "FULL NAME": "CAGI — Critical Assessment of Genome Interpretation",
+  "PMID": 38389099,
+  "URL": "https://genomeinterpretation.org",
+  "DESCRIPTION": "Critical Assessment of Genome Interpretation: CASP-style blind community challenges for variant interpretation (missense, regulatory, rare-disease diagnosis, complex-trait risk). This consortium paper reviews the first ten years.",
+  "TAGS": [
+    "AI",
+    "Benchmark",
+    "Variant Effect",
+    "Community Challenge"
+  ],
+  "CATEGORY": "Benchmarks: variant effect",
+  "LAST_REVIEWED": "2026-12",
+  "TITLE": "CAGI, the Critical Assessment of Genome Interpretation, establishes progress and prospects for computational genetic variant interpretation methods.",
+  "ISO": "Genome Biol",
+  "JOURNAL": "Genome biology",
+  "YEAR": "2024",
+  "VOLUME": "25",
+  "ISSUE": "1",
+  "PAGE": "53",
+  "Authors": "Critical Assessment of Genome Interpretation Consortium",
+  "ABSTRACT": "BACKGROUND: The Critical Assessment of Genome Interpretation (CAGI) aims to advance the state-of-the-art for computational prediction of genetic variant impact, particularly where relevant to disease. The five complete editions of the CAGI community experiment comprised 50 challenges, in which participants made blind predictions of phenotypes from genetic data, and these were evaluated by independent assessors. RESULTS: Performance was particularly strong for clinical pathogenic variants, including some difficult-to-diagnose cases, and extends to interpretation of cancer-related variants. Missense variant interpretation methods were able to estimate biochemical effects with increasing accuracy. Assessment of methods for regulatory variants and complex trait disease risk was less definitive and indicates performance potentially suitable for auxiliary use in the clinic. CONCLUSIONS: Results show that while current methods are imperfect, they have major utility for research and clinical applications. Emerging methods and increasingly large, robust datasets for training and assessment promise further progress ahead.",
+  "DOI": "10.1186/s13059-023-03113-6",
+  "PMC ID": "PMC10882881",
+  "CITATION": "Critical Assessment of Genome Interpretation Consortium. (2024) CAGI, the Critical Assessment of Genome Interpretation, establishes progress and prospects for computational genetic variant interpretation methods. Genome Biol, 25 (1) 53. doi:10.1186/s13059-023-03113-6. PMID 38389099",
+  "FIRST_AUTHOR": "Critical Assessment of Genome Interpretation Consortium",
+  "_meta": {
+    "source_sheet": "AI"
+  }
+}

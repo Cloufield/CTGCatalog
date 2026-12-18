@@ -1,0 +1,34 @@
+{
+  "NAME": "Agentic genomics",
+  "SECTION": "AI",
+  "TOPIC": "Agents",
+  "ADDED": "2026-12",
+  "TYPE": "Review",
+  "SHORT NAME": "Agentic genomics",
+  "PMID": 42480539,
+  "DESCRIPTION": "Review that defines agentic genomics, compares current agents (AutoBA, CellAtria, Bio-Copilot, ClawBio) and proposes tiered validation with attention to equity across populations.",
+  "TAGS": [
+    "AI",
+    "Agent",
+    "Genomics",
+    "Review"
+  ],
+  "CATEGORY": "Reviews",
+  "LAST_REVIEWED": "2026-12",
+  "TITLE": "Agentic genomics: From pipeline automation to autonomous validation.",
+  "ISO": "Cell Genom",
+  "JOURNAL": "Cell genomics",
+  "YEAR": "2026",
+  "VOLUME": "6",
+  "ISSUE": "8",
+  "PAGE": "101305",
+  "Authors": "Corpas M,Guio H,Fatumo S",
+  "ABSTRACT": "Genomics has entered a phase in which AI agents can autonomously discover, configure, execute, and chain bioinformatics operations from natural-language instructions. We term this paradigm \"agentic genomics\": the delegation of multi-step genomic analyses to autonomous software agents that select tools, manage dependencies, and adapt execution in response to intermediate results, mediated by large language models (LLMs) and constrained by domain-specific skill libraries. We argue that agentic genomics shifts the bottleneck in computational biology from pipeline construction to validation. We examine emerging systems, including CellAtria, AutoBA, Bio-Copilot, and ClawBio, and assess their divergent architectures. We propose a tiered validation framework spanning research-grade, benchmarked, and clinical-grade analyses and argue that equity-aware design must be a systems requirement rather than an optional aspiration. We identify the infrastructure needed to make agentic genomics trustworthy.",
+  "DOI": "10.1016/j.xgen.2026.101305",
+  "PMC ID": "PMC13477014",
+  "CITATION": "Corpas M, Guio H, Fatumo S. (2026) Agentic genomics: From pipeline automation to autonomous validation. Cell Genom, 6 (8) 101305. doi:10.1016/j.xgen.2026.101305. PMID 42480539",
+  "FIRST_AUTHOR": "Corpas M",
+  "_meta": {
+    "source_sheet": "AI"
+  }
+}

@@ -28,5 +28,6 @@
   "DOI": "10.1038/s41467-025-59926-5",
   "PMC ID": "PMC12092794",
   "CITATION": "Zeng Y, Xie J, Shangguan N, Wei Z, ...&, Yang Y. (2025) CellFM: a large-scale foundation model pre-trained on transcriptomics of 100 million human cells. Nat Commun, 16 (1) 4679. doi:10.1038/s41467-025-59926-5. PMID 40393991",
-  "FIRST_AUTHOR": "Zeng Y"
+  "FIRST_AUTHOR": "Zeng Y",
+  "CATEGORY": "Foundation models"
 }

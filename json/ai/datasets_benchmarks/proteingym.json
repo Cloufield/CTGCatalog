@@ -1,0 +1,36 @@
+{
+  "NAME": "ProteinGym",
+  "SECTION": "AI",
+  "TOPIC": "Datasets_and_benchmarks",
+  "ADDED": "2026-12",
+  "TYPE": "Benchmark",
+  "SHORT NAME": "ProteinGym",
+  "PMID": 38106144,
+  "URL": "https://proteingym.org",
+  "DESCRIPTION": "Benchmark of more than 250 deep mutational scanning assays plus ClinVar-based clinical variant sets, with a live leaderboard of missense and indel effect predictors. Published at NeurIPS 2023 Datasets and Benchmarks.",
+  "TAGS": [
+    "AI",
+    "Benchmark",
+    "Variant Effect",
+    "Missense",
+    "DMS"
+  ],
+  "CATEGORY": "Benchmarks: variant effect",
+  "LAST_REVIEWED": "2026-12",
+  "TITLE": "ProteinGym: Large-Scale Benchmarks for Protein Design and Fitness Prediction.",
+  "ISO": "bioRxiv",
+  "JOURNAL": "bioRxiv : the preprint server for biology",
+  "YEAR": "2023",
+  "VOLUME": "",
+  "ISSUE": "",
+  "PAGE": "",
+  "Authors": "Notin P,Kollasch AW,Ritter D,van Niekerk L,Paul S,Spinner H,Rollins N,Shaw A,Weitzman R,Frazer J,Dias M,Franceschi D,Orenbuch R,Gal Y,Marks DS",
+  "ABSTRACT": "Predicting the effects of mutations in proteins is critical to many applications, from understanding genetic disease to designing novel proteins that can address our most pressing challenges in climate, agriculture and healthcare. Despite a surge in machine learning-based protein models to tackle these questions, an assessment of their respective benefits is challenging due to the use of distinct, often contrived, experimental datasets, and the variable performance of models across different protein families. Addressing these challenges requires scale. To that end we introduce ProteinGym, a large-scale and holistic set of benchmarks specifically designed for protein fitness prediction and design. It encompasses both a broad collection of over 250 standardized deep mutational scanning assays, spanning millions of mutated sequences, as well as curated clinical datasets providing high-quality expert annotations about mutation effects. We devise a robust evaluation framework that combines metrics for both fitness prediction and design, factors in known limitations of the underlying experimental methods, and covers both zero-shot and supervised settings. We report the performance of a diverse set of over 70 high-performing models from various subfields (eg., alignment-based, inverse folding) into a unified benchmark suite. We open source the corresponding codebase, datasets, MSAs, structures, model predictions and develop a user-friendly website that facilitates data access and analysis.",
+  "DOI": "10.1101/2023.12.07.570727",
+  "PMC ID": "PMC10723403",
+  "CITATION": "Notin P, Kollasch AW, Ritter D, van Niekerk L, ...&, Marks DS. (2023) ProteinGym: Large-Scale Benchmarks for Protein Design and Fitness Prediction. bioRxiv,  () . doi:10.1101/2023.12.07.570727. PMID 38106144",
+  "FIRST_AUTHOR": "Notin P",
+  "_meta": {
+    "source_sheet": "AI"
+  }
+}

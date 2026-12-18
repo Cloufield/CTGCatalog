@@ -1,0 +1,42 @@
+{
+  "NAME": "Pangolin",
+  "SECTION": "AI",
+  "TOPIC": "Models",
+  "SUBTOPIC": "Sequence_to_function",
+  "ADDED": "2026-12",
+  "TYPE": "Model",
+  "SHORT NAME": "Pangolin",
+  "PMID": 35449021,
+  "URL": "https://github.com/tkzeng/Pangolin",
+  "DESCRIPTION": "Deep learning model that predicts tissue-specific splice site usage, and the splicing effects of variants, from DNA sequence. Often used alongside SpliceAI in clinical and sQTL variant interpretation.",
+  "TAGS": [
+    "AI",
+    "Splicing",
+    "Variant Effect",
+    "Sequence-to-function"
+  ],
+  "CATEGORY": "Splicing",
+  "GWAS_LINK": [
+    "interpretation"
+  ],
+  "RELATED": [
+    "ai/models/sequence_to_function/spliceai"
+  ],
+  "LAST_REVIEWED": "2026-12",
+  "TITLE": "Predicting RNA splicing from DNA sequence using Pangolin.",
+  "ISO": "Genome Biol",
+  "JOURNAL": "Genome biology",
+  "YEAR": "2022",
+  "VOLUME": "23",
+  "ISSUE": "1",
+  "PAGE": "103",
+  "Authors": "Zeng T,Li YI",
+  "ABSTRACT": "Recent progress in deep learning has greatly improved the prediction of RNA splicing from DNA sequence. Here, we present Pangolin, a deep learning model to predict splice site strength in multiple tissues. Pangolin outperforms state-of-the-art methods for predicting RNA splicing on a variety of prediction tasks. Pangolin improves prediction of the impact of genetic variants on RNA splicing, including common, rare, and lineage-specific genetic variation. In addition, Pangolin identifies loss-of-function mutations with high accuracy and recall, particularly for mutations that are not missense or nonsense, demonstrating remarkable potential for identifying pathogenic variants.",
+  "DOI": "10.1186/s13059-022-02664-4",
+  "PMC ID": "PMC9022248",
+  "CITATION": "Zeng T, Li YI. (2022) Predicting RNA splicing from DNA sequence using Pangolin. Genome Biol, 23 (1) 103. doi:10.1186/s13059-022-02664-4. PMID 35449021",
+  "FIRST_AUTHOR": "Zeng T",
+  "_meta": {
+    "source_sheet": "AI"
+  }
+}

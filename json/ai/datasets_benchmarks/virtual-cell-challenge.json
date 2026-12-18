@@ -1,0 +1,39 @@
+{
+  "NAME": "Virtual Cell Challenge",
+  "SECTION": "AI",
+  "TOPIC": "Datasets_and_benchmarks",
+  "ADDED": "2026-12",
+  "TYPE": "Benchmark",
+  "SHORT NAME": "Virtual Cell Challenge",
+  "PMID": 40578317,
+  "URL": "https://virtualcellchallenge.org",
+  "DESCRIPTION": "Annual Arc Institute challenge to predict CRISPRi perturbation responses; the 2025 round released a new H1 hESC Perturb-seq dataset (about 300,000 cells, 300 perturbations). Benchmark for State and other virtual cell models.",
+  "TAGS": [
+    "AI",
+    "Benchmark",
+    "Single Cell",
+    "Perturbation",
+    "Virtual Cell"
+  ],
+  "CATEGORY": "Benchmarks: single-cell & perturbation",
+  "RELATED": [
+    "ai/models/single_cell/state"
+  ],
+  "LAST_REVIEWED": "2026-12",
+  "TITLE": "Virtual Cell Challenge: Toward a Turing test for the virtual cell.",
+  "ISO": "Cell",
+  "JOURNAL": "Cell",
+  "YEAR": "2025",
+  "VOLUME": "188",
+  "ISSUE": "13",
+  "PAGE": "3370-3374",
+  "Authors": "Roohani YH,Hua TJ,Tung PY,Bounds LR,Yu FB,Dobin A,Teyssier N,Adduri A,Woodrow A,Plosky BS,Mehta R,Hsu B,Sullivan J,Ricci-Tam C,Li N,Kazaks J,Gilbert LA,Konermann S,Hsu PD,Goodarzi H,Burke DP",
+  "ABSTRACT": "Virtual cells are an emerging frontier at the intersection of artificial intelligence and biology. A key goal of these cell state models is predicting cellular responses to perturbations. The Virtual Cell Challenge is being established to catalyze progress toward this goal. This recurring and open benchmark competition from the Arc Institute will provide an evaluation framework, purpose-built datasets, and a venue for accelerating model development.",
+  "DOI": "10.1016/j.cell.2025.06.008",
+  "PMC ID": "",
+  "CITATION": "Roohani YH, Hua TJ, Tung PY, Bounds LR, ...&, Burke DP. (2025) Virtual Cell Challenge: Toward a Turing test for the virtual cell. Cell, 188 (13) 3370-3374. doi:10.1016/j.cell.2025.06.008. PMID 40578317",
+  "FIRST_AUTHOR": "Roohani YH",
+  "_meta": {
+    "source_sheet": "AI"
+  }
+}

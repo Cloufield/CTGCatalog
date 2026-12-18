@@ -1,0 +1,42 @@
+{
+  "NAME": "ESM1b VEP",
+  "SECTION": "AI",
+  "TOPIC": "Models",
+  "SUBTOPIC": "Variant_effect",
+  "ADDED": "2026-12",
+  "TYPE": "Model",
+  "SHORT NAME": "ESM1b VEP",
+  "FULL NAME": "ESM1b genome-wide variant effect prediction (Brandes et al.)",
+  "PMID": 37563329,
+  "URL": "https://huggingface.co/spaces/ntranoslab/esm_variants",
+  "DESCRIPTION": "Uses the ESM1b protein language model to score all ~450 million possible missense variants across 42,000 human protein isoforms, with scoring for in-frame indels and stop-gains. Precomputed scores complement AlphaMissense and popEVE.",
+  "TAGS": [
+    "AI",
+    "Variant Effect",
+    "Missense",
+    "Protein Language Model"
+  ],
+  "GWAS_LINK": [
+    "interpretation"
+  ],
+  "RELATED": [
+    "ai/models/protein/esm-2"
+  ],
+  "LAST_REVIEWED": "2026-12",
+  "TITLE": "Genome-wide prediction of disease variant effects with a deep protein language model.",
+  "ISO": "Nat Genet",
+  "JOURNAL": "Nature genetics",
+  "YEAR": "2023",
+  "VOLUME": "55",
+  "ISSUE": "9",
+  "PAGE": "1512-1522",
+  "Authors": "Brandes N,Goldman G,Wang CH,Ye CJ,Ntranos V",
+  "ABSTRACT": "Predicting the effects of coding variants is a major challenge. While recent deep-learning models have improved variant effect prediction accuracy, they cannot analyze all coding variants due to dependency on close homologs or software limitations. Here we developed a workflow using ESM1b, a 650-million-parameter protein language model, to predict all ~450 million possible missense variant effects in the human genome, and made all predictions available on a web portal. ESM1b outperformed existing methods in classifying ~150,000 ClinVar/HGMD missense variants as pathogenic or benign and predicting measurements across 28 deep mutational scan datasets. We further annotated ~2 million variants as damaging only in specific protein isoforms, demonstrating the importance of considering all isoforms when predicting variant effects. Our approach also generalizes to more complex coding variants such as in-frame indels and stop-gains. Together, these results establish protein language models as an effective, accurate and general approach to predicting variant effects.",
+  "DOI": "10.1038/s41588-023-01465-0",
+  "PMC ID": "PMC10484790",
+  "CITATION": "Brandes N, Goldman G, Wang CH, Ye CJ, ...&, Ntranos V. (2023) Genome-wide prediction of disease variant effects with a deep protein language model. Nat Genet, 55 (9) 1512-1522. doi:10.1038/s41588-023-01465-0. PMID 37563329",
+  "FIRST_AUTHOR": "Brandes N",
+  "_meta": {
+    "source_sheet": "AI"
+  }
+}

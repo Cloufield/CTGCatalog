@@ -1,0 +1,39 @@
+{
+  "NAME": "CellVoyager",
+  "SECTION": "AI",
+  "TOPIC": "Agents",
+  "ADDED": "2026-12",
+  "TYPE": "Agent",
+  "SHORT NAME": "CellVoyager",
+  "PMID": 41845065,
+  "URL": "https://github.com/zou-group/CellVoyager",
+  "DESCRIPTION": "Agent that reanalyses published single-cell RNA-seq datasets in Jupyter and proposes analyses the original authors did not run; comes with the CellBench benchmark.",
+  "TAGS": [
+    "AI",
+    "Agent",
+    "Single Cell",
+    "Reanalysis"
+  ],
+  "CATEGORY": "Single-cell & spatial agents",
+  "GWAS_LINK": [
+    "automation",
+    "interpretation"
+  ],
+  "LAST_REVIEWED": "2026-12",
+  "TITLE": "CellVoyager: AI CompBio agent generates new insights by autonomously analyzing biological data.",
+  "ISO": "Nat Methods",
+  "JOURNAL": "Nature methods",
+  "YEAR": "2026",
+  "VOLUME": "23",
+  "ISSUE": "4",
+  "PAGE": "749-759",
+  "Authors": "Alber S,Chen B,Sun E,Isakova A,Wilk AJ,Zou J",
+  "ABSTRACT": "Modern biology increasingly relies on complex, high-dimensional datasets such as single-cell RNA sequencing (scRNA-seq), which present a vast space of potential hypotheses. Systematically exploring this space is often impractical, as scRNA-seq analyses are time-consuming and require substantial computational and domain expertise. To address this challenge, we introduce CellVoyager, an AI agent built on large language models that autonomously generates and implements scRNA-seq analyses within a Jupyter notebook environment. We evaluate CellVoyager on CellBench, a benchmark of 76 published scRNA-seq studies, where it outperforms GPT-4o and o3-mini by up to 23% in predicting which analyses authors ultimately conducted, given only the papers' background sections. Across three in-depth case studies, CellVoyager generated novel findings in COVID-19, cell-cell communication and aging that experts consistently rated as creative and scientifically sound. These results demonstrate CellVoyager's potential to accelerate computational biology and uncover missing insights by autonomously analyzing biological data at scale.",
+  "DOI": "10.1038/s41592-026-03029-6",
+  "PMC ID": "",
+  "CITATION": "Alber S, Chen B, Sun E, Isakova A, ...&, Zou J. (2026) CellVoyager: AI CompBio agent generates new insights by autonomously analyzing biological data. Nat Methods, 23 (4) 749-759. doi:10.1038/s41592-026-03029-6. PMID 41845065",
+  "FIRST_AUTHOR": "Alber S",
+  "_meta": {
+    "source_sheet": "AI"
+  }
+}

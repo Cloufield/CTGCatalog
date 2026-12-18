@@ -1,0 +1,42 @@
+{
+  "NAME": "Dahl A",
+  "SECTION": "AI",
+  "TOPIC": "GWAS",
+  "ADDED": "2026-12",
+  "TYPE": "Method",
+  "SHORT NAME": "Dahl A",
+  "FULL NAME": "Phenotype integration for deep phenotyping",
+  "PMID": 37985818,
+  "DESCRIPTION": "Phenotype integration imputes deep, specific depression phenotypes from many shallow related measures, with a polygenic-score-based metric of how specific the imputed phenotype is. Companion paper to AutoComplete.",
+  "TAGS": [
+    "AI",
+    "GWAS",
+    "Phenotype Imputation",
+    "Depression",
+    "UK Biobank"
+  ],
+  "CATEGORY": "EHR & disease phenotypes",
+  "GWAS_LINK": [
+    "phenotyping"
+  ],
+  "RELATED": [
+    "ai/gwas/autocomplete"
+  ],
+  "LAST_REVIEWED": "2026-12",
+  "TITLE": "Phenotype integration improves power and preserves specificity in biobank-based genetic studies of major depressive disorder.",
+  "ISO": "Nat Genet",
+  "JOURNAL": "Nature genetics",
+  "YEAR": "2023",
+  "VOLUME": "55",
+  "ISSUE": "12",
+  "PAGE": "2082-2093",
+  "Authors": "Dahl A,Thompson M,An U,Krebs M,Appadurai V,Border R,Bacanu SA,Werge T,Flint J,Schork AJ,Sankararaman S,Kendler KS,Cai N",
+  "ABSTRACT": "Biobanks often contain several phenotypes relevant to diseases such as major depressive disorder (MDD), with partly distinct genetic architectures. Researchers face complex tradeoffs between shallow (large sample size, low specificity/sensitivity) and deep (small sample size, high specificity/sensitivity) phenotypes, and the optimal choices are often unclear. Here we propose to integrate these phenotypes to combine the benefits of each. We use phenotype imputation to integrate information across hundreds of MDD-relevant phenotypes, which significantly increases genome-wide association study (GWAS) power and polygenic risk score (PRS) prediction accuracy of the deepest available MDD phenotype in UK Biobank, LifetimeMDD. We demonstrate that imputation preserves specificity in its genetic architecture using a novel PRS-based pleiotropy metric. We further find that integration via summary statistics also enhances GWAS power and PRS predictions, but can introduce nonspecific genetic effects depending on input. Our work provides a simple and scalable approach to improve genetic studies in large biobanks by integrating shallow and deep phenotypes.",
+  "DOI": "10.1038/s41588-023-01559-9",
+  "PMC ID": "PMC10703686",
+  "CITATION": "Dahl A, Thompson M, An U, Krebs M, ...&, Cai N. (2023) Phenotype integration improves power and preserves specificity in biobank-based genetic studies of major depressive disorder. Nat Genet, 55 (12) 2082-2093. doi:10.1038/s41588-023-01559-9. PMID 37985818",
+  "FIRST_AUTHOR": "Dahl A",
+  "_meta": {
+    "source_sheet": "AI"
+  }
+}

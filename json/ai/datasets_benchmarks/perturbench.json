@@ -1,0 +1,29 @@
+{
+  "NAME": "PerturBench",
+  "SECTION": "AI",
+  "TOPIC": "Datasets_and_benchmarks",
+  "ADDED": "2026-12",
+  "TYPE": "Benchmark",
+  "SHORT NAME": "PerturBench",
+  "URL": "https://github.com/altoslabs/perturbench",
+  "DESCRIPTION": "Framework, curated datasets and rank-based metrics for comparing models that predict cellular perturbation responses.",
+  "TAGS": [
+    "AI",
+    "Benchmark",
+    "Single Cell",
+    "Perturbation"
+  ],
+  "CATEGORY": "Benchmarks: single-cell & perturbation",
+  "LAST_REVIEWED": "2026-12",
+  "TITLE": "PerturBench: Benchmarking Machine Learning Models for Cellular Perturbation Analysis",
+  "CITATION": "Wu Y, Wershof E, Schmon SM, Nassar M, ...&, Graepel T. (2025) PerturBench: Benchmarking Machine Learning Models for Cellular Perturbation Analysis. NeurIPS 2025 Datasets and Benchmarks. arXiv:2408.10609. doi:10.48550/arXiv.2408.10609",
+  "MANUAL_CITATION": "Wu Y, Wershof E, Schmon SM, Nassar M, ...&, Graepel T. (2025) PerturBench: Benchmarking Machine Learning Models for Cellular Perturbation Analysis. NeurIPS 2025 Datasets and Benchmarks. arXiv:2408.10609. doi:10.48550/arXiv.2408.10609",
+  "FIRST_AUTHOR": "Wu Y",
+  "ABSTRACT": "We introduce a comprehensive framework for modeling single cell transcriptomic responses to perturbations, aimed at standardizing benchmarking in this rapidly evolving field. Our approach includes a modular and user-friendly model development and evaluation platform, a collection of diverse perturbational datasets, and a set of metrics designed to fairly compare models and dissect their performance. Through extensive evaluation of both published and baseline models across diverse datasets, we highlight the limitations of widely used models, such as mode collapse. We also demonstrate the importance of rank metrics which complement traditional model fit measures, such as RMSE, for validating model effectiveness. Notably, our results show that while no single model architecture clearly outperforms others, simpler architectures are generally competitive and scale well with larger datasets. Overall, this benchmarking exercise sets new standards for model evaluation, supports robust model development, and furthers the use of these models to simulate genetic and chemical screens for therapeutic discovery.",
+  "DOI": "10.48550/arXiv.2408.10609",
+  "JOURNAL": "NeurIPS 2025 Datasets and Benchmarks",
+  "YEAR": "2025",
+  "_meta": {
+    "source_sheet": "AI"
+  }
+}

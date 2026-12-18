@@ -1,0 +1,38 @@
+{
+  "NAME": "Paper2Agent",
+  "SECTION": "AI",
+  "TOPIC": "Agents",
+  "ADDED": "2026-12",
+  "TYPE": "Agent",
+  "SHORT NAME": "Paper2Agent",
+  "PMID": 42749808,
+  "URL": "https://github.com/jmiao24/Paper2Agent",
+  "DESCRIPTION": "Turns a paper's codebase into an interactive agent served over MCP. In one demonstration, an agent built this way found a new ADHD-associated splicing variant.",
+  "TAGS": [
+    "AI",
+    "Agent",
+    "MCP",
+    "Reproducibility"
+  ],
+  "CATEGORY": "End-to-end research automation",
+  "GWAS_LINK": [
+    "automation"
+  ],
+  "LAST_REVIEWED": "2026-12",
+  "TITLE": "Reimagining research papers as interactive and reliable AI agents.",
+  "ISO": "Nature",
+  "JOURNAL": "Nature",
+  "YEAR": "2026",
+  "VOLUME": "658",
+  "ISSUE": "8138",
+  "PAGE": "1272-1280",
+  "Authors": "Miao J,Davis JR,Zhang Y,Pritchard JK,Zou J",
+  "ABSTRACT": "Here we introduce Paper2Agent, an automated framework that converts research papers into artificial intelligence (AI) agents. Paper2Agent transforms research output from passive artefacts into active systems that accelerate use and discovery. Conventional research papers require readers to understand and adapt the paper's code, data and methods to their work, creating barriers to dissemination and reuse. Paper2Agent addresses this challenge by converting a paper into an AI agent that functions as a virtual corresponding author, exposing its manuscript, supplementary materials, datasets, code and workflows as active, agent-native knowledge rather than static text. It analyses the paper and codebase using multiple agents to construct a model context protocol (MCP) server, then generates and runs tests to refine and increase robustness of the MCP. These paper MCPs can be connected to a chat agent (such as Claude Code) to carry out complex scientific queries through natural language while invoking tools and workflows from the paper. We demonstrate Paper2Agent's effectiveness through case studies. Paper2Agent created an agent that leveraged AlphaGenome1 to interpret genomic variants and agents based on Scanpy2 and TISSUE (transcript imputation with spatial single-cell uncertainty estimation)3 to conduct single-cell and spatial transcriptomics analyses. We validate that these agents reproduce the results of the original papers and carry out novel user queries. Paper2Agent created multiple agents that collaborate to prioritize a causal gene for psoriasis. By turning static papers into interactive AI agents, Paper2Agent introduces a paradigm for knowledge dissemination and a collaborative ecosystem of AI co-scientists.",
+  "DOI": "10.1038/s41586-026-11044-y",
+  "PMC ID": "PMC13716825",
+  "CITATION": "Miao J, Davis JR, Zhang Y, Pritchard JK, ...&, Zou J. (2026) Reimagining research papers as interactive and reliable AI agents. Nature, 658 (8138) 1272-1280. doi:10.1038/s41586-026-11044-y. PMID 42749808",
+  "FIRST_AUTHOR": "Miao J",
+  "_meta": {
+    "source_sheet": "AI"
+  }
+}

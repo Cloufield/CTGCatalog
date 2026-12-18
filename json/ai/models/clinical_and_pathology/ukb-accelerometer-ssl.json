@@ -1,0 +1,41 @@
+{
+  "NAME": "SSL wearables (UK Biobank)",
+  "SECTION": "AI",
+  "TOPIC": "Models",
+  "SUBTOPIC": "Clinical_and_pathology",
+  "ADDED": "2026-12",
+  "TYPE": "Model",
+  "SHORT NAME": "SSL wearables (UK Biobank)",
+  "FULL NAME": "Self-supervised learning of accelerometer data (Yuan et al.)",
+  "PMID": 38609437,
+  "URL": "https://github.com/OxWearables/ssl-wearables",
+  "DESCRIPTION": "Self-supervised model pretrained on about 700,000 person-days of UK Biobank wrist accelerometry; transfers to activity recognition across external datasets. Open weights. Useful for deriving activity phenotypes from UK Biobank accelerometer data.",
+  "TAGS": [
+    "AI",
+    "Foundation Model",
+    "Wearables",
+    "Accelerometer",
+    "UK Biobank"
+  ],
+  "CATEGORY": "ECG & wearables",
+  "GWAS_LINK": [
+    "phenotyping"
+  ],
+  "LAST_REVIEWED": "2026-12",
+  "TITLE": "Self-supervised learning for human activity recognition using 700,000 person-days of wearable data.",
+  "ISO": "NPJ Digit Med",
+  "JOURNAL": "NPJ digital medicine",
+  "YEAR": "2024",
+  "VOLUME": "7",
+  "ISSUE": "1",
+  "PAGE": "91",
+  "Authors": "Yuan H,Chan S,Creagh AP,Tong C,Acquah A,Clifton DA,Doherty A",
+  "ABSTRACT": "Accurate physical activity monitoring is essential to understand the impact of physical activity on one's physical health and overall well-being. However, advances in human activity recognition algorithms have been constrained by the limited availability of large labelled datasets. This study aims to leverage recent advances in self-supervised learning to exploit the large-scale UK Biobank accelerometer dataset-a 700,000 person-days unlabelled dataset-in order to build models with vastly improved generalisability and accuracy. Our resulting models consistently outperform strong baselines across eight benchmark datasets, with an F1 relative improvement of 2.5-130.9% (median 24.4%). More importantly, in contrast to previous reports, our results generalise across external datasets, cohorts, living environments, and sensor devices. Our open-sourced pre-trained models will be valuable in domains with limited labelled data or where good sampling coverage (across devices, populations, and activities) is hard to achieve.",
+  "DOI": "10.1038/s41746-024-01062-3",
+  "PMC ID": "PMC11015005",
+  "CITATION": "Yuan H, Chan S, Creagh AP, Tong C, ...&, Doherty A. (2024) Self-supervised learning for human activity recognition using 700,000 person-days of wearable data. NPJ Digit Med, 7 (1) 91. doi:10.1038/s41746-024-01062-3. PMID 38609437",
+  "FIRST_AUTHOR": "Yuan H",
+  "_meta": {
+    "source_sheet": "AI"
+  }
+}

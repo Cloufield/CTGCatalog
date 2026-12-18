@@ -1,0 +1,35 @@
+{
+  "NAME": "Open Problems",
+  "SECTION": "AI",
+  "TOPIC": "Datasets_and_benchmarks",
+  "ADDED": "2026-12",
+  "TYPE": "Benchmark",
+  "SHORT NAME": "Open Problems",
+  "FULL NAME": "Open Problems in Single-Cell Analysis",
+  "PMID": 40595413,
+  "URL": "https://openproblems.bio",
+  "DESCRIPTION": "Living, community-run benchmarking platform for single-cell analysis (12 tasks, 81 datasets, 171 methods at publication); hosts the NeurIPS single-cell competitions.",
+  "TAGS": [
+    "AI",
+    "Benchmark",
+    "Single Cell"
+  ],
+  "CATEGORY": "Benchmarks: single-cell & perturbation",
+  "LAST_REVIEWED": "2026-12",
+  "TITLE": "Defining and benchmarking open problems in single-cell analysis.",
+  "ISO": "Nat Biotechnol",
+  "JOURNAL": "Nature biotechnology",
+  "YEAR": "2025",
+  "VOLUME": "43",
+  "ISSUE": "7",
+  "PAGE": "1035-1040",
+  "Authors": "Luecken MD,Gigante S,Burkhardt DB,Cannoodt R,Strobl DC,Markov NS,Zappia L,Palla G,Lewis W,Dimitrov D,Vinyard ME,Magruder DS,Mueller MF,Andersson A,Dann E,Qin Q,Otto DJ,Klein M,Botvinnik OB,Deconinck L,Waldrant K,Yasa SN,Szałata A,Benz A,Li Z,Open Problems Jamboree Members,Bloom JM,Pisco AO,Saez-Rodriguez J,Wulsin D,Pinello L,Saeys Y,Theis FJ,Krishnaswamy S",
+  "ABSTRACT": "",
+  "DOI": "10.1038/s41587-025-02694-w",
+  "PMC ID": "",
+  "CITATION": "Luecken MD, Gigante S, Burkhardt DB, Cannoodt R, ...&, Krishnaswamy S. (2025) Defining and benchmarking open problems in single-cell analysis. Nat Biotechnol, 43 (7) 1035-1040. doi:10.1038/s41587-025-02694-w. PMID 40595413",
+  "FIRST_AUTHOR": "Luecken MD",
+  "_meta": {
+    "source_sheet": "AI"
+  }
+}

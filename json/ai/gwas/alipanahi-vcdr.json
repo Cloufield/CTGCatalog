@@ -1,0 +1,41 @@
+{
+  "NAME": "Alipanahi B",
+  "SECTION": "AI",
+  "TOPIC": "GWAS",
+  "ADDED": "2026-12",
+  "TYPE": "Study",
+  "SHORT NAME": "Alipanahi B",
+  "FULL NAME": "ML-based vertical cup-to-disc ratio GWAS",
+  "PMID": 34077760,
+  "URL": "https://github.com/Google-Health/genomics-research/tree/main/ml-based-vcdr",
+  "DESCRIPTION": "Deep learning predicts vertical cup-to-disc ratio from 175,000 UK Biobank fundus images; the GWAS finds 156 loci (93 new) and the resulting polygenic score improves glaucoma prediction.",
+  "TAGS": [
+    "AI",
+    "GWAS",
+    "Retina",
+    "Glaucoma",
+    "UK Biobank"
+  ],
+  "CATEGORY": "Imaging-derived phenotypes",
+  "GWAS_LINK": [
+    "phenotyping",
+    "prediction"
+  ],
+  "LAST_REVIEWED": "2026-12",
+  "TITLE": "Large-scale machine-learning-based phenotyping significantly improves genomic discovery for optic nerve head morphology.",
+  "ISO": "Am J Hum Genet",
+  "JOURNAL": "American journal of human genetics",
+  "YEAR": "2021",
+  "VOLUME": "108",
+  "ISSUE": "7",
+  "PAGE": "1217-1230",
+  "Authors": "Alipanahi B,Hormozdiari F,Behsaz B,Cosentino J,McCaw ZR,Schorsch E,Sculley D,Dorfman EH,Foster PJ,Peng LH,Phene S,Hammel N,Carroll A,Khawaja AP,McLean CY",
+  "ABSTRACT": "Genome-wide association studies (GWASs) require accurate cohort phenotyping, but expert labeling can be costly, time intensive, and variable. Here, we develop a machine learning (ML) model to predict glaucomatous optic nerve head features from color fundus photographs. We used the model to predict vertical cup-to-disc ratio (VCDR), a diagnostic parameter and cardinal endophenotype for glaucoma, in 65,680 Europeans in the UK Biobank (UKB). A GWAS of ML-based VCDR identified 299 independent genome-wide significant (GWS; p ≤ 5 × 10-8) hits in 156 loci. The ML-based GWAS replicated 62 of 65 GWS loci from a recent VCDR GWAS in the UKB for which two ophthalmologists manually labeled images for 67,040 Europeans. The ML-based GWAS also identified 93 novel loci, significantly expanding our understanding of the genetic etiologies of glaucoma and VCDR. Pathway analyses support the biological significance of the novel hits to VCDR: select loci near genes involved in neuronal and synaptic biology or harboring variants are known to cause severe Mendelian ophthalmic disease. Finally, the ML-based GWAS results significantly improve polygenic prediction of VCDR and primary open-angle glaucoma in the independent EPIC-Norfolk cohort.",
+  "DOI": "10.1016/j.ajhg.2021.05.004",
+  "PMC ID": "PMC8322934",
+  "CITATION": "Alipanahi B, Hormozdiari F, Behsaz B, Cosentino J, ...&, McLean CY. (2021) Large-scale machine-learning-based phenotyping significantly improves genomic discovery for optic nerve head morphology. Am J Hum Genet, 108 (7) 1217-1230. doi:10.1016/j.ajhg.2021.05.004. PMID 34077760",
+  "FIRST_AUTHOR": "Alipanahi B",
+  "_meta": {
+    "source_sheet": "AI"
+  }
+}

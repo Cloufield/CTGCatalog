@@ -1,0 +1,36 @@
+{
+  "NAME": "GEARS",
+  "SECTION": "AI",
+  "TOPIC": "Models",
+  "SUBTOPIC": "Single_cell",
+  "ADDED": "2026-12",
+  "TYPE": "Model",
+  "SHORT NAME": "GEARS",
+  "PMID": 37592036,
+  "URL": "https://github.com/snap-stanford/GEARS",
+  "DESCRIPTION": "Combines a gene–gene knowledge graph with deep learning to predict transcriptional responses to single and combinatorial genetic perturbations, including genes never perturbed in training. A reference model for Perturb-seq prediction.",
+  "TAGS": [
+    "AI",
+    "Single Cell",
+    "Perturbation",
+    "Knowledge Graph"
+  ],
+  "CATEGORY": "Perturbation & virtual cell",
+  "LAST_REVIEWED": "2026-12",
+  "TITLE": "Predicting transcriptional outcomes of novel multigene perturbations with GEARS.",
+  "ISO": "Nat Biotechnol",
+  "JOURNAL": "Nature biotechnology",
+  "YEAR": "2024",
+  "VOLUME": "42",
+  "ISSUE": "6",
+  "PAGE": "927-935",
+  "Authors": "Roohani Y,Huang K,Leskovec J",
+  "ABSTRACT": "Understanding cellular responses to genetic perturbation is central to numerous biomedical applications, from identifying genetic interactions involved in cancer to developing methods for regenerative medicine. However, the combinatorial explosion in the number of possible multigene perturbations severely limits experimental interrogation. Here, we present graph-enhanced gene activation and repression simulator (GEARS), a method that integrates deep learning with a knowledge graph of gene-gene relationships to predict transcriptional responses to both single and multigene perturbations using single-cell RNA-sequencing data from perturbational screens. GEARS is able to predict outcomes of perturbing combinations consisting of genes that were never experimentally perturbed. GEARS exhibited 40% higher precision than existing approaches in predicting four distinct genetic interaction subtypes in a combinatorial perturbation screen and identified the strongest interactions twice as well as prior approaches. Overall, GEARS can predict phenotypically distinct effects of multigene perturbations and thus guide the design of perturbational experiments.",
+  "DOI": "10.1038/s41587-023-01905-6",
+  "PMC ID": "PMC11180609",
+  "CITATION": "Roohani Y, Huang K, Leskovec J. (2024) Predicting transcriptional outcomes of novel multigene perturbations with GEARS. Nat Biotechnol, 42 (6) 927-935. doi:10.1038/s41587-023-01905-6. PMID 37592036",
+  "FIRST_AUTHOR": "Roohani Y",
+  "_meta": {
+    "source_sheet": "AI"
+  }
+}

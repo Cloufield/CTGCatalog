@@ -1,0 +1,37 @@
+{
+  "NAME": "TraitGym",
+  "SECTION": "AI",
+  "TOPIC": "Datasets_and_benchmarks",
+  "ADDED": "2026-12",
+  "TYPE": "Benchmark",
+  "SHORT NAME": "TraitGym",
+  "PMID": 39990426,
+  "PREPRINT": true,
+  "URL": "https://huggingface.co/datasets/songlab/TraitGym",
+  "DESCRIPTION": "Benchmark of putative causal non-coding variants for 113 Mendelian and 83 complex traits (OMIM and UK Biobank fine-mapping) with matched controls, used to compare DNA sequence models and CADD. Alignment-based models do best for disease traits; Enformer and Borzoi for other complex traits.",
+  "TAGS": [
+    "AI",
+    "Benchmark",
+    "Variant Effect",
+    "Fine-mapping",
+    "Complex Traits"
+  ],
+  "CATEGORY": "Benchmarks: variant effect",
+  "LAST_REVIEWED": "2026-12",
+  "TITLE": "Benchmarking DNA Sequence Models for Causal Regulatory Variant Prediction in Human Genetics.",
+  "ISO": "bioRxiv",
+  "JOURNAL": "bioRxiv : the preprint server for biology",
+  "YEAR": "2025",
+  "VOLUME": "",
+  "ISSUE": "",
+  "PAGE": "",
+  "Authors": "Benegas G,Eraslan G,Song YS",
+  "ABSTRACT": "Machine learning holds immense promise in biology, particularly for the challenging task of identifying causal variants for Mendelian and complex traits. Two primary approaches have emerged for this task: supervised sequence-to-function models trained on functional genomics experimental data and self-supervised DNA language models that learn evolutionary constraints on sequences. However, the field currently lacks consistently curated datasets with accurate labels, especially for non-coding variants, that are necessary to comprehensively benchmark these models and advance the field. In this work, we present TraitGym, a curated dataset of regulatory genetic variants that are either known to be causal or are strong candidates across 113 Mendelian and 83 complex traits, along with carefully constructed control variants. We frame the causal variant prediction task as a binary classification problem and benchmark various models, including functional-genomics-supervised models, self-supervised models, models that combine machine learning predictions with curated annotation features, and ensembles of these. Our results provide insights into the capabilities and limitations of different approaches for predicting the functional consequences of non-coding genetic variants. We find that alignment-based models CADD and GPN-MSA compare favorably for Mendelian traits and complex disease traits, while functional-genomics-supervised models Enformer and Borzoi perform better for complex non-disease traits. Evo2 shows substantial performance gains with scale, but still lags somewhat behind alignment-based models, struggling particularly with enhancer variants. The benchmark, including a Google Colab notebook to evaluate a model in a few minutes, is available at https://huggingface.co/datasets/songlab/TraitGym.",
+  "DOI": "10.1101/2025.02.11.637758",
+  "PMC ID": "PMC11844472",
+  "CITATION": "Benegas G, Eraslan G, Song YS. (2025) Benchmarking DNA Sequence Models for Causal Regulatory Variant Prediction in Human Genetics. bioRxiv,  () . doi:10.1101/2025.02.11.637758. PMID 39990426",
+  "FIRST_AUTHOR": "Benegas G",
+  "_meta": {
+    "source_sheet": "AI"
+  }
+}

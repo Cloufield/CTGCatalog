@@ -1,0 +1,43 @@
+{
+  "NAME": "GPN",
+  "SECTION": "AI",
+  "TOPIC": "Models",
+  "SUBTOPIC": "DNA_language_models",
+  "ADDED": "2026-12",
+  "TYPE": "Model",
+  "SHORT NAME": "GPN",
+  "FULL NAME": "GPN — Genomic Pre-trained Network",
+  "PMID": 37883436,
+  "URL": "https://github.com/songlab-cal/gpn",
+  "DESCRIPTION": "Genomic Pre-trained Network: the first single-sequence DNA language model to predict genome-wide variant effects zero-shot, trained on unaligned genomes. It is the parent model of GPN-MSA and GPN-Star.",
+  "TAGS": [
+    "AI",
+    "DNA Language Model",
+    "Variant Effect",
+    "Zero-shot"
+  ],
+  "GWAS_LINK": [
+    "interpretation"
+  ],
+  "RELATED": [
+    "ai/models/dna_language_models/gpn-msa",
+    "ai/models/dna_language_models/gpn-star"
+  ],
+  "LAST_REVIEWED": "2026-12",
+  "TITLE": "DNA language models are powerful predictors of genome-wide variant effects.",
+  "ISO": "Proc Natl Acad Sci U S A",
+  "JOURNAL": "Proceedings of the National Academy of Sciences of the United States of America",
+  "YEAR": "2023",
+  "VOLUME": "120",
+  "ISSUE": "44",
+  "PAGE": "e2311219120",
+  "Authors": "Benegas G,Batra SS,Song YS",
+  "ABSTRACT": "The expanding catalog of genome-wide association studies (GWAS) provides biological insights across a variety of species, but identifying the causal variants behind these associations remains a significant challenge. Experimental validation is both labor-intensive and costly, highlighting the need for accurate, scalable computational methods to predict the effects of genetic variants across the entire genome. Inspired by recent progress in natural language processing, unsupervised pretraining on large protein sequence databases has proven successful in extracting complex information related to proteins. These models showcase their ability to learn variant effects in coding regions using an unsupervised approach. Expanding on this idea, we here introduce the Genomic Pre-trained Network (GPN), a model designed to learn genome-wide variant effects through unsupervised pretraining on genomic DNA sequences. Our model also successfully learns gene structure and DNA motifs without any supervision. To demonstrate its utility, we train GPN on unaligned reference genomes of Arabidopsis thaliana and seven related species within the Brassicales order and evaluate its ability to predict the functional impact of genetic variants in A. thaliana by utilizing allele frequencies from the 1001 Genomes Project and a comprehensive database of GWAS. Notably, GPN outperforms predictors based on popular conservation scores such as phyloP and phastCons. Our predictions for A. thaliana can be visualized as sequence logos in the UCSC Genome Browser (https://genome.ucsc.edu/s/gbenegas/gpn-arabidopsis). We provide code (https://github.com/songlab-cal/gpn) to train GPN for any given species using its DNA sequence alone, enabling unsupervised prediction of variant effects across the entire genome.",
+  "DOI": "10.1073/pnas.2311219120",
+  "PMC ID": "PMC10622914",
+  "CITATION": "Benegas G, Batra SS, Song YS. (2023) DNA language models are powerful predictors of genome-wide variant effects. Proc Natl Acad Sci U S A, 120 (44) e2311219120. doi:10.1073/pnas.2311219120. PMID 37883436",
+  "FIRST_AUTHOR": "Benegas G",
+  "_meta": {
+    "source_sheet": "AI"
+  }
+}

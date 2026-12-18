@@ -1,0 +1,31 @@
+{
+  "NAME": "GenoTEX",
+  "SECTION": "AI",
+  "TOPIC": "Datasets_and_benchmarks",
+  "ADDED": "2026-12",
+  "TYPE": "Benchmark",
+  "SHORT NAME": "GenoTEX",
+  "PREPRINT": true,
+  "URL": "https://github.com/Liu-Hy/GenoTEX",
+  "DESCRIPTION": "1,384 gene–trait association problems that test LLM agents on dataset selection, preprocessing and statistical analysis of gene expression data; the GenoAgent and GenoMAS agents were built on it.",
+  "TAGS": [
+    "AI",
+    "Benchmark",
+    "Agent",
+    "Gene Expression",
+    "Gene–trait Association"
+  ],
+  "CATEGORY": "Benchmarks: LLMs & agents",
+  "LAST_REVIEWED": "2026-12",
+  "TITLE": "GenoTEX: An LLM Agent Benchmark for Automated Gene Expression Data Analysis",
+  "CITATION": "Liu H, Chen S, Zhang Y, Wang H. (2024) GenoTEX: An LLM Agent Benchmark for Automated Gene Expression Data Analysis. arXiv. arXiv:2406.15341. doi:10.48550/arXiv.2406.15341",
+  "MANUAL_CITATION": "Liu H, Chen S, Zhang Y, Wang H. (2024) GenoTEX: An LLM Agent Benchmark for Automated Gene Expression Data Analysis. arXiv. arXiv:2406.15341. doi:10.48550/arXiv.2406.15341",
+  "FIRST_AUTHOR": "Liu H",
+  "ABSTRACT": "Recent advancements in machine learning have significantly improved the identification of disease-associated genes from gene expression datasets. However, these processes often require extensive expertise and manual effort, limiting their scalability. Large Language Model (LLM)-based agents have shown promise in automating these tasks due to their increasing problem-solving abilities. To support the evaluation and development of such methods, we introduce GenoTEX, a benchmark dataset for the automated analysis of gene expression data. GenoTEX provides analysis code and results for solving a wide range of gene-trait association problems, encompassing dataset selection, preprocessing, and statistical analysis, in a pipeline that follows computational genomics standards. The benchmark includes expert-curated annotations from bioinformaticians to ensure accuracy and reliability. To provide baselines for these tasks, we present GenoAgent, a team of LLM-based agents that adopt a multi-step programming workflow with flexible self-correction, to collaboratively analyze gene expression datasets. Our experiments demonstrate the potential of LLM-based methods in analyzing genomic data, while error analysis highlights the challenges and areas for future improvement. We propose GenoTEX as a promising resource for benchmarking and enhancing automated methods for gene expression data analysis. The benchmark is available at https://github.com/Liu-Hy/GenoTEX.",
+  "DOI": "10.48550/arXiv.2406.15341",
+  "JOURNAL": "arXiv",
+  "YEAR": "2024",
+  "_meta": {
+    "source_sheet": "AI"
+  }
+}

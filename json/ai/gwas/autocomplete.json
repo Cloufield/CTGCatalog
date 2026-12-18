@@ -1,0 +1,38 @@
+{
+  "NAME": "AutoComplete",
+  "SECTION": "AI",
+  "TOPIC": "GWAS",
+  "ADDED": "2026-12",
+  "TYPE": "Method",
+  "SHORT NAME": "AutoComplete",
+  "PMID": 37985819,
+  "URL": "https://github.com/sriramlab/AutoComplete",
+  "DESCRIPTION": "Autoencoder that imputes very incomplete biobank phenotypes from related observed ones; GWAS on imputed depression and other traits gains about 1.8–2x effective sample size and finds 57 new loci.",
+  "TAGS": [
+    "AI",
+    "GWAS",
+    "Phenotype Imputation",
+    "UK Biobank"
+  ],
+  "CATEGORY": "EHR & disease phenotypes",
+  "GWAS_LINK": [
+    "phenotyping"
+  ],
+  "LAST_REVIEWED": "2026-12",
+  "TITLE": "Deep learning-based phenotype imputation on population-scale biobank data increases genetic discoveries.",
+  "ISO": "Nat Genet",
+  "JOURNAL": "Nature genetics",
+  "YEAR": "2023",
+  "VOLUME": "55",
+  "ISSUE": "12",
+  "PAGE": "2269-2276",
+  "Authors": "An U,Pazokitoroudi A,Alvarez M,Huang L,Bacanu S,Schork AJ,Kendler K,Pajukanta P,Flint J,Zaitlen N,Cai N,Dahl A,Sankararaman S",
+  "ABSTRACT": "Biobanks that collect deep phenotypic and genomic data across many individuals have emerged as a key resource in human genetics. However, phenotypes in biobanks are often missing across many individuals, limiting their utility. We propose AutoComplete, a deep learning-based imputation method to impute or 'fill-in' missing phenotypes in population-scale biobank datasets. When applied to collections of phenotypes measured across ~300,000 individuals from the UK Biobank, AutoComplete substantially improved imputation accuracy over existing methods. On three traits with notable amounts of missingness, we show that AutoComplete yields imputed phenotypes that are genetically similar to the originally observed phenotypes while increasing the effective sample size by about twofold on average. Further, genome-wide association analyses on the resulting imputed phenotypes led to a substantial increase in the number of associated loci. Our results demonstrate the utility of deep learning-based phenotype imputation to increase power for genetic discoveries in existing biobank datasets.",
+  "DOI": "10.1038/s41588-023-01558-w",
+  "PMC ID": "PMC10703681",
+  "CITATION": "An U, Pazokitoroudi A, Alvarez M, Huang L, ...&, Sankararaman S. (2023) Deep learning-based phenotype imputation on population-scale biobank data increases genetic discoveries. Nat Genet, 55 (12) 2269-2276. doi:10.1038/s41588-023-01558-w. PMID 37985819",
+  "FIRST_AUTHOR": "An U",
+  "_meta": {
+    "source_sheet": "AI"
+  }
+}

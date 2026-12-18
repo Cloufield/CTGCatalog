@@ -1,0 +1,38 @@
+{
+  "NAME": "EIR",
+  "SECTION": "AI",
+  "TOPIC": "GWAS",
+  "ADDED": "2026-12",
+  "TYPE": "Method",
+  "SHORT NAME": "EIR",
+  "PMID": 37224538,
+  "URL": "https://github.com/arnor-sigurdsson/EIR",
+  "DESCRIPTION": "Deep learning framework (genome-local-net) that combines genotypes with clinical and omics inputs for disease prediction; improves prediction for 93% of 290 UK Biobank diseases over genotype-only models.",
+  "TAGS": [
+    "AI",
+    "Polygenic Risk Score",
+    "Deep Learning",
+    "UK Biobank"
+  ],
+  "CATEGORY": "Polygenic risk",
+  "GWAS_LINK": [
+    "prediction"
+  ],
+  "LAST_REVIEWED": "2026-12",
+  "TITLE": "Deep integrative models for large-scale human genomics.",
+  "ISO": "Nucleic Acids Res",
+  "JOURNAL": "Nucleic acids research",
+  "YEAR": "2023",
+  "VOLUME": "51",
+  "ISSUE": "12",
+  "PAGE": "e67",
+  "Authors": "Sigurdsson AI,Louloudis I,Banasik K,Westergaard D,Winther O,Lund O,Ostrowski SR,Erikstrup C,Pedersen OBV,Nyegaard M,DBDS Genomic Consortium,Brunak S,Vilhjálmsson BJ,Rasmussen S",
+  "ABSTRACT": "Polygenic risk scores (PRSs) are expected to play a critical role in precision medicine. Currently, PRS predictors are generally based on linear models using summary statistics, and more recently individual-level data. However, these predictors mainly capture additive relationships and are limited in data modalities they can use. We developed a deep learning framework (EIR) for PRS prediction which includes a model, genome-local-net (GLN), specifically designed for large-scale genomics data. The framework supports multi-task learning, automatic integration of other clinical and biochemical data, and model explainability. When applied to individual-level data from the UK Biobank, the GLN model demonstrated a competitive performance compared to established neural network architectures, particularly for certain traits, showcasing its potential in modeling complex genetic relationships. Furthermore, the GLN model outperformed linear PRS methods for Type 1 Diabetes, likely due to modeling non-additive genetic effects and epistasis. This was supported by our identification of widespread non-additive genetic effects and epistasis in the context of T1D. Finally, we constructed PRS models that integrated genotype, blood, urine, and anthropometric data and found that this improved performance for 93% of the 290 diseases and disorders considered. EIR is available at https://github.com/arnor-sigurdsson/EIR.",
+  "DOI": "10.1093/nar/gkad373",
+  "PMC ID": "PMC10325897",
+  "CITATION": "Sigurdsson AI, Louloudis I, Banasik K, Westergaard D, ...&, Rasmussen S. (2023) Deep integrative models for large-scale human genomics. Nucleic Acids Res, 51 (12) e67. doi:10.1093/nar/gkad373. PMID 37224538",
+  "FIRST_AUTHOR": "Sigurdsson AI",
+  "_meta": {
+    "source_sheet": "AI"
+  }
+}

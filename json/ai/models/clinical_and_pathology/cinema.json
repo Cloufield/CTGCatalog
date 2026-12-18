@@ -1,0 +1,35 @@
+{
+  "NAME": "CineMA",
+  "SECTION": "AI",
+  "TOPIC": "Models",
+  "SUBTOPIC": "Clinical_and_pathology",
+  "ADDED": "2026-12",
+  "TYPE": "Model",
+  "SHORT NAME": "CineMA",
+  "PREPRINT": true,
+  "URL": "https://github.com/mathpluscode/CineMA",
+  "DESCRIPTION": "Masked-autoencoder foundation model for cine cardiac MRI, pretrained on 74,916 UK Biobank studies and evaluated on 23 downstream tasks (segmentation, ejection fraction, disease classification, landmarks). A ready-made encoder for cardiac image-derived phenotypes.",
+  "TAGS": [
+    "AI",
+    "Foundation Model",
+    "Cardiac MRI",
+    "Medical Imaging",
+    "UK Biobank"
+  ],
+  "CATEGORY": "Medical imaging",
+  "GWAS_LINK": [
+    "phenotyping"
+  ],
+  "LAST_REVIEWED": "2026-12",
+  "TITLE": "A versatile foundation model for cine cardiac magnetic resonance image analysis tasks",
+  "CITATION": "Fu Y, Bai W, Yi W, Manisty C, ...&, Hu Y. (2025) A versatile foundation model for cine cardiac magnetic resonance image analysis tasks. arXiv. arXiv:2506.00679. doi:10.48550/arXiv.2506.00679",
+  "MANUAL_CITATION": "Fu Y, Bai W, Yi W, Manisty C, ...&, Hu Y. (2025) A versatile foundation model for cine cardiac magnetic resonance image analysis tasks. arXiv. arXiv:2506.00679. doi:10.48550/arXiv.2506.00679",
+  "FIRST_AUTHOR": "Fu Y",
+  "ABSTRACT": "Here we present a versatile foundation model that can perform a range of clinically-relevant image analysis tasks, including segmentation, landmark localisation, diagnosis, and prognostication. A multi-view convolution-transformer masked autoencoder, named as CineMA, was trained on 15 million cine images from 74,916 subjects. The model was validated on multiple image analysis tasks and compared to existing models on >4,500 images from eight independent datasets with diverse population characteristics, representing the largest benchmark study for cine CMR so far. CineMA consistently outperformed conventional convolutional neural networks (CNNs) in delineating ventricular boundaries and estimating ejection fraction, a key measure of cardiac function. The improved performance was preserved, even when the model only used half of fine-tuning data. CineMA also surpassed CNNs in disease detection and matched their performance in long-axis function measurement. Interestingly, we found that CineMA can also detect cardiac changes in systemic diseases, such as diabetes, hypertension and cancer, and can also predict mortality. Finally, we assessed model fairness and demonstrated consistent model performance across demographic subgroups. These findings highlight CineMA's accuracy, learning efficiency, adaptability, and fairness, underscoring its potential as a foundation model for automated cardiac image analysis to support clinical workflow and cardiovascular research. All training and inference code and models are made publicly available at https://github.com/mathpluscode/CineMA.",
+  "DOI": "10.48550/arXiv.2506.00679",
+  "JOURNAL": "arXiv",
+  "YEAR": "2025",
+  "_meta": {
+    "source_sheet": "AI"
+  }
+}

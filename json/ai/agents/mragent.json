@@ -1,0 +1,39 @@
+{
+  "NAME": "MRAgent",
+  "SECTION": "AI",
+  "TOPIC": "Agents",
+  "ADDED": "2026-12",
+  "TYPE": "Agent",
+  "SHORT NAME": "MRAgent",
+  "PMID": 40194554,
+  "URL": "https://github.com/xuwei1997/MRAgent",
+  "DESCRIPTION": "LLM agent that mines PubMed for exposure–outcome pairs, runs two-sample Mendelian randomization on OpenGWAS summary statistics (TwoSampleMR) and writes a report.",
+  "TAGS": [
+    "AI",
+    "Agent",
+    "Mendelian Randomization",
+    "GWAS Summary Statistics"
+  ],
+  "CATEGORY": "Statistical genetics & causal inference",
+  "GWAS_LINK": [
+    "automation",
+    "interpretation"
+  ],
+  "LAST_REVIEWED": "2026-12",
+  "TITLE": "MRAgent: an LLM-based automated agent for causal knowledge discovery in disease via Mendelian randomization.",
+  "ISO": "Brief Bioinform",
+  "JOURNAL": "Briefings in bioinformatics",
+  "YEAR": "2025",
+  "VOLUME": "26",
+  "ISSUE": "2",
+  "PAGE": "",
+  "Authors": "Xu W,Luo G,Meng W,Zhai X,Zheng K,Wu J,Li Y,Xing A,Li J,Li Z,Zheng K,Li K",
+  "ABSTRACT": "Understanding causality in medical research is essential for developing effective interventions and diagnostic tools. Mendelian Randomization (MR) is a pivotal method for inferring causality through genetic data. However, MR analysis often requires pre-identification of exposure-outcome pairs from clinical experience or literature, which can be challenging to obtain. This poses difficulties for clinicians investigating causal factors of specific diseases. To address this, we introduce MRAgent, an innovative automated agent leveraging Large Language Models (LLMs) to enhance causal knowledge discovery in disease research. MRAgent autonomously scans scientific literature, discovers potential exposure-outcome pairs, and performs MR causal inference using extensive Genome-Wide Association Study data. We conducted both automated and human evaluations to compare different LLMs in operating MRAgent and provided a proof-of-concept case to demonstrate the complete workflow. MRAgent's capability to conduct large-scale causal analyses represents a significant advancement, equipping researchers and clinicians with a robust tool for exploring and validating causal relationships in complex diseases. Our code is public at https://github.com/xuwei1997/MRAgent.",
+  "DOI": "10.1093/bib/bbaf140",
+  "PMC ID": "PMC11975362",
+  "CITATION": "Xu W, Luo G, Meng W, Zhai X, ...&, Li K. (2025) MRAgent: an LLM-based automated agent for causal knowledge discovery in disease via Mendelian randomization. Brief Bioinform, 26 (2) . doi:10.1093/bib/bbaf140. PMID 40194554",
+  "FIRST_AUTHOR": "Xu W",
+  "_meta": {
+    "source_sheet": "AI"
+  }
+}

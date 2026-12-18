@@ -30,5 +30,6 @@
   "DOI": "10.1126/science.aec8514",
   "PMC ID": "",
   "CITATION": "Pearce JD, Simmonds SE, Mahmoudabadi G, Krishnan L, ...&, Karaletsos T. (2026) TranscriptFormer: A generative cell atlas across 1.5 billion years of evolution. Science, 393 (6806) aec8514. doi:10.1126/science.aec8514. PMID 42096520",
-  "FIRST_AUTHOR": "Pearce JD"
+  "FIRST_AUTHOR": "Pearce JD",
+  "CATEGORY": "Foundation models"
 }

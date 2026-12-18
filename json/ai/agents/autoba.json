@@ -1,0 +1,39 @@
+{
+  "NAME": "AutoBA",
+  "SECTION": "AI",
+  "TOPIC": "Agents",
+  "ADDED": "2026-12",
+  "TYPE": "Agent",
+  "SHORT NAME": "AutoBA",
+  "PMID": 39361263,
+  "URL": "https://github.com/JoshuaChou2018/AutoBA",
+  "DESCRIPTION": "Given only a data path, a description and a goal, plans, writes, runs and repairs multi-omic analysis code (WGS, RNA-seq, ChIP-seq, single-cell). One of the first end-to-end omics agents.",
+  "TAGS": [
+    "AI",
+    "Agent",
+    "Bioinformatics",
+    "Multi-omics"
+  ],
+  "CATEGORY": "Data analysis & tool use",
+  "GWAS_LINK": [
+    "automation",
+    "interpretation"
+  ],
+  "LAST_REVIEWED": "2026-12",
+  "TITLE": "An AI Agent for Fully Automated Multi-Omic Analyses.",
+  "ISO": "Adv Sci (Weinh)",
+  "JOURNAL": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+  "YEAR": "2024",
+  "VOLUME": "11",
+  "ISSUE": "44",
+  "PAGE": "e2407094",
+  "Authors": "Zhou J,Zhang B,Li G,Chen X,Li H,Xu X,Chen S,He W,Xu C,Liu L,Gao X",
+  "ABSTRACT": "With the fast-growing and evolving omics data, the demand for streamlined and adaptable tools to handle bioinformatics analysis continues to grow. In response to this need, Automated Bioinformatics Analysis (AutoBA) is introduced, an autonomous AI agent designed explicitly for fully automated multi-omic analyses based on large language models (LLMs). AutoBA simplifies the analytical process by requiring minimal user input while delivering detailed step-by-step plans for various bioinformatics tasks. AutoBA's unique capacity to self-design analysis processes based on input data variations further underscores its versatility. Compared with online bioinformatic services, AutoBA offers multiple LLM backends, with options for both online and local usage, prioritizing data security and user privacy. In comparison to ChatGPT and open-source LLMs, an automated code repair (ACR) mechanism in AutoBA is designed to improve its stability in automated end-to-end bioinformatics analysis tasks. Moreover, different from the predefined pipeline, AutoBA has adaptability in sync with emerging bioinformatics tools. Overall, AutoBA represents an advanced and convenient tool, offering robustness and adaptability for conventional multi-omic analyses.",
+  "DOI": "10.1002/advs.202407094",
+  "PMC ID": "PMC11600294",
+  "CITATION": "Zhou J, Zhang B, Li G, Chen X, ...&, Gao X. (2024) An AI Agent for Fully Automated Multi-Omic Analyses. Adv Sci (Weinh), 11 (44) e2407094. doi:10.1002/advs.202407094. PMID 39361263",
+  "FIRST_AUTHOR": "Zhou J",
+  "_meta": {
+    "source_sheet": "AI"
+  }
+}

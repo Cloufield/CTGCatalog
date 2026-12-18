@@ -1,0 +1,35 @@
+{
+  "NAME": "How to build the virtual cell with AI",
+  "SECTION": "AI",
+  "TOPIC": "Models",
+  "SUBTOPIC": "Single_cell",
+  "ADDED": "2026-12",
+  "TYPE": "Review",
+  "SHORT NAME": "Virtual cell perspective (Bunne et al.)",
+  "PMID": 39672099,
+  "DESCRIPTION": "Perspective that sets out the idea of an AI virtual cell: multi-scale, multimodal models that simulate cell behaviour and predict responses to perturbations. Background for the State, Stack and GEARS entries.",
+  "TAGS": [
+    "AI",
+    "Single Cell",
+    "Virtual Cell",
+    "Review"
+  ],
+  "CATEGORY": "Reviews & critiques",
+  "LAST_REVIEWED": "2026-12",
+  "TITLE": "How to build the virtual cell with artificial intelligence: Priorities and opportunities.",
+  "ISO": "Cell",
+  "JOURNAL": "Cell",
+  "YEAR": "2024",
+  "VOLUME": "187",
+  "ISSUE": "25",
+  "PAGE": "7045-7063",
+  "Authors": "Bunne C,Roohani Y,Rosen Y,Gupta A,Zhang X,Roed M,Alexandrov T,AlQuraishi M,Brennan P,Burkhardt DB,Califano A,Cool J,Dernburg AF,Ewing K,Fox EB,Haury M,Herr AE,Horvitz E,Hsu PD,Jain V,Johnson GR,Kalil T,Kelley DR,Kelley SO,Kreshuk A,Mitchison T,Otte S,Shendure J,Sofroniew NJ,Theis F,Theodoris CV,Upadhyayula S,Valer M,Wang B,Xing E,Yeung-Levy S,Zitnik M,Karaletsos T,Regev A,Lundberg E,Leskovec J,Quake SR",
+  "ABSTRACT": "Cells are essential to understanding health and disease, yet traditional models fall short of modeling and simulating their function and behavior. Advances in AI and omics offer groundbreaking opportunities to create an AI virtual cell (AIVC), a multi-scale, multi-modal large-neural-network-based model that can represent and simulate the behavior of molecules, cells, and tissues across diverse states. This Perspective provides a vision on their design and how collaborative efforts to build AIVCs will transform biological research by allowing high-fidelity simulations, accelerating discoveries, and guiding experimental studies, offering new opportunities for understanding cellular functions and fostering interdisciplinary collaborations in open science.",
+  "DOI": "10.1016/j.cell.2024.11.015",
+  "PMC ID": "PMC12148494",
+  "CITATION": "Bunne C, Roohani Y, Rosen Y, Gupta A, ...&, Quake SR. (2024) How to build the virtual cell with artificial intelligence: Priorities and opportunities. Cell, 187 (25) 7045-7063. doi:10.1016/j.cell.2024.11.015. PMID 39672099",
+  "FIRST_AUTHOR": "Bunne C",
+  "_meta": {
+    "source_sheet": "AI"
+  }
+}

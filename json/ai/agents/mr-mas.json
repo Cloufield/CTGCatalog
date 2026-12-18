@@ -1,0 +1,39 @@
+{
+  "NAME": "MR-MAS",
+  "SECTION": "AI",
+  "TOPIC": "Agents",
+  "ADDED": "2026-12",
+  "TYPE": "Agent",
+  "SHORT NAME": "MR-MAS",
+  "PMID": 42895113,
+  "URL": "https://github.com/Zaiwen/MR-MAS",
+  "DESCRIPTION": "End-to-end multi-agent system for Mendelian randomization: retrieves GWAS data, estimates causal effects, interprets results and drafts a manuscript, using an MR knowledge base to repair code.",
+  "TAGS": [
+    "AI",
+    "Agent",
+    "Multi-Agent",
+    "Mendelian Randomization"
+  ],
+  "CATEGORY": "Statistical genetics & causal inference",
+  "GWAS_LINK": [
+    "automation",
+    "interpretation"
+  ],
+  "LAST_REVIEWED": "2026-12",
+  "TITLE": "MR-MAS: an end-to-end multi-agent system for autonomous Mendelian randomization analysis.",
+  "ISO": "Bioinformatics",
+  "JOURNAL": "Bioinformatics (Oxford, England)",
+  "YEAR": "2026",
+  "VOLUME": "42",
+  "ISSUE": "10",
+  "PAGE": "",
+  "Authors": "Wei W,Fan Y,Li L,Le TD,Li X,Cheng D,Feng Z",
+  "ABSTRACT": "MOTIVATION: Understanding disease-related causal mechanisms is essential for biomedical research, yet the practical use of Mendelian Randomization (MR) remains constrained by fragmented analytical workflows and a strong dependence on specialized expertise. These challenges limit the efficient, standardized, and reproducible execution of end-to-end MR analyses. RESULTS: We propose MR-MAS, an end-to-end automated MR analysis system built on a multi-agent architecture. MR-MAS leverages the reasoning and coordination capabilities of large language models (LLMs) and integrates external tools to unify data acquisition, causal effect estimation, results interpretation, and manuscript preparation into a single workflow, thereby reducing manual effort. MR-MAS further incorporates a structured Mendelian Randomization Knowledge Base (MRKB) to support MR method implementation and targeted repair of MR analysis code. Across diverse test scenarios, MR-MAS demonstrated stable workflow execution, reproduced several literature-supported causal signals, and maintained consistent causal estimates across repeated runs and different model backends. Additional evaluations showed robust trait retrieval and improved code-repair performance with MRKB guidance. These results suggest that MR-MAS may provide practical support for scalable, standardized, and reproducible MR analyses in biomedical research. AVAILABILITY AND IMPLEMENTATION: The source code, MRKB, and benchmark data are freely available at https://github.com/Zaiwen/MR-MAS, with the version used in this study archived at https://doi.org/10.5281/zenodo.20342636.",
+  "DOI": "10.1093/bioinformatics/btag722",
+  "PMC ID": "PMC13680005",
+  "CITATION": "Wei W, Fan Y, Li L, Le TD, ...&, Feng Z. (2026) MR-MAS: an end-to-end multi-agent system for autonomous Mendelian randomization analysis. Bioinformatics, 42 (10) . doi:10.1093/bioinformatics/btag722. PMID 42895113",
+  "FIRST_AUTHOR": "Wei W",
+  "_meta": {
+    "source_sheet": "AI"
+  }
+}

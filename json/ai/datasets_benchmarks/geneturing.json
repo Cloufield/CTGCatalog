@@ -1,0 +1,37 @@
+{
+  "NAME": "GeneTuring",
+  "SECTION": "AI",
+  "TOPIC": "Datasets_and_benchmarks",
+  "ADDED": "2026-12",
+  "TYPE": "Benchmark",
+  "SHORT NAME": "GeneTuring",
+  "PMID": 40984701,
+  "DESCRIPTION": "1,600 questions across 16 genomics tasks (gene nomenclature, genomic location, function, sequence alignment) for evaluating LLMs; the basis for GeneGPT-style evaluation.",
+  "TAGS": [
+    "AI",
+    "Benchmark",
+    "LLM",
+    "Genomics"
+  ],
+  "CATEGORY": "Benchmarks: LLMs & agents",
+  "RELATED": [
+    "ai/agents/genegpt"
+  ],
+  "LAST_REVIEWED": "2026-12",
+  "TITLE": "Benchmarking large language models for genomic knowledge with GeneTuring.",
+  "ISO": "Brief Bioinform",
+  "JOURNAL": "Briefings in bioinformatics",
+  "YEAR": "2025",
+  "VOLUME": "26",
+  "ISSUE": "5",
+  "PAGE": "",
+  "Authors": "Shang X,Liao X,Ji Z,Hou W",
+  "ABSTRACT": "Large language models (LLMs) show promise in biomedical research, but their effectiveness for genomic inquiry remains unclear. We developed GeneTuring, a benchmark consisting of 16 genomics tasks with 1600 curated questions, and manually evaluated 48 000 answers from 10 LLM configurations, including GPT-4o (via API, ChatGPT with web access, and a custom Generative Pretrained Transformer (GPT) setup), GPT-3.5, Claude 3.5, Gemini Advanced, GeneGPT (both slim and full), BioGPT, and BioMedLM. A custom GPT-4o configuration integrated with National Center for Biotechnology Information (NCBI) Application Programming Interfaces (APIs), developed in this study as SeqSnap, achieved the best overall performance. GPT-4o with web access and GeneGPT demonstrated complementary strengths. Our findings highlight both the promise and current limitations of LLMs in genomics, and emphasize the value of combining LLMs with domain-specific tools for robust genomic intelligence. GeneTuring offers a key resource for benchmarking and improving LLMs in biomedical research.",
+  "DOI": "10.1093/bib/bbaf492",
+  "PMC ID": "PMC12454257",
+  "CITATION": "Shang X, Liao X, Ji Z, Hou W. (2025) Benchmarking large language models for genomic knowledge with GeneTuring. Brief Bioinform, 26 (5) . doi:10.1093/bib/bbaf492. PMID 40984701",
+  "FIRST_AUTHOR": "Shang X",
+  "_meta": {
+    "source_sheet": "AI"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "NAME": "Ahlmann-Eltze C",
+  "SECTION": "AI",
+  "TOPIC": "Models",
+  "SUBTOPIC": "Single_cell",
+  "ADDED": "2026-12",
+  "TYPE": "Benchmark",
+  "SHORT NAME": "Ahlmann-Eltze C",
+  "FULL NAME": "Deep learning vs linear baselines for perturbation prediction",
+  "PMID": 40759747,
+  "URL": "https://github.com/const-ae/linear_perturbation_prediction-Paper",
+  "DESCRIPTION": "Shows that current deep learning and foundation models (including scGPT and GEARS) do not beat simple additive or linear baselines at predicting the effects of single or double genetic perturbations.",
+  "TAGS": [
+    "AI",
+    "Single Cell",
+    "Perturbation",
+    "Benchmark"
+  ],
+  "CATEGORY": "Reviews & critiques",
+  "LAST_REVIEWED": "2026-12",
+  "TITLE": "Deep-learning-based gene perturbation effect prediction does not yet outperform simple linear baselines.",
+  "ISO": "Nat Methods",
+  "JOURNAL": "Nature methods",
+  "YEAR": "2025",
+  "VOLUME": "22",
+  "ISSUE": "8",
+  "PAGE": "1657-1661",
+  "Authors": "Ahlmann-Eltze C,Huber W,Anders S",
+  "ABSTRACT": "Recent research in deep-learning-based foundation models promises to learn representations of single-cell data that enable prediction of the effects of genetic perturbations. Here we compared five foundation models and two other deep learning models against deliberately simple baselines for predicting transcriptome changes after single or double perturbations. None outperformed the baselines, which highlights the importance of critical benchmarking in directing and evaluating method development.",
+  "DOI": "10.1038/s41592-025-02772-6",
+  "PMC ID": "PMC12328236",
+  "CITATION": "Ahlmann-Eltze C, Huber W, Anders S. (2025) Deep-learning-based gene perturbation effect prediction does not yet outperform simple linear baselines. Nat Methods, 22 (8) 1657-1661. doi:10.1038/s41592-025-02772-6. PMID 40759747",
+  "FIRST_AUTHOR": "Ahlmann-Eltze C",
+  "_meta": {
+    "source_sheet": "AI"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "NAME": "BioMaster",
+  "SECTION": "AI",
+  "TOPIC": "Agents",
+  "ADDED": "2026-12",
+  "TYPE": "Agent",
+  "SHORT NAME": "BioMaster",
+  "PMID": 42630761,
+  "URL": "https://github.com/ai4nucleome/BioMaster",
+  "DESCRIPTION": "Multi-agent system with Plan, Task, Check and Debug roles and a retrieval-augmented knowledge base that automates RNA-seq, ChIP-seq, single-cell and Hi-C workflows.",
+  "TAGS": [
+    "AI",
+    "Agent",
+    "Multi-Agent",
+    "Bioinformatics",
+    "Workflow"
+  ],
+  "CATEGORY": "Data analysis & tool use",
+  "GWAS_LINK": [
+    "automation",
+    "interpretation"
+  ],
+  "LAST_REVIEWED": "2026-12",
+  "TITLE": "BioMaster: Multi-agent system for automated bioinformatics analysis workflow.",
+  "ISO": "Patterns (N Y)",
+  "JOURNAL": "Patterns (New York, N.Y.)",
+  "YEAR": "2026",
+  "VOLUME": "7",
+  "ISSUE": "8",
+  "PAGE": "101611",
+  "Authors": "Su H,Feng J,Lu Y,Xu Y,Yang J,Lu H,Yang J,Yang X,Xie S,Long W,Wang C,Hou Y,Zhu T,Zhang Y",
+  "ABSTRACT": "The growing volume and complexity of biological data have made bioinformatics workflows increasingly labor-intensive, error-prone, and difficult to scale. Large language model-based agents offer potential for automation but often fail in complex, multi-step analyses because of limited robustness. We present BioMaster, a multi-agent framework that integrates workflow planning, execution, error recovery, and output validation. BioMaster incorporates a dual retrieval-augmented design to leverage domain knowledge for tool selection, parameterization, and adaptation across tasks. A dedicated debug agent supports real-time error detection and correction, while memory optimization enables long, multi-stage workflows. In benchmarking across 49 bioinformatics tasks spanning 102 tools, BioMaster completed substantially more workflows than did existing automated systems, particularly in complex, interdependent pipelines. BioMaster supports both proprietary and open-source language models, enabling flexible deployment across different computational settings.",
+  "DOI": "10.1016/j.patter.2026.101611",
+  "PMC ID": "PMC13494596",
+  "CITATION": "Su H, Feng J, Lu Y, Xu Y, ...&, Zhang Y. (2026) BioMaster: Multi-agent system for automated bioinformatics analysis workflow. Patterns (N Y), 7 (8) 101611. doi:10.1016/j.patter.2026.101611. PMID 42630761",
+  "FIRST_AUTHOR": "Su H",
+  "_meta": {
+    "source_sheet": "AI"
+  }
+}

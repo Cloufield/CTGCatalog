@@ -1,0 +1,39 @@
+{
+  "NAME": "Bonazzola R",
+  "SECTION": "AI",
+  "TOPIC": "GWAS",
+  "ADDED": "2026-12",
+  "TYPE": "Method",
+  "SHORT NAME": "Bonazzola R",
+  "FULL NAME": "Unsupervised ensemble phenotyping of left-ventricular shape",
+  "PMID": 38523678,
+  "DESCRIPTION": "Unsupervised ensemble of mesh autoencoders derives left-ventricle shape phenotypes from cardiac MRI; the ensemble GWAS finds 49 study-wide significant loci in UK Biobank.",
+  "TAGS": [
+    "AI",
+    "GWAS",
+    "Cardiac MRI",
+    "Unsupervised",
+    "UK Biobank"
+  ],
+  "CATEGORY": "Imaging-derived phenotypes",
+  "GWAS_LINK": [
+    "phenotyping"
+  ],
+  "LAST_REVIEWED": "2026-12",
+  "TITLE": "Unsupervised ensemble-based phenotyping enhances discoverability of genes related to left-ventricular morphology.",
+  "ISO": "Nat Mach Intell",
+  "JOURNAL": "Nature machine intelligence",
+  "YEAR": "2024",
+  "VOLUME": "6",
+  "ISSUE": "3",
+  "PAGE": "291-306",
+  "Authors": "Bonazzola R,Ferrante E,Ravikumar N,Xia Y,Keavney B,Plein S,Syeda-Mahmood T,Frangi AF",
+  "ABSTRACT": "Recent genome-wide association studies have successfully identified associations between genetic variants and simple cardiac morphological parameters derived from cardiac magnetic resonance images. However, the emergence of large databases, including genetic data linked to cardiac magnetic resonance facilitates the investigation of more nuanced patterns of cardiac shape variability than those studied so far. Here we propose a framework for gene discovery coined unsupervised phenotype ensembles. The unsupervised phenotype ensemble builds a redundant yet highly expressive representation by pooling a set of phenotypes learnt in an unsupervised manner, using deep learning models trained with different hyperparameters. These phenotypes are then analysed via genome-wide association studies, retaining only highly confident and stable associations across the ensemble. We applied our approach to the UK Biobank database to extract geometric features of the left ventricle from image-derived three-dimensional meshes. We demonstrate that our approach greatly improves the discoverability of genes that influence left ventricle shape, identifying 49 loci with study-wide significance and 25 with suggestive significance. We argue that our approach would enable more extensive discovery of gene associations with image-derived phenotypes for other organs or image modalities.",
+  "DOI": "10.1038/s42256-024-00801-1",
+  "PMC ID": "PMC10957472",
+  "CITATION": "Bonazzola R, Ferrante E, Ravikumar N, Xia Y, ...&, Frangi AF. (2024) Unsupervised ensemble-based phenotyping enhances discoverability of genes related to left-ventricular morphology. Nat Mach Intell, 6 (3) 291-306. doi:10.1038/s42256-024-00801-1. PMID 38523678",
+  "FIRST_AUTHOR": "Bonazzola R",
+  "_meta": {
+    "source_sheet": "AI"
+  }
+}

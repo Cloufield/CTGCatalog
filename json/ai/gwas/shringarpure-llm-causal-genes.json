@@ -1,0 +1,38 @@
+{
+  "NAME": "Shringarpure S",
+  "SECTION": "AI",
+  "TOPIC": "GWAS",
+  "ADDED": "2026-12",
+  "TYPE": "Study",
+  "SHORT NAME": "Shringarpure S",
+  "FULL NAME": "Large language models identify causal genes in complex trait GWAS",
+  "PMID": 41758162,
+  "DESCRIPTION": "GPT-4 and Claude rank causal genes at GWAS loci as well as or better than existing gene-prioritisation methods, but are biased towards well-studied loci and genes.",
+  "TAGS": [
+    "AI",
+    "LLM",
+    "Gene Prioritization",
+    "Post-GWAS"
+  ],
+  "CATEGORY": "LLMs for interpretation",
+  "GWAS_LINK": [
+    "interpretation"
+  ],
+  "LAST_REVIEWED": "2026-12",
+  "TITLE": "Large language models identify causal genes in complex trait GWAS.",
+  "ISO": "Pac Symp Biocomput",
+  "JOURNAL": "Pacific Symposium on Biocomputing. Pacific Symposium on Biocomputing",
+  "YEAR": "2026",
+  "VOLUME": "31",
+  "ISSUE": "",
+  "PAGE": "480-493",
+  "Authors": "Shringarpure SS,Wang W,Karagounis S,Wang X,Reisetter AC,Auton A,Khan AA",
+  "ABSTRACT": "Pinpointing causal genes at genome-wide association study (GWAS) loci remains a major bottleneck. Existing literature-mining approaches are often limited in accuracy and scalability. We show that large language models (LLMs) can accurately prioritize likely causal genes at GWAS loci. We systematically evaluated several widely available general-purpose LLMs against benchmark datasets of high-confidence causal genes, including a unique set from 23 unpublished GWAS. Our results demonstrate that LLMs outperform or match current state-of-the-art methods and, crucially, exhibit robust performance on novel loci not previously linked to traits, underscoring their generalizability. Moreover, when integrated with existing methods, LLMs substantially enhance overall performance. This work establishes LLMs as an accurate, scalable, and broadly generalizable approach to accelerate causal gene identification in complex traits.",
+  "DOI": "10.1142/9789819824755_0034",
+  "PMC ID": "",
+  "CITATION": "Shringarpure SS, Wang W, Karagounis S, Wang X, ...&, Khan AA. (2026) Large language models identify causal genes in complex trait GWAS. Pac Symp Biocomput, 31 () 480-493. doi:10.1142/9789819824755_0034. PMID 41758162",
+  "FIRST_AUTHOR": "Shringarpure SS",
+  "_meta": {
+    "source_sheet": "AI"
+  }
+}

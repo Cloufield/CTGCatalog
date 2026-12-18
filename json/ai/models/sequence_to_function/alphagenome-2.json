@@ -1,0 +1,36 @@
+{
+  "NAME": "AlphaGenome 2",
+  "SECTION": "AI",
+  "TOPIC": "Models",
+  "SUBTOPIC": "Sequence_to_function",
+  "ADDED": "2026-12",
+  "TYPE": "Model",
+  "SHORT NAME": "AlphaGenome 2",
+  "PREPRINT": true,
+  "URL": "https://www.biorxiv.org/content/10.64898/2026.11.11.765857v1",
+  "DESCRIPTION": "Conditional 1 Mb sequence model from Google DeepMind that predicts regulatory tracks and variant effects for a chosen tissue, cell type or cell state, including states seen only in single-cell atlases. The authors report about twice the recall of causal single-cell eQTLs at 90% precision compared with fine-tuned AlphaGenome. Available through the AlphaGenome API for non-commercial use; weights not released at posting.",
+  "TAGS": [
+    "AI",
+    "Sequence-to-function",
+    "Variant Effect",
+    "Single Cell",
+    "eQTL"
+  ],
+  "CATEGORY": "Regulatory activity & expression",
+  "GWAS_LINK": [
+    "interpretation"
+  ],
+  "RELATED": [
+    "ai/models/sequence_to_function/alphagenome"
+  ],
+  "LAST_REVIEWED": "2026-12",
+  "DOI": "10.64898/2026.11.11.765857",
+  "TITLE": "AlphaGenome 2 predicts regulatory activity and variant effects across cell states",
+  "CITATION": "Gayoso A, Mottram A, Karollus A, Novati G, ...&, Avsec Ž. (2026) AlphaGenome 2 predicts regulatory activity and variant effects across cell states. bioRxiv. doi:10.64898/2026.11.11.765857",
+  "FIRST_AUTHOR": "Gayoso A",
+  "MANUAL_CITATION": "Gayoso A, Mottram A, Karollus A, Novati G, ...&, Avsec Ž. (2026) AlphaGenome 2 predicts regulatory activity and variant effects across cell states. bioRxiv. doi:10.64898/2026.11.11.765857",
+  "YEAR": "2026",
+  "_meta": {
+    "source_sheet": "AI"
+  }
+}

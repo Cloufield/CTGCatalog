@@ -1,0 +1,36 @@
+{
+  "NAME": "Genome-wide Perturb-seq (Replogle)",
+  "SECTION": "AI",
+  "TOPIC": "Datasets_and_benchmarks",
+  "ADDED": "2026-12",
+  "TYPE": "Dataset",
+  "SHORT NAME": "Replogle Perturb-seq",
+  "PMID": 35688146,
+  "URL": "https://gwps.wi.mit.edu",
+  "DESCRIPTION": "Genome-scale CRISPRi Perturb-seq in K562 and RPE1 cells (more than 2.5 million cells); the most widely used dataset for training and evaluating perturbation prediction models.",
+  "TAGS": [
+    "AI",
+    "Dataset",
+    "Single Cell",
+    "Perturbation",
+    "CRISPR"
+  ],
+  "CATEGORY": "Benchmarks: single-cell & perturbation",
+  "LAST_REVIEWED": "2026-12",
+  "TITLE": "Mapping information-rich genotype-phenotype landscapes with genome-scale Perturb-seq.",
+  "ISO": "Cell",
+  "JOURNAL": "Cell",
+  "YEAR": "2022",
+  "VOLUME": "185",
+  "ISSUE": "14",
+  "PAGE": "2559-2575.e28",
+  "Authors": "Replogle JM,Saunders RA,Pogson AN,Hussmann JA,Lenail A,Guna A,Mascibroda L,Wagner EJ,Adelman K,Lithwick-Yanai G,Iremadze N,Oberstrass F,Lipson D,Bonnar JL,Jost M,Norman TM,Weissman JS",
+  "ABSTRACT": "A central goal of genetics is to define the relationships between genotypes and phenotypes. High-content phenotypic screens such as Perturb-seq (CRISPR-based screens with single-cell RNA-sequencing readouts) enable massively parallel functional genomic mapping but, to date, have been used at limited scales. Here, we perform genome-scale Perturb-seq targeting all expressed genes with CRISPR interference (CRISPRi) across >2.5 million human cells. We use transcriptional phenotypes to predict the function of poorly characterized genes, uncovering new regulators of ribosome biogenesis (including CCDC86, ZNF236, and SPATA5L1), transcription (C7orf26), and mitochondrial respiration (TMEM242). In addition to assigning gene function, single-cell transcriptional phenotypes allow for in-depth dissection of complex cellular phenomena-from RNA processing to differentiation. We leverage this ability to systematically identify genetic drivers and consequences of aneuploidy and to discover an unanticipated layer of stress-specific regulation of the mitochondrial genome. Our information-rich genotype-phenotype map reveals a multidimensional portrait of gene and cellular function.",
+  "DOI": "10.1016/j.cell.2022.05.013",
+  "PMC ID": "PMC9380471",
+  "CITATION": "Replogle JM, Saunders RA, Pogson AN, Hussmann JA, ...&, Weissman JS. (2022) Mapping information-rich genotype-phenotype landscapes with genome-scale Perturb-seq. Cell, 185 (14) 2559-2575.e28. doi:10.1016/j.cell.2022.05.013. PMID 35688146",
+  "FIRST_AUTHOR": "Replogle JM",
+  "_meta": {
+    "source_sheet": "AI"
+  }
+}

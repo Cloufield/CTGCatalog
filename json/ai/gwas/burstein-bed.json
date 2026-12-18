@@ -1,0 +1,39 @@
+{
+  "NAME": "Burstein D",
+  "SECTION": "AI",
+  "TOPIC": "GWAS",
+  "ADDED": "2026-12",
+  "TYPE": "Study",
+  "SHORT NAME": "Burstein D",
+  "FULL NAME": "Model-derived binge-eating disorder GWAS",
+  "PMID": 37550530,
+  "DESCRIPTION": "A supervised machine learning model on Million Veteran Program health records assigns binge-eating disorder probability; its GWAS finds the first loci for the disorder and implicates iron metabolism.",
+  "TAGS": [
+    "AI",
+    "GWAS",
+    "EHR",
+    "Binge-eating Disorder",
+    "MVP"
+  ],
+  "CATEGORY": "EHR & disease phenotypes",
+  "GWAS_LINK": [
+    "phenotyping"
+  ],
+  "LAST_REVIEWED": "2026-12",
+  "TITLE": "Genome-wide analysis of a model-derived binge eating disorder phenotype identifies risk loci and implicates iron metabolism.",
+  "ISO": "Nat Genet",
+  "JOURNAL": "Nature genetics",
+  "YEAR": "2023",
+  "VOLUME": "55",
+  "ISSUE": "9",
+  "PAGE": "1462-1470",
+  "Authors": "Burstein D,Griffen TC,Therrien K,Bendl J,Venkatesh S,Dong P,Modabbernia A,Zeng B,Mathur D,Hoffman G,Sysko R,Hildebrandt T,Voloudakis G,Roussos P",
+  "ABSTRACT": "Binge eating disorder (BED) is the most common eating disorder, yet its genetic architecture remains largely unknown. Studying BED is challenging because it is often comorbid with obesity, a common and highly polygenic trait, and it is underdiagnosed in biobank data sets. To address this limitation, we apply a supervised machine-learning approach (using 822 cases of individuals diagnosed with BED) to estimate the probability of each individual having BED based on electronic medical records from the Million Veteran Program. We perform a genome-wide association study of individuals of African (n = 77,574) and European (n = 285,138) ancestry while controlling for body mass index to identify three independent loci near the HFE, MCHR2 and LRP11 genes and suggest APOE as a risk gene for BED. We identify shared heritability between BED and several neuropsychiatric traits, and implicate iron metabolism in the pathophysiology of BED. Overall, our findings provide insights into the genetics underlying BED and suggest directions for future translational research.",
+  "DOI": "10.1038/s41588-023-01464-1",
+  "PMC ID": "PMC10947608",
+  "CITATION": "Burstein D, Griffen TC, Therrien K, Bendl J, ...&, Roussos P. (2023) Genome-wide analysis of a model-derived binge eating disorder phenotype identifies risk loci and implicates iron metabolism. Nat Genet, 55 (9) 1462-1470. doi:10.1038/s41588-023-01464-1. PMID 37550530",
+  "FIRST_AUTHOR": "Burstein D",
+  "_meta": {
+    "source_sheet": "AI"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "NAME": "POPPER",
+  "SECTION": "AI",
+  "TOPIC": "Agents",
+  "ADDED": "2026-12",
+  "TYPE": "Agent",
+  "SHORT NAME": "POPPER",
+  "URL": "https://github.com/snap-stanford/POPPER",
+  "DESCRIPTION": "Agents test a free-text hypothesis by designing and running falsification experiments on data, combining evidence with e-values so that the Type-I error rate stays controlled. Evaluated on biology tasks including gene–phenotype hypotheses.",
+  "TAGS": [
+    "AI",
+    "Agent",
+    "Hypothesis Testing",
+    "Falsification"
+  ],
+  "CATEGORY": "Hypothesis generation",
+  "GWAS_LINK": [
+    "automation"
+  ],
+  "LAST_REVIEWED": "2026-12",
+  "TITLE": "Automated Hypothesis Validation with Agentic Sequential Falsifications",
+  "CITATION": "Huang K, Jin Y, Li R, Li MY, ...&, Leskovec J. (2025) Automated Hypothesis Validation with Agentic Sequential Falsifications. ICML 2025 (PMLR 267). arXiv:2502.09858. doi:10.48550/arXiv.2502.09858",
+  "MANUAL_CITATION": "Huang K, Jin Y, Li R, Li MY, ...&, Leskovec J. (2025) Automated Hypothesis Validation with Agentic Sequential Falsifications. ICML 2025 (PMLR 267). arXiv:2502.09858. doi:10.48550/arXiv.2502.09858",
+  "FIRST_AUTHOR": "Huang K",
+  "ABSTRACT": "Hypotheses are central to information acquisition, decision-making, and discovery. However, many real-world hypotheses are abstract, high-level statements that are difficult to validate directly. This challenge is further intensified by the rise of hypothesis generation from Large Language Models (LLMs), which are prone to hallucination and produce hypotheses in volumes that make manual validation impractical. Here we propose Popper, an agentic framework for rigorous automated validation of free-form hypotheses. Guided by Karl Popper's principle of falsification, Popper validates a hypothesis using LLM agents that design and execute falsification experiments targeting its measurable implications. A novel sequential testing framework ensures strict Type-I error control while actively gathering evidence from diverse observations, whether drawn from existing data or newly conducted procedures. We demonstrate Popper on six domains including biology, economics, and sociology. Popper delivers robust error control, high power, and scalability. Furthermore, compared to human scientists, Popper achieved comparable performance in validating complex biological hypotheses while reducing time by 10 folds, providing a scalable, rigorous solution for hypothesis validation.",
+  "DOI": "10.48550/arXiv.2502.09858",
+  "JOURNAL": "ICML 2025 (PMLR 267)",
+  "YEAR": "2025",
+  "_meta": {
+    "source_sheet": "AI"
+  }
+}

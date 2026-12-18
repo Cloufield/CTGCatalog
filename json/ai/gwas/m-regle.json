@@ -1,0 +1,44 @@
+{
+  "NAME": "M-REGLE",
+  "SECTION": "AI",
+  "TOPIC": "GWAS",
+  "ADDED": "2026-12",
+  "TYPE": "Method",
+  "SHORT NAME": "M-REGLE",
+  "PMID": 40543505,
+  "URL": "https://github.com/Google-Health/genomics-research/tree/main/mregle",
+  "DESCRIPTION": "Multimodal REGLE: jointly embeds 12-lead ECG and PPG and runs GWAS on the latent factors, finding 19% more loci for 12-lead ECG and a better atrial fibrillation polygenic score.",
+  "TAGS": [
+    "AI",
+    "GWAS",
+    "Representation Learning",
+    "ECG",
+    "PPG",
+    "UK Biobank"
+  ],
+  "CATEGORY": "Physiological-signal phenotypes",
+  "GWAS_LINK": [
+    "phenotyping",
+    "prediction"
+  ],
+  "RELATED": [
+    "ai/gwas/regle"
+  ],
+  "LAST_REVIEWED": "2026-12",
+  "TITLE": "Applying multimodal AI to physiological waveforms improves genetic prediction of cardiovascular traits.",
+  "ISO": "Am J Hum Genet",
+  "JOURNAL": "American journal of human genetics",
+  "YEAR": "2025",
+  "VOLUME": "112",
+  "ISSUE": "7",
+  "PAGE": "1562-1579",
+  "Authors": "Zhou Y,Khasentino J,Yun T,Biradar MI,Shreibati J,Lai D,Schwantes-An TH,Luben R,McCaw ZR,Engmann J,Providencia R,Schmidt AF,Munroe PB,Yang H,Carroll A,Khawaja AP,McLean CY,Behsaz B,Hormozdiari F",
+  "ABSTRACT": "Electronic health records, biobanks, and wearable biosensors enable the collection of multiple health modalities from many individuals. Access to multimodal health data provides a unique opportunity for genetic studies of complex traits because different modalities relevant to a single physiological system (e.g., circulatory system) encode complementary and overlapping information. We propose a multimodal deep learning method, multimodal representation learning for genetic discovery on low-dimensional embeddings (M-REGLE), for discovering genetic associations from a joint representation of complementary electrophysiological waveform modalities. M-REGLE jointly learns a lower representation (i.e., latent factors) of multimodal physiological waveforms using a convolutional variational autoencoder, performs genome-wide association studies (GWASs) on each latent factor, then combines the results to study the genetics of the underlying system. To validate the advantages of M-REGLE and multimodal learning, we apply it to common cardiovascular modalities (photoplethysmogram [PPG] and electrocardiogram [ECG]) and compare its results to unimodal learning methods in which representations are learned from each data modality separately but are statistically combined for downstream genetic comparison. M-REGLE identifies 19.3% more loci on the 12-lead ECG dataset, 13.0% more loci on the ECG lead I + PPG dataset, and its genetic risk score significantly outperforms the unimodal risk score at predicting cardiac phenotypes, such as atrial fibrillation (Afib), in multiple biobanks.",
+  "DOI": "10.1016/j.ajhg.2025.05.015",
+  "PMC ID": "PMC12256885",
+  "CITATION": "Zhou Y, Khasentino J, Yun T, Biradar MI, ...&, Hormozdiari F. (2025) Applying multimodal AI to physiological waveforms improves genetic prediction of cardiovascular traits. Am J Hum Genet, 112 (7) 1562-1579. doi:10.1016/j.ajhg.2025.05.015. PMID 40543505",
+  "FIRST_AUTHOR": "Zhou Y",
+  "_meta": {
+    "source_sheet": "AI"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "NAME": "Basenji2",
+  "SECTION": "AI",
+  "TOPIC": "Models",
+  "SUBTOPIC": "Sequence_to_function",
+  "ADDED": "2026-12",
+  "TYPE": "Model",
+  "SHORT NAME": "Basenji2",
+  "FULL NAME": "Basenji / Basenji2 — cross-species regulatory sequence activity prediction",
+  "PMID": 32687525,
+  "URL": "https://github.com/calico/basenji",
+  "DESCRIPTION": "Long-range convolutional model that predicts thousands of genomic tracks (CAGE, DNase, ChIP) from 131 kb of sequence; Basenji2 trains jointly on human and mouse. It came before Enformer and Borzoi, and its SAD variant scores are widely used in GWAS and eQTL work. The original Basenji was published in Genome Research in 2018 (doi:10.1101/gr.227819.117).",
+  "TAGS": [
+    "AI",
+    "Sequence-to-function",
+    "Variant Effect",
+    "Gene Regulation"
+  ],
+  "CATEGORY": "Regulatory activity & expression",
+  "GWAS_LINK": [
+    "interpretation"
+  ],
+  "LAST_REVIEWED": "2026-12",
+  "TITLE": "Cross-species regulatory sequence activity prediction.",
+  "ISO": "PLoS Comput Biol",
+  "JOURNAL": "PLoS computational biology",
+  "YEAR": "2020",
+  "VOLUME": "16",
+  "ISSUE": "7",
+  "PAGE": "e1008050",
+  "Authors": "Kelley DR",
+  "ABSTRACT": "Machine learning algorithms trained to predict the regulatory activity of nucleic acid sequences have revealed principles of gene regulation and guided genetic variation analysis. While the human genome has been extensively annotated and studied, model organisms have been less explored. Model organism genomes offer both additional training sequences and unique annotations describing tissue and cell states unavailable in humans. Here, we develop a strategy to train deep convolutional neural networks simultaneously on multiple genomes and apply it to learn sequence predictors for large compendia of human and mouse data. Training on both genomes improves gene expression prediction accuracy on held out and variant sequences. We further demonstrate a novel and powerful approach to apply mouse regulatory models to analyze human genetic variants associated with molecular phenotypes and disease. Together these techniques unleash thousands of non-human epigenetic and transcriptional profiles toward more effective investigation of how gene regulation affects human disease.",
+  "DOI": "10.1371/journal.pcbi.1008050",
+  "PMC ID": "PMC7392335",
+  "CITATION": "Kelley DR. (2020) Cross-species regulatory sequence activity prediction. PLoS Comput Biol, 16 (7) e1008050. doi:10.1371/journal.pcbi.1008050. PMID 32687525",
+  "FIRST_AUTHOR": "Kelley DR",
+  "_meta": {
+    "source_sheet": "AI"
+  }
+}

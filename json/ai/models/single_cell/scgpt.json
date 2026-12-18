@@ -33,5 +33,6 @@
   "ABSTRACT": "Generative pretrained models have achieved remarkable success in various domains such as language and computer vision. Using burgeoning single-cell sequencing data, we have constructed a foundation model for single-cell biology, scGPT, based on a generative pretrained transformer across a repository of over 33 million cells. Our findings illustrate that scGPT effectively distills critical biological insights concerning genes and cells. Through further adaptation of transfer learning, scGPT can be optimized to achieve superior performance across diverse downstream applications including cell type annotation, multi-batch integration, multi-omic integration, perturbation response prediction and gene network inference.",
   "_meta": {
     "source_sheet": "AI"
-  }
+  },
+  "CATEGORY": "Foundation models"
 }
