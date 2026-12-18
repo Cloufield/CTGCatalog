@@ -8,6 +8,8 @@ from __future__ import annotations
 
 from pathlib import Path
 
+from i18n import pick
+
 DOCS_DIR = Path(__file__).resolve().parents[1] / "docs"
 
 # old page stem -> new page stem
@@ -46,12 +48,12 @@ search:
   exclude: true
 ---
 
-# This page has moved
+# {pick("This page has moved", "本页已移动")}
 
 <meta http-equiv="refresh" content="0; url=../{new}/">
 <script>location.replace("../{new}/" + location.hash);</script>
 
-The AI section is now grouped by type. This page is now [here]({new}.md).
+{pick(f"The AI section is now grouped by type. This page is now [here]({new}.md).", f"AI 栏目已改为按资源类型分组。本页现在位于[这里]({new}.md)。")}
 """
         (docs_dir / f"{old}.md").write_text(page, encoding="utf-8")
     return len(MOVED_PAGES)

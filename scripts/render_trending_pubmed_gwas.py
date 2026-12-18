@@ -22,6 +22,9 @@ import sys
 from collections import defaultdict
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
+from i18n import IS_ZH, pick  # noqa: E402  (zh site: CTG_LANG=zh)
+
 # Hub card on docs/Trending/index.md (avoid 📉); homepage uses 📑 in process_homepage.py.
 ICON_TRENDING_HUB_PUBMED = "📋"
 
@@ -34,13 +37,18 @@ SUBTOPICS_TREND_PLOT_HEIGHT_PX = 1120
 TREND_GWAS_PRIMARY_BUCKETS = frozenset({"MeSH_GWAS", "text_GWAS_core"})
 
 # General one-liner: why this page exists (main + stub); hub uses a shorter card blurb below.
-TRENDING_PUBMED_PAGE_TAGLINE = (
+TRENDING_PUBMED_PAGE_TAGLINE = pick(
     "**Topic trends:** track how themes in the literature rise or fall over time; "
-    "this page applies that idea to GWAS-related PubMed indexing—counts by year, keyword bucket, and journal."
+    "this page applies that idea to GWAS-related PubMed indexing—counts by year, keyword bucket, and journal.",
+    "**主题趋势：**观察文献中各个主题随时间的起落。本页把这一思路用于 PubMed 中与 GWAS 相关的文献——按年份、关键词类别和期刊计数。",
 )
-TRENDING_PUBMED_HUB_BLURB = (
-    "Topic trends in indexed literature: GWAS-related PubMed buckets over time and journal activity."
+TRENDING_PUBMED_HUB_BLURB = pick(
+    "Topic trends in indexed literature: GWAS-related PubMed buckets over time and journal activity.",
+    "已收录文献的主题趋势：GWAS 相关 PubMed 类别的逐年变化与期刊活跃度。",
 )
+
+
+SORT_HINT = pick("*Click a column header to sort.*", "*点击列标题可排序。*")
 
 
 def _repo_root() -> Path:
@@ -66,7 +74,10 @@ def _table_wrap(inner: str) -> str:
 def _trends_table(rows: list[dict[str, str]]) -> str:
     lines = [
         "<table>",
-        "<thead><tr><th>Year</th><th>Bucket</th><th>Articles</th></tr></thead>",
+        pick(
+            "<thead><tr><th>Year</th><th>Bucket</th><th>Articles</th></tr></thead>",
+            "<thead><tr><th>年份</th><th>类别</th><th>文章数</th></tr></thead>",
+        ),
         "<tbody>",
     ]
     for r in rows:
@@ -85,7 +96,11 @@ def _journal_volume_table(rows: list[dict[str, str]], max_rows: int) -> str:
     lines = [
         "<table>",
         "<thead><tr>"
-        "<th>Rank</th><th>Journal</th><th>GWAS hits</th><th>Total</th><th>Fraction</th>"
+        + pick(
+            "<th>Rank</th><th>Journal</th><th>GWAS hits</th><th>Total</th><th>Fraction</th>",
+            "<th>排名</th><th>期刊</th><th>GWAS 相关</th><th>总数</th><th>占比</th>",
+        )
+        + ""
         "</tr></thead>",
         "<tbody>",
     ]
@@ -108,7 +123,11 @@ def _journal_share_table(rows: list[dict[str, str]], max_rows: int) -> str:
     lines = [
         "<table>",
         "<thead><tr>"
-        "<th>Rank</th><th>Journal</th><th>GWAS hits</th><th>Total</th><th>Fraction</th>"
+        + pick(
+            "<th>Rank</th><th>Journal</th><th>GWAS hits</th><th>Total</th><th>Fraction</th>",
+            "<th>排名</th><th>期刊</th><th>GWAS 相关</th><th>总数</th><th>占比</th>",
+        )
+        + ""
         "</tr></thead>",
         "<tbody>",
     ]
@@ -356,6 +375,23 @@ def write_stub_dashboard_html(path: Path) -> None:
 
 
 def _methods_section_md() -> str:
+    if IS_ZH:
+        return "\n".join(
+            [
+                "## 方法 {#methods}",
+                "",
+                "计数离线生成，来源是 **NCBI PubMed baseline** 的 Medline XML（`pubmed*.xml.gz` 等 gzip 分片），用 `xml.etree.ElementTree.iterparse` 流式读取以控制内存；可选多进程并行处理文件，结果由每个文件的 JSON 分片合并而成。",
+                "",
+                "**出版年份**取自 `JournalIssue.PubDate`（必要时用 `ArticleDate`）。**期刊**优先以 `MedlineJournalInfo.MedlineTA` 为键，否则用 ISO 缩写或期刊全名。",
+                "",
+                "**趋势类别（逐年）：**第 (1) 步 —— *MeSH_GWAS*（MeSH 主题词含 “genome-wide association”）和 *text_GWAS_core*（GWAS / genome-wide association 文本）只要匹配就计数。第 (2) 步 —— 其他所有文本类别（*text_PRS*、*text_MR*、各组学层、精细定位等）**仅在文章与 GWAS 相关时**计数（与期刊排名规则相同：MeSH_GWAS **或** *text_GWAS_core*）。所有文本类别都对**标题、摘要和作者关键词**做不区分大小写的正则匹配。一篇文章可以计入多个类别；子主题曲线都以上述 GWAS 条件为前提。",
+                "",
+                "**期刊的 GWAS 相关计数**只用一个文章级标记：MeSH_GWAS **或** *text_GWAS_core*（仅有 PRS/MR 文本不计入期刊的数量或占比）。**占比**排名只包括至少有一篇相关文章、且在统计窗口内（总体或按年份，见上文）达到最低文章数的期刊。",
+                "",
+                "实现：`scripts/pubmed_baseline_gwas.py`；表格与交互面板：`scripts/render_trending_pubmed_gwas.py`。",
+                "",
+            ]
+        )
     return "\n".join(
         [
             "## Methods",
@@ -379,10 +415,14 @@ def _dashboard_iframe_md() -> str:
     h = DASHBOARD_IFRAME_HEIGHT
     return "\n".join(
         [
-            "## Interactive dashboard",
+            pick("## Interactive dashboard", "## 交互面板 {#interactive-dashboard}"),
             "",
-            "Trends are split into two charts (GWAS vs subtopics) so smaller keyword buckets are not flattened on the y-axis. "
-            "Use the Plotly toolbar to pan/zoom; for tables, click column headers to sort and change page size in the footer.",
+            pick(
+                "Trends are split into two charts (GWAS vs subtopics) so smaller keyword buckets are not flattened on the y-axis. "
+                "Use the Plotly toolbar to pan/zoom; for tables, click column headers to sort and change page size in the footer.",
+                "趋势分成两张图（GWAS 与子主题），以免较小的关键词类别在纵轴上被压平。"
+                "用 Plotly 工具栏平移或缩放；表格可点击列标题排序，并在底部调整每页行数。面板本身为英文界面。",
+            ),
             "",
             '<div class="trending-dashboard-frame-wrap" markdown="0">',
             f'<iframe class="trending-dashboard-frame" src="{rel}" '
@@ -408,17 +448,20 @@ def write_trending_hub_md(path: Path, icon_pubmed: str) -> None:
                 "- GWAS",
                 "---",
                 "",
-                "# Trending",
+                pick("# Trending", "# 文献趋势"),
                 "",
-                "Derived statistics and literature trends from public corpora "
-                "(not the main curated catalog tables).",
+                pick(
+                    "Derived statistics and literature trends from public corpora "
+                    "(not the main curated catalog tables).",
+                    "基于公开文献库的统计与文献趋势（不属于目录主体的人工整理条目）。",
+                ),
                 "",
                 '<div class="grid cards catalog-home-cards">',
                 "<ul>",
                 "<li>",
                 '<a class="catalog-home-card-link" href="Trending_PubMed_GWAS/">',
                 f'<p><span class="catalog-card-icon" aria-hidden="true">{icon_pubmed}</span> '
-                "<strong>PubMed — GWAS literature</strong></p>",
+                f"<strong>{pick('PubMed — GWAS literature', 'PubMed —— GWAS 文献')}</strong></p>",
                 "<hr>",
                 f"<p>{TRENDING_PUBMED_HUB_BLURB}</p>",
                 "</a>",
@@ -568,50 +611,75 @@ def main() -> int:
         "- Statistics",
         "- GWAS",
         "class: catalog-section-Trending",
+        *([f"title: PubMed —— GWAS 文献"] if IS_ZH else []),
         "---",
         "",
         '<div class="catalog-nav-lead" markdown="block">',
         "",
         TRENDING_PUBMED_PAGE_TAGLINE,
         "",
-        f"**PubMed baseline** snapshot: indexed article counts for GWAS-related **MeSH** and **title/abstract** buckets, plus journal rankings (volume and share), for publication years **{ym}–{yx}**.",
+        pick(
+            f"**PubMed baseline** snapshot: indexed article counts for GWAS-related **MeSH** and **title/abstract** buckets, plus journal rankings (volume and share), for publication years **{ym}–{yx}**.",
+            f"**PubMed baseline** 快照：GWAS 相关的 **MeSH** 与**标题/摘要**类别的文章数，以及期刊排名（数量与占比），出版年份 **{ym}–{yx}**。",
+        ),
         "",
         "</div>",
         "",
-        "## Provenance",
+        pick("## Provenance", "## 数据来源 {#provenance}"),
         "",
-        f"- **Baseline files merged:** {n_shards}",
-        f"- **Distinct journals (any row):** {n_j}",
-        "- **Share ranking** includes only journals with at least one GWAS-related hit and ≥ 50 articles in the window (overall) or in that calendar year (by-year tables).",
-        "- Regenerate this page after re-running `scripts/pubmed_baseline_gwas.py` and `scripts/render_trending_pubmed_gwas.py`.",
-        "- Interactive asset: `docs/assets/trending/pubmed_gwas_dashboard.html` (regenerated with this script).",
+        pick(f"- **Baseline files merged:** {n_shards}", f"- **合并的 baseline 文件数：**{n_shards}"),
+        pick(f"- **Distinct journals (any row):** {n_j}", f"- **涉及期刊数（任一行）：**{n_j}"),
+        pick(
+            "- **Share ranking** includes only journals with at least one GWAS-related hit and ≥ 50 articles in the window (overall) or in that calendar year (by-year tables).",
+            "- **占比排名**只包括至少有一篇 GWAS 相关文章、且在统计窗口内（总体）或当年（按年份的表）文章数 ≥ 50 的期刊。",
+        ),
+        pick(
+            "- Regenerate this page after re-running `scripts/pubmed_baseline_gwas.py` and `scripts/render_trending_pubmed_gwas.py`.",
+            "- 重新运行 `scripts/pubmed_baseline_gwas.py` 和 `scripts/render_trending_pubmed_gwas.py` 即可更新本页。",
+        ),
+        pick(
+            "- Interactive asset: `docs/assets/trending/pubmed_gwas_dashboard.html` (regenerated with this script).",
+            "- 交互面板文件：`docs/assets/trending/pubmed_gwas_dashboard.html`（由本脚本重新生成）。",
+        ),
         "",
         _dashboard_iframe_md(),
-        "## Static tables (export / print)",
+        pick("## Static tables (export / print)", "## 静态表格（导出 / 打印） {#static-tables-export-print}"),
         "",
-        "The same numbers as in the interactive dashboard, as plain sortable tables on this page.",
+        pick(
+            "The same numbers as in the interactive dashboard, as plain sortable tables on this page.",
+            "与交互面板相同的数字，以可排序的普通表格列在本页。",
+        ),
         "",
-        "## Term trends by year",
+        pick("## Term trends by year", "## 各类别的逐年趋势 {#term-trends-by-year}"),
         "",
-        "*MeSH_GWAS* = MeSH descriptor for genome-wide association; *text_GWAS_core* and other *text_* buckets match title, abstract, or author keywords. Subtopic *text_* buckets (everything except *text_GWAS_core*) are counted only in GWAS-related articles.",
+        pick(
+            "*MeSH_GWAS* = MeSH descriptor for genome-wide association; *text_GWAS_core* and other *text_* buckets match title, abstract, or author keywords. Subtopic *text_* buckets (everything except *text_GWAS_core*) are counted only in GWAS-related articles.",
+            "*MeSH_GWAS* = genome-wide association 的 MeSH 主题词；*text_GWAS_core* 及其他 *text_* 类别匹配标题、摘要或作者关键词。子主题 *text_* 类别（除 *text_GWAS_core* 外）只在 GWAS 相关文章中计数。",
+        ),
         "",
-        "*Click a column header to sort.*",
+        SORT_HINT,
         "",
         _trends_table(trends),
         "",
-        "## Journals — by GWAS-related volume (full window)",
+        pick("## Journals — by GWAS-related volume (full window)", "## 期刊 —— 按 GWAS 相关文章数（全时段） {#journals-by-gwas-related-volume-full-window}"),
         "",
-        f"*Top {args.top_volume} by number of GWAS-related articles (MeSH or core text match).*",
+        pick(
+            f"*Top {args.top_volume} by number of GWAS-related articles (MeSH or core text match).*",
+            f"*按 GWAS 相关文章数（MeSH 或核心文本匹配）排名前 {args.top_volume}。*",
+        ),
         "",
-        "*Click a column header to sort.*",
+        SORT_HINT,
         "",
         _journal_volume_table(vol, args.top_volume),
         "",
-        "## Journals — by GWAS share (full window)",
+        pick("## Journals — by GWAS share (full window)", "## 期刊 —— 按 GWAS 占比（全时段） {#journals-by-gwas-share-full-window}"),
         "",
-        f"*Top {args.top_share} by fraction of articles that are GWAS-related (among journals with ≥ 50 articles and ≥ 1 GWAS hit).*",
+        pick(
+            f"*Top {args.top_share} by fraction of articles that are GWAS-related (among journals with ≥ 50 articles and ≥ 1 GWAS hit).*",
+            f"*按 GWAS 相关文章占比排名前 {args.top_share}（限文章数 ≥ 50 且至少 1 篇 GWAS 相关的期刊）。*",
+        ),
         "",
-        "*Click a column header to sort.*",
+        SORT_HINT,
         "",
         _journal_share_table(share, args.top_share),
         "",
@@ -622,9 +690,12 @@ def main() -> int:
     years = sorted(set(by_vol) | set(by_sh), key=int)
 
     lines += [
-        "## By calendar year",
+        pick("## By calendar year", "## 按年份 {#by-calendar-year}"),
         "",
-        f"*Within each year: top {args.top_per_year} by volume, then by share (same eligibility as above).*",
+        pick(
+            f"*Within each year: top {args.top_per_year} by volume, then by share (same eligibility as above).*",
+            f"*每年分别列出按数量和按占比排名前 {args.top_per_year} 的期刊（入选条件同上）。*",
+        ),
         "",
     ]
 
@@ -640,15 +711,15 @@ def main() -> int:
         lines += [
             f"### {y}",
             "",
-            "#### Volume (GWAS-related hits)",
+            pick("#### Volume (GWAS-related hits)", "#### 数量（GWAS 相关文章）"),
             "",
-            "*Click a column header to sort.*",
+            SORT_HINT,
             "",
             _journal_volume_table(vrows, args.top_per_year),
             "",
-            "#### Share (among qualifying journals)",
+            pick("#### Share (among qualifying journals)", "#### 占比（符合条件的期刊）"),
             "",
-            "*Click a column header to sort.*",
+            SORT_HINT,
             "",
             _journal_share_table(srows, args.top_per_year),
             "",

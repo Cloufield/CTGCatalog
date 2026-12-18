@@ -1,5 +1,5 @@
 # GitHub Pages hosts static HTML only — use `zensical serve` locally for live preview.
-# This workflow runs the catalog generator, then `zensical build` (see https://zensical.org/docs/publish-your-site/).
+# This workflow runs scripts/build_sites.sh (catalog generator + `zensical build`, en and zh) (see https://zensical.org/docs/publish-your-site/).
 name: Deploy to GitHub Pages
 
 on:
@@ -30,13 +30,10 @@ jobs:
           python-version: "3.12"
       - name: Install dependencies
         run: pip install -r requirements-dev.txt
-      - name: Generate docs and zensical build
-        run: |
-          rm -f docs/*.md
-          cd src && python main.py && cd ..
-          python3 scripts/render_trending_pubmed_gwas.py || python3 scripts/render_trending_pubmed_gwas.py --stub
-          python3 scripts/minify_extra_css.py
-          zensical build --clean
+      - name: Generate docs and zensical build (English at /, Chinese shell at /zh/)
+        # build_sites.sh runs the generator twice (CTG_LANG=zh, then English) and builds
+        # site/ and site/zh/; both are uploaded together below.
+        run: bash scripts/build_sites.sh
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site

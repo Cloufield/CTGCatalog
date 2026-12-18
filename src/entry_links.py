@@ -23,6 +23,7 @@ from pathlib import Path
 import pandas as pd
 
 import cross_links
+from i18n import IS_ZH, pick, tr
 
 _ROOT = Path(__file__).resolve().parents[1]
 DOCS_DIR = _ROOT / "docs"
@@ -129,11 +130,11 @@ STATUS_LABELS = {"used": "Used in genetics", "potential": "Potential"}
 def header_badges_html(row) -> str:
     out = []
     if is_preprint(row):
-        out.append('<span class="catalog-badge catalog-badge--preprint">Preprint</span>')
+        out.append(f'<span class="catalog-badge catalog-badge--preprint">{tr("Preprint")}</span>')
     status = usage_status(row)
     if status:
         out.append(
-            f'<span class="catalog-badge catalog-badge--status-{status}">{STATUS_LABELS[status]}</span>'
+            f'<span class="catalog-badge catalog-badge--status-{status}">{tr(STATUS_LABELS[status])}</span>'
         )
     return "".join(out)
 
@@ -141,7 +142,7 @@ def header_badges_html(row) -> str:
 def _section(label: str, value_html: str, extra_class: str) -> str:
     return (
         f'  <section class="catalog-entry-card__section catalog-entry-card__section--{extra_class}">\n'
-        f'    <div class="catalog-entry-card__field-name">{html.escape(label)}</div>\n'
+        f'    <div class="catalog-entry-card__field-name">{html.escape(tr(label))}</div>\n'
         f'    <div class="catalog-entry-card__value">{value_html}</div>\n'
         "  </section>\n"
     )
@@ -153,7 +154,11 @@ def field_sections_html(row) -> str:
     if links:
         parts = [
             f'<a href="ctg-page:{GWAS_LINKS_PAGE}#{v}">'
-            f"{GWAS_LINK_VALUES[v][0].lower()} · {html.escape(v)}</a>"
+            + (
+                f"{tr(GWAS_LINK_VALUES[v][0])} · {html.escape(tr(v))}</a>"
+                if IS_ZH
+                else f"{GWAS_LINK_VALUES[v][0].lower()} · {html.escape(v)}</a>"
+            )
             for v in links
             if v in GWAS_LINK_VALUES
         ]
@@ -168,9 +173,9 @@ def field_sections_html(row) -> str:
         out.append(_section("Used with", " · ".join(parts), "related"))
     dates = []
     if _text(row, "ADDED"):
-        dates.append(f"Added {html.escape(_text(row, 'ADDED'))}")
+        dates.append(f"{tr('Added')} {html.escape(_text(row, 'ADDED'))}")
     if _text(row, "LAST_REVIEWED"):
-        dates.append(f"Reviewed {html.escape(_text(row, 'LAST_REVIEWED'))}")
+        dates.append(f"{tr('Reviewed')} {html.escape(_text(row, 'LAST_REVIEWED'))}")
     if dates:
         out.append(f'  <p class="catalog-entry-card__dates">{" · ".join(dates)}</p>\n')
     return "".join(out)
@@ -183,18 +188,24 @@ def write_gwas_links_page(table: pd.DataFrame) -> int:
     rows = [r for _, r in table.iterrows() if "GWAS_LINK" in r.index and as_list(r["GWAS_LINK"])]
     lines = [
         "---",
-        "title: AI by GWAS step",
+        f"title: {tr('AI by GWAS step')}",
         "---",
         "",
-        "# AI by GWAS step",
+        f"# {tr('AI by GWAS step')}",
         "",
         '<div class="catalog-nav-lead" markdown="block">',
         "",
-        "AI models, agents, datasets and GWAS studies grouped by the step of a genetic study "
-        "they serve: upstream as phenotypes, in the association analysis itself, downstream "
-        "for interpretation, prediction, validation and translation, or throughout as "
-        "automation. **Used in genetics** means the catalog lists a genetic study or method "
-        "that uses it (see *Used with* on its card); **Potential** means none is listed yet.",
+        pick(
+            "AI models, agents, datasets and GWAS studies grouped by the step of a genetic study "
+            "they serve: upstream as phenotypes, in the association analysis itself, downstream "
+            "for interpretation, prediction, validation and translation, or throughout as "
+            "automation. **Used in genetics** means the catalog lists a genetic study or method "
+            "that uses it (see *Used with* on its card); **Potential** means none is listed yet.",
+            "AI 模型、智能体、数据集和 GWAS 研究，按其服务于遗传研究的哪一步分组：上游提供表型，"
+            "中间是关联分析本身，下游用于解读、预测、验证和转化，或者作为自动化贯穿全流程。"
+            "**已用于遗传学研究**表示目录中列有使用它的遗传研究或方法（见卡片上的*配合使用*）；"
+            "**潜在**表示目前还没有列出。",
+        ),
         "",
         "</div>",
         "",
@@ -204,12 +215,12 @@ def write_gwas_links_page(table: pd.DataFrame) -> int:
             (r for r in rows if value in as_list(r["GWAS_LINK"])),
             key=lambda r: (usage_status(r) != "used", str(r["NAME"]).lower()),
         )
-        lines += [f'<h2 id="{value}">{position} · {value}</h2>', "", meaning, ""]
+        lines += [f'<h2 id="{value}">{tr(position)} · {tr(value)}</h2>', "", tr(meaning), ""]
         if not members:
-            lines += ["*No entries yet.*", ""]
+            lines += [tr("*No entries yet.*"), ""]
             continue
         for r in members:
-            status = STATUS_LABELS[usage_status(r)]
+            status = tr(STATUS_LABELS[usage_status(r)])
             lines.append(f'- <a href="ctg-entry:{r["CTG_ID"]}">{html.escape(str(r["NAME"]).strip())}</a> · {status}')
         lines.append("")
     (DOCS_DIR / f"{GWAS_LINKS_PAGE}.md").write_text("\n".join(lines), encoding="utf-8")

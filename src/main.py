@@ -82,3 +82,8 @@ print(f"Related links resolved: {entry_links.resolve_placeholders()}")
 
 if run_link_check() != 0:
     sys.exit(1)
+
+from i18n import missing_report
+
+if missing_report():
+    print(missing_report())

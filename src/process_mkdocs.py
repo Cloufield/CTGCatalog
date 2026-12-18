@@ -26,6 +26,7 @@ from redirects import not_in_nav_paths as redirect_not_in_nav_paths
 from direction_cards import get_section_direction, render_direction_card
 from tag_pages import write_tag_pages
 from labels import display_label
+from i18n import IS_ZH, localize_html, tr
 from process_highlights import nav_lines as highlights_nav_lines
 
 
@@ -108,6 +109,7 @@ extra_javascript:
   - javascripts/mathjax.js
   - https://unpkg.com/tablesort@5.3.0/dist/tablesort.min.js
   - javascripts/tablesort.js
+  - javascripts/lang-switch.js
 
 plugins:
   - meta
@@ -117,10 +119,39 @@ plugins:
 
 '''
 
+_ALTERNATE_YAML = """
+  alternate:
+    - name: English
+      link: /
+      lang: en
+    - name: 中文
+      link: /zh/
+      lang: zh
+"""
+
+
+def _part1_base() -> str:
+    """PART1_BASE plus the language switcher; the zh build also moves to docs_zh/ → site/zh/."""
+    base = PART1_BASE.replace(
+        "      name: CTGCatalog on GitHub\n",
+        "      name: CTGCatalog on GitHub\n" + _ALTERNATE_YAML.lstrip("\n"),
+    )
+    if IS_ZH:
+        base = base.replace(
+            "site_url: https://catalog.gwaslab.org/\n",
+            "site_url: https://catalog.gwaslab.org/zh/\n"
+            "docs_dir: docs_zh\n"
+            "site_dir: site/zh\n",
+        )
+        base = base.replace("  name: material\n", "  name: material\n  language: zh\n")
+        base = base.replace("  - md_in_html\n", "  - md_in_html\n  - attr_list\n")
+    return base
+
+
 def build_mkdocs_part1_yaml_header(*, major_db_not_in_nav: list[str] | None = None) -> str:
     """Site YAML head + ``not_in_nav`` (Trending + Major databases; neither is a top tab)."""
     lines = [
-        PART1_BASE.rstrip(),
+        _part1_base().rstrip(),
         "",
         "not_in_nav: |",
         "  Trending/index.md",
@@ -148,7 +179,7 @@ _NAV_TAB_ORDER = [
 
 # Catalog rows still use SECTION=Tools, TOPIC=Population_Genetics; split into its own Material tab.
 _POPGEN_TOPIC = "Population_Genetics"
-_POPGEN_NAV_TITLE = "Population Genetics"
+_POPGEN_NAV_TITLE = tr("Population Genetics")
 _POPGEN_HUB_BASENAME = "Population_Genetics"
 
 # Reading order for topics/subtopics that should not sort alphabetically (others follow, A-Z).
@@ -172,7 +203,7 @@ def _order_paths(section: str, path_df):
 
 
 # SECTION stays "Tools" in JSON; Material tab and hub heading use this label (page remains Tools.md).
-_TOOLS_NAV_TITLE = "GWAS Tools"
+_TOOLS_NAV_TITLE = tr("GWAS Tools")
 
 # Short intro under "## Contents - …" on each top-level section hub (nav tab landing pages).
 _SECTION_HUB_LEADS: dict[str, str] = {
@@ -336,6 +367,8 @@ def write_mkdcos(
 
         main_file = "../docs/" + hub_basename + ".md"
         hub_fm = {"class": f"catalog-section-{nav_map_key}"}
+        if IS_ZH:
+            hub_fm["title"] = contents_title
         with open(main_file, "w") as file:
             file.write("---\n")
             file.write(
@@ -351,7 +384,7 @@ def write_mkdcos(
         with open(main_file, "a") as file:
             # Same order as other section hubs: intro rail first so page h1 + .catalog-nav-lead
             # share the continuous accent rail (map would break that if placed above the lead).
-            hub_lead = _SECTION_HUB_LEADS.get(nav_map_key)
+            hub_lead = tr(_SECTION_HUB_LEADS.get(nav_map_key))
             if hub_lead:
                 file.write(
                     '<div class="catalog-nav-lead" markdown="block">\n\n'
@@ -359,12 +392,12 @@ def write_mkdcos(
                     + "\n\n</div>\n\n"
                 )
             if biobanks_world_map:
-                file.write(_load_biobanks_world_map_snippet())
+                file.write(localize_html(_load_biobanks_world_map_snippet()))
                 file.write("\n\n")
             dir_card = get_section_direction(nav_map_key)
             if dir_card:
                 file.write(render_direction_card(dir_card))
-            file.write("## {} - {} \n".format("Contents", contents_title))
+            file.write("## {} - {} \n".format(tr("Contents"), contents_title))
             file.write("\n")
             file.write('<div class="catalog-section-contents" markdown="block">\n\n')
 
@@ -375,7 +408,7 @@ def write_mkdcos(
                 ].groupby("TYPE")["NAME"].count()
                 string_list = []
                 for k, v in type_dir.items():
-                    string_list.append("{} - {}".format(k, v))
+                    string_list.append("{} - {}".format(tr(k), v))
                 type_line = " , ".join(string_list)
 
                 spaces = " " * 2 * (row["LEVEL"] - 2)
@@ -433,7 +466,7 @@ def write_mkdcos(
             tools_title = _TOOLS_NAV_TITLE
             tools_nav = _TOOLS_NAV_TITLE
         else:
-            tools_title = dirname
+            tools_title = display_label(dirname) if IS_ZH else dirname
             tools_nav = None
 
         emit_catalog_section(
@@ -457,7 +490,7 @@ def write_mkdcos(
             nav_label=_POPGEN_NAV_TITLE,
         )
 
-    part2_parts: list[str] = ["nav: \n", "    - Home : index.md\n"]
+    part2_parts: list[str] = ["nav: \n", f"    - {tr('Home')} : index.md\n"]
     if "Biobanks" in nav_by_section:
         part2_parts.append(nav_by_section["Biobanks"])
     for s in _NAV_TAB_ORDER:
@@ -473,7 +506,7 @@ def write_mkdcos(
     if tag_buckets is not None and tag_slug_map is not None:
         write_tag_pages(tag_buckets, tag_slug_map, tag_card_rows)
 
-    with open("../mkdocs.yml", mode="w") as file:
+    with open("../mkdocs.zh.yml" if IS_ZH else "../mkdocs.yml", mode="w") as file:
         file.write(
             build_mkdocs_part1_yaml_header(
                 major_db_not_in_nav=major_databases_not_in_nav_paths(),

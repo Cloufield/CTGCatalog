@@ -8,6 +8,9 @@ Data structure:
   _SUBTOPIC_DIRECTION: (section, topic, subtopic) -> markdown card content (subcategory-level)
 """
 
+import i18n_zh_pages as zh_pages
+from i18n import IS_ZH
+
 # ── Tab-level direction cards ──────────────────────────────────────────────
 
 _SECTION_DIRECTION: dict[str, str] = {
@@ -34,30 +37,32 @@ _TOPIC_DIRECTION: dict[tuple[str, str], str] = {
     ("AI", "GWAS"): """\
 **AI-enhanced GWAS**
 
-This page covers methods that use machine learning to boost genome-wide association studies. Main trajectories:
+This page covers studies and methods that use machine learning inside a genetic study. Grouped by where the AI sits:
 
-- **Imaging GWAS**: Early work applied supervised CNNs (U-Net, ResNet) to medical images for trait quantification and GWAS (Haas PMID 34957434, *Cell Genomics* 2021; Khurshid PMID 36944631, *Nat Commun* 2023). Recent work uses self-supervised contrastive learning to bypass manual annotation, running GWAS directly on image embeddings (iGWAS, Xie *et al.* PMID 38728357, *PLoS Genet* 2024).
-
-- **AI Phenotyping**: Ensemble ML and multimodal topic models (EHR + genetics) for phenotype extraction and GWAS on imputed phenotypes (MILTON, Garg *et al.* PMID 39261665, *Nat Genet* 2024; MixEHR-SAGE, Yang *et al.* PMID 41627341, *Brief Bioinform* 2026).
-
-- **AI Association Methods**: Neural network-based association tests (GWANN, Ghose *et al.* PMID 39775791, *Brief Bioinform* 2024) and Transformer-based models for discovering novel loci (InsightGWAS, Meng *et al.* PMID 41372126, *Nat Commun* 2025).
-
-- **Post-GWAS AI**: Gene prioritization using polygenic features (PoPS, Weeks *et al.* PMID 37443254, *Nat Genet* 2023).
-
-- **Evaluation**: Genomic foundation model scores used as functional annotations do not yet add common-variant discoveries beyond baselineLD across 27 UK Biobank traits (Bass *et al.*, bioRxiv 2026).
+- **Imaging-derived phenotypes**: supervised CNNs quantify traits from medical images (Haas PMID 34957434, *Cell Genomics* 2021; ML-based cup-to-disc ratio, Alipanahi *et al.* PMID 34077760, *AJHG* 2021; skeletal proportions from DXA, Kun *et al.* PMID 37471560, *Science* 2023), and unsupervised embeddings are used as phenotypes directly (iGWAS, Xie *et al.* PMID 38728357, *PLoS Genet* 2024; UDIP, Patel *et al.* PMID 38580839, *Commun Biol* 2024; LV shape, Bonazzola *et al.* PMID 38523678, *Nat Mach Intell* 2024).
+- **Physiological-signal phenotypes**: spirograms, PPG and ECG compressed into learned representations for GWAS and polygenic scores (ML-based COPD, Cosentino *et al.* PMID 37069358, *Nat Genet* 2023; REGLE, Yun *et al.* PMID 38977853, *Nat Genet* 2024; M-REGLE, Zhou *et al.* PMID 40543505, *AJHG* 2025).
+- **EHR & disease phenotypes**: ML-derived or imputed case definitions (AutoComplete, An *et al.* PMID 37985819, *Nat Genet* 2023; model-derived binge-eating disorder, Burstein *et al.* PMID 37550530, *Nat Genet* 2023; MILTON, Garg *et al.* PMID 39261665, *Nat Genet* 2024).
+- **Association testing**: neural-network covariate models and association tests (DeepNull, GWANN, Quickdraws; InsightGWAS, Meng *et al.* PMID 41372126, *Nat Commun* 2025).
+- **Gene prioritisation**: learned locus-to-gene models (PoPS, Weeks *et al.* PMID 37443254, *Nat Genet* 2023; FLAMES, Schipper *et al.* PMID 39930082, *Nat Genet* 2025; CALDERA, PMID 41843578, *PLoS Genet* 2026).
+- **Polygenic risk** (EIR, Sigurdsson *et al.* PMID 37224538, *NAR* 2023) and **LLMs for interpretation** (LLMs rank causal genes at GWAS loci, Shringarpure *et al.* PMID 41758162, *PSB* 2026).
+- **Evaluation**: genomic foundation model scores used as functional annotations do not yet add common-variant discoveries beyond baselineLD across 27 UK Biobank traits (Bass *et al.*, bioRxiv 2026).
 """,
     ("AI", "Agents"): """\
 **Biomedical AI Agents**
 
 LLM-powered agents, grouped on this page by what they do:
 
-- **Data analysis & tool use**: agents that call bioinformatics tools, databases and APIs (GeneGPT, Jin *et al.* PMID 38341654, *Bioinformatics* 2024; Biomni, Huang *et al.* PMID 40501924, *bioRxiv* 2025; BioMedAgent, Bu *et al.* PMID 41912700, *Nat Biomed Eng* 2026; GeneAgent, Wang *et al.* PMID 40721871, *Nat Methods* 2025).
+- **Statistical genetics & causal inference**: agents that run analyses on GWAS summary statistics, such as Mendelian randomization (MRAgent, PMID 40194554, *Brief Bioinform* 2025; MR-MAS, PMID 42895113, *Bioinformatics* 2026).
+- **Data analysis & tool use**: agents that call bioinformatics tools, databases and APIs (GeneGPT, Jin *et al.* PMID 38341654, *Bioinformatics* 2024; AutoBA, Zhou *et al.* PMID 39361263, *Adv Sci* 2024; GeneAgent, Wang *et al.* PMID 40721871, *Nat Methods* 2025; Biomni, Huang *et al.* PMID 42424436, *Science* 2026; BioMedAgent, Bu *et al.* PMID 41912700, *Nat Biomed Eng* 2026).
+- **Single-cell & spatial agents**: autonomous reanalysis of single-cell data (CellVoyager, PMID 41845065, *Nat Methods* 2026).
 - **Diagnosis & variant interpretation**: rare disease diagnosis and Mendelian variant interpretation (DeepRare, Zhao *et al.* PMID 41708847, *Nature* 2026; MARRVEL-MCP, Everton *et al.* PMID 42167217, *Am J Hum Genet* 2026) and clinical decisions in an EHR sandbox (MIRA, Ferber *et al.* PMID 42310457, *Nature* 2026).
-- **Hypothesis generation**: multi-agent reasoning that proposes and tests ideas (Co-Scientist, Gottweis *et al.* *Nature* 2026; Robin, Ghareeb *et al.* PMID 42156546, *Nature* 2026; Virtual Lab, Swanson *et al.* PMID 40730228, *Nature* 2025).
-- **Experiment design**: gene editing and chemistry (CRISPR-GPT, Qu *et al.* PMID 40738974, *Nat Biomed Eng* 2026; ChemCrow, Bran *et al.* PMID 38799228, *Nat Mach Intell* 2024).
-- **End-to-end research automation**: from idea to manuscript, not specific to biology (AI Scientist, Lu *et al.* PMID 41882133, *Nature* 2026; CodeScientist, Denario, AutoResearchClaw).
+- **Hypothesis generation**: multi-agent reasoning that proposes and tests ideas (Co-Scientist, Gottweis *et al.* *Nature* 2026; Robin, Ghareeb *et al.* PMID 42156546, *Nature* 2026; Virtual Lab, Swanson *et al.* PMID 40730228, *Nature* 2025; POPPER, *ICML* 2025).
+- **Literature & knowledge**: literature agents (PaperQA2, FutureHouse 2024).
+- **Experiment design & lab automation**: gene editing, perturbation screens and chemistry (CRISPR-GPT, Qu *et al.* PMID 40738974, *Nat Biomed Eng* 2026; BioDiscoveryAgent, *ICLR* 2025; ChemCrow, Bran *et al.* PMID 38799228, *Nat Mach Intell* 2024).
+- **End-to-end research automation**: from idea to manuscript (AI Scientist, Lu *et al.* PMID 41882133, *Nature* 2026; Paper2Agent, PMID 42749808, *Nature* 2026; Kosmos; CodeScientist, Denario, AutoResearchClaw).
+- **Tool ecosystems & MCP**: shared tool layers that agents call (ToolUniverse, PMID 43149759, *Nat Methods* 2026; BioContextAI, PMID 41199021, *Nat Biotechnol* 2025).
 
-Trend: from single-purpose chatbots → tool-using multi-agent systems → autonomous research. Agent benchmarks such as BixBench are under Datasets & benchmarks.
+Trend: from single-purpose chatbots → tool-using multi-agent systems → autonomous research. Agent benchmarks such as BixBench, LAB-Bench and GenoTEX are under Datasets & benchmarks.
 """,
     ("Tools", "GxE_interactions"): """\
 **Gene–Environment Interaction Methods**
@@ -82,7 +87,7 @@ _SUBTOPIC_DIRECTION: dict[tuple[str, str, str], str] = {
     ("AI", "Models", "Clinical_and_pathology"): """\
 **Clinical & Pathology Models**
 
-Pathology foundation models make up most of this page, alongside models of clinical records (Delphi-2M, Shmatko *et al.* PMID 40963019, *Nature* 2025). Pathology models have grown rapidly since 2024. Models for computational pathology that learn from millions of whole-slide images:
+Pathology foundation models make up most of this page, alongside medical imaging models that can turn UK Biobank images into phenotypes (RETFound, Zhou *et al.* PMID 37704728, *Nature* 2023; CineMA, arXiv 2025), wearable models (self-supervised wrist accelerometry, Yuan *et al.* PMID 38609437, *npj Digit Med* 2024) and models of clinical records (Delphi-2M, Shmatko *et al.* PMID 40963019, *Nature* 2025). Pathology models have grown rapidly since 2024. Models for computational pathology that learn from millions of whole-slide images:
 
 - **Self-supervised pretraining** on slide patches without manual labels (UNI, Chen *et al.* *Nat Med* 2024; Virchow, Vorontsov *et al.* *Nat Med* 2024; Prov-GigaPath, Xu *et al.* PMID 38778098, *Nature* 2024).
 - **Vision-language alignment** connecting histology images with text descriptions for zero-shot tasks (CONCH, Lu *et al.* *Nat Med* 2024; TITAN, Ding *et al.* *Nat Med* 2025; mSTAR, Xu *et al.* PMID 41387679, *Nat Commun* 2025).
@@ -117,16 +122,22 @@ Trend: 1kb → 200kb context, tissue-average → cell-type-specific, static → 
 
 def get_section_direction(section: str) -> str | None:
     """Return the tab-level direction card for a section, or None."""
+    if IS_ZH and section in zh_pages.SECTION_DIRECTION:
+        return zh_pages.SECTION_DIRECTION[section]
     return _SECTION_DIRECTION.get(section)
 
 
 def get_topic_direction(section: str, topic: str) -> str | None:
     """Return the topic-level direction card, or None."""
+    if IS_ZH and (section, topic) in zh_pages.TOPIC_DIRECTION:
+        return zh_pages.TOPIC_DIRECTION[(section, topic)]
     return _TOPIC_DIRECTION.get((section, topic))
 
 
 def get_subtopic_direction(section: str, topic: str, subtopic: str) -> str | None:
     """Return the subtopic-level direction card, or None."""
+    if IS_ZH and (section, topic, subtopic) in zh_pages.SUBTOPIC_DIRECTION:
+        return zh_pages.SUBTOPIC_DIRECTION[(section, topic, subtopic)]
     return _SUBTOPIC_DIRECTION.get((section, topic, subtopic))
 
 

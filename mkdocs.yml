@@ -18,6 +18,13 @@ extra:
     - icon: fontawesome/brands/github
       link: https://github.com/Cloufield/CTGCatalog
       name: CTGCatalog on GitHub
+  alternate:
+    - name: English
+      link: /
+      lang: en
+    - name: 中文
+      link: /zh/
+      lang: zh
 
 theme:
   name: material
@@ -71,6 +78,7 @@ extra_javascript:
   - javascripts/mathjax.js
   - https://unpkg.com/tablesort@5.3.0/dist/tablesort.min.js
   - javascripts/tablesort.js
+  - javascripts/lang-switch.js
 
 plugins:
   - meta

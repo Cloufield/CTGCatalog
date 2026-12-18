@@ -9,6 +9,7 @@ import pandas as pd
 import yaml
 
 from catalog_sources import assign_tag_slugs
+from i18n import heading, tr
 from format_table import format_main
 from print_level import _badges_for_row, _heading_id_attr, _write_entry_card
 from process_md import (
@@ -116,7 +117,7 @@ def write_tag_pages(
     hub_fm = {
         "hide": ["navigation", "toc", "tags"],
         "tags": ["Catalog"],
-        "title": "Browse by tag",
+        "title": tr("Browse by tag"),
         "class": "catalog-tags-hub",
     }
     hub_lines = [
@@ -126,8 +127,10 @@ def write_tag_pages(
         ).rstrip(),
         "---",
         "",
-        "Open a **tag** to see every catalog entry that uses it (all sections). "
-        "From a listing page, click a tag on a card to jump here.",
+        tr(
+            "Open a **tag** to see every catalog entry that uses it (all sections). "
+            "From a listing page, click a tag on a card to jump here."
+        ),
         "",
     ]
     for tag in tag_list:
@@ -146,7 +149,7 @@ def write_tag_pages(
         page_fm = {
             "hide": ["navigation", "tags"],
             "tags": ["Catalog"],
-            "title": f"Tag: {tag}",
+            "title": f"{tr('Tag')}: {tag}",
             "class": "catalog-tag-page",
         }
         body: list[str] = [
@@ -158,7 +161,7 @@ def write_tag_pages(
             "",
             f"# {tag}",
             "",
-            "Catalog entries using this tag (links open the entry card on its page):",
+            tr("Catalog entries using this tag (links open the entry card on its page):"),
             "",
         ]
         for (stem, aid), (label, _, _) in sorted_items:
@@ -166,7 +169,7 @@ def write_tag_pages(
             href = f"../../{stem}/{frag}"
             body.append(f"- [{label}]({href})")
         body.append("")
-        body.append("## Entries")
+        body.append("## " + heading("Entries"))
         body.append("")
         cards_for_tag = (card_rows or {}).get(tag, {})
         card_chunks: list[str] = []

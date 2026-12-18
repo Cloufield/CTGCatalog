@@ -7,6 +7,9 @@ import pandas as pd
 
 from catalog_sources import HOMEPAGE_SUMSTATS_SHEETS
 from print_level import _SECTION_DEFAULT_BADGES
+from i18n import IS_ZH, heading, localize_html, tr
+from labels import display_label
+import i18n_zh_pages
 
 
 CHANGELOG_PATH = Path(__file__).parent / "changelog.yaml"
@@ -48,14 +51,14 @@ def write_whats_new_page() -> None:
         "  - Changelog",
         "---",
         "",
-        "# What's New",
+        "# " + tr("What's New"),
         "",
-        "A running log of additions and updates to the catalog.",
+        tr("A running log of additions and updates to the catalog."),
         "",
     ]
 
     if not changelog:
-        lines.append("_No entries yet._\n")
+        lines.append(tr("_No entries yet._") + "\n")
     else:
         for date_str, entries in changelog:
             lines.append(f"## {date_str}\n")
@@ -70,7 +73,7 @@ def write_whats_new_page() -> None:
 def _generate_whats_new_preview(changelog: list[tuple[str, list[str]]], max_items: int = 5) -> str:
     """Generate HTML preview of recent changelog entries for the homepage."""
     if not changelog:
-        return "<p><em>No recent changes.</em></p>"
+        return "<p><em>" + tr("No recent changes.") + "</em></p>"
 
     items: list[str] = []
     count = 0
@@ -86,7 +89,7 @@ def _generate_whats_new_preview(changelog: list[tuple[str, list[str]]], max_item
             break
 
     if not items:
-        return "<p><em>No recent changes.</em></p>"
+        return "<p><em>" + tr("No recent changes.") + "</em></p>"
 
     return "<ul>\n" + "\n".join(items) + "\n</ul>"
 
@@ -94,7 +97,7 @@ def _generate_whats_new_preview(changelog: list[tuple[str, list[str]]], max_item
 def _stats_counts_table_html(df: pd.DataFrame) -> str:
     """HTML table with Count column bars (length ∝ value, anchored to the right)."""
     if df.empty or "Count" not in df.columns:
-        return "<p><em>No entries in this section.</em></p>\n"
+        return "<p><em>" + tr("No entries in this section.") + "</em></p>\n"
 
     counts = pd.to_numeric(df["Count"], errors="coerce").fillna(0)
     max_c = float(counts.max())
@@ -107,7 +110,7 @@ def _stats_counts_table_html(df: pd.DataFrame) -> str:
         "<thead><tr>",
     ]
     for c in cols:
-        lines.append(f"<th>{html.escape(str(c))}</th>")
+        lines.append(f"<th>{html.escape(tr(str(c)))}</th>")
     lines.append("</tr></thead><tbody>")
 
     for (_, row), num in zip(df.iterrows(), counts):
@@ -122,7 +125,8 @@ def _stats_counts_table_html(df: pd.DataFrame) -> str:
                     f'style="--catalog-count-pct:{pct:.2f}%">{val}</td>'
                 )
             else:
-                lines.append(f"<td>{html.escape(str(raw))}</td>")
+                shown = display_label(raw) if IS_ZH else str(raw)
+                lines.append(f"<td>{html.escape(shown)}</td>")
         lines.append("</tr>")
 
     lines.append("</tbody></table>")
@@ -378,7 +382,7 @@ Open an issue on [GitHub](https://github.com/Cloufield/CTGCatalog/issues), or em
 def write_about_page() -> None:
     """Write docs/About.md (scope and maintenance notes; linked from the homepage and footer)."""
     path = Path(__file__).resolve().parents[1] / "docs" / "About.md"
-    path.write_text(_ABOUT_PAGE, encoding="utf-8")
+    path.write_text(i18n_zh_pages.ABOUT_PAGE if IS_ZH else _ABOUT_PAGE, encoding="utf-8")
 
 
 def write_catalog_statistics_page(t: pd.DataFrame) -> None:
@@ -395,10 +399,13 @@ def write_catalog_statistics_page(t: pd.DataFrame) -> None:
                 {"hide": ["navigation", "tags"], "tags": stats_tags}
             )
         )
-        f.write("# Catalog statistics\n\n")
+        f.write("# " + tr("Catalog statistics") + "\n\n")
         f.write(
-            "The tables below summarize how many items are indexed in each part of the catalog. "
-            "Counts change as the catalog is updated.\n\n"
+            tr(
+                "The tables below summarize how many items are indexed in each part of the catalog. "
+                "Counts change as the catalog is updated."
+            )
+            + "\n\n"
         )
 
     biobanks = t.loc[t["SECTION"] == "Biobanks", :]
@@ -414,7 +421,7 @@ def write_catalog_statistics_page(t: pd.DataFrame) -> None:
         counts = counts.rename(columns={"CONTINENT": "Location", "NAME": "Count"})
 
     with open(path, "a") as f:
-        f.write("## Biobanks and cohorts\n\n")
+        f.write("## " + heading("Biobanks and cohorts") + "\n\n")
         f.write(_stats_counts_table_html(counts))
         f.write("\n")
 
@@ -434,7 +441,7 @@ def write_catalog_statistics_page(t: pd.DataFrame) -> None:
         )
 
     with open(path, "a") as f:
-        f.write("## Sumstats\n\n")
+        f.write("## " + heading("Sumstats") + "\n\n")
         f.write(_stats_counts_table_html(counts))
         f.write("\n")
 
@@ -454,7 +461,7 @@ def write_catalog_statistics_page(t: pd.DataFrame) -> None:
         )
 
     with open(path, "a") as f:
-        f.write("## AI\n\n")
+        f.write("## " + heading("AI") + "\n\n")
         f.write(_stats_counts_table_html(counts))
         f.write("\n")
 
@@ -474,7 +481,7 @@ def write_catalog_statistics_page(t: pd.DataFrame) -> None:
         )
 
     with open(path, "a") as f:
-        f.write("## GWAS Tools\n\n")
+        f.write("## " + heading("GWAS Tools") + "\n\n")
         f.write(_stats_counts_table_html(counts))
         f.write("\n")
 
@@ -571,7 +578,7 @@ def _add_homepage_counts(page: str, counts: dict[str, int]) -> str:
         n = counts.get(key)
         if not n:
             return m.group(0)
-        unit = _CARD_UNIT.get(key, "entries")
+        unit = tr(_CARD_UNIT.get(key, "entries"))
         return f'{m.group(0)} <span class="catalog-home-count">{n} {unit}</span>'
 
     page = re.sub(
@@ -603,4 +610,10 @@ def write_homepage(table_and_ref: pd.DataFrame, extra_counts: dict[str, int] | N
         )
         catalog_map = (Path(__file__).parent / "templates" / "catalog_map.html").read_text(encoding="utf-8")
         page = _HOMEPAGE_INTRO.format(whats_new_preview=whats_new_preview, catalog_map=catalog_map.strip())
-        homepage.write(_add_homepage_counts(page, _homepage_counts(table_and_ref, extra_counts)))
+        page = _add_homepage_counts(page, _homepage_counts(table_and_ref, extra_counts))
+        if IS_ZH:
+            page = localize_html(page)
+            page = page.replace("# Complex Trait Genetics Catalog\n", "# " + tr("Complex Trait Genetics Catalog") + "\n", 1)
+            page = page.replace("## What's New\n", "## " + heading("What's New") + "\n", 1)
+            page = page.replace("NHGRI-EBI GWAS Catalog</a>.</p>", "NHGRI-EBI GWAS Catalog</a>。</p>", 1)
+        homepage.write(page)

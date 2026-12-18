@@ -3,6 +3,8 @@
 Values in the JSON stay as they are (they also build page file names); only the text shown changes.
 """
 
+from i18n import tr
+
 _OVERRIDES = {
     "Clinical_and_pathology": "Clinical & pathology",
     "Datasets_and_benchmarks": "Datasets & benchmarks",
@@ -25,4 +27,4 @@ _OVERRIDES = {
 
 def display_label(value) -> str:
     s = str(value or "").strip()
-    return _OVERRIDES.get(s, s.replace("_", " "))
+    return tr(_OVERRIDES.get(s, s.replace("_", " ")))

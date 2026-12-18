@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from labels import display_label
+from i18n import IS_ZH, heading, listing_lead, pick, tr
 import html
 import json
 import re
@@ -160,11 +161,11 @@ def _write_journals_legend_html(file, df: pd.DataFrame) -> None:
     file.write('<div class="catalog-journals-legend">\n')
     file.write(
         '<p class="catalog-journals-legend-title">'
-        "Cited in CTGCatalog — section colors</p>\n"
+        + tr("Cited in CTGCatalog — section colors") + "</p>\n"
     )
     file.write('<div class="catalog-journals-legend-row">\n')
     for sec in order:
-        label = html.escape(sec.replace("_", " "))
+        label = html.escape(display_label(sec) if IS_ZH else sec.replace("_", " "))
         esc = html.escape(sec)
         file.write(
             f'<span class="catalog-journals-legend-item">'
@@ -181,8 +182,8 @@ def _write_journals_stats_table_html(file, df: pd.DataFrame) -> None:
 
     file.write('<table class="catalog-stats-table catalog-journals-table">\n')
     file.write(
-        "<thead><tr><th>Journal</th>"
-        "<th>Cited in CTGCatalog</th></tr></thead>\n<tbody>\n"
+        f"<thead><tr><th>{tr('Journal')}</th>"
+        f"<th>{tr('Cited in CTGCatalog')}</th></tr></thead>\n<tbody>\n"
     )
     for (_, row), total in zip(df.iterrows(), totals):
         name_plain = str(row.get("_NAME", "") or "").strip()
@@ -489,7 +490,7 @@ def _write_summary_table_html(
     cite_col = "Main citation"
     file.write("<table>\n<thead>\n<tr>\n")
     for col in df.columns:
-        file.write(f"<th>{html.escape(str(col))}</th>\n")
+        file.write(f"<th>{html.escape(tr(str(col)))}</th>\n")
     file.write("</tr>\n</thead>\n<tbody>\n")
     for i, (_, row) in enumerate(df.iterrows()):
         file.write("<tr>\n")
@@ -519,6 +520,8 @@ def _write_summary_table_html(
             elif col == "URL":
                 file.write(f"<td>{_summary_url_cell_to_html(raw)}</td>\n")
             else:
+                if col in ("CATEGORY", "TYPE"):
+                    val = tr(val)
                 inner = html.escape(_undo_markdown_pipe_escape(val))
                 file.write(f"<td>{inner}</td>\n")
         file.write("</tr>\n")
@@ -646,12 +649,12 @@ def _summary_table_wrapper_class(filename: str) -> str:
 
 def _humanize_nav_label(label: str) -> str:
     s = display_label(label)
-    return s if s else "this category"
+    return s if s else tr("this category")
 
 
 def _nav_section_display(section: str) -> str:
     s = (section or "").strip()
-    return {
+    named = {
         "Tools": "GWAS Tools",
         "Sumstats": "Summary statistics",
         "Biobanks": "Biobanks",
@@ -659,7 +662,8 @@ def _nav_section_display(section: str) -> str:
         "Single_Cell": "Single cell",
         "Projects": "Projects",
         "AI": "AI",
-    }.get(s, _humanize_nav_label(s))
+    }
+    return tr(named[s]) if s in named else _humanize_nav_label(s)
 
 
 def _catalog_listing_title(df: pd.DataFrame) -> str:
@@ -688,13 +692,7 @@ def _catalog_listing_lead(df: pd.DataFrame) -> str:
     sec_d = _nav_section_display(sec)
     topic_h = _humanize_nav_label(topic)
     sub_h = _humanize_nav_label(sub)
-    if sub:
-        inner = (
-            f"Curation of **{sub_h}** within **{topic_h}** "
-            f"— listings under the **{sec_d}** tab."
-        )
-    else:
-        inner = f"Curation of **{topic_h}** — listings under the **{sec_d}** tab."
+    inner = listing_lead(topic_h, sec_d, sub_h if sub else "")
     return (
         '<div class="catalog-nav-lead" markdown="block">\n\n'
         + inner
@@ -736,16 +734,21 @@ def overwrite_markdown(filename, df_combined, output_items):
             section_class=section_class,
         )
         if is_journals:
-            file.write("# Journals\n\n")
+            file.write("# " + tr("Journals") + "\n\n")
             file.write(
-                "Publication venues cited from catalog entries. "
-                "The **Cited in CTGCatalog** column shows the total; the colored bar "
-                "stacks counts by catalog section. Bar length scales to the largest "
-                "total on this page (same idea as the count bars on "
-                "[Catalog statistics](Catalog_statistics.md)).\n\n"
+                pick(
+                    "Publication venues cited from catalog entries. "
+                    "The **Cited in CTGCatalog** column shows the total; the colored bar "
+                    "stacks counts by catalog section. Bar length scales to the largest "
+                    "total on this page (same idea as the count bars on "
+                    "[Catalog statistics](Catalog_statistics.md)).",
+                    "目录条目引用的期刊。**被 CTGCatalog 引用**一列是总数，彩色条按栏目叠加计数。"
+                    "条的长度以本页最大值为准（与[目录统计](Catalog_statistics.md)中的计数条相同）。",
+                )
+                + "\n\n"
             )
             _write_journals_legend_html(file, df_sorted)
-            file.write("## Summary Table\n\n")
+            file.write("## " + heading("Summary Table") + "\n\n")
             _write_journals_stats_table_html(file, df_sorted)
             file.write("\n")
         else:
@@ -766,9 +769,9 @@ def overwrite_markdown(filename, df_combined, output_items):
                 if dir_content:
                     file.write(render_direction_card(dir_content))
 
-            file.write("## Summary Table\n\n")
+            file.write("## " + heading("Summary Table") + "\n\n")
             file.write(
-                "*Click a column header to sort the table.*\n\n"
+                tr("*Click a column header to sort the table.*") + "\n\n"
             )
             # No markdown="block": inner content is raw HTML <table>; md_in_html would
             # mis-parse closing tags (e.g. <p></tbody></table></p>) and break layout.

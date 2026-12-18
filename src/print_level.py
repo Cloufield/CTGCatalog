@@ -8,6 +8,7 @@ TAG_SLUG_MAP: dict[str, str] | None = None
 
 import cross_links
 import entry_links
+from i18n import heading, tr
 
 _BR_TAG = re.compile(r"(?i)<br\s*/?>")
 _BOLD_MD = re.compile(r"\*\*(.+?)\*\*", re.DOTALL)
@@ -252,7 +253,7 @@ def _write_collapsible_field_section(
         kind,
         ("Show or hide full field text", "Show full text"),
     )
-    name_esc = html.escape(field_label)
+    name_esc = html.escape(tr(field_label))
     file.write(
         '  <section class="catalog-entry-card__section '
         'catalog-entry-card__section--collapsible">\n'
@@ -264,8 +265,8 @@ def _write_collapsible_field_section(
     )
     file.write(f'    <div class="catalog-entry-card__collapsible-clipped">{body}</div>\n')
     file.write(f'    <label for="{tid}" class="catalog-collapsible-label">')
-    file.write(f'<span class="catalog-collapsible-more">{html.escape(more_txt)}</span>')
-    file.write('<span class="catalog-collapsible-less">Show less</span>')
+    file.write(f'<span class="catalog-collapsible-more">{html.escape(tr(more_txt))}</span>')
+    file.write('<span class="catalog-collapsible-less">' + tr("Show less") + '</span>')
     file.write("</label>\n")
     file.write("  </section>\n")
 
@@ -278,7 +279,7 @@ _CARD_FIELD_LABELS: dict[str, str] = {
 
 
 def _card_field_label(item: str) -> str:
-    return _CARD_FIELD_LABELS.get(item, item)
+    return tr(_CARD_FIELD_LABELS.get(item, item))
 
 
 def section_theme_slug_for_row(row) -> str | None:
@@ -454,16 +455,27 @@ def print_one_level(filename, df_combined, output_items):
 # In-page group order where alphabetical order would not read well (AI pages); other
 # categories keep alphabetical order, after these.
 CATEGORY_ORDER = [
+    # AI › Models › Sequence-to-function
+    "Regulatory activity & expression", "Splicing",
+    # AI › Models › Single-cell
+    "Foundation models", "Perturbation & virtual cell", "Reviews & critiques",
     # AI › Models › Clinical & pathology
-    "Pathology", "Clinical records",
+    "Pathology", "Medical imaging", "ECG & wearables", "Clinical records",
     # AI › GWAS
-    "Imaging-derived phenotypes", "EHR & disease phenotypes",
-    "Association & gene prioritisation", "Evaluation",
+    "Imaging-derived phenotypes", "Physiological-signal phenotypes",
+    "EHR & disease phenotypes", "Association testing", "Gene prioritisation",
+    "Polygenic risk", "LLMs for interpretation", "Evaluation",
     # AI › Agents
-    "Data analysis & tool use", "Diagnosis & variant interpretation",
-    "Hypothesis generation", "Experiment design", "End-to-end research automation",
+    "Statistical genetics & causal inference", "Data analysis & tool use",
+    "Single-cell & spatial agents", "Diagnosis & variant interpretation",
+    "Hypothesis generation", "Literature & knowledge",
+    "Experiment design & lab automation", "End-to-end research automation",
+    "Tool ecosystems & MCP",
     # AI › Datasets & benchmarks
-    "Clinical datasets", "Population health surveys", "Benchmarks",
+    "Clinical datasets", "Imaging datasets", "Population health surveys",
+    "Benchmarks: genomic models", "Benchmarks: variant effect",
+    "Benchmarks: single-cell & perturbation", "Benchmarks: LLMs & agents",
+    "Benchmarks: therapeutics",
     "Reviews",
 ]
 
@@ -479,7 +491,7 @@ def print_two_level(filename, df_combined, output_items):
     with open(filename, "a") as file:
         for category in sorted(df_combined["CATEGORY"].unique(), key=_category_sort_key):
             file.write("\n\n")
-            file.write(f"## {category}\n\n")
+            file.write(f"## {heading(category)}\n\n")
 
             sub = _sort_for_entry_cards(
                 df_combined.loc[df_combined["CATEGORY"] == category, :]
