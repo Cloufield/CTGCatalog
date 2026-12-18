@@ -9,7 +9,7 @@
   "SHORT NAME": "Enformer",
   "FULL NAME": "Enformer",
   "KEYWORDS": "gene expression prediction, long-range interactions, CNN, Transformer, DeepMind, chromatin, variant effect, regulatory genomics",
-  "URL": "https://github.com/lucidrains/enformer-pytorch",
+  "URL": "https://github.com/google-deepmind/deepmind-research/tree/master/enformer",
   "DESCRIPTION": "Enformer is a DeepMind model that integrates long-range DNA interactions (up to 200 kb) using a CNN + Transformer architecture to predict gene expression, chromatin profiles, and TF binding from DNA sequence. Achieves SOTA on variant effect prediction and regulatory element annotation.",
   "TITLE": "Effective gene expression prediction from sequence by integrating long-range interactions.",
   "ISO": "Nat Methods",
