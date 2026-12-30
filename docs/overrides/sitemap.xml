@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  {#- Pages with `seo_sitemap: false` (moved pages, one-entry tag pages) are left out; see src/seo.py. #}
+  {%- for page in pages -%}
+    {%- if page.canonical_url and not (page.meta and page.meta.seo_sitemap is defined and not page.meta.seo_sitemap) %}
+      <url>
+        <loc>{{ page.canonical_url }}</loc>
+      </url>
+    {%- endif -%}
+  {%- endfor %}
+</urlset>

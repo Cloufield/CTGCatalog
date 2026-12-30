@@ -17,6 +17,7 @@ from validate_catalog import validate_catalog, validate_databases_json
 from check_docs_links import run_link_check
 from process_highlights import validate_highlights, write_highlights
 from redirects import write_redirect_pages
+from seo import apply_seo
 
 
 def _emit_trending_pages() -> None:
@@ -79,6 +80,7 @@ write_mkdcos(
 _emit_trending_pages()
 
 print(f"Related links resolved: {entry_links.resolve_placeholders()}")
+print(f"SEO metadata: {apply_seo()} pages")
 
 if run_link_check() != 0:
     sys.exit(1)

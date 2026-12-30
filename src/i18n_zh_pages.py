@@ -16,41 +16,50 @@ tags:
 
 # 关于
 
-## 这是什么
+## 简介
 
-一张复杂性状遗传学的资源地图：从基因型和表型出发，经过 GWAS 与结果解读，一直到药物，以及正在改变其中每一步的 AI。由一位研究者维护，有所取舍，并不求全。
+CTGCatalog（全称 Complex Trait Genetics Catalog）是复杂性状遗传学的精选资源目录，涵盖基因型与表型、GWAS、结果解读与药物，以及各环节的 AI 应用。本站由一位研究者维护，不以全面为目标。
 
 ## 收录标准
 
 | 领域 | 收录 | 不收录 |
 |---|---|---|
-| 复杂性状遗传学 | 用于或专为复杂性状遗传分析开发的资源：队列、汇总统计、工具、文献、大型项目 | 与复杂性状无关的一般基因组学资源（如仅针对肿瘤的流程） |
-| 基因组学中的 AI | 以基因组、遗传或分子数据为输入的模型；用于遗传学或基因组学问题的 AI | 通用大语言模型与聊天助手；AI 编程工具 |
-| 临床与多模态 | 临床、影像、生理信号与化学资源，且至少有一处能与 GWAS 衔接（表型构建、解读、预测、验证、转化、自动化） | 没有这种衔接点的资源 |
-| 专题：测序与基因分型 | 改变了 GWAS 能力边界的技术里程碑 | 平台与产品更新 |
-| 专题：遗传学支持的药物 | 靶点有明确人类遗传学证据、且已获批或进入 3 期的药物 | 早期项目；没有人类遗传学支持的靶点 |
+| 复杂性状遗传学 | 用于复杂性状遗传分析的队列、汇总统计、工具、文献与项目 | 与复杂性状无关的通用基因组学资源 |
+| 基因组学 AI | 以基因组、遗传或分子数据为输入，或用于遗传学与基因组学问题的 AI | 通用大语言模型、聊天助手与编程工具 |
+| 临床与多模态 | 可与 GWAS 衔接的临床、影像、生理信号与化学资源 | 无法与 GWAS 衔接的资源 |
+| 测序与基因分型 | 改变 GWAS 能力的技术里程碑 | 平台与产品更新 |
+| 遗传学支持的药物 | 靶点有明确人类遗传学证据，且已获批或进入 3 期的药物 | 早期项目；缺乏人类遗传学证据的靶点 |
 
-两个[专题](Highlights.md)页面是有意精选的：只列主要里程碑与案例，不罗列所有论文。
+- **出处**：每个条目须有同行评审论文；近期 AI 研究可引用预印本，并予以标明。
+- **AI 条目**：已有遗传研究使用的标为“已用于遗传学研究”，其余标为“潜在”，详见[按 GWAS 步骤查看 AI](AI_GWAS_links.md)。
+- **专题**：[专题](Highlights.md)仅列主要里程碑与代表案例。
 
-服务于遗传研究某一步的 AI 条目，如果目录中列有使用它的遗传研究，就标为**已用于遗传学研究**，否则标为**潜在**。[按 GWAS 步骤查看 AI](AI_GWAS_links.md) 按步骤列出了这些条目。
+## 维护
 
-每个条目还需要一个原始出处：同行评审论文（PubMed），或者对于较新的 AI 工作，一篇预印本（bioRxiv / arXiv DOI），并会标明是预印本。
-
-## 条目如何维护
-
-每个条目是[仓库](https://github.com/Cloufield/CTGCatalog)中的一个 JSON 文件，文献信息从 PubMed 获取。已知收录月份的条目会记录收录时间。变更列在[更新记录](Whats_New/index.md)中。
-
-条目内容（名称、简介、文献）保持英文原文；中文版翻译的是网站的导航、分类和说明文字。
+条目以 JSON 文件存于 [GitHub 仓库](https://github.com/Cloufield/CTGCatalog)，文献信息取自 PubMed，变更见[更新记录](Whats_New/index.md)。条目内容保留英文原文。
 
 ## 相关网站
 
-- [GWASLab](https://cloufield.github.io/gwaslab-agent/)：处理 GWAS 汇总统计的 Python 工具包。
-- [GWASTutorial](https://cloufield.github.io/GWASTutorial/)：实践教程。
-- 注意不要与 [NHGRI-EBI GWAS Catalog](https://www.ebi.ac.uk/gwas/)（变异–性状关联数据库）混淆。
+- [GWASLab](https://cloufield.github.io/gwaslab-agent/)：GWAS 汇总统计 Python 工具包
+- [GWASTutorial](https://cloufield.github.io/GWASTutorial/)：GWAS 实践教程
+- [GWASLab 博客](https://gwaslab.org/)：GWAS 方法笔记与随笔
 
-## 推荐资源或指出错误
+本站与 [NHGRI-EBI GWAS Catalog](https://www.ebi.ac.uk/gwas/)（变异–性状关联数据库）是两个不同的资源。
 
-在 [GitHub](https://github.com/Cloufield/CTGCatalog/issues) 上提 issue，或发邮件至 [gwaslab@gmail.com](mailto:gwaslab@gmail.com)。
+## 建议与勘误
+
+请提交 [GitHub issue](https://github.com/Cloufield/CTGCatalog/issues)，或发送邮件至 [gwaslab@gmail.com](mailto:gwaslab@gmail.com)。
+
+## 关注 GWASLab
+
+<aside class="gwas-follow" aria-label="关注 GWASLab" data-nosnippet>
+<a class="gwas-follow__qr" href="assets/wechat-qr.png" aria-label="查看微信公众号 GWASLab 二维码原图"><img src="assets/wechat-qr.png" width="540" height="719" alt="微信公众号 GWASLab 二维码" loading="lazy"></a>
+<div>
+<strong>微信公众号 GWASLab</strong>
+<span class="gwas-follow__hint">扫码关注，读 GWAS 笔记与随笔</span>
+<a class="gwas-follow__zhihu" href="https://www.zhihu.com/people/gwaslab">知乎 GWASLab <span aria-hidden="true">↗</span></a>
+</div>
+</aside>
 """
 
 

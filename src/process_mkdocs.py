@@ -49,6 +49,7 @@ copyright: >-
   CTGCatalog is licensed under the MIT license ·
   Also from GWASLab: <a href="https://cloufield.github.io/gwaslab-agent/">GWASLab</a> ·
   <a href="https://cloufield.github.io/GWASTutorial/">GWASTutorial</a> ·
+  <a href="https://gwaslab.org/en/">GWASLab Blog</a> ·
   <a href="https://wm4life.gwaslab.org/">WM4Life</a> ·
   <a href="https://catalog.gwaslab.org/About/">About</a>
 
@@ -130,6 +131,16 @@ _ALTERNATE_YAML = """
       lang: zh
 """
 
+# Footer icons on the Chinese site only. The WeChat icon opens the QR image.
+_ZH_SOCIAL_YAML = """\
+    - icon: fontawesome/brands/zhihu
+      link: https://www.zhihu.com/people/gwaslab
+      name: 知乎 gwaslab
+    - icon: fontawesome/brands/weixin
+      link: https://catalog.gwaslab.org/zh/assets/wechat-qr.png
+      name: 微信公众号 GWASLab（二维码）
+"""
+
 
 def _part1_base() -> str:
     """PART1_BASE plus the language switcher; the zh build also moves to docs_zh/ → site/zh/."""
@@ -138,6 +149,18 @@ def _part1_base() -> str:
         "      name: CTGCatalog on GitHub\n" + _ALTERNATE_YAML.lstrip("\n"),
     )
     if IS_ZH:
+        base = base.replace(
+            "      name: CTGCatalog on GitHub\n",
+            "      name: CTGCatalog on GitHub\n" + _ZH_SOCIAL_YAML,
+        )
+        base = base.replace(
+            '<a href="https://gwaslab.org/en/">GWASLab Blog</a>',
+            '<a href="https://gwaslab.org/">GWASLab 博客</a>',
+        )
+        base = base.replace(
+            '<a href="https://catalog.gwaslab.org/About/">About</a>',
+            '<a href="https://catalog.gwaslab.org/zh/About/">关于</a>',
+        )
         base = base.replace(
             "site_url: https://catalog.gwaslab.org/\n",
             "site_url: https://catalog.gwaslab.org/zh/\n"
@@ -158,7 +181,6 @@ def build_mkdocs_part1_yaml_header(*, major_db_not_in_nav: list[str] | None = No
         "not_in_nav: |",
         "  Trending/index.md",
         "  Trending/Trending_PubMed_GWAS.md",
-        "  About.md",
     ]
     for rel in major_db_not_in_nav or ():
         lines.append(f"  {rel}")
@@ -501,9 +523,11 @@ def write_mkdcos(
             continue
         if s in nav_by_section:
             part2_parts.append(nav_by_section[s])
-    # Highlights: selective background pages from json/highlights/ (process_highlights), last tab.
+    # Highlights: selective background pages from json/highlights/ (process_highlights).
     if os.path.exists("../docs/Highlights.md"):
         part2_parts.append(highlights_nav_lines())
+    # Last tab, as on gwaslab.org.
+    part2_parts.append(f"    - {tr('About')}: About.md\n")
     part2 = "".join(part2_parts)
 
     if tag_buckets is not None and tag_slug_map is not None:

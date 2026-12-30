@@ -14,6 +14,7 @@ gen() {
   rm -f docs/*.md
   ( cd src && python main.py ) || exit 1
   python3 scripts/render_trending_pubmed_gwas.py || python3 scripts/render_trending_pubmed_gwas.py --stub
+  python3 src/seo.py || exit 1  # again: the line above rewrote the Trending pages
   python3 scripts/minify_extra_css.py || echo "(css minify skipped)"
 }
 
@@ -21,6 +22,7 @@ echo "== zh =="
 CTG_LANG=zh gen
 rm -rf docs_zh
 cp -R docs docs_zh
+rm -f docs_zh/robots.txt  # only the one at the site root counts
 
 echo "== en =="
 gen
@@ -32,3 +34,4 @@ fi
 # English first: --clean wipes site/, which would remove an earlier site/zh/.
 zensical build --clean
 zensical build -f mkdocs.zh.yml
+python3 scripts/check_seo.py

@@ -154,7 +154,7 @@ _HOMEPAGE_INTRO = """# Complex Trait Genetics Catalog
 <div class="catalog-home-hero">
 <p><strong>A curated map of resources for complex trait genetics: from genotypes and phenotypes, through GWAS and interpretation, to drugs, with the AI that is changing each step.</strong></p>
 <p>I'm Yunye, and I study complex trait genomics. This is the map I keep for my own work: core resources in the centre, AI and clinical data around them, sequencing technology and drugs at either end. It is selective, not exhaustive, and not the <a href="https://www.ebi.ac.uk/gwas/">NHGRI-EBI GWAS Catalog</a>.</p>
-<p class="catalog-home-hero__family">Also from GWASLab: <a href="https://cloufield.github.io/gwaslab-agent/">GWASLab</a> Python toolkit · <a href="https://cloufield.github.io/GWASTutorial/">GWASTutorial</a> hands-on · <a href="About/">What gets in</a></p>
+<p class="catalog-home-hero__family">Also from GWASLab: <a href="https://cloufield.github.io/gwaslab-agent/">GWASLab</a> Python toolkit · <a href="https://cloufield.github.io/GWASTutorial/">GWASTutorial</a> hands-on · <a href="https://gwaslab.org/en/">GWASLab Blog</a> essays · <a href="About/">What gets in</a></p>
 </div>
 
 {catalog_map}
@@ -343,39 +343,39 @@ tags:
 
 # About
 
-## What this is
+## Overview
 
-A curated map of resources for complex trait genetics, from genotypes and phenotypes through GWAS and interpretation to drugs, with the AI that is changing each step. It is maintained by one researcher and is selective rather than exhaustive.
+CTGCatalog (Complex Trait Genetics Catalog) is a curated catalog of resources for complex trait genetics, covering genotypes and phenotypes, GWAS, interpretation and drugs, and the use of AI at each stage. It is maintained by one researcher and does not aim to be exhaustive.
 
-## What gets in
+## Inclusion criteria
 
 | Area | Included | Not included |
 |---|---|---|
-| Complex trait genetics | Resources used for, or developed for, genetic analysis of complex traits: cohorts, summary statistics, tools, references, projects | General genomics resources with no complex-trait use (e.g. tumour-only pipelines) |
-| AI in genomics | Models whose input is genomic, genetic or molecular data; AI applied to a genetic or genomic question | General-purpose LLMs and chat assistants; AI coding tools |
-| Clinical & multimodal | Clinical, imaging, signal and chemistry resources with at least one point where they can meet GWAS (phenotyping, interpretation, prediction, validation, translation, automation) | Resources with no such point |
-| Highlights: sequencing & genotyping | Technology milestones that changed what GWAS can do | Platform and product updates |
-| Highlights: genetics-supported drugs | Drugs approved or in phase 3 with clear human genetic evidence for the target | Early-stage programmes; targets without human genetic support |
+| Complex trait genetics | Cohorts, summary statistics, tools, references and projects used in the genetic analysis of complex traits | General genomics resources unrelated to complex traits |
+| AI in genomics | AI that takes genomic, genetic or molecular data as input, or addresses genetic or genomic questions | General-purpose LLMs, chat assistants and coding tools |
+| Clinical & multimodal | Clinical, imaging, signal and chemistry resources that can be linked to GWAS | Resources that cannot be linked to GWAS |
+| Sequencing & genotyping | Technology milestones that changed what GWAS can do | Platform and product updates |
+| Genetics-supported drugs | Drugs approved or in phase 3 with clear human genetic evidence for the target | Early-stage programmes; targets without human genetic evidence |
 
-The two [Highlights](Highlights.md) pages are selective by design: they show the main milestones and cases, not every paper.
+- **Sources**: each entry requires a peer-reviewed paper. Recent AI work may cite a preprint, marked as such.
+- **AI entries**: labelled "Used in genetics" when a listed genetic study uses them, and "Potential" otherwise. See [AI by GWAS step](AI_GWAS_links.md).
+- **Highlights**: the [Highlights](Highlights.md) pages list main milestones and representative cases only.
 
-AI entries that serve a step of a genetic study are labelled **Used in genetics** when the catalog lists a genetic study that uses them, and **Potential** otherwise. [AI by GWAS step](AI_GWAS_links.md) lists them by step.
+## Maintenance
 
-An entry also needs a primary source: a peer-reviewed paper (PubMed), or for recent AI work a preprint (bioRxiv / arXiv DOI), marked as such.
-
-## How entries are maintained
-
-Each entry is a JSON file in the [repository](https://github.com/Cloufield/CTGCatalog), with citation metadata pulled from PubMed. Entries record the month they were added where it is known. Changes are listed under [What's New](Whats_New/index.md).
+Entries are stored as JSON files in the [GitHub repository](https://github.com/Cloufield/CTGCatalog), with citation metadata from PubMed. Changes are recorded in [What's New](Whats_New/index.md).
 
 ## Related sites
 
-- [GWASLab](https://cloufield.github.io/gwaslab-agent/): Python toolkit for GWAS summary statistics.
-- [GWASTutorial](https://cloufield.github.io/GWASTutorial/): hands-on walkthroughs.
-- Not to be confused with the [NHGRI-EBI GWAS Catalog](https://www.ebi.ac.uk/gwas/) (variant–trait associations).
+- [GWASLab](https://cloufield.github.io/gwaslab-agent/): Python toolkit for GWAS summary statistics
+- [GWASTutorial](https://cloufield.github.io/GWASTutorial/): hands-on GWAS tutorials
+- [GWASLab Blog](https://gwaslab.org/en/): essays on GWAS and research; method notes in the [Chinese edition](https://gwaslab.org/)
 
-## Suggest a resource or correction
+CTGCatalog is distinct from the [NHGRI-EBI GWAS Catalog](https://www.ebi.ac.uk/gwas/), a database of variant–trait associations.
 
-Open an issue on [GitHub](https://github.com/Cloufield/CTGCatalog/issues), or email [gwaslab@gmail.com](mailto:gwaslab@gmail.com).
+## Suggestions and corrections
+
+Please open a [GitHub issue](https://github.com/Cloufield/CTGCatalog/issues) or email [gwaslab@gmail.com](mailto:gwaslab@gmail.com).
 """
 
 
@@ -613,6 +613,7 @@ def write_homepage(table_and_ref: pd.DataFrame, extra_counts: dict[str, int] | N
         page = _add_homepage_counts(page, _homepage_counts(table_and_ref, extra_counts))
         if IS_ZH:
             page = localize_html(page)
+            page = page.replace('href="https://gwaslab.org/en/"', 'href="https://gwaslab.org/"')
             page = page.replace("# Complex Trait Genetics Catalog\n", "# " + tr("Complex Trait Genetics Catalog") + "\n", 1)
             page = page.replace("## What's New\n", "## " + heading("What's New") + "\n", 1)
             page = page.replace("NHGRI-EBI GWAS Catalog</a>.</p>", "NHGRI-EBI GWAS Catalog</a>。</p>", 1)

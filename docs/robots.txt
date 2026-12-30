@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://catalog.gwaslab.org/sitemap.xml
+Sitemap: https://catalog.gwaslab.org/zh/sitemap.xml

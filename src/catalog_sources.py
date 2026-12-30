@@ -65,7 +65,9 @@ def slugify_catalog_tag(tag: str) -> str:
 
 def assign_tag_slugs(tags) -> dict[str, str]:
     """Stable unique slug per tag string (collision suffix -2, -3, …)."""
-    tag_list = sorted(set(tags), key=lambda s: str(s).lower())
+    # Second key: tags that differ only in case ("Single cell" / "Single Cell") must not swap
+    # addresses from one build to the next, or between the English and Chinese sites.
+    tag_list = sorted(set(tags), key=lambda s: (str(s).lower(), str(s)))
     used: set[str] = set()
     out: dict[str, str] = {}
     for tag in tag_list:

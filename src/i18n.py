@@ -441,6 +441,8 @@ ZH.update({
     "Also from GWASLab:": "GWASLab 的其他项目：",
     "Python toolkit ·": "Python 工具包 ·",
     "hands-on ·": "实践教程 ·",
+    "GWASLab Blog": "GWASLab 博客",
+    "essays ·": "方法笔记与随笔 ·",
     "What gets in": "收录标准",
     "Complex trait genetics": "复杂性状遗传学",
     "Biobanks & cohorts": "生物样本库与队列",

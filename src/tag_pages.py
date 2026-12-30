@@ -112,7 +112,7 @@ def write_tag_pages(
     else:
         tags_dir.mkdir(parents=True)
 
-    tag_list = sorted(buckets.keys(), key=lambda s: s.lower())
+    tag_list = sorted(buckets.keys(), key=lambda s: (s.lower(), s))
 
     hub_fm = {
         "hide": ["navigation", "toc", "tags"],

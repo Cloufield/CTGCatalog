@@ -4,8 +4,45 @@
 
   `theme.custom_dir` in mkdocs.yml is relative to the project root (where mkdocs.yml
   lives), so templates live under docs/overrides/ and custom_dir is `docs/overrides`.
+
+  Search metadata comes from front matter written by src/seo.py:
+    site_meta  hreflang links point to the same page in the other language (the theme links
+               every page to the two home pages); robots; canonical of pages that moved.
+    htmltitle  `seo_title` is the whole <title>.
+  scripts/check_seo.py checks the built pages, including after a theme update.
 -#}
 {% extends "base.html" %}
+
+{% block site_meta %}
+  {%- set head -%}{{ super() }}{%- endset -%}
+  {%- set head = head
+        | replace('<link rel="alternate" href="/" hreflang="en">', '')
+        | replace('<link rel="alternate" href="/zh/" hreflang="zh">', '') -%}
+  {%- set site = "https://catalog.gwaslab.org/" -%}
+  {%- set moved = page.meta.seo_canonical if page.meta and page.meta.seo_canonical else "" -%}
+  {%- if moved -%}
+    {%- set head = head | replace('<link rel="canonical" href="' ~ page.canonical_url ~ '">',
+          '<link rel="canonical" href="' ~ config.site_url ~ moved ~ '/">') -%}
+  {%- endif -%}
+  {{ head | safe }}
+  {% if page.canonical_url and not moved %}
+    {% set path = page.canonical_url | replace(site ~ "zh/", "") | replace(site, "") %}
+    <link rel="alternate" href="{{ site }}{{ path }}" hreflang="en">
+    <link rel="alternate" href="{{ site }}zh/{{ path }}" hreflang="zh">
+    <link rel="alternate" href="{{ site }}{{ path }}" hreflang="x-default">
+  {% endif %}
+  {% if page.meta and page.meta.robots %}
+    <meta name="robots" content="{{ page.meta.robots }}">
+  {% endif %}
+{% endblock %}
+
+{% block htmltitle %}
+  {% if page.meta and page.meta.seo_title %}
+    <title>{{ page.meta.seo_title | e }}</title>
+  {% else %}
+    {{ super() }}
+  {% endif %}
+{% endblock %}
 
 {% block container %}
   <div class="md-content" data-md-component="content">

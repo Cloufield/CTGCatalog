@@ -1,0 +1,506 @@
+# Search titles and descriptions, one block per page (read by src/seo.py).
+#
+#   <page path under docs/, without .md>:
+#     en: [title, what the page holds]
+#     zh: [title, what the page holds]
+#     names: [entries to name in the description]   # optional
+#
+# " | CTGCatalog" is added to every title. On listing pages the entry count, and the names
+# still found on the page, are added to the description at build time, so do not write counts here.
+# A page without a block gets a title from its heading and section.
+
+index:
+  en: ["GWAS Tools, Summary Statistics & Biobanks", "A curated map of complex trait genetics: GWAS tools, public summary statistics, biobanks, reference data, QTL resources and AI models for genomics."]
+  zh: ["GWAS 工具、汇总统计与生物样本库资源目录", "复杂性状遗传学精选资源地图：GWAS 分析工具、公开汇总统计、生物样本库、参考数据、QTL 资源与基因组学 AI 模型。"]
+About:
+  en: ["About: Scope and Inclusion Criteria", "What CTGCatalog covers, what gets in and what does not, and how entries for complex trait genetics resources are selected and maintained."]
+  zh: ["关于：收录范围与标准", "CTGCatalog 收什么、不收什么，以及复杂性状遗传学资源条目如何挑选和维护。"]
+Catalog_statistics:
+  en: ["Catalog Statistics", "How many biobanks, summary statistics, GWAS tools, references and AI resources CTGCatalog lists, by section and topic."]
+  zh: ["目录统计", "CTGCatalog 收录的生物样本库、汇总统计、GWAS 工具、参考资料与 AI 资源数量，按栏目和主题统计。"]
+Journals:
+  en: ["Journals Publishing GWAS and Genetics Resources", "Journals in which the resources listed in CTGCatalog were published, with links and the number of entries from each."]
+  zh: ["发表 GWAS 与遗传学资源的期刊", "CTGCatalog 所收资源的发表期刊，附链接和各期刊的条目数。"]
+Whats_New/index:
+  en: ["What's New: Changelog", "Log of additions and updates to CTGCatalog: new GWAS tools, summary statistics, biobanks and AI resources, by date."]
+  zh: ["更新记录", "CTGCatalog 的新增与更新记录：GWAS 工具、汇总统计、生物样本库与 AI 资源，按日期排列。"]
+Trending/index:
+  en: ["Trends in the GWAS Literature", "How topics in the GWAS literature rise and fall over time, based on PubMed records."]
+  zh: ["GWAS 文献趋势", "基于 PubMed 记录，查看 GWAS 文献主题随时间的变化。"]
+Trending/Trending_PubMed_GWAS:
+  en: ["GWAS Publications in PubMed by Year and Journal", "Counts of GWAS-related PubMed articles by year, keyword and MeSH group, and journal."]
+  zh: ["PubMed 中的 GWAS 论文：按年份与期刊统计", "PubMed 中 GWAS 相关论文的数量，按年份、关键词与 MeSH 分组以及期刊统计。"]
+tags/index:
+  en: ["Browse Resources by Tag", "All tags used in CTGCatalog. Open a tag to see every tool, dataset, biobank or paper that uses it."]
+  zh: ["按标签浏览资源", "CTGCatalog 使用的全部标签。打开一个标签，查看使用它的所有工具、数据集、生物样本库和论文。"]
+
+# --- Biobanks ---------------------------------------------------------------------------
+Biobanks:
+  en: ["Biobanks and Cohorts by World Region", "Biobanks and population cohorts for genetic studies in Africa, America, Asia, Europe and Oceania, with ancestry, sample context and data access."]
+  zh: ["各地区生物样本库与人群队列", "可用于遗传研究的生物样本库与人群队列，覆盖非洲、美洲、亚洲、欧洲和大洋洲，附祖源、样本背景与数据获取途径。"]
+Biobanks_AFRICA:
+  en: ["Biobanks and Genomic Cohorts in Africa", "Biobanks and genome projects in Africa"]
+  zh: ["非洲的生物样本库与基因组队列", "非洲的生物样本库与基因组计划"]
+  names: [H3Africa, AWI-Gen, Uganda Genome Resource]
+Biobanks_AMERICA:
+  en: ["Biobanks and Cohorts in North and South America", "Biobanks and population cohorts in the Americas"]
+  zh: ["美洲的生物样本库与人群队列", "北美与南美的生物样本库和人群队列"]
+  names: [All of Us, Million Veteran Program, BioVU, Mexico City Prospective Study]
+Biobanks_ASIA:
+  en: ["Biobanks and Cohorts in Asia", "Biobanks and population cohorts in Asia"]
+  zh: ["亚洲的生物样本库与人群队列", "亚洲的生物样本库和人群队列"]
+  names: [BioBank Japan, China Kadoorie Biobank, Taiwan Biobank, KoGES, GenomeIndia]
+Biobanks_EUROPE:
+  en: ["Biobanks and Cohorts in Europe", "Biobanks and population cohorts in Europe"]
+  zh: ["欧洲的生物样本库与人群队列", "欧洲的生物样本库和人群队列"]
+  names: [UK Biobank, FinnGen, Estonian Biobank, deCODE Genetics, Lifelines]
+Biobanks_OCEANIA:
+  en: ["Biobanks and Cohorts in Oceania", "Biobanks and population cohorts in Oceania"]
+  zh: ["大洋洲的生物样本库与人群队列", "大洋洲的生物样本库和人群队列"]
+  names: [45 and Up Study, QIMR Berghofer]
+
+# --- Summary statistics -----------------------------------------------------------------
+Sumstats:
+  en: ["Public GWAS and QTL Summary Statistics", "Where to find public GWAS and QTL summary statistics: biobanks and consortia, proteomics, transcriptomics, epigenetics, metabolomics, imaging and gut microbiome."]
+  zh: ["公开的 GWAS 与 QTL 汇总统计", "公开 GWAS 与 QTL 汇总统计的来源：生物样本库与联盟、蛋白质组、转录组、表观遗传、代谢组、影像和肠道微生物组。"]
+Sumstats_Behaviour:
+  en: ["GWAS Summary Statistics: Diet, Sleep and Activity", "GWAS of behavioural traits: diet, sleep and physical activity"]
+  zh: ["行为性状 GWAS 汇总统计：饮食、睡眠与活动", "行为性状的 GWAS：饮食、睡眠与身体活动"]
+Sumstats_Epigenetics:
+  en: ["mQTL Summary Statistics across Tissues", "DNA methylation QTL (mQTL) summary statistics across human tissues"]
+  zh: ["多组织 mQTL 汇总统计", "人体多组织的 DNA 甲基化 QTL（mQTL）汇总统计"]
+  names: [eGTEx]
+Sumstats_Epigenetics_Fetal_brain:
+  en: ["Fetal Brain mQTL Summary Statistics", "DNA methylation QTL (mQTL) summary statistics from fetal brain"]
+  zh: ["胎儿脑 mQTL 汇总统计", "胎儿脑的 DNA 甲基化 QTL（mQTL）汇总统计"]
+  names: [Hannon]
+Sumstats_Epigenetics_Single_cell:
+  en: ["Single-Cell Epigenetic QTL Summary Statistics", "Epigenetic QTL summary statistics at single-cell resolution"]
+  zh: ["单细胞表观遗传 QTL 汇总统计", "单细胞分辨率的表观遗传 QTL 汇总统计"]
+  names: [CIMA]
+Sumstats_Epigenetics_Whole_Blood:
+  en: ["Whole Blood mQTL Summary Statistics", "DNA methylation QTL (mQTL) summary statistics from whole blood"]
+  zh: ["全血 mQTL 汇总统计", "全血的 DNA 甲基化 QTL（mQTL）汇总统计"]
+  names: [GENOA, NSPT, Hatton]
+Sumstats_Family_GWAS:
+  en: ["Family-Based GWAS Summary Statistics", "Summary statistics from family-based GWAS"]
+  zh: ["家系 GWAS 汇总统计", "基于家系设计的 GWAS 汇总统计"]
+  names: [UK Biobank family-based GWAS]
+Sumstats_General:
+  en: ["GWAS Summary Statistics from Biobanks and Consortia", "Public GWAS summary statistics from biobanks, consortia and databases"]
+  zh: ["生物样本库与联盟的 GWAS 汇总统计", "来自生物样本库、联盟与数据库的公开 GWAS 汇总统计"]
+  names: [GWAS catalog, OpenGWAS, FinnGen R12, Pan-UKB, Biobank Japan]
+Sumstats_Gut_microbiome:
+  en: ["Gut Microbiome GWAS Summary Statistics", "GWAS of the human microbiome and host genetics"]
+  zh: ["肠道微生物组 GWAS 汇总统计", "人体微生物组与宿主遗传的 GWAS"]
+  names: [MiBioGen, Westlake gut bacteria GWAS]
+Sumstats_GxE:
+  en: ["Gene-Environment Interaction Summary Statistics", "Summary statistics for gene-environment (G×E) interactions across populations"]
+  zh: ["基因-环境交互汇总统计", "跨人群的基因-环境（G×E）交互汇总统计"]
+Sumstats_Imaging:
+  en: ["Imaging GWAS: Brain, Heart and Other Organs", "GWAS of imaging-derived phenotypes from the brain, heart and other organs"]
+  zh: ["影像 GWAS：脑、心脏与其他器官", "脑、心脏与其他器官影像表型的 GWAS"]
+Sumstats_Metabolomics:
+  en: ["Metabolomics GWAS Summary Statistics", "Genetic studies of the human metabolome, including a table of published metabolomics GWAS"]
+  zh: ["代谢组学 GWAS 汇总统计", "人体代谢组的遗传研究，含已发表代谢组 GWAS 的汇总表"]
+Sumstats_Proteomics:
+  en: ["Proteomics GWAS and pQTL Summary Statistics", "Proteomics GWAS and pQTL studies with summary statistics, including large plasma cohorts, plus browsers and reviews"]
+  zh: ["蛋白质组学 GWAS 与 pQTL 汇总统计", "蛋白质组学 GWAS 与 pQTL 研究及其汇总统计，含大型血浆队列，另有浏览器与综述"]
+Sumstats_Structural_variant:
+  en: ["Structural Variant and CNV Association Results", "Association results for copy number and other structural variants"]
+  zh: ["结构变异与 CNV 关联结果", "拷贝数变异等结构变异的关联分析结果"]
+  names: [PGC schizophrenia CNV, WTCCC CNV]
+Sumstats_Transcriptomics:
+  en: ["eQTL Summary Statistics", "Expression QTL (eQTL) summary statistics"]
+  zh: ["eQTL 汇总统计", "表达 QTL（eQTL）汇总统计"]
+  names: [GTEx, eQTLGen Phase I, eQTLGen Phase II]
+Sumstats_Transcriptomics_Bulk_tissue:
+  en: ["Bulk Tissue eQTL Summary Statistics", "eQTL summary statistics from bulk tissue"]
+  zh: ["组织（bulk）eQTL 汇总统计", "组织水平（bulk）的 eQTL 汇总统计"]
+  names: [GTEx, PsychENCODE Phase II, rhyQTL]
+Sumstats_Transcriptomics_Long_read:
+  en: ["Long-Read Transcriptome QTL Resources", "Long-read transcriptome data and QTL results"]
+  zh: ["长读长转录组 QTL 资源", "长读长转录组数据与 QTL 结果"]
+  names: [GTEx]
+Sumstats_Transcriptomics_Project:
+  en: ["Transcriptome QTL Projects", "Projects that release transcriptome and eQTL data"]
+  zh: ["转录组 QTL 项目", "发布转录组与 eQTL 数据的项目"]
+  names: [PsychENCODE, GTEx]
+Sumstats_Transcriptomics_Single_cell:
+  en: ["Single-Cell eQTL Summary Statistics", "Single-cell eQTL (sc-eQTL) studies and summary statistics"]
+  zh: ["单细胞 eQTL 汇总统计", "单细胞 eQTL（sc-eQTL）研究与汇总统计"]
+  names: [OneK1k, TenK10k, sc-eQTLGen, AIDA]
+
+# --- GWAS tools -------------------------------------------------------------------------
+Tools:
+  en: ["GWAS Tools and Software by Task", "GWAS software by task: association tests, imputation, fine-mapping, colocalization, heritability, Mendelian randomization, polygenic risk scores and visualization."]
+  zh: ["GWAS 工具与软件：按分析步骤分类", "按任务整理的 GWAS 软件：关联检验、基因型填补、精细定位、共定位、遗传力、孟德尔随机化、多基因风险评分与可视化。"]
+Tools_Annotation:
+  en: ["Variant Annotation Tools", "Tools that annotate genetic variants"]
+  zh: ["变异注释工具", "遗传变异注释工具"]
+  names: [ANNOVAR, VEP, SnpEff, loftee]
+Tools_Association_tests:
+  en: ["GWAS Association Test Software", "Software for common and rare variant association tests"]
+  zh: ["GWAS 关联检验软件", "常见变异与罕见变异关联检验软件"]
+  names: [PLINK2, REGENIE, SAIGE, BOLT-lMM, fastGWA, SKAT-O]
+Tools_Association_tests_Privacy_Preserving_GWAS_Tool:
+  en: ["Privacy-Preserving GWAS Tools", "Tools for running GWAS across sites without sharing individual-level data"]
+  zh: ["隐私保护 GWAS 工具", "无需共享个体数据即可跨机构开展 GWAS 的工具"]
+  names: [PP-GWAS, SECRET-GWAS]
+Tools_Association_tests_RWAS:
+  en: ["RWAS: Regulome-Wide Association Study Tools", "Methods for regulome-wide association studies"]
+  zh: ["RWAS：调控组关联分析工具", "调控组关联分析（RWAS）方法"]
+Tools_Association_tests_TWAS:
+  en: ["TWAS Tools and Software", "Transcriptome-wide association study (TWAS) methods and resources"]
+  zh: ["TWAS 工具与软件", "转录组关联分析（TWAS）方法与资源"]
+  names: [FUSION, PrediXcan, S-PrediXcan, cTWAS, TWAS hub]
+Tools_Association_tests_Time_to_event_phenotypes:
+  en: ["GWAS Tools for Time-to-Event Phenotypes", "Association tests for time-to-event (survival) phenotypes"]
+  zh: ["生存时间表型的 GWAS 工具", "针对生存时间（time-to-event）表型的关联检验方法"]
+  names: [WtCoxG]
+Tools_Association_tests_eQTL:
+  en: ["eQTL Mapping Tools", "Software for mapping expression QTL (eQTL)"]
+  zh: ["eQTL 分析工具", "表达 QTL（eQTL）定位软件"]
+  names: [tensorQTL, MatrixEQTL, FastQTL, SAIGE-QTL]
+Tools_Association_tests_sQTL:
+  en: ["Splicing QTL (sQTL) Mapping Tools", "Software for mapping splicing QTL (sQTL)"]
+  zh: ["剪接 QTL（sQTL）分析工具", "剪接 QTL（sQTL）定位软件"]
+  names: [LeafCutter, THISTLE, sQTLseekeR]
+Tools_Colocalization:
+  en: ["Colocalization Tools for GWAS and QTL", "Methods that test whether two traits share a causal variant"]
+  zh: ["GWAS 与 QTL 共定位工具", "检验两个性状是否共享因果变异的方法"]
+  names: [Coloc, Coloc-susie, HyPrColoc, eCAVIAR]
+Tools_Data_processing:
+  en: ["GWAS Data Processing and QC Tools", "Tools for handling genotype data and GWAS summary statistics"]
+  zh: ["GWAS 数据处理与质控工具", "处理基因型数据与 GWAS 汇总统计的工具"]
+  names: [PLINK2, GWASLab, Hail, MungeSumstats, QCTOOL]
+Tools_Dimension_reduction:
+  en: ["Dimension Reduction and PCA Tools for Genetics", "Dimension reduction methods for population structure and genetic data"]
+  zh: ["遗传数据降维与 PCA 工具", "用于群体结构与遗传数据的降维方法"]
+  names: [EIGENSTRAT, UMAP, t-SNE, SuSiE PCA]
+Tools_Drug_discovery:
+  en: ["Drug Discovery from GWAS: Tools and Resources", "Tools that link GWAS findings to drug targets and drug repurposing"]
+  zh: ["从 GWAS 到药物发现：工具与资源", "把 GWAS 发现与药物靶点、老药新用联系起来的工具"]
+  names: [Open Targets Genetics, GREP, Trans-Phar]
+Tools_Fine_mapping:
+  en: ["Fine-Mapping Tools for GWAS", "Statistical fine-mapping software for finding causal variants"]
+  zh: ["GWAS 精细定位工具", "用于寻找因果变异的统计精细定位软件"]
+  names: [SUSIE, FINEMAP, PAINTOR, SUSIEx, CAVIAR]
+Tools_Functional_prediction:
+  en: ["Variant Functional Prediction Tools", "Models that predict the functional effect of genetic variants"]
+  zh: ["变异功能预测工具", "预测遗传变异功能影响的模型"]
+  names: [MENTR, SAGE-net, popEVE]
+Tools_Gene_prioritization:
+  en: ["Gene Prioritization Tools for GWAS Loci", "Methods that prioritize likely causal genes at GWAS loci"]
+  zh: ["GWAS 位点基因优先级排序工具", "在 GWAS 位点中排序可能因果基因的方法"]
+  names: [PoPs, cS2G, DEPICT, Open Targets]
+Tools_Gene_set_pathway_analysis:
+  en: ["Gene Set and Pathway Analysis Tools for GWAS", "Gene-based, gene set and pathway analysis of GWAS results"]
+  zh: ["GWAS 基因集与通路分析工具", "对 GWAS 结果进行基因水平、基因集与通路分析"]
+  names: [MAGMA, FUMA, PASCAL, VEGAS2]
+Tools_GxE_interactions:
+  en: ["Gene-Environment (G×E) Interaction Tools", "Methods and reviews for gene-environment interaction analysis"]
+  zh: ["基因-环境（G×E）交互分析工具", "基因-环境交互分析的方法与综述"]
+  names: [StructLMM, LEMMA, fastGxE, PIGEON]
+Tools_HLA:
+  en: ["HLA Imputation Tools and Reference Panels", "HLA imputation software, reference panels and tutorials"]
+  zh: ["HLA 填补工具与参考面板", "HLA 填补软件、参考面板与教程"]
+  names: [HLA-TAPAS, SNP2HLA, HIBAG, CookHLA]
+Tools_Heritability_and_genetic_correlation:
+  en: ["Heritability and Genetic Correlation Tools", "Software for estimating SNP heritability and genetic correlation"]
+  zh: ["遗传力与遗传相关分析工具", "估计 SNP 遗传力与遗传相关的软件"]
+  names: [LDSC, GCTA-GREML, LDAK, HDL, popcorn]
+Tools_Imputation:
+  en: ["Genotype Imputation: Panels, Servers and Tools", "Imputation reference panels, imputation servers and phasing software"]
+  zh: ["基因型填补：参考面板、服务器与工具", "填补参考面板、在线填补服务器与单倍型定相软件"]
+  names: [TOPMED, HRC, Michigan Imputation Server, BEAGLE, SHAPEIT5]
+Tools_Mediation:
+  en: ["Mediation Analysis Tools and Guides", "Software and guides for mediation analysis"]
+  zh: ["中介分析工具与指南", "中介分析的软件与指南"]
+  names: [LiMA, mediation]
+Tools_Mendelian_randomization:
+  en: ["Mendelian Randomization Tools and Tutorials", "Mendelian randomization (MR) software, concepts, reviews and tutorials"]
+  zh: ["孟德尔随机化工具与教程", "孟德尔随机化（MR）的软件、基本概念、综述与教程"]
+  names: [Two-sample MR, SMR, MR-link-2, MrDAG]
+Tools_Meta_and_Multi_triat:
+  en: ["GWAS Meta-Analysis and Multi-Trait Tools", "Software for GWAS meta-analysis and multi-trait analysis"]
+  zh: ["GWAS Meta 分析与多性状分析工具", "GWAS Meta 分析与多性状联合分析软件"]
+  names: [METAL, GWAMA, MR-MEGA, MTAG, Genomic-SEM]
+Tools_Polygenic_risk_scores:
+  en: ["Polygenic Risk Score (PRS) Tools", "Polygenic risk score (PRS) methods, score databases, reviews and tutorials"]
+  zh: ["多基因风险评分（PRS）工具", "多基因风险评分（PRS）的方法、评分数据库、综述与教程"]
+  names: [PRSice-2, LDpred2, PRS-CS, PRS-CSx, SBayesRC, PGSCatalog]
+Tools_Population_Genetics_Admixture:
+  en: ["Admixture and Ancestry Inference Tools", "Software for estimating admixture and genetic ancestry"]
+  zh: ["混合与祖源推断工具", "估计群体混合与遗传祖源的软件"]
+  names: [ADMIXTURE, OpenADMIXTURE, GrafAnc, Summix2]
+Tools_Population_Genetics_Ancient_DNA:
+  en: ["Ancient DNA Datasets and Studies", "Ancient DNA datasets, databases, reviews and selection studies"]
+  zh: ["古 DNA 数据集与研究", "古 DNA 的数据集、数据库、综述与自然选择研究"]
+  names: [AADR, AncientProxy]
+Tools_Population_Genetics_Genealogy:
+  en: ["Ancestral Recombination Graph (ARG) Tools", "Software for inferring genealogies, ancestral recombination graphs (ARGs) and population size history"]
+  zh: ["祖先重组图（ARG）与谱系推断工具", "推断谱系、祖先重组图（ARG）与群体大小历史的软件"]
+  names: [Relate, tsinfer, ARG-Needle, SINGER, PSMC]
+Tools_Population_Genetics_Phylogenetic_tree:
+  en: ["Population Tree Inference Tools", "Software for inferring population trees"]
+  zh: ["群体系统发育树推断工具", "推断群体系统发育树的软件"]
+  names: [TreeMix]
+Tools_Population_Genetics_Selection:
+  en: ["Natural Selection Tests and Tools", "Statistics and tools for detecting natural selection"]
+  zh: ["自然选择检验方法与工具", "检测自然选择的统计量与工具"]
+  names: [iHS, XP-EHH, SDS, EHH]
+Tools_Power_analysis:
+  en: ["GWAS Power Calculators", "Statistical power calculators for genetic association and MR studies"]
+  zh: ["GWAS 统计功效计算工具", "遗传关联研究与 MR 研究的统计功效计算器"]
+  names: [GAS Power Calculator, CaTS, mRnd]
+Tools_Proteomics:
+  en: ["Proteomics Platforms for Genetic Studies: Olink, SomaScan", "Affinity proteomics platforms used in pQTL studies, with reviews and platform comparisons"]
+  zh: ["遗传研究中的蛋白质组平台：Olink 与 SomaScan", "pQTL 研究常用的亲和蛋白质组平台，附综述与平台比较"]
+  names: [Olink Explore, SOMAscan]
+Tools_Rare_disease:
+  en: ["Rare Disease Variant Interpretation Tools", "Tools for interpreting variants in rare disease"]
+  zh: ["罕见病变异解读工具", "罕见病变异解读工具"]
+  names: [MARRVEL]
+Tools_Simulation:
+  en: ["Genotype and GWAS Simulation Tools", "Software that simulates genotypes, phenotypes and GWAS results"]
+  zh: ["基因型与 GWAS 模拟工具", "模拟基因型、表型与 GWAS 结果的软件"]
+  names: [HAPGEN2, simGWAS, sim1000G, twas_sim]
+Tools_Tissue_and_single_cell:
+  en: ["Tissue and Cell Type Enrichment Tools for GWAS", "Methods that link GWAS signals to tissues and cell types"]
+  zh: ["GWAS 组织与细胞类型富集工具", "把 GWAS 信号与组织、细胞类型联系起来的方法"]
+  names: [LDSC-SEG, scDRS, sc-linker, gsMap]
+Tools_Visualization_Chromosome:
+  en: ["Chromosome Visualization Tools", "R packages for drawing chromosomes and karyotypes"]
+  zh: ["染色体可视化工具", "绘制染色体与核型图的 R 包"]
+  names: [karyoploteR, ChromoMap]
+Tools_Visualization_Forest_plot:
+  en: ["Forest Plot Tools", "Software for drawing forest plots"]
+  zh: ["森林图绘制工具", "绘制森林图的软件"]
+  names: [metafor]
+Tools_Visualization_GWAS:
+  en: ["GWAS Visualization: Manhattan and Regional Plots", "Tools for plotting and browsing GWAS results"]
+  zh: ["GWAS 可视化：曼哈顿图与区域图", "绘制和浏览 GWAS 结果的工具"]
+  names: [locuszoom, pheweb, Cmplot]
+Tools_Visualization_Heatmap:
+  en: ["Correlation Heatmap Tools", "Software for drawing correlation heatmaps"]
+  zh: ["相关性热图绘制工具", "绘制相关性热图的软件"]
+  names: [corrplot]
+Tools_Visualization_LD:
+  en: ["Linkage Disequilibrium (LD) Plot Tools", "Tools for querying and plotting linkage disequilibrium (LD)"]
+  zh: ["连锁不平衡（LD）可视化工具", "查询和绘制连锁不平衡（LD）的工具"]
+  names: [Ldlink, LDlinkR, haploview]
+Tools_Visualization_UpSet_plots:
+  en: ["UpSet Plot Tools", "Software for drawing UpSet plots"]
+  zh: ["UpSet 图绘制工具", "绘制 UpSet 图的软件"]
+  names: [UpSetPlot]
+Tools_Visualization_Variants_on_protein:
+  en: ["Tools for Plotting Variants on Proteins", "Tools that show variants and domains on protein sequences and structures"]
+  zh: ["蛋白变异可视化工具", "在蛋白序列与结构上展示变异和结构域的工具"]
+  names: [Protter, MuPIT, DOG]
+Tools_Winners_curse:
+  en: ["Winner's Curse Correction Tools for GWAS", "Software that corrects GWAS effect sizes for winner's curse"]
+  zh: ["GWAS 赢家诅咒校正工具", "校正 GWAS 效应量中赢家诅咒的软件"]
+  names: [winnerscurse]
+Population_Genetics:
+  en: ["Population Genetics Tools", "Population genetics software and data: ancestry and admixture, genealogies and ARGs, population trees, ancient DNA and natural selection."]
+  zh: ["群体遗传学工具", "群体遗传学软件与数据：祖源与混合、谱系与 ARG、群体系统树、古 DNA 与自然选择。"]
+
+# --- Single cell ------------------------------------------------------------------------
+Single_Cell:
+  en: ["Single-Cell Genomics Tools", "Single-cell genomics tools: analysis frameworks, quality control, annotation, integration, trajectories and gene networks."]
+  zh: ["单细胞基因组学工具", "单细胞基因组学工具：分析框架、质量控制、细胞注释、数据整合、轨迹分析与基因网络。"]
+Single_Cell_Annotation:
+  en: ["Single-Cell Cell Type Annotation Tools", "Cell type annotation for single-cell RNA-seq"]
+  zh: ["单细胞细胞类型注释工具", "单细胞 RNA 测序的细胞类型注释"]
+  names: [SingleR]
+Single_Cell_Framework:
+  en: ["Single-Cell and Spatial Analysis Frameworks", "Frameworks for single-cell and spatial transcriptomics analysis"]
+  zh: ["单细胞与空间组学分析框架", "单细胞与空间转录组分析框架"]
+  names: [Seurat, Scanpy, Squidpy, Giotto]
+Single_Cell_Harmonization:
+  en: ["Single-Cell Data Integration Tools", "Integration and batch correction for single-cell data"]
+  zh: ["单细胞数据整合工具", "单细胞数据的整合与批次校正"]
+  names: [Harmony]
+Single_Cell_Network:
+  en: ["Single-Cell Gene Regulatory Network Tools", "Gene regulatory network inference from single-cell data"]
+  zh: ["单细胞基因调控网络工具", "从单细胞数据推断基因调控网络"]
+  names: [SCENIC, SCENIC+, pySCENIC]
+Single_Cell_QC:
+  en: ["Single-Cell Quality Control Tools", "Doublet detection and ambient RNA removal for single-cell data"]
+  zh: ["单细胞质量控制工具", "单细胞数据的双细胞检测与环境 RNA 去除"]
+  names: [SoupX, scds]
+Single_Cell_Trajectory:
+  en: ["Single-Cell Trajectory Inference Tools", "Trajectory and differentiation inference from single-cell data"]
+  zh: ["单细胞轨迹分析工具", "从单细胞数据推断分化轨迹"]
+  names: [CellRank, CytoTRACE]
+
+# --- References -------------------------------------------------------------------------
+References:
+  en: ["Reference Data for Human Genetics", "Reference resources for human genetics: genome builds, variants, genes, proteins, LD, phenotype codes and functional annotation."]
+  zh: ["人类遗传学参考数据", "人类遗传学参考资源：基因组版本、变异、基因、蛋白、连锁不平衡、表型编码与功能注释。"]
+References_Epigenetics:
+  en: ["Epigenome Reference Data", "Reference epigenomes from the Roadmap Epigenomics project"]
+  zh: ["表观基因组参考数据", "Roadmap Epigenomics 项目的参考表观基因组"]
+References_Function:
+  en: ["Variant Effect Scores and Functional Annotation", "Variant effect scores, clinical variant databases, protein models and gene ontology resources"]
+  zh: ["变异效应评分与功能注释", "变异效应评分、临床变异数据库、蛋白模型与基因本体资源"]
+  names: [ClinVar, CADD, REVEL, dbNSFP, Gene Ontology]
+References_Functional:
+  en: ["ENCODE Papers and Data Portal", "Key ENCODE papers and the ENCODE portal for functional genomics data"]
+  zh: ["ENCODE 论文与数据门户", "ENCODE 的主要论文，以及功能基因组数据门户"]
+References_Gene:
+  en: ["Human Gene Databases", "Databases of human genes and gene names"]
+  zh: ["人类基因数据库", "人类基因与基因命名数据库"]
+  names: [GeneCards, HUGO Gene Nomenclature Committee, NCBI-Gene]
+References_Genome:
+  en: ["Human Reference Genome Builds: GRCh37, GRCh38, CHM13", "Human reference genome builds and pangenomes, and how they differ"]
+  zh: ["人类参考基因组版本：GRCh37、GRCh38 与 CHM13", "人类参考基因组版本与泛基因组，以及它们的区别"]
+  names: [GRCh38, hg19, hs37d5, CHM13, HPRC]
+References_LD:
+  en: ["LD Reference Matrices", "Precomputed linkage disequilibrium (LD) matrices for summary statistics analyses"]
+  zh: ["LD 参考矩阵", "用于汇总统计分析的预计算连锁不平衡（LD）矩阵"]
+  names: [UKBB-LD]
+References_Phenotype:
+  en: ["Phenotype Codes: ICD-10, Phecode and ATC", "Coding systems for diseases and drugs used to define phenotypes"]
+  zh: ["表型编码：ICD-10、Phecode 与 ATC", "用于定义表型的疾病与药物编码系统"]
+  names: [ICD-10, ICD-11, Phecode, ATC]
+References_Protein:
+  en: ["Protein and Interaction Databases", "Databases of proteins, pathways and protein interactions"]
+  zh: ["蛋白与相互作用数据库", "蛋白、通路与蛋白相互作用数据库"]
+  names: [UniProt, STRING, Reactome, BioGRID]
+References_Spatial:
+  en: ["Spatial Omics Reference Atlases", "Spatial omics atlases of human tissue"]
+  zh: ["空间组学参考图谱", "人体组织的空间组学图谱"]
+  names: [SAHA]
+References_Variant:
+  en: ["Human Variant and Allele Frequency Databases", "Databases of human variants, allele frequencies and associations"]
+  zh: ["人类变异与等位基因频率数据库", "人类变异、等位基因频率与关联结果数据库"]
+  names: [gnomAD, dbSNP, Ensembl, GWAS Catalog, jMorp]
+References_scRNA:
+  en: ["Population-Scale scRNA-seq Reference Data", "Single-cell RNA-seq reference data from population cohorts"]
+  zh: ["人群规模的单细胞 RNA 参考数据", "来自人群队列的单细胞 RNA 测序参考数据"]
+  names: [OneK1K]
+
+# --- Projects ---------------------------------------------------------------------------
+Projects:
+  en: ["Major Human Genomics Projects and Their Releases", "Timelines, data releases and key papers of major human genomics projects, from 1000 Genomes, ENCODE and GTEx to UK Biobank, FinnGen and gnomAD."]
+  zh: ["大型人类基因组项目及其数据发布", "大型人类基因组项目的时间线、数据发布与主要论文，包括 1000 Genomes、ENCODE、GTEx、UK Biobank、FinnGen 和 gnomAD。"]
+Projects_1000_Genomes:
+  en: ["1000 Genomes and HapMap: Phases and Data Releases", "Phases, data releases and key papers of the 1000 Genomes Project and HapMap"]
+  zh: ["1000 Genomes 与 HapMap：各阶段与数据发布", "1000 Genomes 与 HapMap 项目的各阶段、数据发布与主要论文"]
+Projects_All_of_Us:
+  en: ["All of Us: Data Releases and Key Papers", "Milestones, data releases and key papers of the All of Us Research Program"]
+  zh: ["All of Us：数据发布与主要论文", "All of Us 研究计划的里程碑、数据发布与主要论文"]
+Projects_BBJ:
+  en: ["BioBank Japan (BBJ): GWAS and Key Papers", "Milestones, GWAS and key papers of BioBank Japan (BBJ)"]
+  zh: ["BioBank Japan（BBJ）：GWAS 与主要论文", "BioBank Japan（BBJ）的里程碑、GWAS 与主要论文"]
+Projects_CKB:
+  en: ["China Kadoorie Biobank (CKB): Key Papers", "Milestones and key papers of the China Kadoorie Biobank (CKB)"]
+  zh: ["中国慢性病前瞻性研究（CKB）：主要论文", "中国慢性病前瞻性研究（China Kadoorie Biobank，CKB）的里程碑与主要论文"]
+Projects_ENCODE:
+  en: ["ENCODE Project: Phases and Key Papers", "Phases, data portal and key papers of the ENCODE project"]
+  zh: ["ENCODE 项目：各阶段与主要论文", "ENCODE 项目的各阶段、数据门户与主要论文"]
+Projects_FANTOM:
+  en: ["FANTOM Project: Phases and Key Papers", "Phases, web resources and key papers of the FANTOM project"]
+  zh: ["FANTOM 项目：各阶段与主要论文", "FANTOM 项目的各阶段、网络资源与主要论文"]
+Projects_FinnGen:
+  en: ["FinnGen: Data Releases and Key Papers", "Data releases and key papers of FinnGen"]
+  zh: ["FinnGen：数据发布与主要论文", "FinnGen 的数据发布与主要论文"]
+Projects_GTEx:
+  en: ["GTEx Project: Releases and Key Papers", "Phases, data releases and key papers of the Genotype-Tissue Expression (GTEx) project"]
+  zh: ["GTEx 项目：数据发布与主要论文", "GTEx（基因型-组织表达）项目的各阶段、数据发布与主要论文"]
+Projects_MVP:
+  en: ["Million Veteran Program (MVP): GWAS and Key Papers", "Milestones, GWAS and key papers of the Million Veteran Program (MVP)"]
+  zh: ["Million Veteran Program（MVP）：GWAS 与主要论文", "Million Veteran Program（MVP）的里程碑、GWAS 与主要论文"]
+Projects_Roadmap_Epigenomics:
+  en: ["Roadmap Epigenomics Project: Key Papers", "Key papers of the NIH Roadmap Epigenomics Mapping Consortium"]
+  zh: ["Roadmap Epigenomics 项目：主要论文", "NIH Roadmap Epigenomics 联盟的主要论文"]
+Projects_TOPMed:
+  en: ["TOPMed: WGS Freezes and Key Papers", "Whole-genome sequencing freezes and key papers of the TOPMed program"]
+  zh: ["TOPMed：全基因组测序数据版本与主要论文", "TOPMed 计划的全基因组测序数据版本（freeze）与主要论文"]
+Projects_UK_Biobank:
+  en: ["UK Biobank: Genetic Data Releases and Key Papers", "Genotyping, exome and genome releases, methods and key papers of UK Biobank"]
+  zh: ["UK Biobank：遗传数据发布与主要论文", "UK Biobank 的芯片、外显子组与全基因组数据发布、方法与主要论文"]
+Projects_gnomAD:
+  en: ["gnomAD and ExAC: Versions and Key Papers", "Versions and key papers of gnomAD and ExAC"]
+  zh: ["gnomAD 与 ExAC：各版本与主要论文", "gnomAD 与 ExAC 的各版本与主要论文"]
+
+# --- Major databases --------------------------------------------------------------------
+Major_Databases:
+  en: ["Major Genomic Data Archives (INSDC and Regional)", "Archives for sequence reads, assemblies and variants: INSDC members and regional centres in America, Asia, Europe and Oceania."]
+  zh: ["主要基因组数据库（INSDC 与各地区）", "存放测序读段、组装与变异的数据库：INSDC 成员，以及美洲、亚洲、欧洲和大洋洲的地区中心。"]
+Major_Databases_AMERICA:
+  en: ["Genomic Data Archives in North America", "Major genomic data archives in North America"]
+  zh: ["北美的基因组数据库", "北美的主要基因组数据库"]
+  names: [National Center for Biotechnology Information, NCI Genomic Data Commons, CGEn]
+Major_Databases_ASIA:
+  en: ["Genomic Data Archives in Asia", "Major genomic data archives in Asia"]
+  zh: ["亚洲的基因组数据库", "亚洲的主要基因组数据库"]
+  names: [National Genomics Data Center, CNGBdb, DNA Data Bank of Japan]
+Major_Databases_EUROPE:
+  en: ["Genomic Data Archives in Europe", "Major genomic data archives in Europe"]
+  zh: ["欧洲的基因组数据库", "欧洲的主要基因组数据库"]
+  names: [European Bioinformatics Institute, European Genome-phenome Archive]
+Major_Databases_International:
+  en: ["International Nucleotide Sequence Database Collaboration", "International collaboration that exchanges nucleotide sequence data between archives (INSDC)"]
+  zh: ["国际核酸序列数据库协作（INSDC）", "在各数据库之间交换核酸序列数据的国际协作（INSDC）"]
+Major_Databases_OCEANIA:
+  en: ["Genomic Data Infrastructure in Oceania", "Major genomic data infrastructure in Oceania"]
+  zh: ["大洋洲的基因组数据设施", "大洋洲的主要基因组数据设施"]
+  names: [Australian BioCommons]
+
+# --- AI ---------------------------------------------------------------------------------
+AI:
+  en: ["AI Models and Agents for Genomics", "AI in genomics: DNA language models, sequence-to-function, protein and single-cell models, AI used in GWAS, agents, datasets and benchmarks."]
+  zh: ["基因组学 AI 模型与智能体", "基因组学中的 AI：DNA 语言模型、序列到功能模型、蛋白与单细胞模型、用于 GWAS 的 AI、智能体、数据集与基准。"]
+AI_Agents:
+  en: ["AI Agents for Biomedical and Genomics Research", "AI agents for genomics, variant interpretation, experiment design and research automation"]
+  zh: ["生物医学与基因组学 AI 智能体", "用于基因组分析、变异解读、实验设计与科研自动化的 AI 智能体"]
+  names: [Biomni, Co-Scientist, CRISPR-GPT, GeneGPT]
+AI_Datasets_and_benchmarks:
+  en: ["Datasets and Benchmarks for Genomic AI", "Benchmarks and datasets for genomic, protein, single-cell and clinical AI"]
+  zh: ["基因组学 AI 数据集与基准", "用于基因组、蛋白、单细胞与临床 AI 的基准和数据集"]
+  names: [DNALongBench, ProteinGym, TraitGym, MIMIC-IV]
+AI_GWAS:
+  en: ["Deep Learning and AI Methods for GWAS", "AI in GWAS for phenotyping, association tests, gene prioritisation and polygenic risk"]
+  zh: ["用于 GWAS 的深度学习与 AI 方法", "用于 GWAS 表型构建、关联检验、基因优先级排序与多基因风险的 AI 研究与方法"]
+  names: [REGLE, DeepNull, FLAMES]
+AI_GWAS_links:
+  en: ["AI by GWAS Step: From Phenotyping to Translation", "AI models, agents and datasets grouped by the GWAS step they serve: phenotyping, association analysis, interpretation, prediction and validation."]
+  zh: ["按 GWAS 步骤查看 AI：从表型到转化", "按所服务的 GWAS 步骤整理的 AI 模型、智能体与数据集：表型构建、关联分析、结果解读、预测与验证。"]
+AI_Models_Clinical_and_pathology:
+  en: ["Pathology and Clinical Foundation Models", "Foundation models for pathology, medical imaging and health records"]
+  zh: ["病理与临床基础模型", "病理、医学影像与健康记录的基础模型"]
+  names: [UNI, CONCH, Virchow, RETFound, Delphi-2M]
+AI_Models_DNA_language_models:
+  en: ["DNA Language Models", "Genomic language models trained on DNA sequence"]
+  zh: ["DNA 语言模型", "以 DNA 序列训练的基因组语言模型"]
+  names: [Evo 2, Nucleotide Transformer, DNABERT-2, HyenaDNA, GPN-MSA]
+AI_Models_Protein:
+  en: ["Protein Structure and Language Models", "Protein structure prediction and protein language models"]
+  zh: ["蛋白结构与语言模型", "蛋白结构预测模型与蛋白语言模型"]
+  names: [AlphaFold 3, AlphaFold2, ESM-2, ESM3, ESMFold]
+AI_Models_Sequence_to_function:
+  en: ["Sequence-to-Function Models: AlphaGenome, Enformer, Borzoi", "Models that predict expression, chromatin and splicing from DNA sequence"]
+  zh: ["序列到功能模型：AlphaGenome、Enformer、Borzoi", "从 DNA 序列预测表达、染色质与剪接的模型"]
+  names: [AlphaGenome, Enformer, Borzoi, ChromBPNet, SpliceAI]
+AI_Models_Single_cell:
+  en: ["Single-Cell Foundation Models", "Foundation and perturbation models for single-cell data"]
+  zh: ["单细胞基础模型", "单细胞数据的基础模型与扰动预测模型"]
+  names: [scGPT, Geneformer, scFoundation, UCE, State]
+AI_Models_Variant_effect:
+  en: ["AI Models for Variant Effect Prediction", "AI models that predict the effect of coding and splicing variants"]
+  zh: ["变异效应预测 AI 模型", "预测编码变异与剪接变异效应的 AI 模型"]
+  names: [AlphaMissense, popEVE, AbSplice, AI-MARRVEL]
+
+# --- Highlights -------------------------------------------------------------------------
+Highlights:
+  en: ["Highlights: Sequencing Technology and Genetics-Led Drugs", "Two selective background pages for GWAS: how genotyping and sequencing evolved, and how human genetic findings led to drugs."]
+  zh: ["专题：测序技术与遗传学支持的药物", "两个精选的 GWAS 背景页面：基因分型与测序技术如何演变，人类遗传学发现如何走向药物。"]
+Highlights_Drugs:
+  en: ["Drugs Supported by Human Genetics: Case List", "Cases from genetic finding to drug: targets with human genetic evidence and a drug that is approved or reached phase 3, including failed outcome trials."]
+  zh: ["遗传学支持的药物：代表案例", "从遗传发现到药物的案例：靶点有人类遗传学证据，药物已获批或进入 3 期，也包括结局试验失败的案例。"]
+Highlights_Sequencing:
+  en: ["Genotyping and Sequencing Milestones for GWAS", "How genotyping arrays, imputation and sequencing changed what GWAS can do: main milestones only."]
+  zh: ["GWAS 背后的基因分型与测序里程碑", "基因分型芯片、基因型填补与测序如何改变 GWAS 能做的事，只列主要里程碑。"]
