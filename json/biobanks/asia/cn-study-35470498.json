@@ -1,0 +1,103 @@
+{
+  "NAME": "IgA vasculitis Global Screening Array study (PMID 35470498)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "case-control study",
+  "SAMPLE SIZE": "~7.7k array",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/35470498/",
+  "DESCRIPTION": "Cases mainly from the First Affiliated Hospital of Anhui Medical University and external controls. The count covers the full analysis.",
+  "PARTICIPANTS": "Cases mainly from the First Affiliated Hospital of Anhui Medical University and external controls. The count covers the full analysis.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Xia L, Chen M, Zhang H, et al. Genome-wide association study of 7661 Chinese Han individuals and fine-mapping major histocompatibility complex identifies HLA-DRB1 as associated with IgA vasculitis. J Clin Lab Anal (2022). doi:10.1002/jcla.24457. PMID 35470498",
+  "TAGS": [
+    "Biobank / cohort",
+    "Case-control study",
+    "Genotyping array",
+    "Study-defined sample",
+    "GWAS"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "pmid": "35470498",
+        "pmcid": "PMC9169162",
+        "title": "Genome-wide association study of 7661 Chinese Han individuals and fine-mapping major histocompatibility complex identifies HLA-DRB1 as associated with IgA vasculitis.",
+        "authors_short": "Xia L, Chen M, Zhang H, et al",
+        "journal": "J Clin Lab Anal",
+        "doi": "10.1002/jcla.24457",
+        "id": "pmid:35470498",
+        "year": 2022,
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35470498/",
+        "citation": "Xia L, Chen M, Zhang H, et al. Genome-wide association study of 7661 Chinese Han individuals and fine-mapping major histocompatibility complex identifies HLA-DRB1 as associated with IgA vasculitis. J Clin Lab Anal (2022). doi:10.1002/jcla.24457. PMID 35470498"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "array",
+        "unit": "people",
+        "stage": "analysis",
+        "n": 7661,
+        "relation": "=",
+        "scale": {
+          "op": "~",
+          "value": 7700
+        },
+        "scope": "Cases mainly from the First Affiliated Hospital of Anhui Medical University and external controls. The count covers the full analysis.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9169162/",
+        "ref": "pmid:35470498",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:35470498",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Case-control study",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "pmid:35470498"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "IgA 血管炎易感性研究",
+      "area_zh": "安徽为主，另含外部对照",
+      "group_zh": "专病与临床队列",
+      "method_zh": "芯片",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 7,700 人",
+      "note_zh": "病例主要来自安徽医科大学第一附属医院。496 例及 7,165 名对照为整项研究人数，不能都归为安徽受试者。",
+      "evidence_location_zh": "论文摘要与病例来源",
+      "threshold_met": true,
+      "source_pmid": "35470498",
+      "province_codes": [
+        "AH"
+      ],
+      "cases": 496,
+      "controls": 7165
+    }
+  }
+}

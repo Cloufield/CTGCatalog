@@ -1,0 +1,117 @@
+{
+  "NAME": "Rugao Longevity and Ageing Study",
+  "SHORT NAME": "RuLAS",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "population cohort",
+  "SAMPLE SIZE": "~2.1k array",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/26066327/",
+  "DESCRIPTION": "Older adults with WeGene V3 array genotypes and metabolite profiles in the discovery analysis.",
+  "PARTICIPANTS": "Older adults with WeGene V3 array genotypes and metabolite profiles in the discovery analysis.",
+  "MAIN_ANCESTRY": "EAS",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Liu Z, Wang Y, Zhang Y, et al. Cohort Profile: The Rugao Longevity and Ageing Study (RuLAS). Int J Epidemiol (2016). doi:10.1093/ije/dyv101. PMID 26066327",
+  "TAGS": [
+    "Biobank / cohort",
+    "Population cohort",
+    "Longitudinal",
+    "Metabolomics",
+    "Genotyping array",
+    "GWAS"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "Cohort Profile: The Rugao Longevity and Ageing Study (RuLAS).",
+        "authors_short": "Liu Z, Wang Y, Zhang Y, et al",
+        "journal": "Int J Epidemiol",
+        "pmid": "26066327",
+        "doi": "10.1093/ije/dyv101",
+        "id": "pmid:26066327",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26066327/",
+        "year": 2016,
+        "citation": "Liu Z, Wang Y, Zhang Y, et al. Cohort Profile: The Rugao Longevity and Ageing Study (RuLAS). Int J Epidemiol (2016). doi:10.1093/ije/dyv101. PMID 26066327"
+      },
+      {
+        "title": "Cross-ancestry analyses of Chinese and European populations reveal insights into the genetic architecture and disease implication of metabolites.",
+        "authors_short": "Lin C, Xia M, Dai Y, et al",
+        "journal": "Cell Genom",
+        "pmid": "40118068",
+        "doi": "10.1016/j.xgen.2025.100810",
+        "pmcid": "PMC12008806",
+        "id": "pmid:40118068",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40118068/",
+        "year": 2025,
+        "citation": "Lin C, Xia M, Dai Y, et al. Cross-ancestry analyses of Chinese and European populations reveal insights into the genetic architecture and disease implication of metabolites. Cell Genom (2025). doi:10.1016/j.xgen.2025.100810. PMID 40118068"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "array",
+        "scale": {
+          "op": "~",
+          "value": 2100
+        },
+        "unit": "people",
+        "stage": "analysis",
+        "scope": "Older adults with WeGene V3 array genotypes and metabolite profiles in the discovery analysis.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12008806/",
+        "ref": "pmid:40118068",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:26066327",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Population cohort",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": [
+        "https://bigd.big.ac.cn/gvm/getProjectDetail?Project=GVP000053"
+      ]
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "pmid:40118068"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "如皋长寿与老龄化研究",
+      "area_zh": "江苏如皋",
+      "group_zh": "社区与人群",
+      "name_status": "named",
+      "follow_up_zh": "明确随访",
+      "scale_zh": "约 2,100 人",
+      "method_zh": "芯片",
+      "note_zh": "老年随访人群中同时具有代谢组及遗传分型者。",
+      "evidence_location_zh": "论文正文或表格",
+      "source_pmid": "40118068",
+      "threshold_met": true,
+      "province_codes": [
+        "JS"
+      ]
+    },
+    "access_note": "Summary statistics from the pooled metabolite analysis only."
+  },
+  "DATA ACCESS": "Pooled summary statistics only: https://bigd.big.ac.cn/gvm/getProjectDetail?Project=GVP000053"
+}

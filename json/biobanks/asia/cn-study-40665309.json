@@ -1,0 +1,98 @@
+{
+  "NAME": "Zibo Changguo Hospital unexplained epilepsy series (PMID 40665309)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "clinical series",
+  "SAMPLE SIZE": "~280 WES",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/40665309/",
+  "DESCRIPTION": "Patients with unexplained epilepsy assessed in Zibo between 2020 and 2023, all with whole-exome sequencing.",
+  "PARTICIPANTS": "Patients with unexplained epilepsy assessed in Zibo between 2020 and 2023, all with whole-exome sequencing.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Hu J, Xin M, Liu J, et al. Genetic etiology of 283 Chinese individuals with epilepsy using copy number variation sequencing and whole exome sequencing: a single-center cohort study. BMC Med Genomics (2025). doi:10.1186/s12920-025-02184-7. PMID 40665309",
+  "TAGS": [
+    "Biobank / cohort",
+    "Clinical series",
+    "WES",
+    "Study-defined sample"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "Genetic etiology of 283 Chinese individuals with epilepsy using copy number variation sequencing and whole exome sequencing: a single-center cohort study.",
+        "authors_short": "Hu J, Xin M, Liu J, et al",
+        "journal": "BMC Med Genomics",
+        "pmid": "40665309",
+        "doi": "10.1186/s12920-025-02184-7",
+        "pmcid": "PMC12261757",
+        "id": "pmid:40665309",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40665309/",
+        "year": 2025,
+        "citation": "Hu J, Xin M, Liu J, et al. Genetic etiology of 283 Chinese individuals with epilepsy using copy number variation sequencing and whole exome sequencing: a single-center cohort study. BMC Med Genomics (2025). doi:10.1186/s12920-025-02184-7. PMID 40665309"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "WES",
+        "scale": {
+          "op": "~",
+          "value": 280
+        },
+        "unit": "people",
+        "stage": "analysis",
+        "scope": "Patients with unexplained epilepsy assessed in Zibo between 2020 and 2023, all with whole-exome sequencing.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12261757/",
+        "ref": "pmid:40665309",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:40665309",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Clinical series",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "quantified",
+        "refs": [
+          "pmid:40665309"
+        ]
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "淄博昌国医院不明原因癫痫研究",
+      "area_zh": "山东淄博",
+      "group_zh": "临床研究",
+      "method_zh": "WES",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 280 人",
+      "note_zh": "283 人接受 WES，其中 228 人同时做 CNV 测序。两类检测人数不相加。",
+      "source_pmid": "40665309",
+      "evidence_location_zh": "论文方法",
+      "threshold_met": true,
+      "province_codes": [
+        "SD"
+      ]
+    }
+  }
+}

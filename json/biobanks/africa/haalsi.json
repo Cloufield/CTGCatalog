@@ -1,0 +1,128 @@
+{
+  "NAME": "Health and Aging in Africa: A Longitudinal Study of an INDEPTH Community in South Africa",
+  "SECTION": "Biobanks",
+  "TOPIC": "AFRICA",
+  "CONTINENT": "AFRICA",
+  "STUDY TYPE": "population cohort",
+  "MAIN_ANCESTRY": "AFR",
+  "PARTICIPANTS": "Older adults in rural Mpumalanga, South Africa",
+  "ADDED": "2027-01",
+  "SAMPLE SIZE": "~5k at baseline / ~2k array",
+  "DESCRIPTION": "Longitudinal study of ageing in rural South Africa. The genotyped subset includes participants shared with AWI-Gen.",
+  "SHORT NAME": "HAALSI",
+  "URL": "https://www.nature.com/articles/s42003-023-04636-1",
+  "MANUAL_CITATION": "Genome-wide association study of population-standardised cognitive performance phenotypes in a rural South African community. doi:10.1038/s42003-023-04636-1",
+  "CITATION": "Gómez-Olivé FX, Montana L, Wagner RG, et al. Cohort Profile: Health and Ageing in Africa: A Longitudinal Study of an INDEPTH Community in South Africa (HAALSI). Int J Epidemiol (2018). doi:10.1093/ije/dyx247. PMID 29325152",
+  "TAGS": [
+    "Biobank / cohort",
+    "Population cohort",
+    "Longitudinal",
+    "Genotyping array"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "baseline",
+        "n": 5059,
+        "relation": "=",
+        "scope": "Baseline cohort",
+        "source": "https://www.nature.com/articles/s42003-023-04636-1",
+        "ref": "pmid:36973338",
+        "unit": "people",
+        "stage": "baseline",
+        "scale": {
+          "op": "~",
+          "value": 5000
+        },
+        "summary_order": 1
+      },
+      {
+        "metric": "array",
+        "n": 2246,
+        "relation": "=",
+        "scope": "HAALSI participants with AWI-Gen genotypes",
+        "source": "https://www.nature.com/articles/s42003-023-04636-1",
+        "ref": "pmid:36973338",
+        "unit": "people",
+        "stage": "analysis",
+        "scale": {
+          "op": "~",
+          "value": 2000
+        },
+        "summary_order": 2
+      }
+    ],
+    "overlap_check": [
+      "biobanks/africa/awi-gen"
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "title": "Cohort Profile: Health and Ageing in Africa: A Longitudinal Study of an INDEPTH Community in South Africa (HAALSI).",
+        "year": 2018,
+        "authors_short": "Gómez-Olivé FX, Montana L, Wagner RG, et al",
+        "doi": "10.1093/ije/dyx247",
+        "pmcid": "PMC6005147",
+        "journal": "Int J Epidemiol",
+        "volume": "47",
+        "issue": "3",
+        "pages": "689-690j",
+        "id": "pmid:29325152",
+        "type": "article",
+        "pmid": "29325152",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29325152/",
+        "citation": "Gómez-Olivé FX, Montana L, Wagner RG, et al. Cohort Profile: Health and Ageing in Africa: A Longitudinal Study of an INDEPTH Community in South Africa (HAALSI). Int J Epidemiol (2018). doi:10.1093/ije/dyx247. PMID 29325152"
+      },
+      {
+        "id": "pmid:36973338",
+        "type": "article",
+        "title": "Genome-wide association study of population-standardised cognitive performance phenotypes in a rural South African community.",
+        "citation": "Soo CC, Brandenburg JT, Nebel A, et al. Genome-wide association study of population-standardised cognitive performance phenotypes in a rural South African community. Commun Biol (2023). doi:10.1038/s42003-023-04636-1. PMID 36973338",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36973338/",
+        "year": 2023,
+        "authors_short": "Soo CC, Brandenburg JT, Nebel A, et al",
+        "pmid": "36973338",
+        "pmcid": "PMC10043003",
+        "journal": "Commun Biol",
+        "volume": "6",
+        "issue": "1",
+        "pages": "328",
+        "doi": "10.1038/s42003-023-04636-1"
+      }
+    ],
+    "primary_reference": "pmid:29325152",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Population cohort",
+      "geography": "single",
+      "country_code": "ZA",
+      "access_links": []
+    },
+    "relationships": [
+      {
+        "target": "biobanks/africa/awi-gen",
+        "relation": "shared_subset",
+        "ref": "pmid:36973338"
+      }
+    ],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "pmid:36973338"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported"
+  }
+}

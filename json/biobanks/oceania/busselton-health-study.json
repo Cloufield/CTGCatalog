@@ -1,0 +1,87 @@
+{
+  "NAME": "Busselton Health Study",
+  "SECTION": "Biobanks",
+  "TOPIC": "OCEANIA",
+  "CONTINENT": "OCEANIA",
+  "STUDY TYPE": "population cohort",
+  "MAIN_ANCESTRY": "Predominantly EUR (lipidomics study)",
+  "PARTICIPANTS": "Residents of Busselton, Western Australia",
+  "ADDED": "2027-01",
+  "SAMPLE SIZE": "~4k in lipidomics GWAS",
+  "DESCRIPTION": "Australian community study in Busselton. The lipidomics discovery analysis drew on a genotyped subset.",
+  "SHORT NAME": "BHS",
+  "URL": "https://www.nature.com/articles/s41467-022-30875-7",
+  "MANUAL_CITATION": "Comprehensive genetic analysis of the human lipidome identifies loci associated with lipid homeostasis with links to coronary artery disease. doi:10.1038/s41467-022-30875-7",
+  "CITATION": "Cadby G, Giles C, Melton PE, et al. Comprehensive genetic analysis of the human lipidome identifies loci associated with lipid homeostasis with links to coronary artery disease. Nat Commun (2022). doi:10.1038/s41467-022-30875-7. PMID 35668104",
+  "TAGS": [
+    "Biobank / cohort",
+    "Population cohort",
+    "Genotyping array"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "array",
+        "n": 4492,
+        "relation": "=",
+        "scope": "Serum lipidomics discovery GWAS subset",
+        "source": "https://www.nature.com/articles/s41467-022-30875-7",
+        "ref": "pmid:35668104",
+        "unit": "people",
+        "stage": "analysis",
+        "scale": {
+          "op": "~",
+          "value": 4000
+        },
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "pmid:35668104",
+        "type": "article",
+        "title": "Comprehensive genetic analysis of the human lipidome identifies loci associated with lipid homeostasis with links to coronary artery disease.",
+        "citation": "Cadby G, Giles C, Melton PE, et al. Comprehensive genetic analysis of the human lipidome identifies loci associated with lipid homeostasis with links to coronary artery disease. Nat Commun (2022). doi:10.1038/s41467-022-30875-7. PMID 35668104",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35668104/",
+        "year": 2022,
+        "authors_short": "Cadby G, Giles C, Melton PE, et al",
+        "pmid": "35668104",
+        "pmcid": "PMC9170690",
+        "journal": "Nat Commun",
+        "volume": "13",
+        "issue": "1",
+        "pages": "3124",
+        "doi": "10.1038/s41467-022-30875-7"
+      }
+    ],
+    "primary_reference": "pmid:35668104",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Population cohort",
+      "geography": "single",
+      "country_code": "AU",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "pmid:35668104"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported"
+  }
+}

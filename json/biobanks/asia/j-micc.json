@@ -1,0 +1,103 @@
+{
+  "NAME": "Japan Multi-Institutional Collaborative Cohort Study",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "population cohort",
+  "MAIN_ANCESTRY": "EAS",
+  "PARTICIPANTS": "Japanese adults recruited across multiple sites",
+  "ADDED": "2027-01",
+  "SAMPLE SIZE": "~15k genotyped in study",
+  "DESCRIPTION": "Japanese community cohort investigating lifestyle and genetic factors. Researchers selected participants from multiple sites for genome-wide genotyping at RIKEN.",
+  "SHORT NAME": "J-MICC",
+  "URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6282671/",
+  "MANUAL_CITATION": "Genomewide Association Study of Leisure-Time Exercise Behavior in Japanese Adults. PMC6282671",
+  "CITATION": "Takeuchi K, Naito M, Kawai S, et al. Study Profile of the Japan Multi-institutional Collaborative Cohort (J-MICC) Study. J Epidemiol (2021). doi:10.2188/jea.JE20200147. PMID 32963210",
+  "TAGS": [
+    "Biobank / cohort",
+    "Population cohort",
+    "Genotyping array"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "array",
+        "n": 14539,
+        "relation": "=",
+        "scope": "12-site genotyping subset before analytic exclusions",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6282671/",
+        "ref": "pmid:30102679",
+        "unit": "people",
+        "stage": "assayed",
+        "scale": {
+          "op": "~",
+          "value": 15000
+        },
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "title": "Study Profile of the Japan Multi-institutional Collaborative Cohort (J-MICC) Study.",
+        "year": 2021,
+        "authors_short": "Takeuchi K, Naito M, Kawai S, et al",
+        "doi": "10.2188/jea.JE20200147",
+        "pmcid": "PMC8593573",
+        "journal": "J Epidemiol",
+        "volume": "31",
+        "issue": "12",
+        "pages": "660-668",
+        "id": "pmid:32963210",
+        "type": "article",
+        "pmid": "32963210",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32963210/",
+        "citation": "Takeuchi K, Naito M, Kawai S, et al. Study Profile of the Japan Multi-institutional Collaborative Cohort (J-MICC) Study. J Epidemiol (2021). doi:10.2188/jea.JE20200147. PMID 32963210"
+      },
+      {
+        "id": "pmid:30102679",
+        "type": "article",
+        "title": "Genomewide Association Study of Leisure-Time Exercise Behavior in Japanese Adults.",
+        "citation": "Hara M, Hachiya T, Sutoh Y, et al. Genomewide Association Study of Leisure-Time Exercise Behavior in Japanese Adults. Med Sci Sports Exerc (2018). doi:10.1249/mss.0000000000001712. PMID 30102679",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30102679/",
+        "year": 2018,
+        "authors_short": "Hara M, Hachiya T, Sutoh Y, et al",
+        "pmid": "30102679",
+        "pmcid": "PMC6282671",
+        "journal": "Med Sci Sports Exerc",
+        "volume": "50",
+        "issue": "12",
+        "pages": "2433-2441",
+        "doi": "10.1249/mss.0000000000001712"
+      }
+    ],
+    "primary_reference": "pmid:32963210",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Population cohort",
+      "geography": "single",
+      "country_code": "JP",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "pmid:30102679"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported"
+  }
+}

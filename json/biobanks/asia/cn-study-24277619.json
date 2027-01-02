@@ -1,0 +1,99 @@
+{
+  "NAME": "Northern Hunan alcohol dependence family GWAS (PMID 24277619)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "family-based",
+  "SAMPLE SIZE": "~310 genome-wide genotypes",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/24277619/",
+  "DESCRIPTION": "Men included in a genome-wide association study of alcohol dependence and drinking in extended families from northern Hunan.",
+  "PARTICIPANTS": "Men included in a genome-wide association study of alcohol dependence and drinking in extended families from northern Hunan.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Quillen EE, Chen XD, Almasy L, et al. ALDH2 is associated to alcohol dependence and is the major genetic determinant of \"daily maximum drinks\" in a GWAS study of an isolated rural Chinese sample. Am J Med Genet B Neuropsychiatr Genet (2014). doi:10.1002/ajmg.b.32213. PMID 24277619",
+  "TAGS": [
+    "Biobank / cohort",
+    "Family-based",
+    "Genome-wide genotyping",
+    "Study-defined sample",
+    "GWAS"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "pmid": "24277619",
+        "pmcid": "PMC4149216",
+        "title": "ALDH2 is associated to alcohol dependence and is the major genetic determinant of \"daily maximum drinks\" in a GWAS study of an isolated rural Chinese sample.",
+        "authors_short": "Quillen EE, Chen XD, Almasy L, et al",
+        "journal": "Am J Med Genet B Neuropsychiatr Genet",
+        "doi": "10.1002/ajmg.b.32213",
+        "id": "pmid:24277619",
+        "year": 2014,
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24277619/",
+        "citation": "Quillen EE, Chen XD, Almasy L, et al. ALDH2 is associated to alcohol dependence and is the major genetic determinant of \"daily maximum drinks\" in a GWAS study of an isolated rural Chinese sample. Am J Med Genet B Neuropsychiatr Genet (2014). doi:10.1002/ajmg.b.32213. PMID 24277619"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "genotype",
+        "unit": "people",
+        "stage": "analysis",
+        "n": 313,
+        "relation": "=",
+        "scale": {
+          "op": "~",
+          "value": 310
+        },
+        "scope": "Men included in a genome-wide association study of alcohol dependence and drinking in extended families from northern Hunan.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4149216/",
+        "ref": "pmid:24277619",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:24277619",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Family-based",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "湘北酒精依赖家系研究",
+      "area_zh": "湖南北部",
+      "group_zh": "家系与双生子",
+      "method_zh": "全基因组分型",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 310 人",
+      "note_zh": "家系共有 595 人，仅计进入约 30 万个 SNP 关联分析的 313 名男性。",
+      "evidence_location_zh": "论文摘要",
+      "threshold_met": true,
+      "source_pmid": "24277619",
+      "province_codes": [
+        "HN"
+      ]
+    }
+  }
+}

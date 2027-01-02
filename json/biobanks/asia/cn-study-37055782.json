@@ -1,0 +1,105 @@
+{
+  "NAME": "Qinghai–Tibet Plateau Tibetan genome study (PMID 37055782)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "genomic reference resource",
+  "SAMPLE SIZE": "~1k WGS",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/37055782/",
+  "DESCRIPTION": "Indigenous Tibetan participants from populated areas of the Qinghai–Tibet Plateau in China.",
+  "PARTICIPANTS": "Indigenous Tibetan participants from populated areas of the Qinghai–Tibet Plateau in China.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Zheng W, He Y, Guo Y, et al. Large-scale genome sequencing redefines the genetic footprints of high-altitude adaptation in Tibetans. Genome Biol (2023). doi:10.1186/s13059-023-02912-1. PMID 37055782",
+  "TAGS": [
+    "Biobank / cohort",
+    "Genomic reference resource",
+    "Study-defined sample",
+    "Population genetics",
+    "WGS"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "Large-scale genome sequencing redefines the genetic footprints of high-altitude adaptation in Tibetans.",
+        "authors_short": "Zheng W, He Y, Guo Y, et al",
+        "journal": "Genome Biol",
+        "pmid": "37055782",
+        "doi": "10.1186/s13059-023-02912-1",
+        "pmcid": "PMC10099689",
+        "id": "pmid:37055782",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37055782/",
+        "year": 2023,
+        "citation": "Zheng W, He Y, Guo Y, et al. Large-scale genome sequencing redefines the genetic footprints of high-altitude adaptation in Tibetans. Genome Biol (2023). doi:10.1186/s13059-023-02912-1. PMID 37055782"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "WGS",
+        "scale": {
+          "op": "~",
+          "value": 1000
+        },
+        "unit": "people",
+        "stage": "analysis",
+        "scope": "Indigenous Tibetan participants from populated areas of the Qinghai–Tibet Plateau in China.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10099689/",
+        "ref": "pmid:37055782",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:37055782",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Genomic reference resource",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [
+      {
+        "target": "biobanks/asia/cn-study-28373541",
+        "ref": "pmid:37055782",
+        "relation": "check_overlap"
+      }
+    ],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "quantified",
+        "refs": [
+          "pmid:37055782"
+        ]
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "青藏高原藏族基因组研究",
+      "area_zh": "青藏高原",
+      "group_zh": "群体参考",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 1,000 人",
+      "method_zh": "WGS",
+      "note_zh": "覆盖中国青藏高原主要聚居地。与其他高原样本的交集未核实。",
+      "evidence_location_zh": "论文摘要",
+      "source_pmid": "37055782",
+      "threshold_met": true
+    },
+    "overlap_check": [
+      "biobanks/asia/cn-study-28373541"
+    ]
+  }
+}

@@ -3,13 +3,116 @@
   "SECTION": "Biobanks",
   "TOPIC": "EUROPE",
   "CONTINENT": "EUROPE",
-  "SAMPLE SIZE": "~12k",
+  "SAMPLE SIZE": "~10k at baseline",
   "MANUAL_CITATION": " MRC Epidemiology Unit, University of Cambridge. Fenland Study. [Internet]. Cambridge (UK): MRC Epidemiology Unit; 2017; [cited 2017 July 8]. Available from: http://www.mrc-epid.cam.ac.uk/research/studies/fenland/.",
   "URL": "https://www.mrc-epid.cam.ac.uk/research/studies/fenland/",
-  "DESCRIPTION": "The Fenland Study investigates the interaction between environmental and genetic factors in determining obesity, type 2 diabetes, and related metabolic disorders. These conditions are a considerable public health concern, but their causes and factors that predict who will be affected by them are not completely understood. What makes the Fenland Study unique is the level of detail it collects about the health and lifestyle of participants, and the objective measurement techniques used in the screening. The first phase of the Fenland Study is now complete, and we are now inviting participants who attended an initial Fenland Study visit between 2005 and 2015 to return for a second visit in Phase 2.",
-  "_meta": {
-    "source_sheet": "Biobanks"
-  },
+  "DESCRIPTION": "UK population study of metabolic health. Genetic analyses and plasma protein profiling cover different subsets.",
   "MAIN_ANCESTRY": "EUR",
-  "PARTICIPANTS": "English adults (Cambridgeshire Fenland)"
+  "PARTICIPANTS": "English adults (Cambridgeshire Fenland)",
+  "LAST_REVIEWED": "2027-01",
+  "STUDY TYPE": "population cohort",
+  "CITATION": "Pietzner M, Wheeler E, Carrasco-Zanini J, et al. Genetic architecture of host proteins involved in SARS-CoV-2 infection. Nat Commun (2020). doi:10.1038/s41467-020-19996-z. PMID 33328453",
+  "TAGS": [
+    "Biobank / cohort",
+    "Population cohort",
+    "GWAS",
+    "Proteomics"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "GWAS",
+        "n": 10708,
+        "relation": "=",
+        "scope": "Host protein GWAS with phenotype and genotype data",
+        "source": "https://www.nature.com/articles/s41467-020-19996-z",
+        "ref": "pmid:33328453",
+        "unit": "people",
+        "stage": "analysis",
+        "scale": {
+          "op": "~",
+          "value": 10000
+        }
+      },
+      {
+        "metric": "baseline",
+        "n": 12435,
+        "relation": "=",
+        "scope": "Fenland cohort in host protein study",
+        "source": "https://www.nature.com/articles/s41467-020-19996-z",
+        "ref": "pmid:33328453",
+        "unit": "people",
+        "stage": "baseline",
+        "scale": {
+          "op": "~",
+          "value": 10000
+        },
+        "summary_order": 1
+      },
+      {
+        "metric": "proteomics",
+        "n": 12084,
+        "relation": "=",
+        "scope": "Fenland participants with baseline plasma proteomic profiling",
+        "source": "https://www.nature.com/articles/s41467-020-19996-z",
+        "ref": "pmid:33328453",
+        "unit": "people",
+        "stage": "analysis",
+        "scale": {
+          "op": "~",
+          "value": 10000
+        }
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "pmid:33328453",
+        "type": "article",
+        "title": "Genetic architecture of host proteins involved in SARS-CoV-2 infection.",
+        "citation": "Pietzner M, Wheeler E, Carrasco-Zanini J, et al. Genetic architecture of host proteins involved in SARS-CoV-2 infection. Nat Commun (2020). doi:10.1038/s41467-020-19996-z. PMID 33328453",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33328453/",
+        "year": 2020,
+        "authors_short": "Pietzner M, Wheeler E, Carrasco-Zanini J, et al",
+        "pmid": "33328453",
+        "pmcid": "PMC7744536",
+        "journal": "Nat Commun",
+        "volume": "11",
+        "issue": "1",
+        "pages": "6397",
+        "doi": "10.1038/s41467-020-19996-z"
+      }
+    ],
+    "primary_reference": "pmid:33328453",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Population cohort",
+      "geography": "single",
+      "country_code": "GB",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "correction_links": {
+      "pmid:33328453": [
+        "https://pubmed.ncbi.nlm.nih.gov/33531486/"
+      ]
+    }
+  }
 }

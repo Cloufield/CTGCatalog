@@ -1,0 +1,101 @@
+{
+  "NAME": "Guizhou Hmong-Mien and Tai-Kadai population study (PMID 40598399)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "genomic reference resource",
+  "SAMPLE SIZE": "~160 array",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/40598399/",
+  "DESCRIPTION": "New genome-wide array data from 164 participants in Guizhou.",
+  "PARTICIPANTS": "New genome-wide array data from 164 participants in Guizhou.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Yang M, Huang H, Zhang H, et al. Refining the genetic structure and admixture history of Hmong-Mien populations. BMC Biol (2025). doi:10.1186/s12915-025-02287-8. PMID 40598399",
+  "TAGS": [
+    "Biobank / cohort",
+    "Genomic reference resource",
+    "Genotyping array",
+    "Study-defined sample",
+    "Population genetics"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "pmid": "40598399",
+        "pmcid": "PMC12217280",
+        "title": "Refining the genetic structure and admixture history of Hmong-Mien populations.",
+        "authors_short": "Yang M, Huang H, Zhang H, et al",
+        "journal": "BMC Biol",
+        "doi": "10.1186/s12915-025-02287-8",
+        "id": "pmid:40598399",
+        "year": 2025,
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40598399/",
+        "citation": "Yang M, Huang H, Zhang H, et al. Refining the genetic structure and admixture history of Hmong-Mien populations. BMC Biol (2025). doi:10.1186/s12915-025-02287-8. PMID 40598399"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "array",
+        "unit": "people",
+        "stage": "analysis",
+        "n": 164,
+        "relation": "=",
+        "scale": {
+          "op": "~",
+          "value": 160
+        },
+        "scope": "New genome-wide array data from 164 participants in Guizhou.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12217280/",
+        "ref": "pmid:40598399",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:40598399",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Genomic reference resource",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "pmid:40598399"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "贵州苗瑶及侗台语人群基因分型研究",
+      "area_zh": "贵州",
+      "group_zh": "群体参考",
+      "method_zh": "芯片",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 160 人",
+      "note_zh": "只计本研究新分型的 164 名参加者，使用 Infinium Global Screening Array。外部参考数据未计入。",
+      "evidence_location_zh": "论文方法",
+      "threshold_met": true,
+      "source_pmid": "40598399",
+      "province_codes": [
+        "GZ"
+      ]
+    }
+  }
+}

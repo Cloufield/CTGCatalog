@@ -1,0 +1,98 @@
+{
+  "NAME": "Han Chinese cervical cancer GWAS (PMID 23817570)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "case-control study",
+  "SAMPLE SIZE": "~4.4k genome-wide genotypes",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/23817570/",
+  "DESCRIPTION": "Han Chinese cervical cancer GWAS. Discovery analysis, 1,364 cases and 3,028 controls.",
+  "PARTICIPANTS": "Han Chinese cervical cancer GWAS. Discovery analysis, 1,364 cases and 3,028 controls.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Shi Y, Li L, Hu Z, et al. A genome-wide association study identifies two new cervical cancer susceptibility loci at 4q12 and 17q12. Nat Genet (2013). doi:10.1038/ng.2687. PMID 23817570",
+  "TAGS": [
+    "Biobank / cohort",
+    "Case-control study",
+    "Genome-wide genotyping",
+    "GWAS",
+    "Study-defined sample"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "A genome-wide association study identifies two new cervical cancer susceptibility loci at 4q12 and 17q12.",
+        "authors_short": "Shi Y, Li L, Hu Z, et al",
+        "journal": "Nat Genet",
+        "pmid": "23817570",
+        "doi": "10.1038/ng.2687",
+        "id": "pmid:23817570",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23817570/",
+        "year": 2013,
+        "citation": "Shi Y, Li L, Hu Z, et al. A genome-wide association study identifies two new cervical cancer susceptibility loci at 4q12 and 17q12. Nat Genet (2013). doi:10.1038/ng.2687. PMID 23817570"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "genotype",
+        "scale": {
+          "op": "~",
+          "value": 4400
+        },
+        "unit": "people",
+        "stage": "analysis",
+        "scope": "Han Chinese cervical cancer GWAS. Discovery analysis, 1,364 cases and 3,028 controls.",
+        "source": "https://doi.org/10.1038/ng.2687",
+        "ref": "pmid:23817570",
+        "summary_order": 1,
+        "n": 4392,
+        "relation": "="
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:23817570",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Case-control study",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "宫颈癌研究",
+      "area_zh": "中国汉族人群",
+      "group_zh": "专病与临床队列",
+      "method_zh": "全基因组分型",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 4,400 人",
+      "note_zh": "发现阶段 1,364 例病例、3,028 名对照。严格匹配子集包含在发现组中，不再相加。",
+      "source_pmid": "23817570",
+      "evidence_location_zh": "论文摘要",
+      "threshold_met": true,
+      "topic_zh": "其他肿瘤与筛查",
+      "cases": 1364,
+      "controls": 3028
+    }
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "NAME": "Shenyang Lung Cancer Study (SLCS)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "case-control study",
+  "SAMPLE SIZE": "~810 array",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/25566987/",
+  "DESCRIPTION": "Never-smoking women in the Shenyang subset of the FLCCA household air pollution study. Illumina 660W array data for 549 cases and 260 controls.",
+  "PARTICIPANTS": "Never-smoking women in the Shenyang subset of the FLCCA household air pollution study. Illumina 660W array data for 549 cases and 260 controls.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Hosgood HD, Song M, Hsiung CA, et al. Interactions between household air pollution and GWAS-identified lung cancer susceptibility markers in the Female Lung Cancer Consortium in Asia (FLCCA). Hum Genet (2015). doi:10.1007/s00439-014-1528-z. PMID 25566987",
+  "TAGS": [
+    "Biobank / cohort",
+    "Case-control study",
+    "Genotyping array",
+    "GWAS"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "pmid": "25566987",
+        "pmcid": "PMC5537621",
+        "title": "Interactions between household air pollution and GWAS-identified lung cancer susceptibility markers in the Female Lung Cancer Consortium in Asia (FLCCA).",
+        "authors_short": "Hosgood HD, Song M, Hsiung CA, et al",
+        "journal": "Hum Genet",
+        "doi": "10.1007/s00439-014-1528-z",
+        "id": "pmid:25566987",
+        "year": 2015,
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25566987/",
+        "citation": "Hosgood HD, Song M, Hsiung CA, et al. Interactions between household air pollution and GWAS-identified lung cancer susceptibility markers in the Female Lung Cancer Consortium in Asia (FLCCA). Hum Genet (2015). doi:10.1007/s00439-014-1528-z. PMID 25566987"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "array",
+        "unit": "people",
+        "stage": "analysis",
+        "n": 809,
+        "relation": "=",
+        "scale": {
+          "op": "~",
+          "value": 810
+        },
+        "scope": "Never-smoking women in the Shenyang subset of the FLCCA household air pollution study. Illumina 660W array data for 549 cases and 260 controls.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5537621/",
+        "ref": "pmid:25566987",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:25566987",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Case-control study",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "pmid:25566987"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "沈阳肺癌研究",
+      "area_zh": "辽宁沈阳",
+      "group_zh": "专病与临床队列",
+      "method_zh": "芯片",
+      "name_status": "named",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 810 人",
+      "note_zh": "仅计 FLCCA 燃料暴露研究中沈阳组的 549 例肺癌病例及 260 名对照，均为不吸烟女性。",
+      "evidence_location_zh": "论文表 1",
+      "threshold_met": true,
+      "source_pmid": "25566987",
+      "province_codes": [
+        "LN"
+      ],
+      "cases": 549,
+      "controls": 260,
+      "family_id": "flcca"
+    }
+  }
+}

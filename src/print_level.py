@@ -6,9 +6,10 @@ import pandas as pd
 # Set by main.build before write_md to link badges to docs/tags/<slug>/.
 TAG_SLUG_MAP: dict[str, str] | None = None
 
+from biobank_pages import genomic_source_link
 import cross_links
 import entry_links
-from i18n import heading, tr
+from i18n import heading, tr, pick, IS_ZH
 
 _BR_TAG = re.compile(r"(?i)<br\s*/?>")
 _BOLD_MD = re.compile(r"\*\*(.+?)\*\*", re.DOTALL)
@@ -335,6 +336,10 @@ def _write_entry_card(
         f'    <{heading_tag} id="{aid}" '
         f'class="catalog-entry-card__title">{title_inner}</{heading_tag}>\n'
     )
+    review = row.get("CN_REVIEW")
+    if isinstance(review, dict):
+        title_zh = html.escape(review["name_zh"])
+        file.write(f'    <p class="catalog-entry-card__name-zh" lang="zh-Hans">{title_zh}</p>\n')
     if badges:
         file.write('    <div class="catalog-entry-card__badges" role="list">\n')
         sm = tag_slug_map if tag_slug_map is not None else TAG_SLUG_MAP
@@ -342,6 +347,8 @@ def _write_entry_card(
             slug = sm.get(b) if sm else None
             if slug:
                 href = f"../tags/{slug}/" if badge_listing_links else f"{slug}/"
+                if badge_listing_links and sec_slug == "Biobanks":
+                    href = f"tags/{slug}.md"
                 file.write(
                     f'      <a href="{html.escape(href, quote=True)}" '
                     f'class="catalog-badge catalog-badge--link" role="listitem">'
@@ -358,6 +365,37 @@ def _write_entry_card(
         file.write(f'    <div class="catalog-entry-card__status">{meta_badges}</div>\n')
     file.write("  </header>\n")
     file.write('  <div class="catalog-entry-card__fields">\n')
+
+    reviewed = row.get("REGIONAL_REVIEW_DATE")
+    if isinstance(reviewed, str) and reviewed:
+        date = html.escape(reviewed)
+        label = pick("Global inclusion", "全球目录收录依据")
+        reason = pick(
+            f"The literature review on {date} identified only one published genomic cohort in this region with at least 100 participants.",
+            f"截至 {date}，本次文献检索仅找到该地区这一项已发表且有至少 100 人基因组数据的队列。"
+        )
+        file.write(
+            '  <section class="catalog-entry-card__section">\n'
+            f'    <div class="catalog-entry-card__field-name">{label}</div>\n'
+            f'    <div class="catalog-entry-card__value">{reason}</div>\n'
+            '  </section>\n'
+        )
+
+    if isinstance(review, dict):
+        label = pick("Genomic sample", "基因组样本")
+        summary = " · ".join(review[k] for k in ("area_zh", "scale_zh", "method_zh", "follow_up_zh"))
+        details = ""
+        if IS_ZH:
+            details = html.escape(summary) + "<br>" + html.escape(review["note_zh"]) + " "
+        else:
+            details = "Genomic data reported in "
+        file.write(
+            '  <section class="catalog-entry-card__section" data-cn-genomics>\n'
+            f'    <div class="catalog-entry-card__field-name">{label}</div>\n'
+            f'    <div class="catalog-entry-card__value">{details}'
+            f'{genomic_source_link(review)}</div>\n'
+            '  </section>\n'
+        )
 
     for item in output_items:
         if item not in columns:

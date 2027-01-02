@@ -1,0 +1,109 @@
+{
+  "NAME": "Chinese psoriasis discovery GWAS (PMID 19169255)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "case-control study",
+  "SAMPLE SIZE": "~2.3k array",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/19169255/",
+  "DESCRIPTION": "Chinese psoriasis discovery GWAS. Discovery analysis, 1,139 cases and 1,132 controls.",
+  "PARTICIPANTS": "Chinese psoriasis discovery GWAS. Discovery analysis, 1,139 cases and 1,132 controls.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Zhang XJ, Huang W, Yang S, et al. Psoriasis genome-wide association study identifies susceptibility variants within LCE gene cluster at 1q21. Nat Genet (2009). doi:10.1038/ng.310. PMID 19169255",
+  "TAGS": [
+    "Biobank / cohort",
+    "Case-control study",
+    "Genotyping array",
+    "GWAS",
+    "Study-defined sample"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "Psoriasis genome-wide association study identifies susceptibility variants within LCE gene cluster at 1q21.",
+        "authors_short": "Zhang XJ, Huang W, Yang S, et al",
+        "journal": "Nat Genet",
+        "pmid": "19169255",
+        "doi": "10.1038/ng.310",
+        "id": "pmid:19169255",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/19169255/",
+        "year": 2009,
+        "citation": "Zhang XJ, Huang W, Yang S, et al. Psoriasis genome-wide association study identifies susceptibility variants within LCE gene cluster at 1q21. Nat Genet (2009). doi:10.1038/ng.310. PMID 19169255"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "array",
+        "scale": {
+          "op": "~",
+          "value": 2300
+        },
+        "unit": "people",
+        "stage": "analysis",
+        "scope": "Chinese psoriasis discovery GWAS. Discovery analysis, 1,139 cases and 1,132 controls.",
+        "source": "https://doi.org/10.1038/ng.310",
+        "ref": "pmid:19169255",
+        "summary_order": 1,
+        "n": 2271,
+        "relation": "="
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:19169255",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Case-control study",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [
+      {
+        "target": "biobanks/asia/cn-study-19838193",
+        "ref": "pmid:19169255",
+        "relation": "check_overlap"
+      }
+    ],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "pmid:19169255"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "银屑病遗传易感性研究",
+      "area_zh": "中国汉族人群",
+      "group_zh": "专病与临床队列",
+      "method_zh": "芯片",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 2,300 人",
+      "note_zh": "发现阶段 1,139 例病例、1,132 名对照。Illumina 610-Quad 芯片。",
+      "source_pmid": "19169255",
+      "evidence_location_zh": "论文摘要",
+      "threshold_met": true,
+      "topic_zh": "其他专病",
+      "cases": 1139,
+      "controls": 1132
+    },
+    "overlap_check": [
+      "biobanks/asia/cn-study-19838193"
+    ]
+  }
+}

@@ -4,13 +4,139 @@
   "SECTION": "Biobanks",
   "TOPIC": "EUROPE",
   "CONTINENT": "EUROPE",
-  "SAMPLE SIZE": "~150k+ donors",
-  "DESCRIPTION": "Prospective cohort of Danish blood donors with biosamples and questionnaire data; large-scale genome-wide genotyping supports trait and omics GWAS.",
+  "SAMPLE SIZE": "~90k genotyped in study",
+  "DESCRIPTION": "Prospective Danish blood donor cohort with biospecimens, questionnaires and genetic data. The reported genotype subset comes from a blood group prediction study.",
   "MANUAL_CITATION": "Erikstrup, C., Ullum, H., Pedersen, O. B., Sørensen, E., Kotzé, S. R., Sørensen, S. S., ... & Edgren, G. (2019). The Danish Blood Donor Study: a large, prospective cohort and biobank for medical research. Vox Sanguinis, 114(3), 269-278.",
   "URL": "https://www.dbds.dk/",
-  "_meta": {
-    "source_sheet": "Biobanks"
-  },
   "MAIN_ANCESTRY": "EUR",
-  "PARTICIPANTS": "Danish blood donors"
+  "PARTICIPANTS": "Danish blood donors",
+  "LAST_REVIEWED": "2027-01",
+  "STUDY TYPE": "donor cohort",
+  "CITATION": "Erikstrup C, Sørensen E, Nielsen KR, et al. Cohort Profile: The Danish Blood Donor Study. Int J Epidemiol (2023). doi:10.1093/ije/dyac194. PMID 36194120",
+  "TAGS": [
+    "Biobank / cohort",
+    "Donor cohort",
+    "Prospective cohort"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "overlap_check": [
+      "biobanks/europe/copenhagen-hospital-biobank"
+    ],
+    "counts": [
+      {
+        "metric": "genotype",
+        "n": 92841,
+        "relation": "=",
+        "scope": "Blood group prediction analysis subset",
+        "source": "https://onlinelibrary.wiley.com/doi/full/10.1111/trf.17575",
+        "ref": "pmid:37921035",
+        "unit": "people",
+        "stage": "analysis",
+        "scale": {
+          "op": "~",
+          "value": 90000
+        },
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "pmid:36194120",
+        "type": "article",
+        "title": "Cohort Profile: The Danish Blood Donor Study.",
+        "citation": "Erikstrup C, Sørensen E, Nielsen KR, et al. Cohort Profile: The Danish Blood Donor Study. Int J Epidemiol (2023). doi:10.1093/ije/dyac194. PMID 36194120",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36194120/",
+        "year": 2023,
+        "authors_short": "Erikstrup C, Sørensen E, Nielsen KR, et al",
+        "pmid": "36194120",
+        "pmcid": "PMC10244044",
+        "journal": "Int J Epidemiol",
+        "volume": "52",
+        "issue": "3",
+        "pages": "e162-e171",
+        "doi": "10.1093/ije/dyac194"
+      },
+      {
+        "id": "pmid:31182452",
+        "type": "article",
+        "title": "DBDS Genomic Cohort, a prospective and comprehensive resource for integrative and temporal analysis of genetic, environmental and lifestyle factors affecting health of blood donors.",
+        "citation": "Hansen TF, Banasik K, Erikstrup C, et al. DBDS Genomic Cohort, a prospective and comprehensive resource for integrative and temporal analysis of genetic, environmental and lifestyle factors affecting health of blood donors. BMJ Open (2019). doi:10.1136/bmjopen-2018-028401. PMID 31182452",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31182452/",
+        "year": 2019,
+        "authors_short": "Hansen TF, Banasik K, Erikstrup C, et al",
+        "pmid": "31182452",
+        "pmcid": "PMC6561431",
+        "journal": "BMJ Open",
+        "volume": "9",
+        "issue": "6",
+        "pages": "e028401",
+        "doi": "10.1136/bmjopen-2018-028401"
+      },
+      {
+        "id": "pmid:37921035",
+        "type": "article",
+        "title": "Genetic prediction of 33 blood group phenotypes using an existing genotype dataset.",
+        "citation": "Moslemi C, Saekmose SG, Larsen R, et al. Genetic prediction of 33 blood group phenotypes using an existing genotype dataset. Transfusion (2023). doi:10.1111/trf.17575. PMID 37921035",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37921035/",
+        "year": 2023,
+        "authors_short": "Moslemi C, Saekmose SG, Larsen R, et al",
+        "pmid": "37921035",
+        "journal": "Transfusion",
+        "volume": "63",
+        "issue": "12",
+        "pages": "2297-2310",
+        "doi": "10.1111/trf.17575"
+      },
+      {
+        "id": "pmid:40488802",
+        "type": "article",
+        "title": "Cohort profile: Copenhagen Hospital Biobank-chronic inflammatory disease-inflammatory bowel disease (CHB-CID:IBD) genetic cohort.",
+        "citation": "Darbani B, Brodersen T, Liljensøe A, et al. Cohort profile: Copenhagen Hospital Biobank-chronic inflammatory disease-inflammatory bowel disease (CHB-CID:IBD) genetic cohort. Eur J Epidemiol (2025). doi:10.1007/s10654-025-01239-4. PMID 40488802",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40488802/",
+        "year": 2025,
+        "authors_short": "Darbani B, Brodersen T, Liljensøe A, et al",
+        "pmid": "40488802",
+        "pmcid": "PMC12263709",
+        "journal": "Eur J Epidemiol",
+        "volume": "40",
+        "issue": "6",
+        "pages": "721-734",
+        "doi": "10.1007/s10654-025-01239-4"
+      }
+    ],
+    "primary_reference": "pmid:36194120",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Donor cohort",
+      "geography": "single",
+      "country_code": "DK",
+      "access_links": []
+    },
+    "relationships": [
+      {
+        "target": "biobanks/europe/copenhagen-hospital-biobank",
+        "relation": "shared_subset",
+        "ref": "pmid:40488802"
+      }
+    ],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "legacy_size_note": "~150k+ donors"
+  }
 }

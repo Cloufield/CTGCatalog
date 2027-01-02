@@ -3,13 +3,132 @@
   "SECTION": "Biobanks",
   "TOPIC": "EUROPE",
   "CONTINENT": "EUROPE",
-  "SAMPLE SIZE": "~167k",
+  "SAMPLE SIZE": "~170k participants / ~15k array in subcohort",
   "MANUAL_CITATION": " Scholtens, S., Smidt, N., Swertz, M. A., Bakker, S. J., Dotinga, A., Vonk, J. M., ... & Stolk, R. P. (2015). Cohort Profile: LifeLines, a three-generation cohort study and biobank. International journal of epidemiology, 44(4), 1172-1180.",
   "URL": "https://www.lifelines.nl/researcher",
-  "DESCRIPTION": "Lifelines is a large, multigenerational cohort study that includes over 167,000 participants (10%) from the northern population of the Netherlands. We included participants from three generations, who are followed for at least 30 years, to obtain insight into healthy ageing. The aim of Lifelines is to be a resource for the national and international scientific community. ",
-  "_meta": {
-    "source_sheet": "Biobanks"
-  },
+  "DESCRIPTION": "Three-generation cohort in the northern Netherlands. The CytoSNP genotype dataset is one of several subcohorts.",
   "MAIN_ANCESTRY": "EUR",
-  "PARTICIPANTS": "Dutch residents (three-generation cohort)"
+  "PARTICIPANTS": "Dutch residents (three-generation cohort)",
+  "DATA ACCESS": "https://wiki.lifelines.nl/doku.php?id=gwas",
+  "LAST_REVIEWED": "2027-01",
+  "STUDY TYPE": "population cohort",
+  "CITATION": "Sijtsma A, Rienks J, van der Harst P, et al. Cohort Profile Update: Lifelines, a three-generation cohort study and biobank. Int J Epidemiol (2022). doi:10.1093/ije/dyab257. PMID 34897450",
+  "TAGS": [
+    "Biobank / cohort",
+    "Population cohort",
+    "Longitudinal",
+    "Genotyping array"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "array",
+        "n": 15400,
+        "relation": "=",
+        "scope": "CytoSNP GWAS subcohort only",
+        "source": "https://wiki.lifelines.nl/doku.php?id=gwas",
+        "ref": "url:bcd78f8ddac586ef",
+        "unit": "people",
+        "stage": "inventory",
+        "scale": {
+          "op": "~",
+          "value": 15000
+        },
+        "summary_order": 2
+      },
+      {
+        "metric": "enrolled",
+        "stage": "enrolled",
+        "unit": "people",
+        "scale": {
+          "op": "~",
+          "value": 170000
+        },
+        "scope": "Lifelines cohort in genetics fact sheet",
+        "source": "https://wiki.lifelines.nl/lib/exe/fetch.php?media=factsheet_genetic_data.pdf#page=3",
+        "ref": "url:bfc8e396d68fe070",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "pmid:34897450",
+        "type": "article",
+        "title": "Cohort Profile Update: Lifelines, a three-generation cohort study and biobank.",
+        "citation": "Sijtsma A, Rienks J, van der Harst P, et al. Cohort Profile Update: Lifelines, a three-generation cohort study and biobank. Int J Epidemiol (2022). doi:10.1093/ije/dyab257. PMID 34897450",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34897450/",
+        "year": 2022,
+        "authors_short": "Sijtsma A, Rienks J, van der Harst P, et al",
+        "pmid": "34897450",
+        "pmcid": "PMC9558073",
+        "journal": "Int J Epidemiol",
+        "volume": "51",
+        "issue": "5",
+        "pages": "e295-e302",
+        "doi": "10.1093/ije/dyab257"
+      },
+      {
+        "id": "pmid:25502107",
+        "type": "article",
+        "title": "Cohort Profile: LifeLines, a three-generation cohort study and biobank.",
+        "citation": "Scholtens S, Smidt N, Swertz MA, et al. Cohort Profile: LifeLines, a three-generation cohort study and biobank. Int J Epidemiol (2015). doi:10.1093/ije/dyu229. PMID 25502107",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25502107/",
+        "year": 2015,
+        "authors_short": "Scholtens S, Smidt N, Swertz MA, et al",
+        "pmid": "25502107",
+        "journal": "Int J Epidemiol",
+        "volume": "44",
+        "issue": "4",
+        "pages": "1172-1180",
+        "doi": "10.1093/ije/dyu229"
+      },
+      {
+        "id": "url:bcd78f8ddac586ef",
+        "type": "release",
+        "url": "https://wiki.lifelines.nl/doku.php?id=gwas",
+        "title": "Lifelines Wiki. GWAS data",
+        "accessed": "2027-01-02",
+        "citation": "Lifelines Wiki. GWAS data. https://wiki.lifelines.nl/doku.php?id=gwas (accessed 2027-01-02)."
+      },
+      {
+        "id": "url:bfc8e396d68fe070",
+        "type": "report",
+        "url": "https://wiki.lifelines.nl/lib/exe/fetch.php?media=factsheet_genetic_data.pdf#page=3",
+        "title": "Lifelines. Genetic data fact sheet, p. 3",
+        "accessed": "2027-01-02",
+        "citation": "Lifelines. Genetic data fact sheet, p. 3. https://wiki.lifelines.nl/lib/exe/fetch.php?media=factsheet_genetic_data.pdf#page=3 (accessed 2027-01-02)."
+      }
+    ],
+    "primary_reference": "pmid:34897450",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Population cohort",
+      "geography": "single",
+      "country_code": "NL",
+      "access_links": [
+        "https://wiki.lifelines.nl/doku.php?id=gwas"
+      ]
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "url:bcd78f8ddac586ef"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported"
+  }
 }

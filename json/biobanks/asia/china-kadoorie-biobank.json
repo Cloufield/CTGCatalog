@@ -4,14 +4,259 @@
   "SECTION": "Biobanks",
   "TOPIC": "ASIA",
   "CONTINENT": "ASIA",
-  "SAMPLE SIZE": "~512k",
+  "SAMPLE SIZE": "~500k recruited / ~100k array / ~10k WGS in panel",
   "NOTE": "University of Oxford, BJMU, Peking Union Medical College",
-  "MANUAL_CITATION": " Chen, Z., Chen, J., Collins, R., Guo, Y., Peto, R., Wu, F., & Li, L. (2011). China Kadoorie Biobank of 0.5 million people: survey methods, baseline characteristics and long-term follow-up. International journal of epidemiology, 40(6), 1652-1666.\nWalters, R. G., Millwood, I. Y., Lin, K., Valle, D. S., McDonnell, P., Hacker, A., ... & Chen, Z. (2023). Genotyping and population characteristics of the China Kadoorie Biobank. Cell Genomics, 3(8).",
+  "MANUAL_CITATION": "Chen, Z., Chen, J., Collins, R., Guo, Y., Peto, R., Wu, F., & Li, L. (2011). China Kadoorie Biobank of 0.5 million people: survey methods, baseline characteristics and long-term follow-up. International journal of epidemiology, 40(6), 1652-1666.\nWalters, R. G., Millwood, I. Y., Lin, K., Valle, D. S., McDonnell, P., Hacker, A., ... & Chen, Z. (2023). Genotyping and population characteristics of the China Kadoorie Biobank. Cell Genomics, 3(8).\nChina Kadoorie Biobank (CKB). https://www.ckbiobank.org/publication/1525647",
   "URL": "https://www.ckbiobank.org/",
-  "DESCRIPTION": "The China Kadoorie Biobank is one of the world’s largest prospective cohort studies.  A long-term collaboration between the UK and China, it aims to generate reliable evidence about the lifestyle, environmental and genetic determinants of a wide range of common diseases that can inform disease prevention, risk prediction and treatment worldwide.",
-  "_meta": {
-    "source_sheet": "Biobanks"
-  },
+  "DESCRIPTION": "Chinese population cohort with longitudinal follow-up. Array data include both population-based and disease-selected groups. The sequencing panel supports imputation.",
   "MAIN_ANCESTRY": "EAS",
-  "PARTICIPANTS": "Chinese adults (10 regions; prospective cohort)"
+  "PARTICIPANTS": "Chinese adults (10 regions; prospective cohort)",
+  "DATA ACCESS": "https://www.ckbiobank.org/achievements/genetic-resources",
+  "LAST_REVIEWED": "2027-01",
+  "STUDY TYPE": "population cohort",
+  "CITATION": "Chen Z, Chen J, Collins R, et al. China Kadoorie Biobank of 0.5 million people: survey methods, baseline characteristics and long-term follow-up. Int J Epidemiol (2011). doi:10.1093/ije/dyr120. PMID 22158673",
+  "TAGS": [
+    "Biobank / cohort",
+    "Population cohort",
+    "Genotyping array",
+    "Imputation",
+    "WGS"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "array",
+        "n": 100718,
+        "relation": "=",
+        "scope": "Custom array, 77,176 population plus 23,542 disease-selected",
+        "source": "https://www.ckbiobank.org/achievements/genetic-resources",
+        "ref": "url:a3cfb9118f69d898",
+        "unit": "people",
+        "stage": "assayed",
+        "scale": {
+          "op": "~",
+          "value": 100000
+        },
+        "summary_order": 2
+      },
+      {
+        "metric": "imputed",
+        "n": 100706,
+        "relation": "=",
+        "scope": "Microarrays imputed with CKB reference panel",
+        "source": "https://www.ckbiobank.org/publication/1525647",
+        "ref": "pmid:37870428",
+        "unit": "people",
+        "stage": "imputed",
+        "scale": {
+          "op": "~",
+          "value": 100000
+        }
+      },
+      {
+        "metric": "WGS",
+        "n": 10000,
+        "relation": "=",
+        "scope": "Medium-depth reference panel samples",
+        "source": "https://www.ckbiobank.org/publication/1525647",
+        "ref": "pmid:37870428",
+        "unit": "samples",
+        "stage": "reference_panel",
+        "scale": {
+          "op": "~",
+          "value": 10000
+        },
+        "summary_order": 3
+      },
+      {
+        "metric": "enrolled",
+        "stage": "enrolled",
+        "unit": "people",
+        "scale": {
+          "op": "~",
+          "value": 500000
+        },
+        "scope": "Original CKB recruitment",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/22158673/",
+        "ref": "pmid:22158673",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "pmid:22158673",
+        "type": "article",
+        "title": "China Kadoorie Biobank of 0.5 million people: survey methods, baseline characteristics and long-term follow-up.",
+        "citation": "Chen Z, Chen J, Collins R, et al. China Kadoorie Biobank of 0.5 million people: survey methods, baseline characteristics and long-term follow-up. Int J Epidemiol (2011). doi:10.1093/ije/dyr120. PMID 22158673",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/22158673/",
+        "year": 2011,
+        "authors_short": "Chen Z, Chen J, Collins R, et al",
+        "pmid": "22158673",
+        "pmcid": "PMC3235021",
+        "journal": "Int J Epidemiol",
+        "volume": "40",
+        "issue": "6",
+        "pages": "1652-1666",
+        "doi": "10.1093/ije/dyr120"
+      },
+      {
+        "id": "url:a3cfb9118f69d898",
+        "type": "project",
+        "url": "https://www.ckbiobank.org/achievements/genetic-resources",
+        "title": "China Kadoorie Biobank. Genetic resources",
+        "accessed": "2027-01-02",
+        "citation": "China Kadoorie Biobank. Genetic resources. https://www.ckbiobank.org/achievements/genetic-resources (accessed 2027-01-02)."
+      },
+      {
+        "id": "pmid:37870428",
+        "type": "article",
+        "title": "A high-resolution haplotype-resolved Reference panel constructed from the China Kadoorie Biobank Study.",
+        "citation": "Yu C, Lan X, Tao Y, et al. A high-resolution haplotype-resolved Reference panel constructed from the China Kadoorie Biobank Study. Nucleic Acids Res (2023). doi:10.1093/nar/gkad779. PMID 37870428",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37870428/",
+        "year": 2023,
+        "authors_short": "Yu C, Lan X, Tao Y, et al",
+        "pmid": "37870428",
+        "pmcid": "PMC10681741",
+        "journal": "Nucleic Acids Res",
+        "volume": "51",
+        "issue": "21",
+        "pages": "11770-11782",
+        "doi": "10.1093/nar/gkad779"
+      },
+      {
+        "id": "pmid:33002439",
+        "pmid": "33002439",
+        "title": "Genetic risk, incident gastric cancer, and healthy lifestyle: a meta-analysis of genome-wide association studies and prospective cohort study.",
+        "authors_short": "Jin G, Lv J, Yang M, et al",
+        "journal": "Lancet Oncol",
+        "year": 2020,
+        "doi": "10.1016/S1470-2045(20)30460-5",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33002439/",
+        "citation": "Jin G, Lv J, Yang M, et al. Genetic risk, incident gastric cancer, and healthy lifestyle: a meta-analysis of genome-wide association studies and prospective cohort study. Lancet Oncol (2020). doi:10.1016/S1470-2045(20)30460-5. PMID 33002439"
+      },
+      {
+        "id": "pmid:33152310",
+        "pmid": "33152310",
+        "title": "Correction to Lancet Oncol 2020; 21: 1378-86.",
+        "journal": "Lancet Oncol",
+        "year": 2020,
+        "doi": "10.1016/S1470-2045(20)30596-9",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33152310/",
+        "citation": "Correction to Lancet Oncol 2020; 21: 1378-86. Lancet Oncol (2020). doi:10.1016/S1470-2045(20)30596-9. PMID 33152310"
+      },
+      {
+        "title": "Identification of risk loci and a polygenic risk score for lung cancer: a large-scale prospective cohort study in Chinese populations.",
+        "authors_short": "Dai J, Lv J, Zhu M, et al",
+        "journal": "Lancet Respir Med",
+        "pmid": "31326317",
+        "doi": "10.1016/S2213-2600(19)30144-4",
+        "pmcid": "PMC7015703",
+        "id": "pmid:31326317",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31326317/",
+        "year": 2019,
+        "citation": "Dai J, Lv J, Zhu M, et al. Identification of risk loci and a polygenic risk score for lung cancer: a large-scale prospective cohort study in Chinese populations. Lancet Respir Med (2019). doi:10.1016/S2213-2600(19)30144-4. PMID 31326317"
+      },
+      {
+        "id": "pmid:38809553",
+        "pmid": "38809553",
+        "title": "Helicobacter pylori Treatment and Gastric Cancer Risk Among Individuals With High Genetic Risk for Gastric Cancer.",
+        "authors_short": "Xu HM, Han Y, Liu ZC, et al",
+        "journal": "JAMA Netw Open",
+        "year": 2024,
+        "doi": "10.1001/jamanetworkopen.2024.13708",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38809553/",
+        "pmcid": "PMC11137637",
+        "citation": "Xu HM, Han Y, Liu ZC, et al. Helicobacter pylori Treatment and Gastric Cancer Risk Among Individuals With High Genetic Risk for Gastric Cancer. JAMA Netw Open (2024). doi:10.1001/jamanetworkopen.2024.13708. PMID 38809553"
+      },
+      {
+        "id": "pmid:38941104",
+        "pmid": "38941104",
+        "title": "Errors in Abstract, Figure 3, and Supplement 1.",
+        "journal": "JAMA Netw Open",
+        "year": 2024,
+        "doi": "10.1001/jamanetworkopen.2024.25166",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38941104/",
+        "pmcid": "PMC11214106",
+        "citation": "Errors in Abstract, Figure 3, and Supplement 1. JAMA Netw Open (2024). doi:10.1001/jamanetworkopen.2024.25166. PMID 38941104"
+      },
+      {
+        "pmid": "37601966",
+        "pmcid": "PMC10435379",
+        "title": "Genotyping and population characteristics of the China Kadoorie Biobank.",
+        "authors_short": "Walters RG, Millwood IY, Lin K, et al",
+        "journal": "Cell Genom",
+        "doi": "10.1016/j.xgen.2023.100361",
+        "id": "pmid:37601966",
+        "year": 2023,
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37601966/",
+        "citation": "Walters RG, Millwood IY, Lin K, et al. Genotyping and population characteristics of the China Kadoorie Biobank. Cell Genom (2023). doi:10.1016/j.xgen.2023.100361. PMID 37601966"
+      }
+    ],
+    "primary_reference": "pmid:22158673",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Population cohort",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": [
+        "https://www.ckbiobank.org/achievements/genetic-resources"
+      ]
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "url:a3cfb9118f69d898",
+          "pmid:37601966"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "quantified",
+        "refs": [
+          "pmid:37870428"
+        ]
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "中国慢性病前瞻性研究",
+      "area_zh": "山东、海南、黑龙江、江苏、广西、河南、四川、湖南、甘肃、浙江",
+      "group_zh": "社区与人群",
+      "method_zh": "芯片 + WGS",
+      "scale_zh": "芯片约 10 万人",
+      "note_zh": "总招募约 50 万人。全基因组测序参考面板约 1 万份样本，两类数据不能相加。芯片研究覆盖十个项目地区，包括海口和哈尔滨，见 PMID 37601966。人数为各地合计。",
+      "source_pmid": "37601966",
+      "name_status": "named",
+      "follow_up_zh": "明确随访",
+      "evidence_location_zh": "论文正文",
+      "threshold_met": true,
+      "also_global": true,
+      "province_codes": [
+        "SD",
+        "HI",
+        "HL",
+        "JS",
+        "GX",
+        "HA",
+        "SC",
+        "HN",
+        "GS",
+        "ZJ"
+      ]
+    }
+  }
 }

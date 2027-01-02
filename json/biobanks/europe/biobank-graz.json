@@ -3,13 +3,74 @@
   "SECTION": "Biobanks",
   "TOPIC": "EUROPE",
   "CONTINENT": "EUROPE",
-  "SAMPLE SIZE": "~1200k",
+  "SAMPLE SIZE": "~20M specimens",
   "MANUAL_CITATION": " Huppertz, B., Bayer, M., Macheiner, T., & Sargsyan, K. (2016). Biobank Graz: the hub for innovative biomedical research. Open journal of bioresources, 3(1).",
-  "URL": "https://biobank.medunigraz.at/en/?link=http%3A%2F%2F169.254.169.254%2Flatest%2Fmeta-data%2F&cHash=3b3a94b34935e2b8509a838b4a34b0eb",
-  "DESCRIPTION": " Biobank Graz is one of the largest and most well-known clinical biobanks in the world. Around 20 million individual specimens of body fluids and human tissue are stored here. Biobank Graz allows access to these specimens and associated data for scientific research purposes. The common goal is to develop approaches to diagnosing and treating disease. ",
-  "_meta": {
-    "source_sheet": "Biobanks"
-  },
+  "URL": "https://biobank.medunigraz.at/en/",
+  "DESCRIPTION": "Clinical biobank at the Medical University of Graz. The repository reports about 22 million tissue and fluid specimens. Multiple specimens can come from the same donor.",
   "MAIN_ANCESTRY": "EUR",
-  "PARTICIPANTS": "Austrian clinical and research participants (Graz)"
+  "PARTICIPANTS": "Clinical and research collections in Graz, Austria",
+  "LAST_REVIEWED": "2027-01",
+  "STUDY TYPE": "health system biobank",
+  "CITATION": "Medical University of Graz. Biobank Graz collections. https://biobank.medunigraz.at/en/ (accessed 2027-01-02).",
+  "TAGS": [
+    "Biobank / cohort",
+    "Health system biobank"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "specimens",
+        "n": 22000000,
+        "relation": "~",
+        "scope": "Individual specimens in storage",
+        "source": "https://biobank.medunigraz.at/en/",
+        "ref": "url:844d0da9a3135c80",
+        "unit": "specimens",
+        "stage": "inventory",
+        "scale": {
+          "op": "~",
+          "value": 20000000
+        },
+        "summary_order": 1
+      }
+    ],
+    "resource_source": "https://biobank.medunigraz.at/en/",
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "url:844d0da9a3135c80",
+        "type": "project",
+        "url": "https://biobank.medunigraz.at/en/",
+        "title": "Medical University of Graz. Biobank Graz collections",
+        "accessed": "2027-01-02",
+        "citation": "Medical University of Graz. Biobank Graz collections. https://biobank.medunigraz.at/en/ (accessed 2027-01-02)."
+      }
+    ],
+    "primary_reference": "url:844d0da9a3135c80",
+    "citation_role": "website",
+    "resource": {
+      "version": 1,
+      "type": "Health system biobank",
+      "geography": "single",
+      "country_code": "AT",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported"
+  }
 }

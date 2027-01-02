@@ -1,0 +1,111 @@
+{
+  "NAME": "NJMU GSA project Guangzhou lung cancer study",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "case-control study",
+  "SAMPLE SIZE": "~8k array",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/31326317/",
+  "DESCRIPTION": "NJMU GSA project Guangzhou lung cancer study. Discovery analysis, 3,944 cases and 4,065 controls.",
+  "PARTICIPANTS": "NJMU GSA project Guangzhou lung cancer study. Discovery analysis, 3,944 cases and 4,065 controls.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Dai J, Lv J, Zhu M, et al. Identification of risk loci and a polygenic risk score for lung cancer: a large-scale prospective cohort study in Chinese populations. Lancet Respir Med (2019). doi:10.1016/S2213-2600(19)30144-4. PMID 31326317",
+  "TAGS": [
+    "Biobank / cohort",
+    "Case-control study",
+    "Genotyping array",
+    "GWAS"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "Identification of risk loci and a polygenic risk score for lung cancer: a large-scale prospective cohort study in Chinese populations.",
+        "authors_short": "Dai J, Lv J, Zhu M, et al",
+        "journal": "Lancet Respir Med",
+        "pmid": "31326317",
+        "doi": "10.1016/S2213-2600(19)30144-4",
+        "pmcid": "PMC7015703",
+        "id": "pmid:31326317",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31326317/",
+        "year": 2019,
+        "citation": "Dai J, Lv J, Zhu M, et al. Identification of risk loci and a polygenic risk score for lung cancer: a large-scale prospective cohort study in Chinese populations. Lancet Respir Med (2019). doi:10.1016/S2213-2600(19)30144-4. PMID 31326317"
+      },
+      {
+        "id": "url:lung2019methods",
+        "title": "Dai et al. NJMU GSA project. Study design and subjects",
+        "url": "https://ora.ox.ac.uk/objects/uuid%3A83870001-01df-4213-b488-59c7f0ecf032/files/mec11d224c8fa8152216a758a884ca7f8#page=8",
+        "type": "report",
+        "citation": "Dai et al. NJMU GSA project. Study design and subjects. https://ora.ox.ac.uk/objects/uuid%3A83870001-01df-4213-b488-59c7f0ecf032/files/mec11d224c8fa8152216a758a884ca7f8#page=8"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "array",
+        "scale": {
+          "op": "~",
+          "value": 8000
+        },
+        "unit": "people",
+        "stage": "analysis",
+        "scope": "NJMU GSA project Guangzhou lung cancer study. Discovery analysis, 3,944 cases and 4,065 controls.",
+        "source": "https://ora.ox.ac.uk/objects/uuid%3A83870001-01df-4213-b488-59c7f0ecf032/files/mec11d224c8fa8152216a758a884ca7f8#page=8",
+        "ref": "pmid:31326317",
+        "summary_order": 1,
+        "n": 8009,
+        "relation": "="
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:31326317",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Case-control study",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "pmid:31326317"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "非小细胞肺癌 · 广州 GSA 研究",
+      "area_zh": "广东",
+      "group_zh": "专病与临床队列",
+      "method_zh": "芯片",
+      "name_status": "named",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 8,000 人",
+      "note_zh": "发现阶段 3,944 例病例、4,065 名对照。仅列当次新分型的子研究，不计入外部荟萃分析和 CKB 验证样本。",
+      "source_pmid": "31326317",
+      "evidence_location_zh": "补充材料",
+      "threshold_met": true,
+      "topic_zh": "其他肿瘤与筛查",
+      "cases": 3944,
+      "controls": 4065,
+      "family_id": "lung-gsa-2019",
+      "province_codes": [
+        "GD"
+      ]
+    }
+  }
+}

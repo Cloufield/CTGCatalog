@@ -1,0 +1,102 @@
+{
+  "NAME": "Zhejiang Metabolic Syndrome Cohort",
+  "SHORT NAME": "ZMSC",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "population cohort",
+  "SAMPLE SIZE": "~1.1k array",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/39837327/",
+  "DESCRIPTION": "Middle-aged and older community participants with Illumina ASA genotypes and serum metabolomics.",
+  "PARTICIPANTS": "Middle-aged and older community participants with Illumina ASA genotypes and serum metabolomics.",
+  "MAIN_ANCESTRY": "EAS",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Cheng C, Xu F, Pan XF, et al. Genetic mapping of serum metabolome to chronic diseases among Han Chinese. Cell Genom (2025). doi:10.1016/j.xgen.2024.100743. PMID 39837327",
+  "TAGS": [
+    "Biobank / cohort",
+    "Population cohort",
+    "Prospective cohort",
+    "Longitudinal",
+    "Metabolomics",
+    "Genotyping array",
+    "GWAS"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "Genetic mapping of serum metabolome to chronic diseases among Han Chinese.",
+        "authors_short": "Cheng C, Xu F, Pan XF, et al",
+        "journal": "Cell Genom",
+        "pmid": "39837327",
+        "doi": "10.1016/j.xgen.2024.100743",
+        "pmcid": "PMC11872534",
+        "id": "pmid:39837327",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39837327/",
+        "year": 2025,
+        "citation": "Cheng C, Xu F, Pan XF, et al. Genetic mapping of serum metabolome to chronic diseases among Han Chinese. Cell Genom (2025). doi:10.1016/j.xgen.2024.100743. PMID 39837327"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "array",
+        "scale": {
+          "op": "~",
+          "value": 1100
+        },
+        "unit": "people",
+        "stage": "analysis",
+        "scope": "Middle-aged and older community participants with Illumina ASA genotypes and serum metabolomics.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11872534/",
+        "ref": "pmid:39837327",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:39837327",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Population cohort",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "pmid:39837327"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "浙江代谢综合征队列",
+      "area_zh": "浙江",
+      "group_zh": "社区与人群",
+      "name_status": "named",
+      "follow_up_zh": "明确随访",
+      "scale_zh": "约 1,100 人",
+      "method_zh": "芯片",
+      "note_zh": "2015 年启动基线调查，此处为两种数据均可用的发现子集。",
+      "evidence_location_zh": "论文正文或表格",
+      "source_pmid": "39837327",
+      "threshold_met": true,
+      "province_codes": [
+        "ZJ"
+      ]
+    }
+  }
+}

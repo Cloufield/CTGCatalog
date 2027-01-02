@@ -1,0 +1,100 @@
+{
+  "NAME": "Jilin University Parkinson follow-up series (PMID 42971995)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "clinical series",
+  "SAMPLE SIZE": "~300 WES",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/42971995/",
+  "DESCRIPTION": "Parkinson's disease patients enrolled in 2019–2022 at the First Hospital of Jilin University.",
+  "PARTICIPANTS": "Parkinson's disease patients enrolled in 2019–2022 at the First Hospital of Jilin University.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Du X, Wang X, Shen P, et al. Clinical, neuroimaging, and longitudinal progression characteristics of GBA1-associated Parkinson's disease in a Northeast China cohort. NPJ Parkinsons Dis (2026). doi:10.1038/s41531-026-01597-0. PMID 42971995",
+  "TAGS": [
+    "Biobank / cohort",
+    "Clinical series",
+    "Longitudinal",
+    "Imaging",
+    "Study-defined sample",
+    "WES"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "Clinical, neuroimaging, and longitudinal progression characteristics of GBA1-associated Parkinson's disease in a Northeast China cohort.",
+        "authors_short": "Du X, Wang X, Shen P, et al",
+        "journal": "NPJ Parkinsons Dis",
+        "pmid": "42971995",
+        "doi": "10.1038/s41531-026-01597-0",
+        "pmcid": "PMC13728118",
+        "id": "pmid:42971995",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42971995/",
+        "year": 2026,
+        "citation": "Du X, Wang X, Shen P, et al. Clinical, neuroimaging, and longitudinal progression characteristics of GBA1-associated Parkinson's disease in a Northeast China cohort. NPJ Parkinsons Dis (2026). doi:10.1038/s41531-026-01597-0. PMID 42971995"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "WES",
+        "scale": {
+          "op": "~",
+          "value": 300
+        },
+        "unit": "people",
+        "stage": "assayed",
+        "scope": "Parkinson's disease patients enrolled in 2019–2022 at the First Hospital of Jilin University.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13728118/",
+        "ref": "pmid:42971995",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:42971995",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Clinical series",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "quantified",
+        "refs": [
+          "pmid:42971995"
+        ]
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "吉林大学第一医院帕金森病随访组",
+      "area_zh": "吉林长春",
+      "group_zh": "临床研究",
+      "name_status": "descriptive",
+      "follow_up_zh": "明确随访",
+      "scale_zh": "约 300 人",
+      "method_zh": "WES",
+      "note_zh": "2019–2022 年招募，约300人完成 WES，其中约270人完成随访。影像子集更小。",
+      "evidence_location_zh": "论文正文或表格",
+      "source_pmid": "42971995",
+      "threshold_met": true,
+      "province_codes": [
+        "JL"
+      ]
+    }
+  }
+}

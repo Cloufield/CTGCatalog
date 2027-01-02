@@ -1,0 +1,499 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CTGCatalog biobank and cohort extension v1",
+  "type": "object",
+  "required": [
+    "SECTION",
+    "NAME",
+    "TOPIC",
+    "CONTINENT",
+    "STUDY TYPE",
+    "SAMPLE SIZE",
+    "URL",
+    "PARTICIPANTS",
+    "MAIN_ANCESTRY",
+    "DESCRIPTION",
+    "CITATION",
+    "TAGS",
+    "_meta"
+  ],
+  "properties": {
+    "SECTION": {
+      "const": "Biobanks"
+    },
+    "NAME": {
+      "type": "string",
+      "minLength": 1
+    },
+    "TOPIC": {
+      "type": "string",
+      "minLength": 1
+    },
+    "CONTINENT": {
+      "type": "string",
+      "minLength": 1
+    },
+    "STUDY TYPE": {
+      "type": "string",
+      "minLength": 1
+    },
+    "SAMPLE SIZE": {
+      "type": "string",
+      "minLength": 1
+    },
+    "URL": {
+      "type": "string",
+      "minLength": 1
+    },
+    "PARTICIPANTS": {
+      "type": "string",
+      "minLength": 1
+    },
+    "MAIN_ANCESTRY": {
+      "type": "string",
+      "minLength": 1
+    },
+    "DESCRIPTION": {
+      "type": "string",
+      "minLength": 1
+    },
+    "CITATION": {
+      "type": "string",
+      "minLength": 1
+    },
+    "TAGS": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true,
+      "minItems": 2
+    },
+    "_meta": {
+      "type": "object",
+      "required": [
+        "resource",
+        "assays",
+        "references",
+        "primary_reference",
+        "citation_role",
+        "size_status",
+        "counts_checked",
+        "counts",
+        "relationships"
+      ],
+      "properties": {
+        "regional_exception": {
+          "type": "object",
+          "required": ["reviewed_on", "ref", "searches"],
+          "properties": {
+            "reviewed_on": {"type": "string", "format": "date"},
+            "ref": {"type": "string", "minLength": 1},
+            "searches": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "object",
+                "required": ["source", "query"],
+                "properties": {
+                  "source": {"type": "string", "minLength": 1},
+                  "query": {"type": "string", "minLength": 1}
+                }
+              }
+            }
+          }
+        },
+        "resource": {
+          "$ref": "#/$defs/resource"
+        },
+        "assays": {
+          "type": "object",
+          "required": [
+            "array",
+            "WES",
+            "WGS"
+          ],
+          "properties": {
+            "array": {
+              "$ref": "#/$defs/assay"
+            },
+            "WES": {
+              "$ref": "#/$defs/assay"
+            },
+            "WGS": {
+              "$ref": "#/$defs/assay"
+            }
+          },
+          "additionalProperties": false
+        },
+        "references": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/reference"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "primary_reference": {
+          "type": "string",
+          "minLength": 1
+        },
+        "citation_role": {
+          "enum": [
+            "resource",
+            "study",
+            "website"
+          ]
+        },
+        "size_status": {
+          "enum": [
+            "reported",
+            "target_only",
+            "unknown"
+          ]
+        },
+        "counts_checked": {
+          "type": "string",
+          "format": "date"
+        },
+        "counts": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/count"
+          },
+          "uniqueItems": true,
+          "minItems": 0
+        },
+        "relationships": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/relationship"
+          },
+          "uniqueItems": true,
+          "minItems": 0
+        }
+      },
+      "additionalProperties": true
+    }
+  },
+  "additionalProperties": true,
+  "$defs": {
+    "resource": {
+      "type": "object",
+      "required": [
+        "version",
+        "type",
+        "geography",
+        "country_code",
+        "access_links"
+      ],
+      "properties": {
+        "version": {
+          "const": 1
+        },
+        "type": {
+          "type": "string",
+          "minLength": 1
+        },
+        "geography": {
+          "enum": [
+            "single",
+            "multinational",
+            "unknown"
+          ]
+        },
+        "country_code": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[A-Z]{2}$"
+        },
+        "access_links": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^https?://[^\\s]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 0
+        }
+      },
+      "additionalProperties": false
+    },
+    "reference": {
+      "type": "object",
+      "required": [
+        "id",
+        "type",
+        "title",
+        "citation",
+        "url"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "enum": [
+            "article",
+            "preprint",
+            "project",
+            "report",
+            "repository",
+            "release",
+            "news"
+          ]
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "citation": {
+          "type": "string",
+          "minLength": 1
+        },
+        "url": {
+          "type": "string",
+          "pattern": "^https?://[^\\s]+$"
+        },
+        "pmid": {
+          "type": "string",
+          "pattern": "^[0-9]+$"
+        },
+        "pmcid": {
+          "type": "string",
+          "pattern": "^PMC[0-9]+$"
+        },
+        "doi": {
+          "type": "string",
+          "pattern": "^10[.][0-9]+/.+"
+        },
+        "year": {
+          "type": "integer"
+        },
+        "journal": {
+          "type": "string",
+          "minLength": 1
+        },
+        "volume": {
+          "type": "string",
+          "minLength": 1
+        },
+        "issue": {
+          "type": "string",
+          "minLength": 1
+        },
+        "pages": {
+          "type": "string",
+          "minLength": 1
+        },
+        "authors_short": {
+          "type": "string",
+          "minLength": 1
+        },
+        "accessed": {
+          "type": "string",
+          "format": "date"
+        }
+      },
+      "additionalProperties": false
+    },
+    "scale": {
+      "type": "object",
+      "required": [
+        "op",
+        "value"
+      ],
+      "properties": {
+        "op": {
+          "enum": [
+            "~",
+            ">",
+            ">=",
+            "range"
+          ]
+        },
+        "value": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "upper": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "additionalProperties": false,
+      "if": {
+        "properties": {
+          "op": {
+            "const": "range"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "upper"
+        ]
+      },
+      "else": {
+        "not": {
+          "required": [
+            "upper"
+          ]
+        }
+      }
+    },
+    "count": {
+      "type": "object",
+      "required": [
+        "metric",
+        "unit",
+        "stage",
+        "scope",
+        "scale",
+        "source",
+        "ref"
+      ],
+      "properties": {
+        "metric": {
+          "type": "string",
+          "minLength": 1
+        },
+        "unit": {
+          "enum": [
+            "people",
+            "samples",
+            "specimens",
+            "genomes",
+            "sequences",
+            "trios",
+            "mother_child_pairs"
+          ]
+        },
+        "stage": {
+          "enum": [
+            "target",
+            "enrolled",
+            "consented",
+            "baseline",
+            "cohort",
+            "inventory",
+            "assayed",
+            "after_qc",
+            "available",
+            "release",
+            "analysis",
+            "imputed",
+            "reference_panel"
+          ]
+        },
+        "scope": {
+          "type": "string",
+          "minLength": 1
+        },
+        "scale": {
+          "$ref": "#/$defs/scale"
+        },
+        "source": {
+          "type": "string",
+          "pattern": "^https?://[^\\s]+$"
+        },
+        "ref": {
+          "type": "string",
+          "minLength": 1
+        },
+        "n": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "relation": {
+          "enum": [
+            "=",
+            "~",
+            ">",
+            ">="
+          ]
+        },
+        "summary_order": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "as_of": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false,
+      "dependentRequired": {
+        "relation": [
+          "n"
+        ],
+        "n": [
+          "relation"
+        ]
+      }
+    },
+    "assay": {
+      "type": "object",
+      "required": [
+        "status",
+        "refs"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "quantified",
+            "reported",
+            "planned",
+            "combined",
+            "unknown"
+          ]
+        },
+        "refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true,
+          "minItems": 0
+        }
+      },
+      "additionalProperties": false
+    },
+    "relationship": {
+      "type": "object",
+      "required": [
+        "target",
+        "relation",
+        "ref"
+      ],
+      "properties": {
+        "target": {
+          "type": "string",
+          "minLength": 1
+        },
+        "relation": {
+          "enum": [
+            "includes",
+            "contributes_to",
+            "collection_at",
+            "stores_collection",
+            "earlier_phase",
+            "later_phase",
+            "shared_subset",
+            "check_overlap"
+          ]
+        },
+        "ref": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

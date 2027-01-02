@@ -1,0 +1,102 @@
+{
+  "NAME": "Three-centre pediatric nephrotic syndrome study (PMID 36157477)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "disease cohort",
+  "SAMPLE SIZE": "~640 WES",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/36157477/",
+  "DESCRIPTION": "Children recruited at hospitals in Chongqing, Shenzhen and Chengdu from 2010 to 2020.",
+  "PARTICIPANTS": "Children recruited at hospitals in Chongqing, Shenzhen and Chengdu from 2010 to 2020.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Jiao J, Wang L, Ni F, et al. Whole-exome sequencing of a multicenter cohort identifies genetic changes associated with clinical phenotypes in pediatric nephrotic syndrome. Genes Dis (2022). doi:10.1016/j.gendis.2022.03.023. PMID 36157477",
+  "TAGS": [
+    "Biobank / cohort",
+    "Disease cohort",
+    "WES",
+    "Study-defined sample"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "pmid": "36157477",
+        "pmcid": "PMC9485284",
+        "title": "Whole-exome sequencing of a multicenter cohort identifies genetic changes associated with clinical phenotypes in pediatric nephrotic syndrome.",
+        "authors_short": "Jiao J, Wang L, Ni F, et al",
+        "journal": "Genes Dis",
+        "doi": "10.1016/j.gendis.2022.03.023",
+        "id": "pmid:36157477",
+        "year": 2022,
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36157477/",
+        "citation": "Jiao J, Wang L, Ni F, et al. Whole-exome sequencing of a multicenter cohort identifies genetic changes associated with clinical phenotypes in pediatric nephrotic syndrome. Genes Dis (2022). doi:10.1016/j.gendis.2022.03.023. PMID 36157477"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "WES",
+        "unit": "people",
+        "stage": "analysis",
+        "n": 637,
+        "relation": "=",
+        "scale": {
+          "op": "~",
+          "value": 640
+        },
+        "scope": "Children recruited at hospitals in Chongqing, Shenzhen and Chengdu from 2010 to 2020.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9485284/",
+        "ref": "pmid:36157477",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:36157477",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Disease cohort",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "quantified",
+        "refs": [
+          "pmid:36157477"
+        ]
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "三中心儿童肾病综合征外显子研究",
+      "area_zh": "重庆、广东深圳、四川成都",
+      "group_zh": "专病与临床队列",
+      "method_zh": "WES",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 640 人",
+      "note_zh": "重庆医科大学附属儿童医院、深圳市儿童医院与成都市妇女儿童中心医院共 637 名患儿。",
+      "evidence_location_zh": "论文方法",
+      "threshold_met": true,
+      "source_pmid": "36157477",
+      "province_codes": [
+        "CQ",
+        "GD",
+        "SC"
+      ]
+    }
+  }
+}

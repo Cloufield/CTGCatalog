@@ -1,0 +1,117 @@
+{
+  "NAME": "Xi’an area osteoporotic hip fracture GWAS (PMID 20072603)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "case-control study",
+  "SAMPLE SIZE": "~700 array",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/20072603/",
+  "DESCRIPTION": "Older adults living in and around Xi’an in a hip fracture GWAS, including cases from Xi’an Jiaotong University affiliated hospitals and clinics and matched controls.",
+  "PARTICIPANTS": "Older adults living in and around Xi’an in a hip fracture GWAS, including cases from Xi’an Jiaotong University affiliated hospitals and clinics and matched controls.",
+  "MAIN_ANCESTRY": "EAS",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Guo Y, Tan LJ, Lei SF, et al. Genome-wide association study identifies ALDH7A1 as a novel susceptibility gene for osteoporosis. PLoS Genet (2010). doi:10.1371/journal.pgen.1000806. PMID 20072603",
+  "TAGS": [
+    "Biobank / cohort",
+    "Case-control study",
+    "Study-defined sample",
+    "Genotyping array",
+    "GWAS"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "Genome-wide association study identifies ALDH7A1 as a novel susceptibility gene for osteoporosis.",
+        "authors_short": "Guo Y, Tan LJ, Lei SF, et al",
+        "journal": "PLoS Genet",
+        "pmid": "20072603",
+        "doi": "10.1371/journal.pgen.1000806",
+        "pmcid": "PMC2794362",
+        "id": "pmid:20072603",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/20072603/",
+        "year": 2010,
+        "citation": "Guo Y, Tan LJ, Lei SF, et al. Genome-wide association study identifies ALDH7A1 as a novel susceptibility gene for osteoporosis. PLoS Genet (2010). doi:10.1371/journal.pgen.1000806. PMID 20072603"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "array",
+        "scale": {
+          "op": "~",
+          "value": 700
+        },
+        "unit": "people",
+        "stage": "assayed",
+        "scope": "Older adults living in and around Xi’an in a hip fracture GWAS, including cases from Xi’an Jiaotong University affiliated hospitals and clinics and matched controls.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2794362/",
+        "ref": "pmid:20072603",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:20072603",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Case-control study",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [
+      {
+        "target": "biobanks/asia/cn-study-19030899",
+        "relation": "check_overlap",
+        "ref": "pmid:20072603"
+      },
+      {
+        "target": "biobanks/asia/cn-study-22087292",
+        "relation": "check_overlap",
+        "ref": "pmid:20072603"
+      }
+    ],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "pmid:20072603"
+        ]
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "西安及周边骨质疏松性髋部骨折研究",
+      "area_zh": "陕西西安及周边 · 西安交大附属医院等",
+      "group_zh": "专病与临床队列",
+      "method_zh": "芯片",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 700 人",
+      "note_zh": "骨折病例与对照各 350 名，均做 Affymetrix 500K 分型。未计入外地验证组。",
+      "source_pmid": "20072603",
+      "evidence_location_zh": "论文方法",
+      "xian_scope": "local",
+      "xian_minimum_confirmed": true,
+      "threshold_met": true,
+      "northwest_involved": true,
+      "province_codes": [
+        "SN"
+      ]
+    },
+    "overlap_check": [
+      "biobanks/asia/cn-study-19030899",
+      "biobanks/asia/cn-study-22087292"
+    ]
+  }
+}

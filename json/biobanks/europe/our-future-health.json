@@ -4,9 +4,9 @@
   "SECTION": "Biobanks",
   "TOPIC": "EUROPE",
   "CONTINENT": "EUROPE",
-  "SAMPLE SIZE": "~1.4M full participants (target 5M)",
-  "URL": "https://ourfuturehealth.org.uk/ https://research.ourfuturehealth.org.uk/",
-  "DESCRIPTION": "UK-wide prospective cohort that opened recruitment in October 2022, aiming for 5 million adults aged 18 and over. As of June 2025, 2.46 million people had consented and 1.42 million were full participants with questionnaire data and a usable blood sample. Participants are genotyped on a custom Illumina Infinium array of about 700,000 variants (Excalibur), and genetic data for more than 650,000 participants are available. Data are linked to NHS health records. Over 600,000 participants are aged 18–40, a group under-represented in earlier biobanks. Proteomics, whole-genome sequencing and methylation are planned. Approved researchers access data in a trusted research environment.",
+  "SAMPLE SIZE": "~2M baseline respondents / ~800k array",
+  "URL": "https://ourfuturehealth.org.uk/",
+  "DESCRIPTION": "UK research cohort combining questionnaires, health measures and linked records. The genomic subset has both array and imputed data.",
   "PMID": 41092131,
   "MAIN_ANCESTRY": "EUR,SAS,AFR",
   "PARTICIPANTS": "UK adults aged 18+ (national volunteer cohort)",
@@ -22,9 +22,126 @@
   "ABSTRACT": "",
   "DOI": "10.1093/ije/dyaf171",
   "PMC ID": "PMC12527338",
-  "CITATION": "Cook MB, Adams N, Adjetey A, Arathimos R, ...&, Ali R. (2025) Cohort Profile: Our Future Health. Int J Epidemiol, 54 (6) . doi:10.1093/ije/dyaf171. PMID 41092131",
+  "CITATION": "Cook MB, Adams N, Adjetey A, et al. Cohort Profile: Our Future Health. Int J Epidemiol (2025). doi:10.1093/ije/dyaf171. PMID 41092131",
   "FIRST_AUTHOR": "Cook MB",
+  "DATA ACCESS": "https://research.ourfuturehealth.org.uk/data-and-cohort/",
+  "LAST_REVIEWED": "2027-01",
+  "STUDY TYPE": "population cohort",
+  "TAGS": [
+    "Biobank / cohort",
+    "Population cohort",
+    "Genotyping array"
+  ],
   "_meta": {
-    "source_sheet": "Biobanks"
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "baseline",
+        "n": 2256064,
+        "relation": "=",
+        "scope": "Baseline questionnaire respondents",
+        "source": "https://research.ourfuturehealth.org.uk/data-and-cohort/",
+        "ref": "url:2f15d6a783054d4e",
+        "unit": "people",
+        "stage": "baseline",
+        "scale": {
+          "op": "~",
+          "value": 2000000
+        },
+        "summary_order": 1
+      },
+      {
+        "metric": "array",
+        "n": 753861,
+        "relation": "=",
+        "scope": "Participants with both array and imputed data",
+        "source": "https://research.ourfuturehealth.org.uk/data-and-cohort/",
+        "ref": "url:2f15d6a783054d4e",
+        "unit": "people",
+        "stage": "inventory",
+        "scale": {
+          "op": "~",
+          "value": 800000
+        },
+        "summary_order": 2
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "pmid:41092131",
+        "type": "article",
+        "title": "Cohort Profile: Our Future Health.",
+        "citation": "Cook MB, Adams N, Adjetey A, et al. Cohort Profile: Our Future Health. Int J Epidemiol (2025). doi:10.1093/ije/dyaf171. PMID 41092131",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41092131/",
+        "year": 2025,
+        "authors_short": "Cook MB, Adams N, Adjetey A, et al",
+        "pmid": "41092131",
+        "pmcid": "PMC12527338",
+        "journal": "Int J Epidemiol",
+        "volume": "54",
+        "issue": "6",
+        "pages": "dyaf171",
+        "doi": "10.1093/ije/dyaf171"
+      },
+      {
+        "id": "pmid:42722883",
+        "type": "article",
+        "title": "Phenomic profiles and disease patterns of 1.9 million participants from Our Future Health.",
+        "citation": "Straub VJ, Benonisdottir S, Bentivoglio GS, et al. Phenomic profiles and disease patterns of 1.9 million participants from Our Future Health. Nat Med (2026). doi:10.1038/s41591-026-04602-4. PMID 42722883",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42722883/",
+        "year": 2026,
+        "authors_short": "Straub VJ, Benonisdottir S, Bentivoglio GS, et al",
+        "pmid": "42722883",
+        "pmcid": "PMC13668653",
+        "journal": "Nat Med",
+        "volume": "32",
+        "issue": "10",
+        "pages": "3899-3910",
+        "doi": "10.1038/s41591-026-04602-4"
+      },
+      {
+        "id": "url:2f15d6a783054d4e",
+        "type": "project",
+        "url": "https://research.ourfuturehealth.org.uk/data-and-cohort/",
+        "title": "Our Future Health. Data and cohort",
+        "accessed": "2027-01-02",
+        "citation": "Our Future Health. Data and cohort. https://research.ourfuturehealth.org.uk/data-and-cohort/ (accessed 2027-01-02)."
+      }
+    ],
+    "primary_reference": "pmid:41092131",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Population cohort",
+      "geography": "single",
+      "country_code": "GB",
+      "access_links": [
+        "https://research.ourfuturehealth.org.uk/data-and-cohort/"
+      ]
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "url:2f15d6a783054d4e"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "correction_links": {
+      "pmid:42722883": [
+        "https://pubmed.ncbi.nlm.nih.gov/42934329/"
+      ]
+    }
   }
 }

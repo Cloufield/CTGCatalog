@@ -4,14 +4,126 @@
   "SECTION": "Biobanks",
   "TOPIC": "ASIA",
   "CONTINENT": "ASIA",
-  "SAMPLE SIZE": "~10k",
+  "SAMPLE SIZE": "~10k WGS",
   "NOTE": "Shanghai Jiao Tong University",
   "MANUAL_CITATION": "Cao, Y., Li, L., Xu, M., Feng, Z., Sun, X., Lu, J., ... & Wang, W. (2020). The ChinaMAP analytics of deep whole genome sequences in 10,588 individuals. Cell research, 30(9), 717-731.",
   "URL": "http://www.mbiobank.com/",
-  "DESCRIPTION": "The ChinaMAP is based on three large-scale cohorts: The China Noncommunicable Disease Surveillance 2010, a nationally representative study with 150,000 participants; the Risk Evaluation of cAncers in Chinese diabeTic Individuals: a lONgitudinal (REACTION) study with 250,000 participants15 and the Community-based Cardiovascular Risk During Urbanization in Shanghai with 50,000 participants.",
-  "_meta": {
-    "source_sheet": "Biobanks"
-  },
+  "DESCRIPTION": "ChinaMAP combines deep whole-genome sequencing with metabolic phenotypes across Chinese populations.",
   "MAIN_ANCESTRY": "EAS",
-  "PARTICIPANTS": "Chinese adults (metabolic disease cohort)"
+  "PARTICIPANTS": "Chinese adults (metabolic disease cohort)",
+  "LAST_REVIEWED": "2027-01",
+  "STUDY TYPE": "cohort consortium",
+  "CITATION": "Cao Y, Li L, Xu M, et al. The ChinaMAP analytics of deep whole genome sequences in 10,588 individuals. Cell Res (2020). doi:10.1038/s41422-020-0322-9. PMID 32355288",
+  "TAGS": [
+    "Biobank / cohort",
+    "Cohort consortium",
+    "WGS"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "WGS",
+        "n": 10588,
+        "relation": "=",
+        "scope": "2020 ChinaMAP analysis",
+        "source": "https://www.nature.com/articles/s41422-020-0322-9",
+        "ref": "pmid:32355288",
+        "unit": "people",
+        "stage": "analysis",
+        "scale": {
+          "op": "~",
+          "value": 10000
+        },
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "pmid:32355288",
+        "type": "article",
+        "title": "The ChinaMAP analytics of deep whole genome sequences in 10,588 individuals.",
+        "citation": "Cao Y, Li L, Xu M, et al. The ChinaMAP analytics of deep whole genome sequences in 10,588 individuals. Cell Res (2020). doi:10.1038/s41422-020-0322-9. PMID 32355288",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32355288/",
+        "year": 2020,
+        "authors_short": "Cao Y, Li L, Xu M, et al",
+        "pmid": "32355288",
+        "pmcid": "PMC7609296",
+        "journal": "Cell Res",
+        "volume": "30",
+        "issue": "9",
+        "pages": "717-731",
+        "doi": "10.1038/s41422-020-0322-9"
+      }
+    ],
+    "primary_reference": "pmid:32355288",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Cohort consortium",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "quantified",
+        "refs": [
+          "pmid:32355288"
+        ]
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "中国代谢解析计划",
+      "area_zh": "甘肃、陕西、北京、天津、河南、河北、山东、辽宁、吉林、黑龙江、山西、江苏、浙江、上海、安徽、湖北、福建、贵州、四川、重庆、湖南、云南、江西、广东、广西",
+      "group_zh": "社区与人群",
+      "method_zh": "WGS",
+      "scale_zh": "约 1 万人",
+      "note_zh": "只计基因组分析中的受试者。研究覆盖 27 个省级地区。地图只标记图 4 相关正文逐一列明的 25 个汉族样本来源地区。人数为项目合计。",
+      "source_pmid": "32355288",
+      "name_status": "named",
+      "follow_up_zh": "未标明随访",
+      "evidence_location_zh": "论文正文",
+      "threshold_met": true,
+      "also_global": true,
+      "province_codes": [
+        "GS",
+        "SN",
+        "BJ",
+        "TJ",
+        "HA",
+        "HE",
+        "SD",
+        "LN",
+        "JL",
+        "HL",
+        "SX",
+        "JS",
+        "ZJ",
+        "SH",
+        "AH",
+        "HB",
+        "FJ",
+        "GZ",
+        "SC",
+        "CQ",
+        "HN",
+        "YN",
+        "JX",
+        "GD",
+        "GX"
+      ]
+    }
+  }
 }

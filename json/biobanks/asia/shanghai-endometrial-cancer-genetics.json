@@ -1,0 +1,111 @@
+{
+  "NAME": "Shanghai Endometrial Cancer Genetics Study",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "case-control study",
+  "SAMPLE SIZE": "~3.5k array",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/22426144/",
+  "DESCRIPTION": "First-stage Shanghai study of 832 endometrial cancer cases and 2,682 controls. Replication cohorts are excluded.",
+  "PARTICIPANTS": "First-stage Shanghai study of 832 endometrial cancer cases and 2,682 controls. Replication cohorts are excluded.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Long J, Zheng W, Xiang YB, et al. Genome-wide association study identifies a possible susceptibility locus for endometrial cancer. Cancer Epidemiol Biomarkers Prev (2012). doi:10.1158/1055-9965.EPI-11-1160. PMID 22426144",
+  "TAGS": [
+    "Biobank / cohort",
+    "Case-control study",
+    "Genotyping array",
+    "GWAS"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "pmid": "22426144",
+        "pmcid": "PMC3372671",
+        "title": "Genome-wide association study identifies a possible susceptibility locus for endometrial cancer.",
+        "authors_short": "Long J, Zheng W, Xiang YB, et al",
+        "journal": "Cancer Epidemiol Biomarkers Prev",
+        "doi": "10.1158/1055-9965.EPI-11-1160",
+        "id": "pmid:22426144",
+        "year": 2012,
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/22426144/",
+        "citation": "Long J, Zheng W, Xiang YB, et al. Genome-wide association study identifies a possible susceptibility locus for endometrial cancer. Cancer Epidemiol Biomarkers Prev (2012). doi:10.1158/1055-9965.EPI-11-1160. PMID 22426144"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "array",
+        "unit": "people",
+        "stage": "analysis",
+        "n": 3514,
+        "relation": "=",
+        "scale": {
+          "op": "~",
+          "value": 3500
+        },
+        "scope": "First-stage Shanghai study of 832 endometrial cancer cases and 2,682 controls. Replication cohorts are excluded.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3372671/",
+        "ref": "pmid:22426144",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:22426144",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Case-control study",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [
+      {
+        "target": "biobanks/asia/shanghai-womens-health-study",
+        "ref": "pmid:22426144",
+        "relation": "check_overlap"
+      }
+    ],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "pmid:22426144"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "上海子宫内膜癌遗传研究",
+      "area_zh": "上海",
+      "group_zh": "专病与临床队列",
+      "method_zh": "芯片",
+      "name_status": "named",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 3,500 人",
+      "note_zh": "上海发现阶段 832 例病例、2,682 名对照。对照来自上海乳腺癌研究和上海女性健康研究，不能相加。",
+      "evidence_location_zh": "论文方法",
+      "threshold_met": true,
+      "source_pmid": "22426144",
+      "province_codes": [
+        "SH"
+      ],
+      "cases": 832,
+      "controls": 2682
+    },
+    "overlap_check": [
+      "biobanks/asia/shanghai-womens-health-study"
+    ]
+  }
+}

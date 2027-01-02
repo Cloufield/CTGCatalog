@@ -1,0 +1,98 @@
+{
+  "NAME": "Fuwai transplant cardiomyopathy series (PMID 37461109)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "clinical series",
+  "SAMPLE SIZE": "~210 WES",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/37461109/",
+  "DESCRIPTION": "Unrelated patients with dilated cardiomyopathy who received heart transplants at Fuwai Hospital, June 2004 to June 2017.",
+  "PARTICIPANTS": "Unrelated patients with dilated cardiomyopathy who received heart transplants at Fuwai Hospital, June 2004 to June 2017.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Lian H, Song S, Chen W, et al. Genetic characterization of dilated cardiomyopathy patients undergoing heart transplantation in the Chinese population by whole-exome sequencing. J Transl Med (2023). doi:10.1186/s12967-023-04282-5. PMID 37461109",
+  "TAGS": [
+    "Biobank / cohort",
+    "Clinical series",
+    "Study-defined sample",
+    "WES"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "Genetic characterization of dilated cardiomyopathy patients undergoing heart transplantation in the Chinese population by whole-exome sequencing.",
+        "authors_short": "Lian H, Song S, Chen W, et al",
+        "journal": "J Transl Med",
+        "pmid": "37461109",
+        "doi": "10.1186/s12967-023-04282-5",
+        "pmcid": "PMC10351148",
+        "id": "pmid:37461109",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37461109/",
+        "year": 2023,
+        "citation": "Lian H, Song S, Chen W, et al. Genetic characterization of dilated cardiomyopathy patients undergoing heart transplantation in the Chinese population by whole-exome sequencing. J Transl Med (2023). doi:10.1186/s12967-023-04282-5. PMID 37461109"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "WES",
+        "scale": {
+          "op": "~",
+          "value": 210
+        },
+        "unit": "people",
+        "stage": "assayed",
+        "scope": "Unrelated patients with dilated cardiomyopathy who received heart transplants at Fuwai Hospital, June 2004 to June 2017.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10351148/",
+        "ref": "pmid:37461109",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:37461109",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Clinical series",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "quantified",
+        "refs": [
+          "pmid:37461109"
+        ]
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "阜外扩张型心肌病心脏移植病例组",
+      "area_zh": "北京阜外医院",
+      "group_zh": "临床研究",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 210 人",
+      "method_zh": "WES",
+      "note_zh": "心脏移植者的临床遗传研究，所有纳入患者做 WES。",
+      "evidence_location_zh": "论文摘要",
+      "source_pmid": "37461109",
+      "threshold_met": true,
+      "province_codes": [
+        "BJ"
+      ]
+    }
+  }
+}

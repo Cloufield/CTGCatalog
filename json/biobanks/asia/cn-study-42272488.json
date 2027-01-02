@@ -1,0 +1,102 @@
+{
+  "NAME": "Gansu and Qinghai language contact study (PMID 42272488)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "genomic reference resource",
+  "SAMPLE SIZE": "~140 array",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/42272488/",
+  "DESCRIPTION": "New genotypes from four areas in Gansu and Qinghai. Of 153 participants, 135 passed quality control.",
+  "PARTICIPANTS": "New genotypes from four areas in Gansu and Qinghai. Of 153 participants, 135 passed quality control.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Chen H, Huang H, Zhao B, et al. Genetic and linguistic landscapes of Gansu-Qinghai populations. Fundam Res (2026). doi:10.1016/j.fmre.2026.04.001. PMID 42272488",
+  "TAGS": [
+    "Biobank / cohort",
+    "Genomic reference resource",
+    "Genotyping array",
+    "Study-defined sample",
+    "Population genetics"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "pmid": "42272488",
+        "pmcid": "PMC13247448",
+        "title": "Genetic and linguistic landscapes of Gansu-Qinghai populations.",
+        "authors_short": "Chen H, Huang H, Zhao B, et al",
+        "journal": "Fundam Res",
+        "doi": "10.1016/j.fmre.2026.04.001",
+        "id": "pmid:42272488",
+        "year": 2026,
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42272488/",
+        "citation": "Chen H, Huang H, Zhao B, et al. Genetic and linguistic landscapes of Gansu-Qinghai populations. Fundam Res (2026). doi:10.1016/j.fmre.2026.04.001. PMID 42272488"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "array",
+        "unit": "people",
+        "stage": "analysis",
+        "n": 135,
+        "relation": "=",
+        "scale": {
+          "op": "~",
+          "value": 140
+        },
+        "scope": "New genotypes from four areas in Gansu and Qinghai. Of 153 participants, 135 passed quality control.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13247448/",
+        "ref": "pmid:42272488",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:42272488",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Genomic reference resource",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "pmid:42272488"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "甘青四地语言与群体遗传研究",
+      "area_zh": "甘肃临夏、夏河及青海甘沟、五屯",
+      "group_zh": "群体参考",
+      "method_zh": "芯片",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 140 人",
+      "note_zh": "四地合计新增 153 人，使用微基因 V3 芯片。质控后合计 135 人，未计入公共参考样本。",
+      "evidence_location_zh": "论文方法",
+      "threshold_met": true,
+      "source_pmid": "42272488",
+      "province_codes": [
+        "GS",
+        "QH"
+      ]
+    }
+  }
+}

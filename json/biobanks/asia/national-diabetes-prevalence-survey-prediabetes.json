@@ -1,0 +1,95 @@
+{
+  "NAME": "National Diabetes Prevalence Survey prediabetes subset",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "population cohort",
+  "SAMPLE SIZE": "~450 array",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/38371897/",
+  "DESCRIPTION": "Adults of Southern Han ancestry with prediabetes from the 2017 National Diabetes Prevalence Survey, genotyped with a Precision Medicine Diversity Array.",
+  "PARTICIPANTS": "Adults of Southern Han ancestry with prediabetes from the 2017 National Diabetes Prevalence Survey, genotyped with a Precision Medicine Diversity Array.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Gao Z, Pu C, Lin L, et al. Genome-wide association study of blood lipid levels in Southern Han Chinese adults with prediabetes. Front Endocrinol (Lausanne) (2023). doi:10.3389/fendo.2023.1334893. PMID 38371897",
+  "TAGS": [
+    "Biobank / cohort",
+    "Population cohort",
+    "Genotyping array",
+    "GWAS"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "Genome-wide association study of blood lipid levels in Southern Han Chinese adults with prediabetes.",
+        "authors_short": "Gao Z, Pu C, Lin L, et al",
+        "journal": "Front Endocrinol (Lausanne)",
+        "pmid": "38371897",
+        "doi": "10.3389/fendo.2023.1334893",
+        "pmcid": "PMC10869499",
+        "id": "pmid:38371897",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38371897/",
+        "year": 2023,
+        "citation": "Gao Z, Pu C, Lin L, et al. Genome-wide association study of blood lipid levels in Southern Han Chinese adults with prediabetes. Front Endocrinol (Lausanne) (2023). doi:10.3389/fendo.2023.1334893. PMID 38371897"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "array",
+        "scale": {
+          "op": "~",
+          "value": 450
+        },
+        "unit": "people",
+        "stage": "analysis",
+        "scope": "Adults of Southern Han ancestry with prediabetes from the 2017 National Diabetes Prevalence Survey, genotyped with a Precision Medicine Diversity Array.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10869499/",
+        "ref": "pmid:38371897",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:38371897",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Population cohort",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "pmid:38371897"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "全国糖尿病患病率调查南方糖尿病前期人群",
+      "area_zh": "中国南方",
+      "group_zh": "社区与人群",
+      "method_zh": "芯片",
+      "name_status": "named",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 450 人",
+      "note_zh": "2017 年调查中的约 450 名糖尿病前期成人做芯片分型，用于血脂研究。地点仅按论文人群范围标注。",
+      "source_pmid": "38371897",
+      "evidence_location_zh": "论文方法",
+      "threshold_met": true
+    }
+  }
+}

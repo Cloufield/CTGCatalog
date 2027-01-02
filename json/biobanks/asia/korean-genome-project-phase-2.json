@@ -4,14 +4,93 @@
   "SECTION": "Biobanks",
   "TOPIC": "ASIA",
   "CONTINENT": "ASIA",
-  "SAMPLE SIZE": "~4K",
+  "SAMPLE SIZE": "~4k WGS",
   "NOTE": "Second phase of Korean Genome Project",
   "MANUAL_CITATION": "Jeon, S., Choi, H., Jeon, Y., Choi, W. H., Choi, H., An, K., ... & Bhak, J. (2024). Korea4K: whole genome sequences of 4,157 Koreans with 107 phenotypes derived from extensive health check-ups. GigaScience, 13, giae014.",
   "URL": "http://koreangenome.org/Korea4K_Genomes",
   "DESCRIPTION": "Korea4K is the second phase data release of the Korean Genome Project (KGP).",
-  "_meta": {
-    "source_sheet": "Biobanks"
-  },
   "MAIN_ANCESTRY": "EAS",
-  "PARTICIPANTS": "Korean individuals (Korea4K reference)"
+  "PARTICIPANTS": "Korean individuals (Korea4K reference)",
+  "LAST_REVIEWED": "2027-01",
+  "STUDY TYPE": "reference resource",
+  "CITATION": "Jeon S, Choi H, Jeon Y, et al. Korea4K: whole genome sequences of 4,157 Koreans with 107 phenotypes derived from extensive health check-ups. Gigascience (2024). doi:10.1093/gigascience/giae014. PMID 38626723",
+  "TAGS": [
+    "Biobank / cohort",
+    "Genomic reference resource",
+    "WGS"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "WGS",
+        "n": 4157,
+        "relation": "=",
+        "scope": "Korea4K release",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/38626723/",
+        "ref": "pmid:38626723",
+        "unit": "people",
+        "stage": "analysis",
+        "scale": {
+          "op": "~",
+          "value": 4000
+        },
+        "summary_order": 1
+      }
+    ],
+    "overlap_check": [
+      "biobanks/asia/korean-genome-project-phase-1"
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "pmid:38626723",
+        "type": "article",
+        "title": "Korea4K: whole genome sequences of 4,157 Koreans with 107 phenotypes derived from extensive health check-ups.",
+        "citation": "Jeon S, Choi H, Jeon Y, et al. Korea4K: whole genome sequences of 4,157 Koreans with 107 phenotypes derived from extensive health check-ups. Gigascience (2024). doi:10.1093/gigascience/giae014. PMID 38626723",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38626723/",
+        "year": 2024,
+        "authors_short": "Jeon S, Choi H, Jeon Y, et al",
+        "pmid": "38626723",
+        "pmcid": "PMC11020240",
+        "journal": "Gigascience",
+        "volume": "13",
+        "pages": "giae014",
+        "doi": "10.1093/gigascience/giae014"
+      }
+    ],
+    "primary_reference": "pmid:38626723",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Genomic reference resource",
+      "geography": "single",
+      "country_code": "KR",
+      "access_links": []
+    },
+    "relationships": [
+      {
+        "target": "biobanks/asia/korean-genome-project-phase-1",
+        "relation": "later_phase",
+        "ref": "pmid:38626723"
+      }
+    ],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "quantified",
+        "refs": [
+          "pmid:38626723"
+        ]
+      }
+    },
+    "size_status": "reported"
+  }
 }

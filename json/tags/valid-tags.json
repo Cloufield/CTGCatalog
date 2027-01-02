@@ -259,6 +259,98 @@
     {
       "tag": "WGS",
       "description": "Whole-genome sequencing data or WGS-first analyses."
+    },
+    {
+      "tag": "Biobank infrastructure",
+      "description": "Biobank network, specimen repository or shared data platform."
+    },
+    {
+      "tag": "Birth cohort",
+      "description": "Study following pregnancies, births or offspring."
+    },
+    {
+      "tag": "Case-cohort study",
+      "description": "Cases and a sampled subcohort from a parent cohort."
+    },
+    {
+      "tag": "Case-control study",
+      "description": "Sampling based on case or control status."
+    },
+    {
+      "tag": "Clinical trial",
+      "description": "Resource includes a clinical trial component."
+    },
+    {
+      "tag": "Cohort consortium",
+      "description": "Collaboration pooling data or contributors across cohorts."
+    },
+    {
+      "tag": "Disease cohort",
+      "description": "Cohort recruited around a particular disease or condition."
+    },
+    {
+      "tag": "Donor cohort",
+      "description": "Cohort recruited through blood donation."
+    },
+    {
+      "tag": "Genome programme",
+      "description": "Coordinated genome sequencing programme, including programmes in progress."
+    },
+    {
+      "tag": "Genomic biobank",
+      "description": "Biobank organized around genomic variation and linked phenotypes."
+    },
+    {
+      "tag": "Genomic reference resource",
+      "description": "Population genome dataset, variant catalogue or reference panel."
+    },
+    {
+      "tag": "Genotyping array",
+      "description": "Genome-wide array genotype data documented for at least a subset."
+    },
+    {
+      "tag": "Health system biobank",
+      "description": "Health system recruitment or linkage to clinical records."
+    },
+    {
+      "tag": "Long-read sequencing",
+      "description": "Long-read sequencing data documented for at least a subset."
+    },
+    {
+      "tag": "Population biobank",
+      "description": "Population-scale biobank or population sampling resource."
+    },
+    {
+      "tag": "Population cohort",
+      "description": "Cohort recruited from a community or general population."
+    },
+    {
+      "tag": "Prospective cohort",
+      "description": "Cohort assembled for prospective follow-up."
+    },
+    {
+      "tag": "Registry-linked biobank",
+      "description": "Biobank collaboration linked to population or health registries."
+    },
+    {
+      "tag": "Study-defined sample",
+      "description": "Descriptive catalog title for a sample reported in a study, with no distinct cohort name confirmed."
+    },
+    {
+      "tag": "Twin study",
+      "description": "Twins recruited as a study population."
+    },
+    {
+      "tag": "NIPT-derived genotypes",
+      "description": "Maternal genomic variants inferred from non-invasive prenatal screening data."
+    },
+    {
+      "tag": "Clinical series",
+      "description": "Participants grouped through a defined clinical study, hospital or diagnostic series."
+    },
+    {
+      "tag": "Genome-wide genotyping",
+      "description": "Genome-wide genotypes are documented without a specific assay platform in the catalog."
     }
   ]
 }

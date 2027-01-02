@@ -1,0 +1,109 @@
+{
+  "NAME": "Han Chinese PCOS GWAS 2",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "case-control study",
+  "SAMPLE SIZE": "~3.5k genome-wide genotypes",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/22885925/",
+  "DESCRIPTION": "Han Chinese PCOS GWAS 2. Discovery analysis, 1,510 cases and 2,016 controls.",
+  "PARTICIPANTS": "Han Chinese PCOS GWAS 2. Discovery analysis, 1,510 cases and 2,016 controls.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Shi Y, Zhao H, Shi Y, et al. Genome-wide association study identifies eight new risk loci for polycystic ovary syndrome. Nat Genet (2012). doi:10.1038/ng.2384. PMID 22885925",
+  "TAGS": [
+    "Biobank / cohort",
+    "Case-control study",
+    "Genome-wide genotyping",
+    "GWAS"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "Genome-wide association study identifies eight new risk loci for polycystic ovary syndrome.",
+        "authors_short": "Shi Y, Zhao H, Shi Y, et al",
+        "journal": "Nat Genet",
+        "pmid": "22885925",
+        "doi": "10.1038/ng.2384",
+        "id": "pmid:22885925",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/22885925/",
+        "year": 2012,
+        "citation": "Shi Y, Zhao H, Shi Y, et al. Genome-wide association study identifies eight new risk loci for polycystic ovary syndrome. Nat Genet (2012). doi:10.1038/ng.2384. PMID 22885925"
+      },
+      {
+        "title": "Genome-wide association study identifies susceptibility loci for polycystic ovary syndrome on chromosome 2p16.3, 2p21 and 9q33.3.",
+        "authors_short": "Chen ZJ, Zhao H, He L, et al",
+        "journal": "Nat Genet",
+        "pmid": "21151128",
+        "doi": "10.1038/ng.732",
+        "id": "pmid:21151128",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/21151128/",
+        "year": 2011,
+        "citation": "Chen ZJ, Zhao H, He L, et al. Genome-wide association study identifies susceptibility loci for polycystic ovary syndrome on chromosome 2p16.3, 2p21 and 9q33.3. Nat Genet (2011). doi:10.1038/ng.732. PMID 21151128"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "genotype",
+        "scale": {
+          "op": "~",
+          "value": 3500
+        },
+        "unit": "people",
+        "stage": "analysis",
+        "scope": "Han Chinese PCOS GWAS 2. Discovery analysis, 1,510 cases and 2,016 controls.",
+        "source": "https://doi.org/10.1038/ng.2384",
+        "ref": "pmid:22885925",
+        "summary_order": 1,
+        "n": 3526,
+        "relation": "="
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:22885925",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Case-control study",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "多囊卵巢综合征第二批",
+      "area_zh": "中国汉族人群",
+      "group_zh": "专病与临床队列",
+      "method_zh": "全基因组分型",
+      "name_status": "named",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 3,500 人",
+      "note_zh": "发现阶段 1,510 例病例、2,016 名对照。原文明确为新一批 GWAS 样本，未重复计入第一批。",
+      "source_pmid": "22885925",
+      "evidence_location_zh": "论文摘要",
+      "threshold_met": true,
+      "topic_zh": "生殖与母婴",
+      "cases": 1510,
+      "controls": 2016
+    }
+  }
+}

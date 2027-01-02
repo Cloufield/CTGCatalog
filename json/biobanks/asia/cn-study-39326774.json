@@ -1,0 +1,106 @@
+{
+  "NAME": "Sporadic keratoconus trio exome study (PMID 39326774)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "family-based",
+  "SAMPLE SIZE": "~200 WES",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/39326774/",
+  "DESCRIPTION": "Chinese patients with sporadic keratoconus and their unaffected parents. Count refers to probands.",
+  "PARTICIPANTS": "Chinese patients with sporadic keratoconus and their unaffected parents. Count refers to probands.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Li X, Yao Y, Xing S, et al. Trio-based whole-exome sequencing of 200 Chinese patients with keratoconus. Exp Eye Res (2024). doi:10.1016/j.exer.2024.110109. PMID 39326774",
+  "TAGS": [
+    "Biobank / cohort",
+    "Family-based",
+    "WES",
+    "Study-defined sample"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "pmid": "39326774",
+        "title": "Trio-based whole-exome sequencing of 200 Chinese patients with keratoconus.",
+        "authors_short": "Li X, Yao Y, Xing S, et al",
+        "journal": "Exp Eye Res",
+        "doi": "10.1016/j.exer.2024.110109",
+        "id": "pmid:39326774",
+        "year": 2024,
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39326774/",
+        "citation": "Li X, Yao Y, Xing S, et al. Trio-based whole-exome sequencing of 200 Chinese patients with keratoconus. Exp Eye Res (2024). doi:10.1016/j.exer.2024.110109. PMID 39326774"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "WES",
+        "unit": "people",
+        "stage": "analysis",
+        "n": 200,
+        "relation": "=",
+        "scale": {
+          "op": "~",
+          "value": 200
+        },
+        "scope": "Chinese patients with sporadic keratoconus and their unaffected parents. Count refers to probands.",
+        "source": "https://doi.org/10.1016/j.exer.2024.110109",
+        "ref": "pmid:39326774",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:39326774",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Family-based",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [
+      {
+        "target": "biobanks/asia/cn-study-39762938",
+        "ref": "pmid:39326774",
+        "relation": "check_overlap"
+      }
+    ],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "quantified",
+        "refs": [
+          "pmid:39326774"
+        ]
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "散发圆锥角膜家系外显子研究",
+      "area_zh": "未细分地区",
+      "group_zh": "家系与双生子",
+      "method_zh": "WES",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 200 人",
+      "note_zh": "以 200 名先证者计，未重复计入父母。与圆锥角膜病例对照研究可能重叠。",
+      "evidence_location_zh": "论文摘要",
+      "threshold_met": true,
+      "source_pmid": "39326774",
+      "site_status": "Chinese population, recruitment site not confirmed"
+    },
+    "overlap_check": [
+      "biobanks/asia/cn-study-39762938"
+    ]
+  }
+}

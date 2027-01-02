@@ -1,0 +1,149 @@
+{
+  "NAME": "Parkinson’s Disease and Movement Disorders Multicenter Database and Collaborative Network in China",
+  "SHORT NAME": "PD-MDCNC",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "cohort consortium",
+  "SAMPLE SIZE": "~3.6k WES / ~3.2k WGS",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/35860667/",
+  "DESCRIPTION": "Early-onset or familial Parkinson's disease cases and controls with exomes. Sporadic late-onset Parkinson’s disease cases and controls in the genome sequencing series.",
+  "PARTICIPANTS": "Early-onset or familial Parkinson's disease cases and controls with exomes.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Zhao Y, Zhang K, Pan H, et al. Genetic Analysis of Six Transmembrane Protein Family Genes in Parkinson's Disease in a Large Chinese Cohort. Front Aging Neurosci (2022). doi:10.3389/fnagi.2022.889057. PMID 35860667",
+  "TAGS": [
+    "Biobank / cohort",
+    "Cohort consortium",
+    "Case-control study",
+    "WES",
+    "WGS"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "Genetic Analysis of Six Transmembrane Protein Family Genes in Parkinson's Disease in a Large Chinese Cohort.",
+        "authors_short": "Zhao Y, Zhang K, Pan H, et al",
+        "journal": "Front Aging Neurosci",
+        "pmid": "35860667",
+        "doi": "10.3389/fnagi.2022.889057",
+        "pmcid": "PMC9289399",
+        "id": "pmid:35860667",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35860667/",
+        "year": 2022,
+        "citation": "Zhao Y, Zhang K, Pan H, et al. Genetic Analysis of Six Transmembrane Protein Family Genes in Parkinson's Disease in a Large Chinese Cohort. Front Aging Neurosci (2022). doi:10.3389/fnagi.2022.889057. PMID 35860667"
+      },
+      {
+        "title": "Evaluation of common and rare variants of Alzheimer's disease-causal genes in Parkinson's disease.",
+        "authors_short": "Zeng Q, Pan H, Zhao Y, et al",
+        "journal": "Parkinsonism Relat Disord",
+        "pmid": "35276586",
+        "doi": "10.1016/j.parkreldis.2022.02.016",
+        "id": "pmid:35276586",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35276586/",
+        "year": 2022,
+        "citation": "Zeng Q, Pan H, Zhao Y, et al. Evaluation of common and rare variants of Alzheimer's disease-causal genes in Parkinson's disease. Parkinsonism Relat Disord (2022). doi:10.1016/j.parkreldis.2022.02.016. PMID 35276586"
+      },
+      {
+        "title": "Genetic analysis of transcription factors in dopaminergic neuronal development in Parkinson's disease.",
+        "authors_short": "Zhao Y, Qin L, Pan H, et al",
+        "journal": "Chin Med J (Engl)",
+        "pmid": "37341647",
+        "doi": "10.1097/CM9.0000000000002743",
+        "pmcid": "PMC10876230",
+        "id": "pmid:37341647",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37341647/",
+        "year": 2024,
+        "citation": "Zhao Y, Qin L, Pan H, et al. Genetic analysis of transcription factors in dopaminergic neuronal development in Parkinson's disease. Chin Med J (Engl) (2024). doi:10.1097/CM9.0000000000002743. PMID 37341647"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "WES",
+        "scale": {
+          "op": "~",
+          "value": 3600
+        },
+        "unit": "people",
+        "stage": "analysis",
+        "scope": "Early-onset or familial Parkinson's disease cases and controls with exomes.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9289399/",
+        "ref": "pmid:35860667",
+        "summary_order": 1
+      },
+      {
+        "metric": "WGS",
+        "scale": {
+          "op": "~",
+          "value": 3200
+        },
+        "unit": "people",
+        "stage": "analysis",
+        "scope": "Sporadic late-onset Parkinson’s disease cases and controls in the genome sequencing series.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9289399/",
+        "ref": "pmid:35860667",
+        "summary_order": 2
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:35860667",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Cohort consortium",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [
+      {
+        "target": "biobanks/asia/cncpd-parkinson-genomes",
+        "ref": "pmid:35860667",
+        "relation": "check_overlap"
+      }
+    ],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "quantified",
+        "refs": [
+          "pmid:35860667"
+        ]
+      },
+      "WGS": {
+        "status": "quantified",
+        "refs": [
+          "pmid:35860667"
+        ]
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "中国帕金森病与运动障碍多中心协作网络",
+      "area_zh": "湘雅医院等多中心",
+      "group_zh": "专病与临床队列",
+      "name_status": "named",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "WES 约 3,600 人，WGS 约 3,200 人",
+      "method_zh": "WES + WGS",
+      "note_zh": "早发或家族性病例及对照做 WES，另一组晚发病例及对照做 WGS。多篇论文重复使用相同分组。",
+      "evidence_location_zh": "论文正文或表格",
+      "source_pmid": "35860667",
+      "threshold_met": true,
+      "province_codes": [
+        "HN"
+      ]
+    },
+    "overlap_check": [
+      "biobanks/asia/cncpd-parkinson-genomes"
+    ]
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "NAME": "Taiwan Bipolar Consortium early-onset GWAS",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "disease cohort",
+  "SAMPLE SIZE": "~1.3k array",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/34016946/",
+  "DESCRIPTION": "Discovery analysis of bipolar I disorder onset in the Taiwan Bipolar Consortium using genome-wide Illumina arrays.",
+  "PARTICIPANTS": "Discovery analysis of bipolar I disorder onset in the Taiwan Bipolar Consortium using genome-wide Illumina arrays.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Wu LS, Huang MC, Fann CS, et al. Genome-wide association study of early-onset bipolar I disorder in the Han Taiwanese population. Transl Psychiatry (2021). doi:10.1038/s41398-021-01407-6. PMID 34016946",
+  "TAGS": [
+    "Biobank / cohort",
+    "Disease cohort",
+    "Genotyping array",
+    "GWAS"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "pmid": "34016946",
+        "pmcid": "PMC8137921",
+        "title": "Genome-wide association study of early-onset bipolar I disorder in the Han Taiwanese population.",
+        "authors_short": "Wu LS, Huang MC, Fann CS, et al",
+        "journal": "Transl Psychiatry",
+        "doi": "10.1038/s41398-021-01407-6",
+        "id": "pmid:34016946",
+        "year": 2021,
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34016946/",
+        "citation": "Wu LS, Huang MC, Fann CS, et al. Genome-wide association study of early-onset bipolar I disorder in the Han Taiwanese population. Transl Psychiatry (2021). doi:10.1038/s41398-021-01407-6. PMID 34016946"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "array",
+        "unit": "people",
+        "stage": "analysis",
+        "n": 1306,
+        "relation": "=",
+        "scale": {
+          "op": "~",
+          "value": 1300
+        },
+        "scope": "Discovery analysis of bipolar I disorder onset in the Taiwan Bipolar Consortium using genome-wide Illumina arrays.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8137921/",
+        "ref": "pmid:34016946",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:34016946",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Disease cohort",
+      "geography": "single",
+      "country_code": "TW",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "pmid:34016946"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "台湾双相障碍联盟早发研究",
+      "area_zh": "台湾",
+      "group_zh": "专病与临床队列",
+      "method_zh": "芯片",
+      "name_status": "named",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 1,300 人",
+      "note_zh": "发现阶段早发 516 人、非早发 790 人，未加入后续复制组。",
+      "evidence_location_zh": "论文方法",
+      "threshold_met": true,
+      "source_pmid": "34016946"
+    }
+  }
+}

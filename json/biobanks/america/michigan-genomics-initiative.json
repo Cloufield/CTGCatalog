@@ -3,14 +3,111 @@
   "SECTION": "Biobanks",
   "TOPIC": "AMERICA",
   "CONTINENT": "AMERICA",
-  "SAMPLE SIZE": "~55k",
-  "MANUAL_CITATION": "Zawistowski, M., Fritsche, L. G., Pandit, A., Vanderwerff, B., Patil, S., Scmidt, E. M., ... & Zoellner, S. (2021). The Michigan Genomics Initiative: a biobank linking genotypes and electronic clinical records in Michigan Medicine patients. medRxiv.",
-  "URL": "https://pmbb.med.upenn.edu/",
-  "DESCRIPTION": "The Michigan Genomics Initiative (MGI) is a collaborative research effort among physicians, researchers, and patients at the University of Michigan (U-M) with the goal of combining patient electronic health record (EHR) data with corresponding genetic data to gain novel biomedical insights. There are currently ~84K consented participants through the MGI and partner studies and the addition of ~10K new participants per year is anticipated. Currently, all MGI participants with available genetic data have received care at the University of Michigan Health System. ",
+  "SAMPLE SIZE": "~100k array / ~10k WGS",
+  "MANUAL_CITATION": "Zawistowski, M., Fritsche, L. G., Pandit, A., Vanderwerff, B., Patil, S., Scmidt, E. M., ... & Zoellner, S. (2021). The Michigan Genomics Initiative: a biobank linking genotypes and electronic clinical records in Michigan Medicine patients. medRxiv.\n2026 Year in Review | U-M AI&DHI — AI & Digital Health Innovation. https://aidhi.umich.edu/2026-year-in-review",
+  "URL": "https://aidhi.umich.edu/michigan-genomics-initiative",
+  "DESCRIPTION": "Michigan Medicine links clinical records with genotype data. The 2026 report distinguished completed sequencing from preparation of the research dataset.",
   "MAIN_ANCESTRY": "AFR,AMR,EAS,EUR,SAS",
   "PARTICIPANTS": "Michigan Medicine patients",
-  "CITATION": "Zawistowski, M., Fritsche, L. G., Pandit, A., Vanderwerff, B., Patil, S., Scmidt, E. M., ... & Zoellner, S. (2021). The Michigan Genomics Initiative: a biobank linking genotypes and electronic clinical records in Michigan Medicine patients. medRxiv.",
+  "CITATION": "Zawistowski M, Fritsche LG, Pandit A, et al. The Michigan Genomics Initiative: A biobank linking genotypes and electronic clinical records in Michigan Medicine patients. Cell Genom (2023). doi:10.1016/j.xgen.2023.100257. PMID 36819667",
+  "SHORT NAME": "MGI",
+  "LAST_REVIEWED": "2027-01",
+  "STUDY TYPE": "health system biobank",
+  "TAGS": [
+    "Biobank / cohort",
+    "Health system biobank",
+    "Genotyping array",
+    "WGS"
+  ],
   "_meta": {
-    "source_sheet": "Biobanks"
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "array",
+        "n": 98000,
+        "relation": "~",
+        "scope": "2026 programme report",
+        "source": "https://aidhi.umich.edu/2026-year-in-review",
+        "ref": "url:d337e9744a6c7497",
+        "unit": "people",
+        "stage": "available",
+        "scale": {
+          "op": "~",
+          "value": 100000
+        },
+        "summary_order": 1
+      },
+      {
+        "metric": "WGS",
+        "n": 10000,
+        "relation": "~",
+        "scope": "Sequencing completed, dataset in preparation in 2026",
+        "source": "https://aidhi.umich.edu/2026-year-in-review",
+        "ref": "url:d337e9744a6c7497",
+        "unit": "people",
+        "stage": "assayed",
+        "scale": {
+          "op": "~",
+          "value": 10000
+        },
+        "summary_order": 2
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "pmid:36819667",
+        "type": "article",
+        "title": "The Michigan Genomics Initiative: A biobank linking genotypes and electronic clinical records in Michigan Medicine patients.",
+        "citation": "Zawistowski M, Fritsche LG, Pandit A, et al. The Michigan Genomics Initiative: A biobank linking genotypes and electronic clinical records in Michigan Medicine patients. Cell Genom (2023). doi:10.1016/j.xgen.2023.100257. PMID 36819667",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36819667/",
+        "year": 2023,
+        "authors_short": "Zawistowski M, Fritsche LG, Pandit A, et al",
+        "pmid": "36819667",
+        "pmcid": "PMC9932985",
+        "journal": "Cell Genom",
+        "volume": "3",
+        "issue": "2",
+        "pages": "100257",
+        "doi": "10.1016/j.xgen.2023.100257"
+      },
+      {
+        "id": "url:d337e9744a6c7497",
+        "type": "report",
+        "url": "https://aidhi.umich.edu/2026-year-in-review",
+        "title": "University of Michigan. 2026 year in review",
+        "accessed": "2027-01-02",
+        "citation": "University of Michigan. 2026 year in review. https://aidhi.umich.edu/2026-year-in-review (accessed 2027-01-02)."
+      }
+    ],
+    "primary_reference": "pmid:36819667",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Health system biobank",
+      "geography": "single",
+      "country_code": "US",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "url:d337e9744a6c7497"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "quantified",
+        "refs": [
+          "url:d337e9744a6c7497"
+        ]
+      }
+    },
+    "size_status": "reported"
   }
 }

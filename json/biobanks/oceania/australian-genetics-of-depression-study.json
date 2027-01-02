@@ -1,0 +1,83 @@
+{
+  "NAME": "Australian Genetics of Depression Study",
+  "SECTION": "Biobanks",
+  "TOPIC": "OCEANIA",
+  "CONTINENT": "OCEANIA",
+  "STUDY TYPE": "disease cohort",
+  "MAIN_ANCESTRY": "EUR (analysis subset)",
+  "PARTICIPANTS": "Australian volunteers recruited for depression research",
+  "ADDED": "2027-01",
+  "SAMPLE SIZE": "~15k in genetic analysis",
+  "DESCRIPTION": "Australian study of depression and related traits. The genetic analysis covers genotyped participants.",
+  "SHORT NAME": "AGDS",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/34924174/",
+  "MANUAL_CITATION": "The Australian Genetics of Depression Study: New Risk Loci and Dissecting Heterogeneity Between Subtypes. PMID 34924174",
+  "CITATION": "Mitchell BL, Campos AI, Whiteman DC, et al. The Australian Genetics of Depression Study: New Risk Loci and Dissecting Heterogeneity Between Subtypes. Biol Psychiatry (2022). doi:10.1016/j.biopsych.2021.10.021. PMID 34924174",
+  "TAGS": [
+    "Biobank / cohort",
+    "Disease cohort"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "genotype",
+        "n": 15792,
+        "relation": "=",
+        "scope": "Genotyped analysis subset",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/34924174/",
+        "ref": "pmid:34924174",
+        "unit": "people",
+        "stage": "analysis",
+        "scale": {
+          "op": "~",
+          "value": 15000
+        },
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "pmid:34924174",
+        "type": "article",
+        "title": "The Australian Genetics of Depression Study: New Risk Loci and Dissecting Heterogeneity Between Subtypes.",
+        "citation": "Mitchell BL, Campos AI, Whiteman DC, et al. The Australian Genetics of Depression Study: New Risk Loci and Dissecting Heterogeneity Between Subtypes. Biol Psychiatry (2022). doi:10.1016/j.biopsych.2021.10.021. PMID 34924174",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34924174/",
+        "year": 2022,
+        "authors_short": "Mitchell BL, Campos AI, Whiteman DC, et al",
+        "pmid": "34924174",
+        "journal": "Biol Psychiatry",
+        "volume": "92",
+        "issue": "3",
+        "pages": "227-235",
+        "doi": "10.1016/j.biopsych.2021.10.021"
+      }
+    ],
+    "primary_reference": "pmid:34924174",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Disease cohort",
+      "geography": "single",
+      "country_code": "AU",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported"
+  }
+}

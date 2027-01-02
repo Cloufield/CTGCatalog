@@ -3,13 +3,81 @@
   "SECTION": "Biobanks",
   "TOPIC": "ASIA",
   "CONTINENT": "ASIA",
-  "SAMPLE SIZE": "~8K",
+  "SAMPLE SIZE": "~1.5k in original 1961 cohort",
   "MANUAL_CITATION": "Ninomiya, T. (2018). Japanese legacy cohort studies: the Hisayama Study. Journal of epidemiology, 28(11), 444-451.",
   "URL": "https://www.hisayama.med.kyushu-u.ac.jp/en/",
-  "DESCRIPTION": "The Hisayama Study is a population-based prospective cohort study that has been conducted in the town of Hisayama, Japan since 1961.",
-  "_meta": {
-    "source_sheet": "Biobanks"
-  },
+  "DESCRIPTION": "Japanese community study following residents of Hisayama since 1961. The scale refers to the original cohort.",
   "MAIN_ANCESTRY": "EAS",
-  "PARTICIPANTS": "Japanese adults (Hisayama town)"
+  "PARTICIPANTS": "Japanese adults (Hisayama town)",
+  "LAST_REVIEWED": "2027-01",
+  "STUDY TYPE": "population cohort",
+  "CITATION": "Ueda K, Hasuo Y, Ohmura T, et al. Causes of death in the elderly and their changing pattern in Hisayama, a Japanese community. Results from a long-term and autopsy-based study. J Am Geriatr Soc (1990). doi:10.1111/j.1532-5415.1990.tb03457.x. PMID 2254573",
+  "TAGS": [
+    "Biobank / cohort",
+    "Population cohort",
+    "Prospective cohort"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "baseline",
+        "n": 1621,
+        "relation": "=",
+        "scope": "Original 1961 cohort aged 40 or older",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/2254573/",
+        "ref": "pmid:2254573",
+        "unit": "people",
+        "stage": "baseline",
+        "scale": {
+          "op": "~",
+          "value": 1500
+        },
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "pmid:2254573",
+        "type": "article",
+        "title": "Causes of death in the elderly and their changing pattern in Hisayama, a Japanese community. Results from a long-term and autopsy-based study.",
+        "citation": "Ueda K, Hasuo Y, Ohmura T, et al. Causes of death in the elderly and their changing pattern in Hisayama, a Japanese community. Results from a long-term and autopsy-based study. J Am Geriatr Soc (1990). doi:10.1111/j.1532-5415.1990.tb03457.x. PMID 2254573",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/2254573/",
+        "year": 1990,
+        "authors_short": "Ueda K, Hasuo Y, Ohmura T, et al",
+        "pmid": "2254573",
+        "journal": "J Am Geriatr Soc",
+        "volume": "38",
+        "issue": "12",
+        "pages": "1332-1338",
+        "doi": "10.1111/j.1532-5415.1990.tb03457.x"
+      }
+    ],
+    "primary_reference": "pmid:2254573",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Population cohort",
+      "geography": "single",
+      "country_code": "JP",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported"
+  }
 }

@@ -4,13 +4,118 @@
   "SECTION": "Biobanks",
   "TOPIC": "AMERICA",
   "CONTINENT": "AMERICA",
-  "SAMPLE SIZE": "~15.7k",
-  "DESCRIPTION": "Atherosclerosis Risk in Communities: four U.S. community cohorts with longitudinal cardio-metabolic phenotyping and genome-wide genotype data; foundational for many cardiovascular and multi-ancestry GWAS.",
+  "SAMPLE SIZE": "~15k recruited / ~9k in exome study",
+  "DESCRIPTION": "Four US communities followed for cardiovascular and metabolic disease. The serum peptide analysis used a subset with exome data.",
   "MANUAL_CITATION": "The Atherosclerosis Risk in Communities (ARIC) Study: design and objectives. American Journal of Epidemiology, 1989, 129(4), 687-702.",
   "URL": "https://sites.cscc.unc.edu/aric/",
-  "_meta": {
-    "source_sheet": "Biobanks"
-  },
   "MAIN_ANCESTRY": "AFR,EUR",
-  "PARTICIPANTS": "US Black and white adults (community-based cohorts)"
+  "PARTICIPANTS": "US Black and white adults (community-based cohorts)",
+  "LAST_REVIEWED": "2027-01",
+  "STUDY TYPE": "population cohort",
+  "CITATION": "The Atherosclerosis Risk in Communities (ARIC) Study: design and objectives. The ARIC investigators. Am J Epidemiol (1989). PMID 2646917",
+  "TAGS": [
+    "Biobank / cohort",
+    "Population cohort",
+    "WES"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "WES",
+        "n": 8544,
+        "relation": "=",
+        "scope": "Serum peptide study, ARIC exome dataset",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5886054/",
+        "ref": "pmid:28854705",
+        "unit": "people",
+        "stage": "analysis",
+        "scale": {
+          "op": "~",
+          "value": 9000
+        },
+        "summary_order": 2
+      },
+      {
+        "metric": "enrolled",
+        "stage": "enrolled",
+        "unit": "people",
+        "scale": {
+          "op": "~",
+          "value": 15000
+        },
+        "scope": "Four ARIC communities",
+        "source": "https://biolincc.nhlbi.nih.gov/studies/aric-non/",
+        "ref": "url:53c34c87464880f2",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "pmid:2646917",
+        "type": "article",
+        "title": "The Atherosclerosis Risk in Communities (ARIC) Study: design and objectives. The ARIC investigators.",
+        "citation": "The Atherosclerosis Risk in Communities (ARIC) Study: design and objectives. The ARIC investigators. Am J Epidemiol (1989). PMID 2646917",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/2646917/",
+        "year": 1989,
+        "pmid": "2646917",
+        "journal": "Am J Epidemiol",
+        "volume": "129",
+        "issue": "4",
+        "pages": "687-702"
+      },
+      {
+        "id": "pmid:28854705",
+        "type": "article",
+        "title": "Whole-genome sequencing study of serum peptide levels: the Atherosclerosis Risk in Communities study.",
+        "citation": "de Vries PS, Yu B, Feofanova EV, et al. Whole-genome sequencing study of serum peptide levels: the Atherosclerosis Risk in Communities study. Hum Mol Genet (2017). doi:10.1093/hmg/ddx266. PMID 28854705",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28854705/",
+        "year": 2017,
+        "authors_short": "de Vries PS, Yu B, Feofanova EV, et al",
+        "pmid": "28854705",
+        "pmcid": "PMC5886054",
+        "journal": "Hum Mol Genet",
+        "volume": "26",
+        "issue": "17",
+        "pages": "3442-3450",
+        "doi": "10.1093/hmg/ddx266"
+      },
+      {
+        "id": "url:53c34c87464880f2",
+        "type": "repository",
+        "url": "https://biolincc.nhlbi.nih.gov/studies/aric-non/",
+        "title": "NHLBI BioLINCC. Atherosclerosis Risk in Communities",
+        "accessed": "2027-01-02",
+        "citation": "NHLBI BioLINCC. Atherosclerosis Risk in Communities. https://biolincc.nhlbi.nih.gov/studies/aric-non/ (accessed 2027-01-02)."
+      }
+    ],
+    "primary_reference": "pmid:2646917",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Population cohort",
+      "geography": "single",
+      "country_code": "US",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "quantified",
+        "refs": [
+          "pmid:28854705"
+        ]
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported"
+  }
 }

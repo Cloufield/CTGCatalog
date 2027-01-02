@@ -4,15 +4,109 @@
   "SECTION": "Biobanks",
   "TOPIC": "EUROPE",
   "CONTINENT": "EUROPE",
-  "SAMPLE SIZE": "≥100k WGS (in progress)",
+  "SAMPLE SIZE": "≥100k genomes targeted",
   "URL": "https://genomeofeurope.eu/",
-  "DESCRIPTION": "EU-funded project under the 1+ Million Genomes initiative, launched in late 2024 with partners in 27 countries. It is sequencing at least 100,000 genomes from national population cohorts (e.g. Estonian Biobank, SCAPIS in Sweden, with long-read sequencing for a subset) to build a pan-European reference of genetic variation, as the first step toward a network of national reference cohorts of at least 500,000 people. Sequencing is ongoing; no data have been released yet.",
-  "NOTE": "Sequencing started in October 2024; data release pending.",
+  "DESCRIPTION": "European collaboration building a population reference genome resource from national cohorts. The stated scale is a sequencing goal.",
+  "NOTE": "Programme scope. Check overlaps with contributing national cohorts before aggregating.",
   "MAIN_ANCESTRY": "EUR",
   "PARTICIPANTS": "Citizens of participating European countries (national reference cohorts)",
   "RELATED_BIOBANK": "Estonian Biobank",
   "ADDED": "2026-12",
+  "LAST_REVIEWED": "2027-01",
+  "MANUAL_CITATION": "Genome of Europe. Programme objectives. https://genomeofeurope.eu/",
+  "STUDY TYPE": "genome programme",
+  "CITATION": "Genome of Europe. Programme objectives. https://genomeofeurope.eu/ (accessed 2027-01-02).",
+  "TAGS": [
+    "Biobank / cohort",
+    "Genome programme"
+  ],
   "_meta": {
-    "source_sheet": "Biobanks"
+    "source_sheet": "Biobanks",
+    "overlap_check": [
+      "biobanks/europe/estonian-biobank",
+      "biobanks/europe/nako-gesundheitsstudie"
+    ],
+    "counts": [
+      {
+        "metric": "target",
+        "n": 100000,
+        "relation": ">=",
+        "scope": "First European reference genome goal",
+        "source": "https://genomeofeurope.eu/",
+        "ref": "url:334969ee1a4de7f8",
+        "unit": "genomes",
+        "stage": "target",
+        "scale": {
+          "op": ">=",
+          "value": 100000
+        },
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "url:334969ee1a4de7f8",
+        "type": "project",
+        "url": "https://genomeofeurope.eu/",
+        "title": "Genome of Europe. Programme objectives",
+        "accessed": "2027-01-02",
+        "citation": "Genome of Europe. Programme objectives. https://genomeofeurope.eu/ (accessed 2027-01-02)."
+      },
+      {
+        "id": "url:77e605521878424e",
+        "type": "project",
+        "url": "https://genomeofeurope.eu/partners/",
+        "title": "Genome of Europe. Project partners",
+        "accessed": "2027-01-02",
+        "citation": "Genome of Europe. Project partners. https://genomeofeurope.eu/partners/ (accessed 2027-01-02)."
+      },
+      {
+        "id": "url:b2fd7ee970f28b00",
+        "type": "project",
+        "url": "https://nako.de/en/research/research-data/genetic-data/",
+        "title": "German National Cohort. NAKO genetic data",
+        "accessed": "2027-01-02",
+        "citation": "German National Cohort. NAKO genetic data. https://nako.de/en/research/research-data/genetic-data/ (accessed 2027-01-02)."
+      }
+    ],
+    "primary_reference": "url:334969ee1a4de7f8",
+    "citation_role": "website",
+    "resource": {
+      "version": 1,
+      "type": "Genome programme",
+      "geography": "multinational",
+      "country_code": null,
+      "access_links": []
+    },
+    "relationships": [
+      {
+        "target": "biobanks/europe/estonian-biobank",
+        "relation": "check_overlap",
+        "ref": "url:77e605521878424e"
+      },
+      {
+        "target": "biobanks/europe/nako-gesundheitsstudie",
+        "relation": "check_overlap",
+        "ref": "url:b2fd7ee970f28b00"
+      }
+    ],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "planned",
+        "refs": [
+          "url:334969ee1a4de7f8"
+        ]
+      }
+    },
+    "size_status": "target_only"
   }
 }

@@ -4,15 +4,87 @@
   "SECTION": "Biobanks",
   "TOPIC": "EUROPE",
   "CONTINENT": "EUROPE",
-  "SAMPLE SIZE": "~4K",
+  "SAMPLE SIZE": "~4k in PheWeb",
   "STUDY TYPE": "prospective ",
   "MANUAL_CITATION": "Usoltsev, D., Kolosov, N., Rotar, O., Loboda, A., Boyarinova, M., Moguchaya, E., ... & Artomov, M. (2023). Understanding Complex Trait Susceptibilities and Ethnical Diversity in a Sample of 4,145 Russians Through Analysis of Clinical and Genetic Data. bioRxiv, 2023-03.",
   "URL": "https://biobank.almazovcentre.ru/",
-  "DESCRIPTION": "BioBank Russia (BBRU) is a prospective biobank, managed by V. A. Almazov National Medical Research Center.",
+  "DESCRIPTION": "Prospective biobank at the Almazov National Medical Research Center. PheWeb provides genome-wide results across clinical endpoints.",
   "MAIN_ANCESTRY": "EUR",
   "PARTICIPANTS": "Russian adults (Almazov Centre biobank)",
-  "CITATION": "Usoltsev, D., Kolosov, N., Rotar, O., Loboda, A., Boyarinova, M., Moguchaya, E., ... & Artomov, M. (2023). Understanding Complex Trait Susceptibilities and Ethnical Diversity in a Sample of 4,145 Russians Through Analysis of Clinical and Genetic Data. bioRxiv, 2023-03.",
+  "CITATION": "Almazov National Medical Research Centre. BioBank Russia PheWeb. https://biobank.almazovcentre.ru/ (accessed 2027-01-02).",
+  "DATA ACCESS": "https://biobank.almazovcentre.ru/",
+  "LAST_REVIEWED": "2027-01",
+  "TAGS": [
+    "Biobank / cohort",
+    "Prospective cohort",
+    "GWAS"
+  ],
   "_meta": {
-    "source_sheet": "Biobanks"
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "GWAS",
+        "n": 4145,
+        "relation": "=",
+        "scope": "PheWeb cohort, 464 endpoints",
+        "source": "https://biobank.almazovcentre.ru/",
+        "ref": "url:502638301559a06a",
+        "unit": "people",
+        "stage": "analysis",
+        "scale": {
+          "op": "~",
+          "value": 4000
+        },
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "url:502638301559a06a",
+        "type": "repository",
+        "url": "https://biobank.almazovcentre.ru/",
+        "title": "Almazov National Medical Research Centre. BioBank Russia PheWeb",
+        "accessed": "2027-01-02",
+        "citation": "Almazov National Medical Research Centre. BioBank Russia PheWeb. https://biobank.almazovcentre.ru/ (accessed 2027-01-02)."
+      },
+      {
+        "id": "doi:10.1101/2023.03.23.534000",
+        "type": "preprint",
+        "title": "Understanding Complex Trait Susceptibilities and Ethnical Diversity in a Sample of 4,145 Russians Through Analysis of Clinical and Genetic Data",
+        "citation": "Usoltsev D, Kolosov N, Rotar O, et al. Understanding Complex Trait Susceptibilities and Ethnical Diversity in a Sample of 4,145 Russians Through Analysis of Clinical and Genetic Data. Preprint (2023). doi:10.1101/2023.03.23.534000.",
+        "url": "https://doi.org/10.1101/2023.03.23.534000",
+        "year": 2023,
+        "authors_short": "Usoltsev D, Kolosov N, Rotar O, et al",
+        "doi": "10.1101/2023.03.23.534000"
+      }
+    ],
+    "primary_reference": "url:502638301559a06a",
+    "citation_role": "website",
+    "resource": {
+      "version": 1,
+      "type": "Prospective cohort",
+      "geography": "single",
+      "country_code": "RU",
+      "access_links": [
+        "https://biobank.almazovcentre.ru/"
+      ]
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported"
   }
 }

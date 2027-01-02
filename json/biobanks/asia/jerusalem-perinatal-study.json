@@ -1,0 +1,118 @@
+{
+  "NAME": "Jerusalem Perinatal Study",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "birth cohort",
+  "MAIN_ANCESTRY": "Israeli study population",
+  "PARTICIPANTS": "Families from the Jerusalem birth cohort",
+  "ADDED": "2027-01",
+  "SAMPLE SIZE": "~3k in array dataset",
+  "DESCRIPTION": "Jerusalem birth cohort with family follow-up. The array estimate describes the dataset contributed to a genomics repository.",
+  "SHORT NAME": "JPS",
+  "URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10139958/",
+  "MANUAL_CITATION": "A five-safes approach to a secure and scalable genomics data repository. PMC10139958",
+  "CITATION": "Davies AM, Prywes R, Tzur B, et al. The Jerusalem perinatal study. 1. Design and organization of a continuing, community-based, record-linked survey. Isr J Med Sci (1969). PMID 5365594",
+  "TAGS": [
+    "Biobank / cohort",
+    "Birth cohort",
+    "Family-based",
+    "Genotyping array"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "array",
+        "n": 2593,
+        "relation": "=",
+        "scope": "Repository GWAS array dataset",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10139958/",
+        "ref": "pmid:37123247",
+        "unit": "people",
+        "stage": "release",
+        "scale": {
+          "op": "~",
+          "value": 3000
+        },
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "pmid:5365594",
+        "type": "article",
+        "title": "The Jerusalem perinatal study. 1. Design and organization of a continuing, community-based, record-linked survey.",
+        "citation": "Davies AM, Prywes R, Tzur B, et al. The Jerusalem perinatal study. 1. Design and organization of a continuing, community-based, record-linked survey. Isr J Med Sci (1969). PMID 5365594",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/5365594/",
+        "year": 1969,
+        "authors_short": "Davies AM, Prywes R, Tzur B, et al",
+        "pmid": "5365594",
+        "journal": "Isr J Med Sci",
+        "volume": "5",
+        "issue": "6",
+        "pages": "1095-1106"
+      },
+      {
+        "id": "pmid:26163255",
+        "type": "article",
+        "title": "Cohort Profile: The Jerusalem Perinatal Family Follow-Up Study.",
+        "citation": "Lawrence GM, Siscovick DS, Calderon-Margalit R, et al. Cohort Profile: The Jerusalem Perinatal Family Follow-Up Study. Int J Epidemiol (2016). doi:10.1093/ije/dyv120. PMID 26163255",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26163255/",
+        "year": 2016,
+        "authors_short": "Lawrence GM, Siscovick DS, Calderon-Margalit R, et al",
+        "pmid": "26163255",
+        "pmcid": "PMC5841635",
+        "journal": "Int J Epidemiol",
+        "volume": "45",
+        "issue": "2",
+        "pages": "343-352",
+        "doi": "10.1093/ije/dyv120"
+      },
+      {
+        "id": "pmid:37123247",
+        "type": "article",
+        "title": "A five-safes approach to a secure and scalable genomics data repository.",
+        "citation": "Shih CC, Chen J, Lee AS, et al. A five-safes approach to a secure and scalable genomics data repository. iScience (2023). doi:10.1016/j.isci.2023.106546. PMID 37123247",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37123247/",
+        "year": 2023,
+        "authors_short": "Shih CC, Chen J, Lee AS, et al",
+        "pmid": "37123247",
+        "pmcid": "PMC10139958",
+        "journal": "iScience",
+        "volume": "26",
+        "issue": "4",
+        "pages": "106546",
+        "doi": "10.1016/j.isci.2023.106546"
+      }
+    ],
+    "primary_reference": "pmid:5365594",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Birth cohort",
+      "geography": "single",
+      "country_code": "IL",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "pmid:37123247"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported"
+  }
+}

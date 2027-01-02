@@ -1,0 +1,98 @@
+{
+  "NAME": "Chinese laryngeal squamous cell carcinoma GWAS (PMID 25194280)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "case-control study",
+  "SAMPLE SIZE": "~3k genome-wide genotypes",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/25194280/",
+  "DESCRIPTION": "Chinese laryngeal squamous cell carcinoma GWAS. Discovery analysis, 993 cases and 1,995 controls.",
+  "PARTICIPANTS": "Chinese laryngeal squamous cell carcinoma GWAS. Discovery analysis, 993 cases and 1,995 controls.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Wei Q, Yu D, Liu M, et al. Genome-wide association study identifies three susceptibility loci for laryngeal squamous cell carcinoma in the Chinese population. Nat Genet (2014). doi:10.1038/ng.3090. PMID 25194280",
+  "TAGS": [
+    "Biobank / cohort",
+    "Case-control study",
+    "Genome-wide genotyping",
+    "GWAS",
+    "Study-defined sample"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "Genome-wide association study identifies three susceptibility loci for laryngeal squamous cell carcinoma in the Chinese population.",
+        "authors_short": "Wei Q, Yu D, Liu M, et al",
+        "journal": "Nat Genet",
+        "pmid": "25194280",
+        "doi": "10.1038/ng.3090",
+        "id": "pmid:25194280",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25194280/",
+        "year": 2014,
+        "citation": "Wei Q, Yu D, Liu M, et al. Genome-wide association study identifies three susceptibility loci for laryngeal squamous cell carcinoma in the Chinese population. Nat Genet (2014). doi:10.1038/ng.3090. PMID 25194280"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "genotype",
+        "scale": {
+          "op": "~",
+          "value": 3000
+        },
+        "unit": "people",
+        "stage": "analysis",
+        "scope": "Chinese laryngeal squamous cell carcinoma GWAS. Discovery analysis, 993 cases and 1,995 controls.",
+        "source": "https://doi.org/10.1038/ng.3090",
+        "ref": "pmid:25194280",
+        "summary_order": 1,
+        "n": 2988,
+        "relation": "="
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:25194280",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Case-control study",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "喉鳞状细胞癌研究",
+      "area_zh": "中国人群",
+      "group_zh": "专病与临床队列",
+      "method_zh": "全基因组分型",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 3,000 人",
+      "note_zh": "发现阶段 993 例病例、1,995 名对照。不计另外三组验证样本。",
+      "source_pmid": "25194280",
+      "evidence_location_zh": "论文摘要",
+      "threshold_met": true,
+      "topic_zh": "其他肿瘤与筛查",
+      "cases": 993,
+      "controls": 1995
+    }
+  }
+}

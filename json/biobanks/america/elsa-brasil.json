@@ -4,13 +4,81 @@
   "SECTION": "Biobanks",
   "TOPIC": "AMERICA",
   "CONTINENT": "AMERICA",
-  "SAMPLE SIZE": "~15k",
-  "DESCRIPTION": "Brazilian Longitudinal Study of Adult Health: six centers with deep phenotyping and biosamples; genome-wide data used for cardiometabolic and population-genetics GWAS in Brazil.",
-  "MANUAL_CITATION": "Schmidt, M. I., Duncan, B. B., Mill, J. G., Lotufo, P. A., Chor, D., Barreto, S. M., ... & Bensenor, I. M. (2015). Cohort Profile: Longitudinal Study of Adult Health (ELSA-Brasil). International Journal of Epidemiology, 44(1), 68-75.",
+  "SAMPLE SIZE": "~15k at baseline",
+  "DESCRIPTION": "Brazilian Longitudinal Study of Adult Health: six centers with deep phenotyping and biosamples; genome-wide data used for cardiometabolic and population-genetics GWAS in Brazil. An analysis of polygenic scores used Axiom PMRA data from an ELSA-Brasil subset.",
+  "MANUAL_CITATION": "Schmidt, M. I., Duncan, B. B., Mill, J. G., Lotufo, P. A., Chor, D., Barreto, S. M., ... & Bensenor, I. M. (2015). Cohort Profile: Longitudinal Study of Adult Health (ELSA-Brasil). International Journal of Epidemiology, 44(1), 68-75.\nLimited transferability of European-based body mass index and blood pressure polygenic scores to admixed Brazilian cohorts. PMC13021482",
   "URL": "https://elsa.org.br/",
-  "_meta": {
-    "source_sheet": "Biobanks"
-  },
   "MAIN_ANCESTRY": "AFR,AMR,EUR",
-  "PARTICIPANTS": "Brazilian civil servants and families (longitudinal aging)"
+  "PARTICIPANTS": "Brazilian civil servants and families (longitudinal aging)",
+  "LAST_REVIEWED": "2027-01",
+  "STUDY TYPE": "population cohort",
+  "CITATION": "Schmidt MI, Duncan BB, Mill JG, et al. Cohort Profile: Longitudinal Study of Adult Health (ELSA-Brasil). Int J Epidemiol (2015). doi:10.1093/ije/dyu027. PMID 24585730",
+  "TAGS": [
+    "Biobank / cohort",
+    "Population cohort"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "baseline",
+        "n": 15105,
+        "relation": "=",
+        "scope": "2008–2010 baseline cohort",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/24585730/",
+        "ref": "pmid:24585730",
+        "unit": "people",
+        "stage": "baseline",
+        "scale": {
+          "op": "~",
+          "value": 15000
+        },
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "pmid:24585730",
+        "type": "article",
+        "title": "Cohort Profile: Longitudinal Study of Adult Health (ELSA-Brasil).",
+        "citation": "Schmidt MI, Duncan BB, Mill JG, et al. Cohort Profile: Longitudinal Study of Adult Health (ELSA-Brasil). Int J Epidemiol (2015). doi:10.1093/ije/dyu027. PMID 24585730",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24585730/",
+        "year": 2015,
+        "authors_short": "Schmidt MI, Duncan BB, Mill JG, et al",
+        "pmid": "24585730",
+        "pmcid": "PMC4339754",
+        "journal": "Int J Epidemiol",
+        "volume": "44",
+        "issue": "1",
+        "pages": "68-75",
+        "doi": "10.1093/ije/dyu027"
+      }
+    ],
+    "primary_reference": "pmid:24585730",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Population cohort",
+      "geography": "single",
+      "country_code": "BR",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported"
+  }
 }

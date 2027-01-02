@@ -1,0 +1,108 @@
+{
+  "NAME": "Jackson Heart Study",
+  "SECTION": "Biobanks",
+  "TOPIC": "AMERICA",
+  "CONTINENT": "AMERICA",
+  "STUDY TYPE": "population cohort",
+  "MAIN_ANCESTRY": "AFR",
+  "PARTICIPANTS": "African American adults in the Jackson, Mississippi area",
+  "ADDED": "2027-01",
+  "SAMPLE SIZE": "~5k enrolled / ~3k WGS",
+  "DESCRIPTION": "Cardiovascular cohort of African American adults in the Jackson, Mississippi area. NIH reports a sequencing subset.",
+  "SHORT NAME": "JHS",
+  "URL": "https://www.nimhd.nih.gov/research/research-collaborations/jackson-heart-study",
+  "MANUAL_CITATION": "Jackson Heart Study | NIMHD. https://www.nimhd.nih.gov/research/research-collaborations/jackson-heart-study",
+  "CITATION": "Taylor HA, Wilson JG, Jones DW, et al. Toward resolution of cardiovascular health disparities in African Americans: design and methods of the Jackson Heart Study. Ethn Dis (2005). PMID 16320381",
+  "TAGS": [
+    "Biobank / cohort",
+    "Population cohort",
+    "WGS"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "enrolled",
+        "n": 5306,
+        "relation": "=",
+        "scope": "JHS baseline cohort",
+        "source": "https://www.nimhd.nih.gov/research/research-collaborations/jackson-heart-study",
+        "ref": "url:1d4d094c9dd426dc",
+        "unit": "people",
+        "stage": "enrolled",
+        "scale": {
+          "op": "~",
+          "value": 5000
+        },
+        "summary_order": 1
+      },
+      {
+        "metric": "WGS",
+        "n": 3418,
+        "relation": "=",
+        "scope": "JHS sequencing subset reported by NIH",
+        "source": "https://www.nimhd.nih.gov/research/research-collaborations/jackson-heart-study",
+        "ref": "url:1d4d094c9dd426dc",
+        "unit": "people",
+        "stage": "inventory",
+        "scale": {
+          "op": "~",
+          "value": 3000
+        },
+        "summary_order": 2
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "pmid:16320381",
+        "type": "article",
+        "title": "Toward resolution of cardiovascular health disparities in African Americans: design and methods of the Jackson Heart Study.",
+        "citation": "Taylor HA, Wilson JG, Jones DW, et al. Toward resolution of cardiovascular health disparities in African Americans: design and methods of the Jackson Heart Study. Ethn Dis (2005). PMID 16320381",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/16320381/",
+        "year": 2005,
+        "authors_short": "Taylor HA, Wilson JG, Jones DW, et al",
+        "pmid": "16320381",
+        "journal": "Ethn Dis",
+        "volume": "15",
+        "issue": "4 suppl 6",
+        "pages": "S6-4-17"
+      },
+      {
+        "id": "url:1d4d094c9dd426dc",
+        "type": "project",
+        "url": "https://www.nimhd.nih.gov/research/research-collaborations/jackson-heart-study",
+        "title": "NIH NIMHD. Jackson Heart Study",
+        "accessed": "2027-01-02",
+        "citation": "NIH NIMHD. Jackson Heart Study. https://www.nimhd.nih.gov/research/research-collaborations/jackson-heart-study (accessed 2027-01-02)."
+      }
+    ],
+    "primary_reference": "pmid:16320381",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Population cohort",
+      "geography": "single",
+      "country_code": "US",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "quantified",
+        "refs": [
+          "url:1d4d094c9dd426dc"
+        ]
+      }
+    },
+    "size_status": "reported"
+  }
+}

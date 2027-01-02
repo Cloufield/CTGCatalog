@@ -1,0 +1,133 @@
+{
+  "NAME": "Canadian Partnership for Tomorrow’s Health",
+  "SECTION": "Biobanks",
+  "TOPIC": "AMERICA",
+  "CONTINENT": "AMERICA",
+  "STUDY TYPE": "cohort consortium",
+  "MAIN_ANCESTRY": "Multiple ancestries",
+  "PARTICIPANTS": "Canadian adults in regional population cohorts",
+  "ADDED": "2027-01",
+  "SAMPLE SIZE": ">300k enrolled / >50k genotyped",
+  "DESCRIPTION": "National platform for harmonized population data, biospecimens and follow-up. The genotype resource includes regional cohorts such as the Ontario Health Study and CARTaGENE. Count these participants only once.",
+  "SHORT NAME": "CanPath",
+  "URL": "https://portal.canpath.ca/study/genotype",
+  "DATA ACCESS": "https://canpath.ca/access-process/",
+  "MANUAL_CITATION": "Access Process - CanPath - Canadian Partnership for Tomorrow’s Health. https://canpath.ca/access-process/\nCanPath | GENOTYPE. https://portal.canpath.ca/study/genotype",
+  "CITATION": "Dummer TJB, Awadalla P, Boileau C, et al. The Canadian Partnership for Tomorrow Project: a pan-Canadian platform for research on chronic disease prevention. CMAJ (2018). doi:10.1503/cmaj.170292. PMID 29891475",
+  "TAGS": [
+    "Biobank / cohort",
+    "Cohort consortium"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "enrolled",
+        "n": 330000,
+        "relation": ">",
+        "scope": "National platform including regional cohorts",
+        "source": "https://canpath.ca/access-process/",
+        "ref": "url:71acb24cb2bae5d6",
+        "unit": "people",
+        "stage": "enrolled",
+        "scale": {
+          "op": ">",
+          "value": 300000
+        },
+        "summary_order": 1
+      },
+      {
+        "metric": "genotype",
+        "n": 55000,
+        "relation": ">",
+        "scope": "Genotypes with imputed variants across regional cohorts",
+        "source": "https://portal.canpath.ca/study/genotype",
+        "ref": "url:cc2539042dcf6e31",
+        "unit": "people",
+        "stage": "inventory",
+        "scale": {
+          "op": ">",
+          "value": 50000
+        },
+        "summary_order": 2
+      }
+    ],
+    "overlap_check": [
+      "biobanks/america/canpath-ontario-health-study",
+      "biobanks/america/cartagene-biobank"
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "pmid:29891475",
+        "type": "article",
+        "title": "The Canadian Partnership for Tomorrow Project: a pan-Canadian platform for research on chronic disease prevention.",
+        "citation": "Dummer TJB, Awadalla P, Boileau C, et al. The Canadian Partnership for Tomorrow Project: a pan-Canadian platform for research on chronic disease prevention. CMAJ (2018). doi:10.1503/cmaj.170292. PMID 29891475",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29891475/",
+        "year": 2018,
+        "authors_short": "Dummer TJB, Awadalla P, Boileau C, et al",
+        "pmid": "29891475",
+        "pmcid": "PMC5995593",
+        "journal": "CMAJ",
+        "volume": "190",
+        "issue": "23",
+        "pages": "E710-E717",
+        "doi": "10.1503/cmaj.170292"
+      },
+      {
+        "id": "url:71acb24cb2bae5d6",
+        "type": "project",
+        "url": "https://canpath.ca/access-process/",
+        "title": "CanPath. Access process",
+        "accessed": "2027-01-02",
+        "citation": "CanPath. Access process. https://canpath.ca/access-process/ (accessed 2027-01-02)."
+      },
+      {
+        "id": "url:cc2539042dcf6e31",
+        "type": "repository",
+        "url": "https://portal.canpath.ca/study/genotype",
+        "title": "CanPath Portal. Genotype data across regional cohorts",
+        "accessed": "2027-01-02",
+        "citation": "CanPath Portal. Genotype data across regional cohorts. https://portal.canpath.ca/study/genotype (accessed 2027-01-02)."
+      }
+    ],
+    "primary_reference": "pmid:29891475",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Cohort consortium",
+      "geography": "single",
+      "country_code": "CA",
+      "access_links": [
+        "https://canpath.ca/access-process/"
+      ]
+    },
+    "relationships": [
+      {
+        "target": "biobanks/america/canpath-ontario-health-study",
+        "relation": "includes",
+        "ref": "url:cc2539042dcf6e31"
+      },
+      {
+        "target": "biobanks/america/cartagene-biobank",
+        "relation": "includes",
+        "ref": "url:cc2539042dcf6e31"
+      }
+    ],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported"
+  }
+}

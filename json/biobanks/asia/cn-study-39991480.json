@@ -1,0 +1,98 @@
+{
+  "NAME": "Xiangya Hospital prenatal pharmacogenomics study (PMID 39991480)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "birth cohort",
+  "SAMPLE SIZE": "~210k NIPT-derived genotypes",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/39991480/",
+  "DESCRIPTION": "Maternal variants from low-pass prenatal sequencing of singleton pregnancies at Xiangya Hospital, Changsha, in 2019–2022.",
+  "PARTICIPANTS": "Maternal variants from low-pass prenatal sequencing of singleton pregnancies at Xiangya Hospital, Changsha, in 2019–2022.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Wang LY, Yu B, Peng Y, et al. The pharmacogenomic landscape in the Chinese: An analytics of pharmacogenetic variants in 206,640 individuals. Innovation (Camb) (2025). doi:10.1016/j.xinn.2024.100773. PMID 39991480",
+  "TAGS": [
+    "Biobank / cohort",
+    "Birth cohort",
+    "NIPT-derived genotypes",
+    "Study-defined sample"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "pmid": "39991480",
+        "pmcid": "PMC11846038",
+        "title": "The pharmacogenomic landscape in the Chinese: An analytics of pharmacogenetic variants in 206,640 individuals.",
+        "authors_short": "Wang LY, Yu B, Peng Y, et al",
+        "journal": "Innovation (Camb)",
+        "doi": "10.1016/j.xinn.2024.100773",
+        "id": "pmid:39991480",
+        "year": 2025,
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39991480/",
+        "citation": "Wang LY, Yu B, Peng Y, et al. The pharmacogenomic landscape in the Chinese: An analytics of pharmacogenetic variants in 206,640 individuals. Innovation (Camb) (2025). doi:10.1016/j.xinn.2024.100773. PMID 39991480"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "NIPT_GWAS",
+        "unit": "people",
+        "stage": "analysis",
+        "n": 206640,
+        "relation": "=",
+        "scale": {
+          "op": "~",
+          "value": 210000
+        },
+        "scope": "Maternal variants from low-pass prenatal sequencing of singleton pregnancies at Xiangya Hospital, Changsha, in 2019–2022.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11846038/",
+        "ref": "pmid:39991480",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:39991480",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Birth cohort",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "湘雅医院孕妇药物基因组研究",
+      "area_zh": "湖南长沙",
+      "group_zh": "出生与母婴",
+      "method_zh": "NIPT 母体分型",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 210,000 人",
+      "note_zh": "湘雅医院 2019–2022 年单胎妊娠人群。按 206,640 人的无创产前检测低深度测序数据计，不含另行验证的肺癌样本。",
+      "evidence_location_zh": "论文摘要与样本来源",
+      "threshold_met": true,
+      "source_pmid": "39991480",
+      "province_codes": [
+        "HN"
+      ]
+    }
+  }
+}

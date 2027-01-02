@@ -4,14 +4,99 @@
   "SECTION": "Biobanks",
   "TOPIC": "ASIA",
   "CONTINENT": "ASIA",
-  "SAMPLE SIZE": "~141k",
+  "SAMPLE SIZE": "~150k low-coverage WGS",
   "NOTE": "Chinese Academy of Sciences (CAS) and German Max Planck Society (MPG) partner institute for computational biology",
   "MANUAL_CITATION": "Li, Z., Jiang, X., Fang, M., Bai, Y., Liu, S., Huang, S., & Jin, X. (2022). CMDB: the comprehensive population genome variation database of China. Nucleic Acids Research.\nLiu, S., Huang, S., Chen, F., Zhao, L., Yuan, Y., Francis, S. S., ... & Xu, X. (2018). Genomic analyses from non-invasive prenatal testing reveal genetic associations, patterns of viral infections, and Chinese population history. Cell, 175(2), 347-359.",
   "URL": "https://db.cngb.org/cmdb/",
-  "DESCRIPTION": "the largest and the most representative Chinese genome variation database to date. The CMDB database contains 9.04 million single nucleotide variants (SNVs) and the allele frequency information from low-coverage (0.06×–0.1×) WGS data of 141 431 unrelated healthy Chinese individuals.",
-  "_meta": {
-    "source_sheet": "Biobanks"
-  },
+  "DESCRIPTION": "Chinese population variant database derived from low-coverage whole-genome sequencing of unrelated individuals.",
   "MAIN_ANCESTRY": "EAS",
-  "PARTICIPANTS": "Chinese individuals (aggregated genome database)"
+  "PARTICIPANTS": "Chinese individuals (aggregated genome database)",
+  "LAST_REVIEWED": "2027-01",
+  "STUDY TYPE": "reference resource",
+  "CITATION": "Li Z, Jiang X, Fang M, et al. CMDB: the comprehensive population genome variation database of China. Nucleic Acids Res (2023). doi:10.1093/nar/gkac638. PMID 35871305",
+  "TAGS": [
+    "Biobank / cohort",
+    "Genomic reference resource",
+    "WGS"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "WGS",
+        "n": 141431,
+        "relation": "=",
+        "scope": "Low coverage 0.06×–0.1×, unrelated individuals",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/35871305/",
+        "ref": "pmid:35871305",
+        "unit": "people",
+        "stage": "analysis",
+        "scale": {
+          "op": "~",
+          "value": 150000
+        },
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "pmid:35871305",
+        "type": "article",
+        "title": "CMDB: the comprehensive population genome variation database of China.",
+        "citation": "Li Z, Jiang X, Fang M, et al. CMDB: the comprehensive population genome variation database of China. Nucleic Acids Res (2023). doi:10.1093/nar/gkac638. PMID 35871305",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35871305/",
+        "year": 2023,
+        "authors_short": "Li Z, Jiang X, Fang M, et al",
+        "pmid": "35871305",
+        "pmcid": "PMC9825573",
+        "journal": "Nucleic Acids Res",
+        "volume": "51",
+        "issue": "d1",
+        "pages": "D890-D895",
+        "doi": "10.1093/nar/gkac638"
+      }
+    ],
+    "primary_reference": "pmid:35871305",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Genomic reference resource",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "quantified",
+        "refs": [
+          "pmid:35871305"
+        ]
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "中国百万基因组数据库",
+      "area_zh": "全国多地",
+      "group_zh": "群体参考",
+      "method_zh": "WGS",
+      "scale_zh": "约 15 万人",
+      "note_zh": "基于低深度全基因组测序的变异数据库。",
+      "source_pmid": "35871305",
+      "name_status": "named",
+      "follow_up_zh": "未标明随访",
+      "evidence_location_zh": "论文",
+      "threshold_met": true,
+      "also_global": true
+    }
+  }
 }

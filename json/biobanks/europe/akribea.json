@@ -1,0 +1,91 @@
+{
+  "NAME": "AKRIBEA (CIC bioGUNE)",
+  "SECTION": "Biobanks",
+  "TOPIC": "EUROPE",
+  "CONTINENT": "EUROPE",
+  "STUDY TYPE": "population cohort",
+  "MAIN_ANCESTRY": "European (Basque Country)",
+  "PARTICIPANTS": "Volunteers in the Basque Country, Spain",
+  "ADDED": "2027-01",
+  "SAMPLE SIZE": "~150 in multi-omics study",
+  "DESCRIPTION": "CIC bioGUNE precision medicine cohort. A cross-sectional subset contributed exome, array and other molecular data.",
+  "SHORT NAME": "AKRIBEA",
+  "URL": "https://www.nature.com/articles/s41525-025-00491-7",
+  "MANUAL_CITATION": "Multi-omic integration sets the path for early prevention strategies on healthy individuals. doi:10.1038/s41525-025-00491-7",
+  "CITATION": "Kioroglou D, Gil-Redondo R, Embade N, et al. Multi-omic integration sets the path for early prevention strategies on healthy individuals. NPJ Genom Med (2025). doi:10.1038/s41525-025-00491-7. PMID 40319055",
+  "TAGS": [
+    "Biobank / cohort",
+    "Population cohort",
+    "Multi-omics",
+    "Genotyping array",
+    "WES"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "multiomics",
+        "n": 162,
+        "relation": "=",
+        "scope": "Cross-sectional subset with genetic and molecular profiling",
+        "source": "https://www.nature.com/articles/s41525-025-00491-7",
+        "ref": "pmid:40319055",
+        "unit": "people",
+        "stage": "analysis",
+        "scale": {
+          "op": "~",
+          "value": 150
+        },
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "pmid:40319055",
+        "type": "article",
+        "title": "Multi-omic integration sets the path for early prevention strategies on healthy individuals.",
+        "citation": "Kioroglou D, Gil-Redondo R, Embade N, et al. Multi-omic integration sets the path for early prevention strategies on healthy individuals. NPJ Genom Med (2025). doi:10.1038/s41525-025-00491-7. PMID 40319055",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40319055/",
+        "year": 2025,
+        "authors_short": "Kioroglou D, Gil-Redondo R, Embade N, et al",
+        "pmid": "40319055",
+        "pmcid": "PMC12049560",
+        "journal": "NPJ Genom Med",
+        "volume": "10",
+        "issue": "1",
+        "pages": "35",
+        "doi": "10.1038/s41525-025-00491-7"
+      }
+    ],
+    "primary_reference": "pmid:40319055",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Population cohort",
+      "geography": "single",
+      "country_code": "ES",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "reported",
+        "refs": [
+          "pmid:40319055"
+        ]
+      },
+      "WES": {
+        "status": "reported",
+        "refs": [
+          "pmid:40319055"
+        ]
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported"
+  }
+}

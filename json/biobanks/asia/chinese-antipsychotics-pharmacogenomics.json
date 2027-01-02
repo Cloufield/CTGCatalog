@@ -1,0 +1,102 @@
+{
+  "NAME": "Chinese Antipsychotics Pharmacogenomics Consortium",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "disease cohort",
+  "SAMPLE SIZE": "~2.4k genome-wide genotypes",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/29503163/",
+  "DESCRIPTION": "Chinese Antipsychotics Pharmacogenomics Consortium. Genomic subset reported in the cited study.",
+  "PARTICIPANTS": "Chinese Antipsychotics Pharmacogenomics Consortium. Genomic subset reported in the cited study.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Yu H, Yan H, Wang L, et al. Five novel loci associated with antipsychotic treatment response in patients with schizophrenia: a genome-wide association study. Lancet Psychiatry (2018). doi:10.1016/S2215-0366(18)30049-X. PMID 29503163",
+  "TAGS": [
+    "Biobank / cohort",
+    "Disease cohort",
+    "Genome-wide genotyping",
+    "GWAS"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "Five novel loci associated with antipsychotic treatment response in patients with schizophrenia: a genome-wide association study.",
+        "authors_short": "Yu H, Yan H, Wang L, et al",
+        "journal": "Lancet Psychiatry",
+        "pmid": "29503163",
+        "doi": "10.1016/S2215-0366(18)30049-X",
+        "id": "pmid:29503163",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29503163/",
+        "year": 2018,
+        "citation": "Yu H, Yan H, Wang L, et al. Five novel loci associated with antipsychotic treatment response in patients with schizophrenia: a genome-wide association study. Lancet Psychiatry (2018). doi:10.1016/S2215-0366(18)30049-X. PMID 29503163"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "genotype",
+        "scale": {
+          "op": "~",
+          "value": 2400
+        },
+        "unit": "people",
+        "stage": "analysis",
+        "scope": "Chinese Antipsychotics Pharmacogenomics Consortium. Genomic subset reported in the cited study.",
+        "source": "https://doi.org/10.1016/S2215-0366(18)30049-X",
+        "ref": "pmid:29503163",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:29503163",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Disease cohort",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [
+      {
+        "target": "biobanks/asia/cn-study-22037552",
+        "ref": "pmid:29503163",
+        "relation": "check_overlap"
+      }
+    ],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "中国抗精神病药物基因组学协作研究",
+      "area_zh": "中国 32 家精神专科医院",
+      "group_zh": "专病与临床队列",
+      "method_zh": "全基因组分型",
+      "name_status": "named",
+      "follow_up_zh": "干预设计",
+      "scale_zh": "约 2,400 人",
+      "note_zh": "按首阶段 2,413 名患者计。研究短期治疗反应，不加验证组。",
+      "source_pmid": "29503163",
+      "evidence_location_zh": "论文摘要",
+      "threshold_met": true,
+      "topic_zh": "眼科与脑科学"
+    },
+    "overlap_check": [
+      "biobanks/asia/cn-study-22037552"
+    ]
+  }
+}

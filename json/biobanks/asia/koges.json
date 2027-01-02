@@ -4,15 +4,160 @@
   "SECTION": "Biobanks",
   "TOPIC": "ASIA",
   "CONTINENT": "ASIA",
-  "SAMPLE SIZE": "~212k at baseline (>245k enrolled)",
-  "DESCRIPTION": "Korean Genome and Epidemiology Study: prospective population-based cohorts run by the Korea National Institute of Health since 2001, with biosamples and follow-up. The three main cohorts (Ansan–Ansung, HEXA, CAVAS) enrolled 211,562 adults at baseline, and more than 245,000 people have joined in total. Participants are genotyped on the Affymetrix 5.0, exome chip and Korea Biobank Array; follow-up adds metabolomics, proteomics, epigenomics, brain MRI and gut microbiome data in subsets. Genome-wide data are widely used in Korean and trans-ethnic GWAS. Biosamples and genotypes are distributed by the National Biobank of Korea; epidemiological data through CODA. A Cohort Profile Update was published in 2026 (Int J Epidemiol 55(5): dyag192, PMID 42753719).",
+  "SAMPLE SIZE": ">200k enrolled / ~70k array in study",
+  "DESCRIPTION": "Korean population cohorts coordinated by the Korea National Institute of Health. The kidney function analysis used a subset genotyped on the Korean Biobank Array.",
   "MANUAL_CITATION": "Kim, Y. J., Han, B. G., Ko, H. M., Oh, J. Y., Lee, E. K., Moon, S., ... & Cho, Y. S. (2017). Cohort profile: The Korean Genome and Epidemiology Study (KoGES) consortium. International Journal of Epidemiology, 46(2), e20.",
   "URL": "https://koges.leelabsg.org/about",
   "NOTE": "Official program pages: Korea National Institute of Health (NIH). PheWeb hosts summary association results.",
   "MAIN_ANCESTRY": "EAS",
   "PARTICIPANTS": "Korean adults (population-based sub-cohorts)",
-  "LAST_REVIEWED": "2026-12",
+  "LAST_REVIEWED": "2027-01",
+  "STUDY TYPE": "population cohort",
+  "CITATION": "Lyu J, Lim JY, Lee JW, et al. Cohort Profile Update: The Korean Genome and Epidemiology Study (KoGES). Int J Epidemiol (2026). doi:10.1093/ije/dyag192. PMID 42753719",
+  "TAGS": [
+    "Biobank / cohort",
+    "Population cohort",
+    "Genotyping array"
+  ],
   "_meta": {
-    "source_sheet": "Biobanks"
+    "source_sheet": "Biobanks",
+    "overlap_check": [
+      "biobanks/asia/national-biobank-of-korea"
+    ],
+    "counts": [
+      {
+        "metric": "array",
+        "n": 72298,
+        "relation": "=",
+        "scope": "Kidney function study, Korean Biobank Array",
+        "source": "https://www.nature.com/articles/s41598-026-47877-w",
+        "ref": "pmid:41981041",
+        "unit": "people",
+        "stage": "analysis",
+        "scale": {
+          "op": "~",
+          "value": 70000
+        },
+        "summary_order": 2
+      },
+      {
+        "metric": "enrolled",
+        "stage": "enrolled",
+        "unit": "people",
+        "scale": {
+          "op": ">",
+          "value": 200000
+        },
+        "scope": "Across KoGES studies in cohort profile update",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/42753719/",
+        "ref": "pmid:42753719",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "pmid:42753719",
+        "type": "article",
+        "title": "Cohort Profile Update: The Korean Genome and Epidemiology Study (KoGES).",
+        "citation": "Lyu J, Lim JY, Lee JW, et al. Cohort Profile Update: The Korean Genome and Epidemiology Study (KoGES). Int J Epidemiol (2026). doi:10.1093/ije/dyag192. PMID 42753719",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42753719/",
+        "year": 2026,
+        "authors_short": "Lyu J, Lim JY, Lee JW, et al",
+        "pmid": "42753719",
+        "pmcid": "PMC13585397",
+        "journal": "Int J Epidemiol",
+        "volume": "55",
+        "issue": "5",
+        "pages": "dyag192",
+        "doi": "10.1093/ije/dyag192"
+      },
+      {
+        "id": "pmid:27085081",
+        "type": "article",
+        "title": "Cohort Profile: The Korean Genome and Epidemiology Study (KoGES) Consortium.",
+        "citation": "Kim Y, Han BG, KoGES group. Cohort Profile: The Korean Genome and Epidemiology Study (KoGES) Consortium. Int J Epidemiol (2017). doi:10.1093/ije/dyv316. PMID 27085081",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27085081/",
+        "year": 2017,
+        "authors_short": "Kim Y, Han BG, KoGES group",
+        "pmid": "27085081",
+        "pmcid": "PMC5837648",
+        "journal": "Int J Epidemiol",
+        "volume": "46",
+        "issue": "2",
+        "pages": "e20",
+        "doi": "10.1093/ije/dyv316"
+      },
+      {
+        "id": "pmid:41981041",
+        "type": "article",
+        "title": "Rare variant optimized GWAS with functional validation identifies causal architecture of kidney function in East Asian population.",
+        "citation": "Jang J, Choi J, Moon S, et al. Rare variant optimized GWAS with functional validation identifies causal architecture of kidney function in East Asian population. Sci Rep (2026). doi:10.1038/s41598-026-47877-w. PMID 41981041",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41981041/",
+        "year": 2026,
+        "authors_short": "Jang J, Choi J, Moon S, et al",
+        "pmid": "41981041",
+        "pmcid": "PMC13237097",
+        "journal": "Sci Rep",
+        "volume": "16",
+        "issue": "1",
+        "pages": "17417",
+        "doi": "10.1038/s41598-026-47877-w"
+      },
+      {
+        "id": "pmid:24159512",
+        "type": "article",
+        "title": "National Biobank of Korea: Quality control Programs of Collected-human Biospecimens.",
+        "citation": "Lee JE, Kim JH, Hong EJ, et al. National Biobank of Korea: Quality control Programs of Collected-human Biospecimens. Osong Public Health Res Perspect (2012). doi:10.1016/j.phrp.2012.07.007. PMID 24159512",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24159512/",
+        "year": 2012,
+        "authors_short": "Lee JE, Kim JH, Hong EJ, et al",
+        "pmid": "24159512",
+        "pmcid": "PMC3738702",
+        "journal": "Osong Public Health Res Perspect",
+        "volume": "3",
+        "issue": "3",
+        "pages": "185-189",
+        "doi": "10.1016/j.phrp.2012.07.007"
+      }
+    ],
+    "primary_reference": "pmid:42753719",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Population cohort",
+      "geography": "single",
+      "country_code": "KR",
+      "access_links": []
+    },
+    "relationships": [
+      {
+        "target": "biobanks/asia/national-biobank-of-korea",
+        "relation": "collection_at",
+        "ref": "pmid:24159512"
+      }
+    ],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "pmid:41981041"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "correction_links": {
+      "pmid:27085081": [
+        "https://pubmed.ncbi.nlm.nih.gov/28938752/"
+      ]
+    }
   }
 }

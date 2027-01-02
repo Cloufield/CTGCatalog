@@ -1,0 +1,100 @@
+{
+  "NAME": "Anhui recurrent pregnancy loss exome study (PMID 34925444)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "disease cohort",
+  "SAMPLE SIZE": "~100 WES",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/34925444/",
+  "DESCRIPTION": "Unrelated Han Chinese women with at least two spontaneous abortions at the First Affiliated Hospital of Anhui Medical University.",
+  "PARTICIPANTS": "Unrelated Han Chinese women with at least two spontaneous abortions at the First Affiliated Hospital of Anhui Medical University.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Xiang H, Wang C, Pan H, et al. Exome-Sequencing Identifies Novel Genes Associated with Recurrent Pregnancy Loss in a Chinese Cohort. Front Genet (2021). doi:10.3389/fgene.2021.746082. PMID 34925444",
+  "TAGS": [
+    "Biobank / cohort",
+    "Disease cohort",
+    "WES",
+    "Study-defined sample"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "pmid": "34925444",
+        "pmcid": "PMC8674582",
+        "title": "Exome-Sequencing Identifies Novel Genes Associated with Recurrent Pregnancy Loss in a Chinese Cohort.",
+        "authors_short": "Xiang H, Wang C, Pan H, et al",
+        "journal": "Front Genet",
+        "doi": "10.3389/fgene.2021.746082",
+        "id": "pmid:34925444",
+        "year": 2021,
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34925444/",
+        "citation": "Xiang H, Wang C, Pan H, et al. Exome-Sequencing Identifies Novel Genes Associated with Recurrent Pregnancy Loss in a Chinese Cohort. Front Genet (2021). doi:10.3389/fgene.2021.746082. PMID 34925444"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "WES",
+        "unit": "people",
+        "stage": "analysis",
+        "n": 100,
+        "relation": "=",
+        "scale": {
+          "op": "~",
+          "value": 100
+        },
+        "scope": "Unrelated Han Chinese women with at least two spontaneous abortions at the First Affiliated Hospital of Anhui Medical University.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8674582/",
+        "ref": "pmid:34925444",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:34925444",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Disease cohort",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "quantified",
+        "refs": [
+          "pmid:34925444"
+        ]
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "安徽复发性流产外显子研究",
+      "area_zh": "安徽",
+      "group_zh": "专病与临床队列",
+      "method_zh": "WES",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 100 人",
+      "note_zh": "安徽医科大学第一附属医院生殖医学中心，100 名有两次及以上自然流产史的女性接受 WES。",
+      "evidence_location_zh": "论文方法",
+      "threshold_met": true,
+      "source_pmid": "34925444",
+      "province_codes": [
+        "AH"
+      ]
+    }
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "NAME": "Chongqing fetal ultrasound anomaly trio study (PMID 40188065)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "family-based",
+  "SAMPLE SIZE": "~320 WES",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/40188065/",
+  "DESCRIPTION": "Fetal probands with ultrasound anomalies who underwent trio WES at the First Affiliated Hospital of Chongqing Medical University.",
+  "PARTICIPANTS": "Fetal probands with ultrasound anomalies who underwent trio WES at the First Affiliated Hospital of Chongqing Medical University.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Zeng Z, Zhang L, Zhou Y, et al. Clinical utility of trio whole exome sequencing in fetuses with ultrasound anomalies. Hum Genomics (2025). doi:10.1186/s40246-025-00745-6. PMID 40188065",
+  "TAGS": [
+    "Biobank / cohort",
+    "Family-based",
+    "WES",
+    "Study-defined sample"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "pmid": "40188065",
+        "pmcid": "PMC11972492",
+        "title": "Clinical utility of trio whole exome sequencing in fetuses with ultrasound anomalies.",
+        "authors_short": "Zeng Z, Zhang L, Zhou Y, et al",
+        "journal": "Hum Genomics",
+        "doi": "10.1186/s40246-025-00745-6",
+        "id": "pmid:40188065",
+        "year": 2025,
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40188065/",
+        "citation": "Zeng Z, Zhang L, Zhou Y, et al. Clinical utility of trio whole exome sequencing in fetuses with ultrasound anomalies. Hum Genomics (2025). doi:10.1186/s40246-025-00745-6. PMID 40188065"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "WES",
+        "unit": "people",
+        "stage": "analysis",
+        "n": 316,
+        "relation": "=",
+        "scale": {
+          "op": "~",
+          "value": 320
+        },
+        "scope": "Fetal probands with ultrasound anomalies who underwent trio WES at the First Affiliated Hospital of Chongqing Medical University.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11972492/",
+        "ref": "pmid:40188065",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:40188065",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Family-based",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [
+      {
+        "target": "biobanks/asia/cn-study-40406936",
+        "ref": "pmid:40188065",
+        "relation": "check_overlap"
+      }
+    ],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "quantified",
+        "refs": [
+          "pmid:40188065"
+        ]
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "重庆医科大学附一院胎儿超声异常家系研究",
+      "area_zh": "重庆",
+      "group_zh": "家系与双生子",
+      "method_zh": "WES",
+      "name_status": "descriptive",
+      "follow_up_zh": "明确随访",
+      "scale_zh": "约 320 人",
+      "note_zh": "按接受家系外显子测序的 316 个胎儿先证者计，双亲不另加。研究记录了围产期结局。",
+      "evidence_location_zh": "论文方法",
+      "threshold_met": true,
+      "source_pmid": "40188065",
+      "province_codes": [
+        "CQ"
+      ]
+    },
+    "overlap_check": [
+      "biobanks/asia/cn-study-40406936"
+    ]
+  }
+}

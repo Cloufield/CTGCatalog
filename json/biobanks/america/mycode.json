@@ -1,0 +1,140 @@
+{
+  "NAME": "Geisinger MyCode Community Health Initiative",
+  "SECTION": "Biobanks",
+  "TOPIC": "AMERICA",
+  "CONTINENT": "AMERICA",
+  "STUDY TYPE": "health system cohort",
+  "MAIN_ANCESTRY": "Multiple ancestries",
+  "PARTICIPANTS": "Geisinger patients in the United States",
+  "ADDED": "2027-01",
+  "SAMPLE SIZE": "~400k consented / ~200k sequences available",
+  "DESCRIPTION": "Geisinger patients consent to research using genomic and clinical data. The programme scorecard and the DiscovEHR BRCA study report different subsets.",
+  "SHORT NAME": "MyCode",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/30646163/",
+  "MANUAL_CITATION": "Exome Sequencing-Based Screening for BRCA1/2 Expected Pathogenic Variants Among Adult Biobank Participants. PMID 30646163",
+  "CITATION": "Carey DJ, Fetterolf SN, Davis FD, et al. The Geisinger MyCode community health initiative: an electronic health record-linked biobank for precision medicine research. Genet Med (2016). doi:10.1038/gim.2015.187. PMID 26866580",
+  "TAGS": [
+    "Biobank / cohort",
+    "Health system biobank",
+    "WES"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "consented",
+        "n": 371543,
+        "relation": "=",
+        "scope": "March 2026 scorecard",
+        "source": "https://www.geisinger.org/-/media/OneGeisinger/pdfs/ghs/research/mycode/mycode-scorecard.pdf?la=#page=1",
+        "ref": "url:9cadae2f93517f20",
+        "unit": "people",
+        "stage": "consented",
+        "scale": {
+          "op": "~",
+          "value": 400000
+        },
+        "summary_order": 1
+      },
+      {
+        "metric": "sequenced",
+        "n": 230072,
+        "relation": "=",
+        "scope": "DNA sequences available for research, March 2026",
+        "source": "https://www.geisinger.org/-/media/OneGeisinger/pdfs/ghs/research/mycode/mycode-scorecard.pdf?la=#page=1",
+        "ref": "url:9cadae2f93517f20",
+        "unit": "sequences",
+        "stage": "available",
+        "scale": {
+          "op": "~",
+          "value": 200000
+        },
+        "summary_order": 2
+      },
+      {
+        "metric": "WES",
+        "n": 50726,
+        "relation": "=",
+        "scope": "DiscovEHR BRCA1/2 study subset",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/30646163/",
+        "ref": "pmid:30646163",
+        "unit": "people",
+        "stage": "analysis",
+        "scale": {
+          "op": "~",
+          "value": 50000
+        }
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "pmid:26866580",
+        "type": "article",
+        "title": "The Geisinger MyCode community health initiative: an electronic health record-linked biobank for precision medicine research.",
+        "citation": "Carey DJ, Fetterolf SN, Davis FD, et al. The Geisinger MyCode community health initiative: an electronic health record-linked biobank for precision medicine research. Genet Med (2016). doi:10.1038/gim.2015.187. PMID 26866580",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26866580/",
+        "year": 2016,
+        "authors_short": "Carey DJ, Fetterolf SN, Davis FD, et al",
+        "pmid": "26866580",
+        "pmcid": "PMC4981567",
+        "journal": "Genet Med",
+        "volume": "18",
+        "issue": "9",
+        "pages": "906-913",
+        "doi": "10.1038/gim.2015.187"
+      },
+      {
+        "id": "url:9cadae2f93517f20",
+        "type": "report",
+        "url": "https://www.geisinger.org/-/media/OneGeisinger/pdfs/ghs/research/mycode/mycode-scorecard.pdf?la=#page=1",
+        "title": "Geisinger. MyCode scorecard, March 2026, p. 1",
+        "accessed": "2027-01-02",
+        "citation": "Geisinger. MyCode scorecard, March 2026, p. 1. https://www.geisinger.org/-/media/OneGeisinger/pdfs/ghs/research/mycode/mycode-scorecard.pdf?la=#page=1 (accessed 2027-01-02)."
+      },
+      {
+        "id": "pmid:30646163",
+        "type": "article",
+        "title": "Exome Sequencing-Based Screening for BRCA1/2 Expected Pathogenic Variants Among Adult Biobank Participants.",
+        "citation": "Manickam K, Buchanan AH, Schwartz MLB, et al. Exome Sequencing-Based Screening for BRCA1/2 Expected Pathogenic Variants Among Adult Biobank Participants. JAMA Netw Open (2018). doi:10.1001/jamanetworkopen.2018.2140. PMID 30646163",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30646163/",
+        "year": 2018,
+        "authors_short": "Manickam K, Buchanan AH, Schwartz MLB, et al",
+        "pmid": "30646163",
+        "pmcid": "PMC6324494",
+        "journal": "JAMA Netw Open",
+        "volume": "1",
+        "issue": "5",
+        "pages": "e182140",
+        "doi": "10.1001/jamanetworkopen.2018.2140"
+      }
+    ],
+    "primary_reference": "pmid:26866580",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Health system biobank",
+      "geography": "single",
+      "country_code": "US",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "quantified",
+        "refs": [
+          "pmid:30646163"
+        ]
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported"
+  }
+}

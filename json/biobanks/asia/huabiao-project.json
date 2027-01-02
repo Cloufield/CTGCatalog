@@ -1,0 +1,95 @@
+{
+  "NAME": "HuaBiao Project",
+  "SHORT NAME": "HuaBiao",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "genomic reference resource",
+  "SAMPLE SIZE": "~5k WES",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/34416338/",
+  "DESCRIPTION": "Han Chinese participants in a population exome reference project.",
+  "PARTICIPANTS": "Han Chinese participants in a population exome reference project.",
+  "MAIN_ANCESTRY": "EAS",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Hao M, Pu W, Li Y, et al. The HuaBiao project: whole-exome sequencing of 5000 Han Chinese individuals. J Genet Genomics (2021). doi:10.1016/j.jgg.2021.07.013. PMID 34416338",
+  "TAGS": [
+    "Biobank / cohort",
+    "Genomic reference resource",
+    "Population genetics",
+    "WES"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "The HuaBiao project: whole-exome sequencing of 5000 Han Chinese individuals.",
+        "authors_short": "Hao M, Pu W, Li Y, et al",
+        "journal": "J Genet Genomics",
+        "pmid": "34416338",
+        "doi": "10.1016/j.jgg.2021.07.013",
+        "id": "pmid:34416338",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34416338/",
+        "year": 2021,
+        "citation": "Hao M, Pu W, Li Y, et al. The HuaBiao project: whole-exome sequencing of 5000 Han Chinese individuals. J Genet Genomics (2021). doi:10.1016/j.jgg.2021.07.013. PMID 34416338"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "WES",
+        "scale": {
+          "op": "~",
+          "value": 5000
+        },
+        "unit": "people",
+        "stage": "analysis",
+        "scope": "Han Chinese participants in a population exome reference project.",
+        "source": "https://doi.org/10.1016/j.jgg.2021.07.013",
+        "ref": "pmid:34416338",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:34416338",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Genomic reference resource",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "quantified",
+        "refs": [
+          "pmid:34416338"
+        ]
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "华表计划",
+      "area_zh": "中国汉族人群",
+      "group_zh": "群体参考",
+      "name_status": "named",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 5,000 人",
+      "method_zh": "WES",
+      "note_zh": "汉族外显子参考数据。未假定有纵向随访。",
+      "evidence_location_zh": "论文题名",
+      "source_pmid": "34416338",
+      "threshold_met": true
+    }
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "NAME": "Suzhou adult type 1 diabetes GWAS (PMID 35047121)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "case-control study",
+  "SAMPLE SIZE": "~760 genome-wide genotypes",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/35047121/",
+  "DESCRIPTION": "Discovery stage of a nested case-control study in a five-year cohort in Suzhou, excluding the validation stage.",
+  "PARTICIPANTS": "Discovery stage of a nested case-control study in a five-year cohort in Suzhou, excluding the validation stage.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Gao Y, Chen S, Gu WY, et al. Genome-wide association study reveals novel loci for adult type 1 diabetes in a 5-year nested case-control study. World J Diabetes (2021). doi:10.4239/wjd.v12.i12.2073. PMID 35047121",
+  "TAGS": [
+    "Biobank / cohort",
+    "Case-control study",
+    "Genome-wide genotyping",
+    "Study-defined sample",
+    "GWAS",
+    "Longitudinal"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "pmid": "35047121",
+        "pmcid": "PMC8696645",
+        "title": "Genome-wide association study reveals novel loci for adult type 1 diabetes in a 5-year nested case-control study.",
+        "authors_short": "Gao Y, Chen S, Gu WY, et al",
+        "journal": "World J Diabetes",
+        "doi": "10.4239/wjd.v12.i12.2073",
+        "id": "pmid:35047121",
+        "year": 2021,
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35047121/",
+        "citation": "Gao Y, Chen S, Gu WY, et al. Genome-wide association study reveals novel loci for adult type 1 diabetes in a 5-year nested case-control study. World J Diabetes (2021). doi:10.4239/wjd.v12.i12.2073. PMID 35047121"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "genotype",
+        "unit": "people",
+        "stage": "analysis",
+        "n": 758,
+        "relation": "=",
+        "scale": {
+          "op": "~",
+          "value": 760
+        },
+        "scope": "Discovery stage of a nested case-control study in a five-year cohort in Suzhou, excluding the validation stage.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8696645/",
+        "ref": "pmid:35047121",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:35047121",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Case-control study",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "苏州成人一型糖尿病巢式病例对照研究",
+      "area_zh": "江苏苏州",
+      "group_zh": "专病与临床队列",
+      "method_zh": "全基因组分型",
+      "name_status": "descriptive",
+      "follow_up_zh": "明确随访",
+      "scale_zh": "约 760 人",
+      "note_zh": "仅计五年队列发现阶段的 381 例病例和 377 名对照。未加入验证阶段。",
+      "evidence_location_zh": "论文表 1",
+      "threshold_met": true,
+      "source_pmid": "35047121",
+      "province_codes": [
+        "JS"
+      ],
+      "cases": 381,
+      "controls": 377
+    }
+  }
+}

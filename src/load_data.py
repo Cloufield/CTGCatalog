@@ -2,6 +2,7 @@ import json
 import pandas as pd
 from pathlib import Path
 
+from biobank_pages import route_biobank
 from catalog_sources import is_catalog_json_file, normalize_folder_field, repo_json_dir
 
 # Populated from PubMed via ``sync_json_bibliography.py`` (or manually in JSON).
@@ -53,6 +54,7 @@ def _load_json_catalog(json_dir: Path) -> pd.DataFrame:
         with open(path, encoding="utf-8") as f:
             rec = json.load(f)
         meta = rec.pop("_meta", None) or {}
+        route_biobank(rec, meta)
         if "source_sheet" in meta:
             rec["FIELD"] = meta["source_sheet"]
         # Stable cross-site ID: path under json/ without ".json" (see cross_links.py).
@@ -140,7 +142,7 @@ def load_biobanks():
     for path in sorted(json_dir.rglob("*.json")):
         with open(path, encoding="utf-8") as f:
             rec = json.load(f)
-        rec.pop("_meta", None)
+        route_biobank(rec, rec.pop("_meta", None) or {})
         rows.append(rec)
     if not rows:
         return pd.DataFrame()

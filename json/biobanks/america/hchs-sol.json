@@ -4,13 +4,123 @@
   "SECTION": "Biobanks",
   "TOPIC": "AMERICA",
   "CONTINENT": "AMERICA",
-  "SAMPLE SIZE": "~16k",
-  "DESCRIPTION": "Hispanic Community Health Study / Study of Latinos: four U.S. field centers with deep cardiometabolic phenotyping; central to GWAS in admixed Latino populations.",
+  "SAMPLE SIZE": "~15k at baseline / ~15k array",
+  "DESCRIPTION": "US study of Hispanic and Latino communities. A subset of baseline participants contributed custom array genotypes.",
   "MANUAL_CITATION": "Lavange, L. M., Kalsbeek, W. D., Sorlie, P. D., Avilés-Santa, L. M., Kaplan, R. C., Barnhart, J., ... & Sorlie, P. D. (2010). Sample design and cohort selection in the Hispanic Community Health Study/Study of Latinos. Annals of Epidemiology, 20(9), 642-649.",
   "URL": "https://www.cscc.unc.edu/hchs/",
-  "_meta": {
-    "source_sheet": "Biobanks"
-  },
   "MAIN_ANCESTRY": "AMR",
-  "PARTICIPANTS": "Hispanic/Latino adults (US community sites)"
+  "PARTICIPANTS": "Hispanic/Latino adults (US community sites)",
+  "LAST_REVIEWED": "2027-01",
+  "STUDY TYPE": "population cohort",
+  "CITATION": "Sorlie PD, Avilés-Santa LM, Wassertheil-Smoller S, et al. Design and implementation of the Hispanic Community Health Study/Study of Latinos. Ann Epidemiol (2010). doi:10.1016/j.annepidem.2010.03.015. PMID 20609343",
+  "TAGS": [
+    "Biobank / cohort",
+    "Population cohort",
+    "Genotyping array"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "array",
+        "n": 12803,
+        "relation": "=",
+        "scope": "Custom Illumina genotyping subset",
+        "source": "https://www.nature.com/articles/s41598-018-35573-3",
+        "ref": "pmid:30546063",
+        "unit": "people",
+        "stage": "analysis",
+        "scale": {
+          "op": "~",
+          "value": 15000
+        },
+        "summary_order": 2
+      },
+      {
+        "metric": "baseline",
+        "n": 16415,
+        "relation": "=",
+        "scope": "Study enrollment",
+        "source": "https://dbgap.ncbi.nlm.nih.gov/study/phs002908.v2.p1/",
+        "ref": "url:8bda5ed2b84b717b",
+        "unit": "people",
+        "stage": "baseline",
+        "scale": {
+          "op": "~",
+          "value": 15000
+        },
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "pmid:20609343",
+        "type": "article",
+        "title": "Design and implementation of the Hispanic Community Health Study/Study of Latinos.",
+        "citation": "Sorlie PD, Avilés-Santa LM, Wassertheil-Smoller S, et al. Design and implementation of the Hispanic Community Health Study/Study of Latinos. Ann Epidemiol (2010). doi:10.1016/j.annepidem.2010.03.015. PMID 20609343",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/20609343/",
+        "year": 2010,
+        "authors_short": "Sorlie PD, Avilés-Santa LM, Wassertheil-Smoller S, et al",
+        "pmid": "20609343",
+        "pmcid": "PMC2904957",
+        "journal": "Ann Epidemiol",
+        "volume": "20",
+        "issue": "8",
+        "pages": "629-641",
+        "doi": "10.1016/j.annepidem.2010.03.015"
+      },
+      {
+        "id": "pmid:30546063",
+        "type": "article",
+        "title": "Apolipoprotein E genotypes among diverse middle-aged and older Latinos: Study of Latinos-Investigation of Neurocognitive Aging results (HCHS/SOL).",
+        "citation": "González HM, Tarraf W, Jian X, et al. Apolipoprotein E genotypes among diverse middle-aged and older Latinos: Study of Latinos-Investigation of Neurocognitive Aging results (HCHS/SOL). Sci Rep (2018). doi:10.1038/s41598-018-35573-3. PMID 30546063",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30546063/",
+        "year": 2018,
+        "authors_short": "González HM, Tarraf W, Jian X, et al",
+        "pmid": "30546063",
+        "pmcid": "PMC6292877",
+        "journal": "Sci Rep",
+        "volume": "8",
+        "issue": "1",
+        "pages": "17578",
+        "doi": "10.1038/s41598-018-35573-3"
+      },
+      {
+        "id": "url:8bda5ed2b84b717b",
+        "type": "repository",
+        "url": "https://dbgap.ncbi.nlm.nih.gov/study/phs002908.v2.p1/",
+        "title": "NCBI dbGaP. HCHS/SOL, phs002908.v2.p1",
+        "accessed": "2027-01-02",
+        "citation": "NCBI dbGaP. HCHS/SOL, phs002908.v2.p1. https://dbgap.ncbi.nlm.nih.gov/study/phs002908.v2.p1/ (accessed 2027-01-02)."
+      }
+    ],
+    "primary_reference": "pmid:20609343",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Population cohort",
+      "geography": "single",
+      "country_code": "US",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "pmid:30546063"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported"
+  }
 }

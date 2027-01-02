@@ -1,0 +1,98 @@
+{
+  "NAME": "IgG4-related disease GWAS in Han Chinese (PMID 41298177)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "case-control study",
+  "SAMPLE SIZE": "~11k genome-wide genotypes",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/41298177/",
+  "DESCRIPTION": "Two Han Chinese GWAS cohorts after quality control, with 1,115 cases and 10,154 controls.",
+  "PARTICIPANTS": "Two Han Chinese GWAS cohorts after quality control, with 1,115 cases and 10,154 controls.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Yan S, Peng Y, Xu J, et al. Genome-wide association studies reveal new insights into the genetic basis of IgG4-related disease in the Chinese Han population. Ann Rheum Dis (2026). doi:10.1016/j.ard.2025.10.028. PMID 41298177",
+  "TAGS": [
+    "Biobank / cohort",
+    "Case-control study",
+    "Genome-wide genotyping",
+    "Study-defined sample",
+    "GWAS"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "pmid": "41298177",
+        "title": "Genome-wide association studies reveal new insights into the genetic basis of IgG4-related disease in the Chinese Han population.",
+        "authors_short": "Yan S, Peng Y, Xu J, et al",
+        "journal": "Ann Rheum Dis",
+        "doi": "10.1016/j.ard.2025.10.028",
+        "id": "pmid:41298177",
+        "year": 2026,
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41298177/",
+        "citation": "Yan S, Peng Y, Xu J, et al. Genome-wide association studies reveal new insights into the genetic basis of IgG4-related disease in the Chinese Han population. Ann Rheum Dis (2026). doi:10.1016/j.ard.2025.10.028. PMID 41298177"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "genotype",
+        "unit": "people",
+        "stage": "analysis",
+        "n": 11269,
+        "relation": "=",
+        "scale": {
+          "op": "~",
+          "value": 11000
+        },
+        "scope": "Two Han Chinese GWAS cohorts after quality control, with 1,115 cases and 10,154 controls.",
+        "source": "https://doi.org/10.1016/j.ard.2025.10.028",
+        "ref": "pmid:41298177",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:41298177",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Case-control study",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "IgG4 相关疾病双队列研究",
+      "area_zh": "汉族人群",
+      "group_zh": "专病与临床队列",
+      "method_zh": "全基因组分型",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 11,000 人",
+      "note_zh": "两组病例对照样本质控后共 1,115 例及 10,154 名对照。",
+      "evidence_location_zh": "论文摘要",
+      "threshold_met": true,
+      "source_pmid": "41298177",
+      "cases": 1115,
+      "controls": 10154,
+      "site_status": "Chinese population, recruitment site not confirmed"
+    }
+  }
+}

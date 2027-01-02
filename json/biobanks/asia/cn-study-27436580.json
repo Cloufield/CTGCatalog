@@ -1,0 +1,98 @@
+{
+  "NAME": "Southern Chinese nasopharyngeal carcinoma GWAS (PMID 27436580)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "case-control study",
+  "SAMPLE SIZE": "~4.6k genome-wide genotypes",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/27436580/",
+  "DESCRIPTION": "Southern Chinese nasopharyngeal carcinoma GWAS. Discovery analysis, 1,583 cases and 2,979 controls.",
+  "PARTICIPANTS": "Southern Chinese nasopharyngeal carcinoma GWAS. Discovery analysis, 1,583 cases and 2,979 controls.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Cui Q, Feng QS, Mo HY, et al. An extended genome-wide association study identifies novel susceptibility loci for nasopharyngeal carcinoma. Hum Mol Genet (2016). doi:10.1093/hmg/ddw200. PMID 27436580",
+  "TAGS": [
+    "Biobank / cohort",
+    "Case-control study",
+    "Genome-wide genotyping",
+    "GWAS",
+    "Study-defined sample"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "An extended genome-wide association study identifies novel susceptibility loci for nasopharyngeal carcinoma.",
+        "authors_short": "Cui Q, Feng QS, Mo HY, et al",
+        "journal": "Hum Mol Genet",
+        "pmid": "27436580",
+        "doi": "10.1093/hmg/ddw200",
+        "id": "pmid:27436580",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27436580/",
+        "year": 2016,
+        "citation": "Cui Q, Feng QS, Mo HY, et al. An extended genome-wide association study identifies novel susceptibility loci for nasopharyngeal carcinoma. Hum Mol Genet (2016). doi:10.1093/hmg/ddw200. PMID 27436580"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "genotype",
+        "scale": {
+          "op": "~",
+          "value": 4600
+        },
+        "unit": "people",
+        "stage": "analysis",
+        "scope": "Southern Chinese nasopharyngeal carcinoma GWAS. Discovery analysis, 1,583 cases and 2,979 controls.",
+        "source": "https://doi.org/10.1093/hmg/ddw200",
+        "ref": "pmid:27436580",
+        "summary_order": 1,
+        "n": 4562,
+        "relation": "="
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:27436580",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Case-control study",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "华南鼻咽癌扩展研究",
+      "area_zh": "中国南方",
+      "group_zh": "专病与临床队列",
+      "method_zh": "全基因组分型",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 4,600 人",
+      "note_zh": "发现阶段 1,583 例病例、2,979 名对照。沿用早期发现样本。只计全基因组阶段。",
+      "source_pmid": "27436580",
+      "evidence_location_zh": "论文摘要",
+      "threshold_met": true,
+      "topic_zh": "其他肿瘤与筛查",
+      "cases": 1583,
+      "controls": 2979
+    }
+  }
+}

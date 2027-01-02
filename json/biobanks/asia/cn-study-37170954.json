@@ -1,0 +1,96 @@
+{
+  "NAME": "Chinese HIIT maximal oxygen uptake response GWAS (PMID 37170954)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "population cohort",
+  "SAMPLE SIZE": "~230 genome-wide genotypes",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/37170954/",
+  "DESCRIPTION": "Physically inactive Chinese adults who completed 12 weeks of training in a GWAS of maximal oxygen uptake response. Recruitment city not confirmed.",
+  "PARTICIPANTS": "Physically inactive Chinese adults who completed 12 weeks of training in a GWAS of maximal oxygen uptake response. Recruitment city not confirmed.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Yang X, Li Y, Bao D, et al. Genotype-Phenotype Models Predicting V̇O 2max Response to High-Intensity Interval Training in Physically Inactive Chinese. Med Sci Sports Exerc (2023). doi:10.1249/MSS.0000000000003204. PMID 37170954",
+  "TAGS": [
+    "Biobank / cohort",
+    "Population cohort",
+    "Genome-wide genotyping",
+    "GWAS",
+    "Study-defined sample"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "Genotype-Phenotype Models Predicting V̇O 2max Response to High-Intensity Interval Training in Physically Inactive Chinese.",
+        "authors_short": "Yang X, Li Y, Bao D, et al",
+        "journal": "Med Sci Sports Exerc",
+        "pmid": "37170954",
+        "doi": "10.1249/MSS.0000000000003204",
+        "id": "pmid:37170954",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37170954/",
+        "year": 2023,
+        "citation": "Yang X, Li Y, Bao D, et al. Genotype-Phenotype Models Predicting V̇O 2max Response to High-Intensity Interval Training in Physically Inactive Chinese. Med Sci Sports Exerc (2023). doi:10.1249/MSS.0000000000003204. PMID 37170954"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "genotype",
+        "scale": {
+          "op": "~",
+          "value": 230
+        },
+        "unit": "people",
+        "stage": "analysis",
+        "scope": "Physically inactive Chinese adults who completed 12 weeks of training in a GWAS of maximal oxygen uptake response. Recruitment city not confirmed.",
+        "source": "https://doi.org/10.1249/MSS.0000000000003204",
+        "ref": "pmid:37170954",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:37170954",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Population cohort",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "间歇训练与最大摄氧量反应研究",
+      "area_zh": "中国人群 · 招募城市未核实",
+      "group_zh": "社区与人群",
+      "method_zh": "全基因组分型",
+      "name_status": "descriptive",
+      "follow_up_zh": "干预设计",
+      "scale_zh": "约 230 人",
+      "note_zh": "228 名完成 12 周高强度间歇训练的成人。研究 VO₂max 变化。没有确认高原或西藏招募，地点待核。",
+      "source_pmid": "37170954",
+      "evidence_location_zh": "论文摘要",
+      "threshold_met": true,
+      "topic_zh": "高原与运动",
+      "site_status": "Chinese population, recruitment site not confirmed",
+      "vo2max_confirmed": true
+    }
+  }
+}

@@ -4,14 +4,82 @@
   "SECTION": "Biobanks",
   "TOPIC": "ASIA",
   "CONTINENT": "ASIA",
-  "SAMPLE SIZE": "~100k",
+  "SAMPLE SIZE": "~100k enrolled",
   "STUDY TYPE": "prospective population-based cohort",
   "MANUAL_CITATION": "Jamal, R., Syed Zakaria, S. Z., Kamaruddin, M. A., Abd Jalal, N., Ismail, N., Mohd Kamil, N., ... & Malaysian Cohort Study Group. (2015). Cohort profile: The Malaysian Cohort (TMC) project: a prospective study of non-communicable diseases in a multi-ethnic population. International journal of epidemiology, 44(2), 423-431.",
   "URL": "https://www.ukm.my/mycohort/ms/",
   "DESCRIPTION": "The Malaysian Cohort (TMC) is a prospective study of non-communicable diseases in a multi-ethnic Malaysian population, recruiting adults across rural and urban settings with biosamples and phenotypes for gene–environment and biomarker research.",
-  "_meta": {
-    "source_sheet": "Biobanks"
-  },
   "MAIN_ANCESTRY": "EAS,SAS",
-  "PARTICIPANTS": "Malaysian adults (multi-ethnic national cohort)"
+  "PARTICIPANTS": "Malaysian adults (multi-ethnic national cohort)",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Jamal R, Syed Zakaria SZ, Kamaruddin MA, et al. Cohort Profile: The Malaysian Cohort (TMC) project: a prospective study of non-communicable diseases in a multi-ethnic population. Int J Epidemiol (2015). doi:10.1093/ije/dyu089. PMID 24729425",
+  "TAGS": [
+    "Biobank / cohort",
+    "Population cohort",
+    "Prospective cohort"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "enrolled",
+        "n": 106527,
+        "relation": "=",
+        "scope": "By September 2012",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/24729425/",
+        "ref": "pmid:24729425",
+        "unit": "people",
+        "stage": "enrolled",
+        "scale": {
+          "op": "~",
+          "value": 100000
+        },
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "pmid:24729425",
+        "type": "article",
+        "title": "Cohort Profile: The Malaysian Cohort (TMC) project: a prospective study of non-communicable diseases in a multi-ethnic population.",
+        "citation": "Jamal R, Syed Zakaria SZ, Kamaruddin MA, et al. Cohort Profile: The Malaysian Cohort (TMC) project: a prospective study of non-communicable diseases in a multi-ethnic population. Int J Epidemiol (2015). doi:10.1093/ije/dyu089. PMID 24729425",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24729425/",
+        "year": 2015,
+        "authors_short": "Jamal R, Syed Zakaria SZ, Kamaruddin MA, et al",
+        "pmid": "24729425",
+        "pmcid": "PMC4469794",
+        "journal": "Int J Epidemiol",
+        "volume": "44",
+        "issue": "2",
+        "pages": "423-431",
+        "doi": "10.1093/ije/dyu089"
+      }
+    ],
+    "primary_reference": "pmid:24729425",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Population cohort",
+      "geography": "single",
+      "country_code": "MY",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported"
+  }
 }

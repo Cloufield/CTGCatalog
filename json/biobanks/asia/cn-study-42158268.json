@@ -1,0 +1,100 @@
+{
+  "NAME": "Capital Institute of Pediatrics childhood epilepsy series (PMID 42158268)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "clinical series",
+  "SAMPLE SIZE": "~1.1k WES",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/42158268/",
+  "DESCRIPTION": "Children with epilepsy who underwent WES at the Capital Institute of Pediatrics in Beijing between 2017 and 2023.",
+  "PARTICIPANTS": "Children with epilepsy who underwent WES at the Capital Institute of Pediatrics in Beijing between 2017 and 2023.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Wu F, Ji X, Cheng P, et al. Diagnostic Genetic Findings From Exome Sequencing in a Cohort of 1,109 Children With Epilepsy. Neurol Genet (2026). doi:10.1212/NXG.0000000000200387. PMID 42158268",
+  "TAGS": [
+    "Biobank / cohort",
+    "Clinical series",
+    "WES",
+    "Study-defined sample"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "pmid": "42158268",
+        "pmcid": "PMC13182736",
+        "title": "Diagnostic Genetic Findings From Exome Sequencing in a Cohort of 1,109 Children With Epilepsy.",
+        "authors_short": "Wu F, Ji X, Cheng P, et al",
+        "journal": "Neurol Genet",
+        "doi": "10.1212/NXG.0000000000200387",
+        "id": "pmid:42158268",
+        "year": 2026,
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42158268/",
+        "citation": "Wu F, Ji X, Cheng P, et al. Diagnostic Genetic Findings From Exome Sequencing in a Cohort of 1,109 Children With Epilepsy. Neurol Genet (2026). doi:10.1212/NXG.0000000000200387. PMID 42158268"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "WES",
+        "unit": "people",
+        "stage": "analysis",
+        "n": 1109,
+        "relation": "=",
+        "scale": {
+          "op": "~",
+          "value": 1100
+        },
+        "scope": "Children with epilepsy who underwent WES at the Capital Institute of Pediatrics in Beijing between 2017 and 2023.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13182736/",
+        "ref": "pmid:42158268",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:42158268",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Clinical series",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "quantified",
+        "refs": [
+          "pmid:42158268"
+        ]
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "首都儿科研究所儿童癫痫研究",
+      "area_zh": "北京",
+      "group_zh": "临床研究",
+      "method_zh": "WES",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 1,100 人",
+      "note_zh": "共 1,109 名接受外显子测序的癫痫患儿，取自 2017 至 2023 年的单中心回顾性研究。",
+      "evidence_location_zh": "论文方法",
+      "threshold_met": true,
+      "source_pmid": "42158268",
+      "province_codes": [
+        "BJ"
+      ]
+    }
+  }
+}

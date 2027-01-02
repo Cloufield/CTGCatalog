@@ -1,0 +1,101 @@
+{
+  "NAME": "Ningxia Hui genomes (NXH) (PMID 34021754)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "genomic reference resource",
+  "SAMPLE SIZE": "~230 WGS",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/34021754/",
+  "DESCRIPTION": "Whole genomes of 234 Hui residents of Ningxia aged over 60.",
+  "PARTICIPANTS": "Whole genomes of 234 Hui residents of Ningxia aged over 60.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Ma X, Yang W, Gao Y, et al. Genetic Origins and Sex-Biased Admixture of the Huis. Mol Biol Evol (2021). doi:10.1093/molbev/msab158. PMID 34021754",
+  "TAGS": [
+    "Biobank / cohort",
+    "Genomic reference resource",
+    "WGS",
+    "Study-defined sample",
+    "Population genetics"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "pmid": "34021754",
+        "pmcid": "PMC8382924",
+        "title": "Genetic Origins and Sex-Biased Admixture of the Huis.",
+        "authors_short": "Ma X, Yang W, Gao Y, et al",
+        "journal": "Mol Biol Evol",
+        "doi": "10.1093/molbev/msab158",
+        "id": "pmid:34021754",
+        "year": 2021,
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34021754/",
+        "citation": "Ma X, Yang W, Gao Y, et al. Genetic Origins and Sex-Biased Admixture of the Huis. Mol Biol Evol (2021). doi:10.1093/molbev/msab158. PMID 34021754"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "WGS",
+        "unit": "people",
+        "stage": "analysis",
+        "n": 234,
+        "relation": "=",
+        "scale": {
+          "op": "~",
+          "value": 230
+        },
+        "scope": "Whole genomes of 234 Hui residents of Ningxia aged over 60.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8382924/",
+        "ref": "pmid:34021754",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:34021754",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Genomic reference resource",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "quantified",
+        "refs": [
+          "pmid:34021754"
+        ]
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "宁夏回族老年人全基因组研究",
+      "area_zh": "宁夏",
+      "group_zh": "群体参考",
+      "method_zh": "WGS",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 230 人",
+      "note_zh": "宁夏常住、年龄超过 60 岁的 234 名回族受试者。未加计其他地区的参照人群。",
+      "evidence_location_zh": "论文摘要",
+      "threshold_met": true,
+      "source_pmid": "34021754",
+      "province_codes": [
+        "NX"
+      ]
+    }
+  }
+}

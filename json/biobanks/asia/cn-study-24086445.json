@@ -1,0 +1,120 @@
+{
+  "NAME": "West China Hospital schizophrenia brain imaging study (PMID 24086445)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "case-control study",
+  "SAMPLE SIZE": "~130 array",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/24086445/",
+  "DESCRIPTION": "First-episode patients and healthy controls with brain imaging and HumanHap660 array data at West China Hospital.",
+  "PARTICIPANTS": "First-episode patients and healthy controls with brain imaging and HumanHap660 array data at West China Hospital.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Wang Q, Xiang B, Deng W, et al. Genome-wide association analysis with gray matter volume as a quantitative phenotype in first-episode treatment-naïve patients with schizophrenia. PLoS One (2013). doi:10.1371/journal.pone.0075083. PMID 24086445",
+  "TAGS": [
+    "Biobank / cohort",
+    "Case-control study",
+    "Genotyping array",
+    "Study-defined sample",
+    "Imaging",
+    "GWAS"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "pmid": "24086445",
+        "pmcid": "PMC3782493",
+        "title": "Genome-wide association analysis with gray matter volume as a quantitative phenotype in first-episode treatment-naïve patients with schizophrenia.",
+        "authors_short": "Wang Q, Xiang B, Deng W, et al",
+        "journal": "PLoS One",
+        "doi": "10.1371/journal.pone.0075083",
+        "id": "pmid:24086445",
+        "year": 2013,
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24086445/",
+        "citation": "Wang Q, Xiang B, Deng W, et al. Genome-wide association analysis with gray matter volume as a quantitative phenotype in first-episode treatment-naïve patients with schizophrenia. PLoS One (2013). doi:10.1371/journal.pone.0075083. PMID 24086445"
+      },
+      {
+        "pmid": "25848962",
+        "pmcid": "PMC4388674",
+        "title": "Correction: Genome-wide association analysis with gray matter volume as a quantitative phenotype in first-episode treatment-naïve patients with schizophrenia.",
+        "authors_short": "PLOS ONE Staff",
+        "journal": "PLoS One",
+        "doi": "10.1371/journal.pone.0122945",
+        "id": "pmid:25848962",
+        "year": 2015,
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25848962/",
+        "citation": "PLOS ONE Staff. Correction: Genome-wide association analysis with gray matter volume as a quantitative phenotype in first-episode treatment-naïve patients with schizophrenia. PLoS One (2015). doi:10.1371/journal.pone.0122945. PMID 25848962"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "array",
+        "unit": "people",
+        "stage": "analysis",
+        "n": 125,
+        "relation": "=",
+        "scale": {
+          "op": "~",
+          "value": 130
+        },
+        "scope": "First-episode patients and healthy controls with brain imaging and HumanHap660 array data at West China Hospital.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3782493/",
+        "ref": "pmid:24086445",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:24086445",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Case-control study",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "pmid:24086445"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "华西医院首发精神分裂症灰质体积研究",
+      "area_zh": "四川成都",
+      "group_zh": "专病与临床队列",
+      "method_zh": "芯片",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 130 人",
+      "note_zh": "按接受检测的 74 名初发患者和 51 名对照计，含脑部 MRI 与芯片分型。 原文有勘误，见 PMID 25848962。",
+      "evidence_location_zh": "论文方法",
+      "threshold_met": true,
+      "source_pmid": "24086445",
+      "province_codes": [
+        "SC"
+      ],
+      "cases": 74,
+      "controls": 51
+    },
+    "correction_pmids": [
+      "25848962"
+    ]
+  }
+}

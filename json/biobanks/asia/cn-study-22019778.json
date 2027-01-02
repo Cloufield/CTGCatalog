@@ -1,0 +1,98 @@
+{
+  "NAME": "Chinese leprosy susceptibility GWAS (PMID 22019778)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "case-control study",
+  "SAMPLE SIZE": "~6.3k genome-wide genotypes",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/22019778/",
+  "DESCRIPTION": "Chinese leprosy susceptibility GWAS. Discovery analysis, 706 cases and 5,581 controls.",
+  "PARTICIPANTS": "Chinese leprosy susceptibility GWAS. Discovery analysis, 706 cases and 5,581 controls.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Zhang F, Liu H, Chen S, et al. Identification of two new loci at IL23R and RAB32 that influence susceptibility to leprosy. Nat Genet (2011). doi:10.1038/ng.973. PMID 22019778",
+  "TAGS": [
+    "Biobank / cohort",
+    "Case-control study",
+    "Genome-wide genotyping",
+    "GWAS",
+    "Study-defined sample"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "Identification of two new loci at IL23R and RAB32 that influence susceptibility to leprosy.",
+        "authors_short": "Zhang F, Liu H, Chen S, et al",
+        "journal": "Nat Genet",
+        "pmid": "22019778",
+        "doi": "10.1038/ng.973",
+        "id": "pmid:22019778",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/22019778/",
+        "year": 2011,
+        "citation": "Zhang F, Liu H, Chen S, et al. Identification of two new loci at IL23R and RAB32 that influence susceptibility to leprosy. Nat Genet (2011). doi:10.1038/ng.973. PMID 22019778"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "genotype",
+        "scale": {
+          "op": "~",
+          "value": 6300
+        },
+        "unit": "people",
+        "stage": "analysis",
+        "scope": "Chinese leprosy susceptibility GWAS. Discovery analysis, 706 cases and 5,581 controls.",
+        "source": "https://doi.org/10.1038/ng.973",
+        "ref": "pmid:22019778",
+        "summary_order": 1,
+        "n": 6287,
+        "relation": "="
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:22019778",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Case-control study",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "麻风病易感性扩展研究",
+      "area_zh": "中国人群",
+      "group_zh": "专病与临床队列",
+      "method_zh": "全基因组分型",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 6,300 人",
+      "note_zh": "发现阶段 706 例病例、5,581 名对照。按人类遗传分型计。与较早研究及其他疾病研究的对照可能重叠。",
+      "source_pmid": "22019778",
+      "evidence_location_zh": "论文摘要",
+      "threshold_met": true,
+      "topic_zh": "其他专病",
+      "cases": 706,
+      "controls": 5581
+    }
+  }
+}

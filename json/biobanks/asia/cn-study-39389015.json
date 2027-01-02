@@ -1,0 +1,114 @@
+{
+  "NAME": "Shenzhen maternal metabolite GWAS (PMID 39389015)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "birth cohort",
+  "SAMPLE SIZE": "~34k NIPT-derived genotypes",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/39389015/",
+  "DESCRIPTION": "Participants in prenatal testing and nutrition screening in Shenzhen, 2017–2019. Individual metabolite analyses used smaller subsets.",
+  "PARTICIPANTS": "Participants in prenatal testing and nutrition screening in Shenzhen, 2017–2019. Individual metabolite analyses used smaller subsets.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Liu S, Yao J, Lin L, et al. Genome-wide association study of maternal plasma metabolites during pregnancy. Cell Genom (2024). doi:10.1016/j.xgen.2024.100657. PMID 39389015",
+  "TAGS": [
+    "Biobank / cohort",
+    "Birth cohort",
+    "NIPT-derived genotypes",
+    "Study-defined sample",
+    "GWAS"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "pmid": "39389015",
+        "pmcid": "PMC11602615",
+        "title": "Genome-wide association study of maternal plasma metabolites during pregnancy.",
+        "authors_short": "Liu S, Yao J, Lin L, et al",
+        "journal": "Cell Genom",
+        "doi": "10.1016/j.xgen.2024.100657",
+        "id": "pmid:39389015",
+        "year": 2024,
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39389015/",
+        "citation": "Liu S, Yao J, Lin L, et al. Genome-wide association study of maternal plasma metabolites during pregnancy. Cell Genom (2024). doi:10.1016/j.xgen.2024.100657. PMID 39389015"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "NIPT_GWAS",
+        "unit": "people",
+        "stage": "analysis",
+        "n": 34394,
+        "relation": "=",
+        "scale": {
+          "op": "~",
+          "value": 34000
+        },
+        "scope": "Participants in prenatal testing and nutrition screening in Shenzhen, 2017–2019. Individual metabolite analyses used smaller subsets.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11602615/",
+        "ref": "pmid:39389015",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:39389015",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Birth cohort",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [
+      {
+        "target": "biobanks/asia/cn-study-38372780",
+        "ref": "pmid:39389015",
+        "relation": "check_overlap"
+      },
+      {
+        "target": "biobanks/asia/cn-study-39266554",
+        "ref": "pmid:39389015",
+        "relation": "check_overlap"
+      }
+    ],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "深圳孕期营养与代谢物研究",
+      "area_zh": "广东深圳",
+      "group_zh": "出生与母婴",
+      "method_zh": "NIPT 母体分型",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 34,000 人",
+      "note_zh": "孕期营养项目共 34,394 人接受 NIPT。单项代谢物分析约 6,400 至 13,400 人，可能与深圳其他产检样本重叠。",
+      "evidence_location_zh": "论文摘要与样本来源",
+      "threshold_met": true,
+      "source_pmid": "39389015",
+      "province_codes": [
+        "GD"
+      ]
+    },
+    "overlap_check": [
+      "biobanks/asia/cn-study-38372780",
+      "biobanks/asia/cn-study-39266554"
+    ]
+  }
+}

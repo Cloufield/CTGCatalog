@@ -1,0 +1,126 @@
+{
+  "NAME": "Dongfeng-Tongji Cohort Study",
+  "SHORT NAME": "DFTJ",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "population cohort",
+  "SAMPLE SIZE": "~1.5k array",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/22531126/",
+  "DESCRIPTION": "Retired workers in the lipid GWAS discovery set after QC on the Affymetrix 6.0 array.",
+  "PARTICIPANTS": "Retired workers in the lipid GWAS discovery set after QC on the Affymetrix 6.0 array.",
+  "MAIN_ANCESTRY": "EAS",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Wang F, Zhu J, Yao P, et al. Cohort Profile: the Dongfeng-Tongji cohort study of retired workers. Int J Epidemiol (2013). doi:10.1093/ije/dys053. PMID 22531126",
+  "TAGS": [
+    "Biobank / cohort",
+    "Population cohort",
+    "Prospective cohort",
+    "Longitudinal",
+    "GWAS",
+    "Genotyping array"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "Cohort Profile: the Dongfeng-Tongji cohort study of retired workers.",
+        "authors_short": "Wang F, Zhu J, Yao P, et al",
+        "journal": "Int J Epidemiol",
+        "pmid": "22531126",
+        "doi": "10.1093/ije/dys053",
+        "id": "pmid:22531126",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/22531126/",
+        "year": 2013,
+        "citation": "Wang F, Zhu J, Yao P, et al. Cohort Profile: the Dongfeng-Tongji cohort study of retired workers. Int J Epidemiol (2013). doi:10.1093/ije/dys053. PMID 22531126"
+      },
+      {
+        "title": "A genome wide association study identifies common variants associated with lipid levels in the Chinese population.",
+        "authors_short": "Zhou L, He M, Mo Z, et al",
+        "journal": "PLoS One",
+        "pmid": "24386095",
+        "doi": "10.1371/journal.pone.0082420",
+        "pmcid": "PMC3875415",
+        "id": "pmid:24386095",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24386095/",
+        "year": 2013,
+        "citation": "Zhou L, He M, Mo Z, et al. A genome wide association study identifies common variants associated with lipid levels in the Chinese population. PLoS One (2013). doi:10.1371/journal.pone.0082420. PMID 24386095"
+      },
+      {
+        "title": "Genome-wide association study in Chinese identifies novel loci for blood pressure and hypertension.",
+        "authors_short": "Lu X, Wang L, Lin X, et al",
+        "journal": "Hum Mol Genet",
+        "pmid": "25249183",
+        "doi": "10.1093/hmg/ddu478",
+        "pmcid": "PMC4303798",
+        "id": "pmid:25249183",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25249183/",
+        "year": 2015,
+        "citation": "Lu X, Wang L, Lin X, et al. Genome-wide association study in Chinese identifies novel loci for blood pressure and hypertension. Hum Mol Genet (2015). doi:10.1093/hmg/ddu478. PMID 25249183"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "array",
+        "scale": {
+          "op": "~",
+          "value": 1500
+        },
+        "unit": "people",
+        "stage": "analysis",
+        "scope": "Retired workers in the lipid GWAS discovery set after QC on the Affymetrix 6.0 array.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3875415/",
+        "ref": "pmid:24386095",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:22531126",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Population cohort",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "pmid:24386095"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "东风同济队列",
+      "area_zh": "湖北十堰",
+      "group_zh": "社区与人群",
+      "name_status": "named",
+      "follow_up_zh": "明确随访",
+      "scale_zh": "约 1,500 人",
+      "method_zh": "芯片",
+      "note_zh": "退休职工队列中的芯片发现子集。未将单独做位点验证的样本计入。",
+      "evidence_location_zh": "论文正文或表格",
+      "source_pmid": "24386095",
+      "threshold_met": true,
+      "province_codes": [
+        "HB"
+      ]
+    }
+  }
+}

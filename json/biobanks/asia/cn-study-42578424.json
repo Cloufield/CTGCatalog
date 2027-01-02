@@ -1,0 +1,124 @@
+{
+  "NAME": "Peking Union young-onset ALS series (PMID 42578424)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "clinical series",
+  "SAMPLE SIZE": "~540 WES",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/42578424/",
+  "DESCRIPTION": "Young-onset ALS patients in a Peking Union Medical College Hospital registry, 2014–2022.",
+  "PARTICIPANTS": "Young-onset ALS patients in a Peking Union Medical College Hospital registry, 2014–2022.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Shen D, Yang X, Zhang K, et al. Clinical and genetic characteristics of 536 young-onset amyotrophic lateral sclerosis in China: a single-center retrospective study. Amyotroph Lateral Scler Frontotemporal Degener (2026). doi:10.1080/21678421.2026.2712723. PMID 42578424",
+  "TAGS": [
+    "Biobank / cohort",
+    "Clinical series",
+    "Study-defined sample",
+    "WES"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "Clinical and genetic characteristics of 536 young-onset amyotrophic lateral sclerosis in China: a single-center retrospective study.",
+        "authors_short": "Shen D, Yang X, Zhang K, et al",
+        "journal": "Amyotroph Lateral Scler Frontotemporal Degener",
+        "pmid": "42578424",
+        "doi": "10.1080/21678421.2026.2712723",
+        "id": "pmid:42578424",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42578424/",
+        "year": 2026,
+        "citation": "Shen D, Yang X, Zhang K, et al. Clinical and genetic characteristics of 536 young-onset amyotrophic lateral sclerosis in China: a single-center retrospective study. Amyotroph Lateral Scler Frontotemporal Degener (2026). doi:10.1080/21678421.2026.2712723. PMID 42578424"
+      },
+      {
+        "pmid": "38896262",
+        "title": "Clinical and genetic characteristics of 1672 cases of amyotrophic lateral sclerosis in China: a single-center retrospective study.",
+        "authors_short": "Shen D, Yang X, He D, et al",
+        "journal": "J Neurol",
+        "doi": "10.1007/s00415-024-12513-y",
+        "id": "pmid:38896262",
+        "year": 2024,
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38896262/",
+        "citation": "Shen D, Yang X, He D, et al. Clinical and genetic characteristics of 1672 cases of amyotrophic lateral sclerosis in China: a single-center retrospective study. J Neurol (2024). doi:10.1007/s00415-024-12513-y. PMID 38896262"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "WES",
+        "scale": {
+          "op": "~",
+          "value": 540
+        },
+        "unit": "people",
+        "stage": "assayed",
+        "scope": "Young-onset ALS patients in a Peking Union Medical College Hospital registry, 2014–2022.",
+        "source": "https://doi.org/10.1080/21678421.2026.2712723",
+        "ref": "pmid:42578424",
+        "summary_order": 1
+      },
+      {
+        "metric": "WES",
+        "n": 1672,
+        "relation": "=",
+        "unit": "people",
+        "stage": "analysis",
+        "scale": {
+          "op": "~",
+          "value": 1700
+        },
+        "scope": "All-onset ALS patients in the 2014–2022 Peking Union Medical College Hospital exome study. The young-onset group is not counted again.",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/38896262/",
+        "ref": "pmid:38896262"
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:42578424",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Clinical series",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "quantified",
+        "refs": [
+          "pmid:42578424",
+          "pmid:38896262"
+        ]
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "北京协和青年起病肌萎缩侧索硬化病例组",
+      "area_zh": "北京协和医院",
+      "group_zh": "临床研究",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 540 人",
+      "method_zh": "WES",
+      "note_zh": "只计青年起病患者。WES 后分析聚焦已知 ALS 基因，未加计成年起病对照。同院同期全起病年龄组有约 1,700 人接受 WES（PMID 38896262）。青年起病子组未另建全组记录。",
+      "evidence_location_zh": "论文摘要",
+      "source_pmid": "42578424",
+      "threshold_met": true,
+      "province_codes": [
+        "BJ"
+      ]
+    }
+  }
+}

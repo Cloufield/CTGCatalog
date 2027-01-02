@@ -3,14 +3,98 @@
   "SECTION": "Biobanks",
   "TOPIC": "ASIA",
   "CONTINENT": "ASIA",
-  "SAMPLE SIZE": "~3k",
+  "SAMPLE SIZE": "~3k WGS",
   "NOTE": "Health Institute of Biophysics, Chinese Academy of Sciences",
   "MANUAL_CITATION": "Zhang, P., Luo, H., Li, Y., Wang, Y., Wang, J., Zheng, Y., ... & Han100K Initiative. (2021). NyuWa Genome resource: a deep whole-genome sequencing-based variation profile and reference panel for the Chinese population. Cell Reports, 37(7), 110017.",
   "URL": "http://bigdata.ibp.ac.cn/NyuWa/",
-  "DESCRIPTION": " NyuWa, or NüWa, is the mother goddess who was the creator of the human population in Chinese mythology. Here we presented the NyuWa genome resource based on high depth (median 26X) WGS of 2,999 Chinese individuals from 23 out of 34 administrative divisions in China. NyuWa Genome Resource present in this website mainly contains two parts as NyuWa Chinese Population Variant Database and NyuWa reference panel server.",
-  "_meta": {
-    "source_sheet": "Biobanks"
-  },
+  "DESCRIPTION": "NyuWa provides deep whole-genome sequences and a population-specific reference panel for genetic studies in China.",
   "MAIN_ANCESTRY": "EAS",
-  "PARTICIPANTS": "Han Chinese individuals (NyuWa reference genomes)"
+  "PARTICIPANTS": "Han Chinese individuals (NyuWa reference genomes)",
+  "LAST_REVIEWED": "2027-01",
+  "STUDY TYPE": "reference resource",
+  "CITATION": "Zhang P, Luo H, Li Y, et al. NyuWa Genome resource: A deep whole-genome sequencing-based variation profile and reference panel for the Chinese population. Cell Rep (2021). doi:10.1016/j.celrep.2021.110017. PMID 34788621",
+  "TAGS": [
+    "Biobank / cohort",
+    "Genomic reference resource",
+    "WGS"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "WGS",
+        "n": 2999,
+        "relation": "=",
+        "scope": "Published reference resource",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/34788621/",
+        "ref": "pmid:34788621",
+        "unit": "people",
+        "stage": "analysis",
+        "scale": {
+          "op": "~",
+          "value": 3000
+        },
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "pmid:34788621",
+        "type": "article",
+        "title": "NyuWa Genome resource: A deep whole-genome sequencing-based variation profile and reference panel for the Chinese population.",
+        "citation": "Zhang P, Luo H, Li Y, et al. NyuWa Genome resource: A deep whole-genome sequencing-based variation profile and reference panel for the Chinese population. Cell Rep (2021). doi:10.1016/j.celrep.2021.110017. PMID 34788621",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34788621/",
+        "year": 2021,
+        "authors_short": "Zhang P, Luo H, Li Y, et al",
+        "pmid": "34788621",
+        "journal": "Cell Rep",
+        "volume": "37",
+        "issue": "7",
+        "pages": "110017",
+        "doi": "10.1016/j.celrep.2021.110017"
+      }
+    ],
+    "primary_reference": "pmid:34788621",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Genomic reference resource",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "quantified",
+        "refs": [
+          "pmid:34788621"
+        ]
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "女娲基因组参考资源",
+      "area_zh": "中国多地区",
+      "group_zh": "群体参考",
+      "method_zh": "WGS",
+      "scale_zh": "约 3,000 人",
+      "note_zh": "深度测序数据用于构建基因组参考面板。",
+      "source_pmid": "34788621",
+      "name_status": "named",
+      "follow_up_zh": "未标明随访",
+      "evidence_location_zh": "论文",
+      "threshold_met": true,
+      "also_global": true
+    }
+  }
 }

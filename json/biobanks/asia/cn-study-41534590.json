@@ -1,0 +1,109 @@
+{
+  "NAME": "Yunnan six-population whole-genome study (PMID 41534590)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "genomic reference resource",
+  "SAMPLE SIZE": "~370 WGS",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/41534590/",
+  "DESCRIPTION": "High-depth whole genomes of 366 participants across six populations in Yunnan.",
+  "PARTICIPANTS": "High-depth whole genomes of 366 participants across six populations in Yunnan.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Qian X, Li B, Liu J, et al. Whole-genome sequencing reveals Yunnan as the crossroads of east and Southeast Asia for human gene flow. J Genet Genomics (2026). doi:10.1016/j.jgg.2026.01.003. PMID 41534590",
+  "TAGS": [
+    "Biobank / cohort",
+    "Genomic reference resource",
+    "WGS",
+    "Study-defined sample",
+    "Population genetics"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "pmid": "41534590",
+        "title": "Whole-genome sequencing reveals Yunnan as the crossroads of east and Southeast Asia for human gene flow.",
+        "authors_short": "Qian X, Li B, Liu J, et al",
+        "journal": "J Genet Genomics",
+        "doi": "10.1016/j.jgg.2026.01.003",
+        "id": "pmid:41534590",
+        "year": 2026,
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41534590/",
+        "citation": "Qian X, Li B, Liu J, et al. Whole-genome sequencing reveals Yunnan as the crossroads of east and Southeast Asia for human gene flow. J Genet Genomics (2026). doi:10.1016/j.jgg.2026.01.003. PMID 41534590"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "WGS",
+        "unit": "people",
+        "stage": "analysis",
+        "n": 366,
+        "relation": "=",
+        "scale": {
+          "op": "~",
+          "value": 370
+        },
+        "scope": "High-depth whole genomes of 366 participants across six populations in Yunnan.",
+        "source": "https://doi.org/10.1016/j.jgg.2026.01.003",
+        "ref": "pmid:41534590",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:41534590",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Genomic reference resource",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [
+      {
+        "target": "biobanks/asia/cn-study-35864541",
+        "ref": "pmid:41534590",
+        "relation": "check_overlap"
+      }
+    ],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "quantified",
+        "refs": [
+          "pmid:41534590"
+        ]
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "云南六个人群深度全基因组研究",
+      "area_zh": "云南",
+      "group_zh": "群体参考",
+      "method_zh": "WGS",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 370 人",
+      "note_zh": "白、傣、哈尼、苗、藏、汉六个人群，共 366 份深度全基因组数据。",
+      "evidence_location_zh": "论文摘要",
+      "threshold_met": true,
+      "source_pmid": "41534590",
+      "province_codes": [
+        "YN"
+      ]
+    },
+    "overlap_check": [
+      "biobanks/asia/cn-study-35864541"
+    ]
+  }
+}

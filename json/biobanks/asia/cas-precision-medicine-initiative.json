@@ -1,0 +1,96 @@
+{
+  "NAME": "Chinese Academy of Sciences Precision Medicine Initiative",
+  "SHORT NAME": "CASPMI",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "genomic reference resource",
+  "SAMPLE SIZE": "~600 WGS",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/31494266/",
+  "DESCRIPTION": "Healthy participants from multiple regions of China with whole-genome analyses.",
+  "PARTICIPANTS": "Healthy participants from multiple regions of China with whole-genome analyses.",
+  "MAIN_ANCESTRY": "China, multiple populations",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Du Z, Ma L, Qu H, et al. Whole Genome Analyses of Chinese Population and De Novo Assembly of A Northern Han Genome. Genomics Proteomics Bioinformatics (2019). doi:10.1016/j.gpb.2019.07.002. PMID 31494266",
+  "TAGS": [
+    "Biobank / cohort",
+    "Genomic reference resource",
+    "Population genetics",
+    "WGS"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "Whole Genome Analyses of Chinese Population and De Novo Assembly of A Northern Han Genome.",
+        "authors_short": "Du Z, Ma L, Qu H, et al",
+        "journal": "Genomics Proteomics Bioinformatics",
+        "pmid": "31494266",
+        "doi": "10.1016/j.gpb.2019.07.002",
+        "pmcid": "PMC6818495",
+        "id": "pmid:31494266",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31494266/",
+        "year": 2019,
+        "citation": "Du Z, Ma L, Qu H, et al. Whole Genome Analyses of Chinese Population and De Novo Assembly of A Northern Han Genome. Genomics Proteomics Bioinformatics (2019). doi:10.1016/j.gpb.2019.07.002. PMID 31494266"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "WGS",
+        "scale": {
+          "op": "~",
+          "value": 600
+        },
+        "unit": "people",
+        "stage": "analysis",
+        "scope": "Healthy participants from multiple regions of China with whole-genome analyses.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6818495/",
+        "ref": "pmid:31494266",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:31494266",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Genomic reference resource",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "quantified",
+        "refs": [
+          "pmid:31494266"
+        ]
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "中科院精准医学研究计划",
+      "area_zh": "全国多地",
+      "group_zh": "群体参考",
+      "name_status": "named",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 600 人",
+      "method_zh": "WGS",
+      "note_zh": "计入健康受试者全基因组分析，不另计北方汉族参考组装。",
+      "evidence_location_zh": "论文摘要",
+      "source_pmid": "31494266",
+      "threshold_met": true
+    }
+  }
+}

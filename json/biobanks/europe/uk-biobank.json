@@ -4,13 +4,173 @@
   "SECTION": "Biobanks",
   "TOPIC": "EUROPE",
   "CONTINENT": "EUROPE",
-  "SAMPLE SIZE": "~500k",
-  "MANUAL_CITATION": " Bycroft, C., Freeman, C., Petkova, D., Band, G., Elliott, L. T., Sharp, K., ... & Marchini, J. (2018). The UK Biobank resource with deep phenotyping and genomic data. Nature, 562(7726), 203-209.",
+  "SAMPLE SIZE": "~500k recruited / ~500k array / ~500k WGS",
+  "MANUAL_CITATION": "Bycroft, C., Freeman, C., Petkova, D., Band, G., Elliott, L. T., Sharp, K., ... & Marchini, J. (2018). The UK Biobank resource with deep phenotyping and genomic data. Nature, 562(7726), 203-209.\nExome sequencing and analysis of 454,787 UK Biobank participants. doi:10.1038/s41586-021-04103-z\nWhole-genome sequencing of 490,640 UK Biobank participants. doi:10.1038/s41586-025-09272-9",
   "URL": "https://www.ukbiobank.ac.uk/",
-  "DESCRIPTION": "UK Biobank is a large-scale biomedical database and research resource, containing in-depth genetic and health information from half a million UK participants. The database is regularly augmented with additional data and is globally accessible to approved researchers undertaking vital research into the most common and life-threatening diseases. It is a major contributor to the advancement of modern medicine and treatment and has enabled several scientific discoveries that improve human health.",
-  "_meta": {
-    "source_sheet": "Biobanks"
-  },
+  "DESCRIPTION": "UK population cohort linking health records, imaging and repeat assessments. Array, exome and whole-genome studies describe overlapping participants at different release dates.",
   "MAIN_ANCESTRY": "EUR",
-  "PARTICIPANTS": "UK adults (aged ~40–69 at baseline)"
+  "PARTICIPANTS": "UK adults (aged ~40–69 at baseline)",
+  "LAST_REVIEWED": "2027-01",
+  "STUDY TYPE": "population cohort",
+  "CITATION": "Bycroft C, Freeman C, Petkova D, et al. The UK Biobank resource with deep phenotyping and genomic data. Nature (2018). doi:10.1038/s41586-018-0579-z. PMID 30305743",
+  "TAGS": [
+    "Biobank / cohort",
+    "Population cohort",
+    "Imaging",
+    "Genotyping array",
+    "WES",
+    "WGS"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "array",
+        "n": 488377,
+        "relation": "=",
+        "scope": "2018 genotyping report",
+        "source": "https://www.nature.com/articles/s41586-018-0579-z",
+        "ref": "pmid:30305743",
+        "unit": "people",
+        "stage": "analysis",
+        "scale": {
+          "op": "~",
+          "value": 500000
+        },
+        "summary_order": 2
+      },
+      {
+        "metric": "WES",
+        "n": 454787,
+        "relation": "=",
+        "scope": "2021 published analysis subset",
+        "source": "https://www.nature.com/articles/s41586-021-04103-z",
+        "ref": "pmid:34662886",
+        "unit": "people",
+        "stage": "analysis",
+        "scale": {
+          "op": "~",
+          "value": 500000
+        }
+      },
+      {
+        "metric": "WGS",
+        "n": 490640,
+        "relation": "=",
+        "scope": "2025 published analysis",
+        "source": "https://www.nature.com/articles/s41586-025-09272-9",
+        "ref": "pmid:40770095",
+        "unit": "people",
+        "stage": "analysis",
+        "scale": {
+          "op": "~",
+          "value": 500000
+        },
+        "summary_order": 3
+      },
+      {
+        "metric": "enrolled",
+        "stage": "enrolled",
+        "unit": "people",
+        "scale": {
+          "op": "~",
+          "value": 500000
+        },
+        "scope": "UK Biobank baseline recruitment",
+        "source": "https://www.ukbiobank.ac.uk/about-us/our-history/",
+        "ref": "url:675948e83ba728dc",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "pmid:30305743",
+        "type": "article",
+        "title": "The UK Biobank resource with deep phenotyping and genomic data.",
+        "citation": "Bycroft C, Freeman C, Petkova D, et al. The UK Biobank resource with deep phenotyping and genomic data. Nature (2018). doi:10.1038/s41586-018-0579-z. PMID 30305743",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30305743/",
+        "year": 2018,
+        "authors_short": "Bycroft C, Freeman C, Petkova D, et al",
+        "pmid": "30305743",
+        "pmcid": "PMC6786975",
+        "journal": "Nature",
+        "volume": "562",
+        "issue": "7726",
+        "pages": "203-209",
+        "doi": "10.1038/s41586-018-0579-z"
+      },
+      {
+        "id": "pmid:34662886",
+        "type": "article",
+        "title": "Exome sequencing and analysis of 454,787 UK Biobank participants.",
+        "citation": "Backman JD, Li AH, Marcketta A, et al. Exome sequencing and analysis of 454,787 UK Biobank participants. Nature (2021). doi:10.1038/s41586-021-04103-z. PMID 34662886",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34662886/",
+        "year": 2021,
+        "authors_short": "Backman JD, Li AH, Marcketta A, et al",
+        "pmid": "34662886",
+        "pmcid": "PMC8596853",
+        "journal": "Nature",
+        "volume": "599",
+        "issue": "7886",
+        "pages": "628-634",
+        "doi": "10.1038/s41586-021-04103-z"
+      },
+      {
+        "id": "pmid:40770095",
+        "type": "article",
+        "title": "Whole-genome sequencing of 490,640 UK Biobank participants.",
+        "citation": "UK Biobank Whole-Genome Sequencing Consortium. Whole-genome sequencing of 490,640 UK Biobank participants. Nature (2025). doi:10.1038/s41586-025-09272-9. PMID 40770095",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40770095/",
+        "year": 2025,
+        "authors_short": "UK Biobank Whole-Genome Sequencing Consortium",
+        "pmid": "40770095",
+        "pmcid": "PMC12443626",
+        "journal": "Nature",
+        "volume": "645",
+        "issue": "8081",
+        "pages": "692-701",
+        "doi": "10.1038/s41586-025-09272-9"
+      },
+      {
+        "id": "url:675948e83ba728dc",
+        "type": "project",
+        "url": "https://www.ukbiobank.ac.uk/about-us/our-history/",
+        "title": "UK Biobank. Our history",
+        "accessed": "2027-01-02",
+        "citation": "UK Biobank. Our history. https://www.ukbiobank.ac.uk/about-us/our-history/ (accessed 2027-01-02)."
+      }
+    ],
+    "primary_reference": "pmid:30305743",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Population cohort",
+      "geography": "single",
+      "country_code": "GB",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "pmid:30305743"
+        ]
+      },
+      "WES": {
+        "status": "quantified",
+        "refs": [
+          "pmid:34662886"
+        ]
+      },
+      "WGS": {
+        "status": "quantified",
+        "refs": [
+          "pmid:40770095"
+        ]
+      }
+    },
+    "size_status": "reported"
+  }
 }

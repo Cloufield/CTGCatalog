@@ -1,0 +1,106 @@
+{
+  "NAME": "Chinese National Consortium on Neurodegenerative Diseases Parkinson’s disease cases",
+  "SHORT NAME": "CNCPD",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "disease cohort",
+  "SAMPLE SIZE": "~470 WGS",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/39043730/",
+  "DESCRIPTION": "Patients with Parkinson’s disease in the CNCPD discovery group who underwent high-depth genome sequencing.",
+  "PARTICIPANTS": "Patients with Parkinson’s disease in the CNCPD discovery group who underwent high-depth genome sequencing.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Wang C, Liu H, Li XY, et al. High-depth whole-genome sequencing identifies structure variants, copy number variants and short tandem repeats associated with Parkinson's disease. NPJ Parkinsons Dis (2024). doi:10.1038/s41531-024-00722-1. PMID 39043730",
+  "TAGS": [
+    "Biobank / cohort",
+    "Disease cohort",
+    "WGS",
+    "Case-control study"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "High-depth whole-genome sequencing identifies structure variants, copy number variants and short tandem repeats associated with Parkinson's disease.",
+        "authors_short": "Wang C, Liu H, Li XY, et al",
+        "journal": "NPJ Parkinsons Dis",
+        "pmid": "39043730",
+        "doi": "10.1038/s41531-024-00722-1",
+        "pmcid": "PMC11266557",
+        "id": "pmid:39043730",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39043730/",
+        "year": 2024,
+        "citation": "Wang C, Liu H, Li XY, et al. High-depth whole-genome sequencing identifies structure variants, copy number variants and short tandem repeats associated with Parkinson's disease. NPJ Parkinsons Dis (2024). doi:10.1038/s41531-024-00722-1. PMID 39043730"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "WGS",
+        "scale": {
+          "op": "~",
+          "value": 470
+        },
+        "unit": "people",
+        "stage": "analysis",
+        "scope": "Patients with Parkinson’s disease in the CNCPD discovery group who underwent high-depth genome sequencing.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11266557/",
+        "ref": "pmid:39043730",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:39043730",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Disease cohort",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [
+      {
+        "target": "biobanks/asia/pd-mdcnc-genomic-series",
+        "ref": "pmid:39043730",
+        "relation": "check_overlap"
+      }
+    ],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "quantified",
+        "refs": [
+          "pmid:39043730"
+        ]
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "中国神经退行性疾病协作组帕金森病样本",
+      "area_zh": "中国多地",
+      "group_zh": "专病与临床队列",
+      "method_zh": "WGS",
+      "name_status": "named",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 470 人",
+      "note_zh": "仅计发现组的 466 名患者。北京社区对照另列。没有合并外部验证组，和其他国内帕金森病协作组是否交叉待核。",
+      "source_pmid": "39043730",
+      "evidence_location_zh": "论文方法",
+      "threshold_met": true
+    },
+    "access_note": "GSA-Human HRA005774 listed by the study. Individual access not verified.",
+    "overlap_check": [
+      "biobanks/asia/pd-mdcnc-genomic-series"
+    ]
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "NAME": "Generalized vitiligo Han Chinese GWAS (PMID 20526339)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "case-control study",
+  "SAMPLE SIZE": "~2.5k genome-wide genotypes",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/20526339/",
+  "DESCRIPTION": "Generalized vitiligo Han Chinese GWAS. Discovery analysis, 1,117 cases and 1,429 controls.",
+  "PARTICIPANTS": "Generalized vitiligo Han Chinese GWAS. Discovery analysis, 1,117 cases and 1,429 controls.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Quan C, Ren YQ, Xiang LH, et al. Genome-wide association study for vitiligo identifies susceptibility loci at 6q27 and the MHC. Nat Genet (2010). doi:10.1038/ng.603. PMID 20526339",
+  "TAGS": [
+    "Biobank / cohort",
+    "Case-control study",
+    "Genome-wide genotyping",
+    "GWAS",
+    "Study-defined sample"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "Genome-wide association study for vitiligo identifies susceptibility loci at 6q27 and the MHC.",
+        "authors_short": "Quan C, Ren YQ, Xiang LH, et al",
+        "journal": "Nat Genet",
+        "pmid": "20526339",
+        "doi": "10.1038/ng.603",
+        "id": "pmid:20526339",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/20526339/",
+        "year": 2010,
+        "citation": "Quan C, Ren YQ, Xiang LH, et al. Genome-wide association study for vitiligo identifies susceptibility loci at 6q27 and the MHC. Nat Genet (2010). doi:10.1038/ng.603. PMID 20526339"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "genotype",
+        "scale": {
+          "op": "~",
+          "value": 2500
+        },
+        "unit": "people",
+        "stage": "analysis",
+        "scope": "Generalized vitiligo Han Chinese GWAS. Discovery analysis, 1,117 cases and 1,429 controls.",
+        "source": "https://doi.org/10.1038/ng.603",
+        "ref": "pmid:20526339",
+        "summary_order": 1,
+        "n": 2546,
+        "relation": "="
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:20526339",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Case-control study",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [
+      {
+        "target": "biobanks/asia/cn-study-19838193",
+        "ref": "pmid:20526339",
+        "relation": "check_overlap"
+      }
+    ],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "泛发性白癜风遗传研究",
+      "area_zh": "中国汉族人群",
+      "group_zh": "专病与临床队列",
+      "method_zh": "全基因组分型",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 2,500 人",
+      "note_zh": "发现阶段 1,117 例病例、1,429 名对照。",
+      "source_pmid": "20526339",
+      "evidence_location_zh": "论文摘要",
+      "threshold_met": true,
+      "topic_zh": "其他专病",
+      "cases": 1117,
+      "controls": 1429
+    },
+    "overlap_check": [
+      "biobanks/asia/cn-study-19838193"
+    ]
+  }
+}

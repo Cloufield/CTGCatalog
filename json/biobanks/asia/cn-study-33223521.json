@@ -1,0 +1,109 @@
+{
+  "NAME": "Hong Kong exome secondary findings study (PMID 33223521)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "clinical series",
+  "SAMPLE SIZE": "~1.1k WES",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/33223521/",
+  "DESCRIPTION": "Hong Kong Chinese exomes used in secondary findings and pharmacogenetic analyses.",
+  "PARTICIPANTS": "Hong Kong Chinese exomes used in secondary findings and pharmacogenetic analyses.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Yu MHC, Mak CCY, Fung JLF, et al. Actionable secondary findings in 1116 Hong Kong Chinese based on exome sequencing data. J Hum Genet (2021). doi:10.1038/s10038-020-00875-w. PMID 33223521",
+  "TAGS": [
+    "Biobank / cohort",
+    "Clinical series",
+    "WES",
+    "Study-defined sample"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "pmid": "33223521",
+        "title": "Actionable secondary findings in 1116 Hong Kong Chinese based on exome sequencing data.",
+        "authors_short": "Yu MHC, Mak CCY, Fung JLF, et al",
+        "journal": "J Hum Genet",
+        "doi": "10.1038/s10038-020-00875-w",
+        "id": "pmid:33223521",
+        "year": 2021,
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33223521/",
+        "citation": "Yu MHC, Mak CCY, Fung JLF, et al. Actionable secondary findings in 1116 Hong Kong Chinese based on exome sequencing data. J Hum Genet (2021). doi:10.1038/s10038-020-00875-w. PMID 33223521"
+      },
+      {
+        "pmid": "33600428",
+        "pmcid": "PMC7891783",
+        "title": "Actionable pharmacogenetic variants in Hong Kong Chinese exome sequencing data and projected prescription impact in the Hong Kong population.",
+        "authors_short": "Yu MHC, Chan MCY, Chung CCY, et al",
+        "journal": "PLoS Genet",
+        "doi": "10.1371/journal.pgen.1009323",
+        "id": "pmid:33600428",
+        "year": 2021,
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33600428/",
+        "citation": "Yu MHC, Chan MCY, Chung CCY, et al. Actionable pharmacogenetic variants in Hong Kong Chinese exome sequencing data and projected prescription impact in the Hong Kong population. PLoS Genet (2021). doi:10.1371/journal.pgen.1009323. PMID 33600428"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "WES",
+        "unit": "people",
+        "stage": "analysis",
+        "n": 1116,
+        "relation": "=",
+        "scale": {
+          "op": "~",
+          "value": 1100
+        },
+        "scope": "Hong Kong Chinese exomes used in secondary findings and pharmacogenetic analyses.",
+        "source": "https://doi.org/10.1038/s10038-020-00875-w",
+        "ref": "pmid:33223521",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:33223521",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Clinical series",
+      "geography": "single",
+      "country_code": "HK",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "quantified",
+        "refs": [
+          "pmid:33223521"
+        ]
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "香港临床外显子组二次发现研究",
+      "area_zh": "香港",
+      "group_zh": "临床研究",
+      "method_zh": "WES",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 1,100 人",
+      "note_zh": "按 1,116 人的外显子数据计。药物遗传学再分析列为补充引用，未另计人数。",
+      "evidence_location_zh": "论文摘要",
+      "threshold_met": true,
+      "source_pmid": "33223521"
+    }
+  }
+}

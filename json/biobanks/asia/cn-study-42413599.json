@@ -1,0 +1,126 @@
+{
+  "NAME": "Shanghai pediatric referral exome series (PMID 42413599)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "clinical series",
+  "SAMPLE SIZE": "~20k WES",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/42413599/",
+  "DESCRIPTION": "Non-cancer individuals tested at Shanghai Children's Medical Center, 2014–2025, in a secondary findings study.",
+  "PARTICIPANTS": "Non-cancer individuals tested at Shanghai Children's Medical Center, 2014–2025, in a secondary findings study.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Xu J, Sun J, Tang J, et al. A follow-up cohort study on secondary findings in cancer predisposition genes from 20,205 Chinese individuals. Clin Chim Acta (2027). doi:10.1016/j.cca.2026.121219. PMID 42413599",
+  "TAGS": [
+    "Biobank / cohort",
+    "Clinical series",
+    "Longitudinal",
+    "Study-defined sample",
+    "WES"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "A follow-up cohort study on secondary findings in cancer predisposition genes from 20,205 Chinese individuals.",
+        "authors_short": "Xu J, Sun J, Tang J, et al",
+        "journal": "Clin Chim Acta",
+        "pmid": "42413599",
+        "doi": "10.1016/j.cca.2026.121219",
+        "id": "pmid:42413599",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42413599/",
+        "year": 2027,
+        "citation": "Xu J, Sun J, Tang J, et al. A follow-up cohort study on secondary findings in cancer predisposition genes from 20,205 Chinese individuals. Clin Chim Acta (2027). doi:10.1016/j.cca.2026.121219. PMID 42413599"
+      },
+      {
+        "pmid": "40146326",
+        "pmcid": "PMC11950074",
+        "title": "Clinical delineation and genotype-phenotype correlation in 104 children with kabuki syndrome: A single-center, cross-sectional and follow-up study in China.",
+        "authors_short": "Wang Y, Hu F, Xu X, et al",
+        "journal": "Eur J Pediatr",
+        "doi": "10.1007/s00431-025-06103-x",
+        "id": "pmid:40146326",
+        "year": 2025,
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40146326/",
+        "citation": "Wang Y, Hu F, Xu X, et al. Clinical delineation and genotype-phenotype correlation in 104 children with kabuki syndrome: A single-center, cross-sectional and follow-up study in China. Eur J Pediatr (2025). doi:10.1007/s00431-025-06103-x. PMID 40146326"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "WES",
+        "scale": {
+          "op": "~",
+          "value": 20000
+        },
+        "unit": "people",
+        "stage": "analysis",
+        "scope": "Non-cancer individuals tested at Shanghai Children's Medical Center, 2014–2025, in a secondary findings study.",
+        "source": "https://doi.org/10.1016/j.cca.2026.121219",
+        "ref": "pmid:42413599",
+        "summary_order": 1
+      },
+      {
+        "metric": "WES",
+        "n": 104,
+        "relation": "=",
+        "unit": "people",
+        "stage": "analysis",
+        "scale": {
+          "op": "~",
+          "value": 100
+        },
+        "scope": "Kabuki syndrome exome study at the same referral centre, 2017–2024. Potential subset, not additive.",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/40146326/",
+        "ref": "pmid:40146326"
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:42413599",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Clinical series",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "quantified",
+        "refs": [
+          "pmid:42413599",
+          "pmid:40146326"
+        ]
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "上海儿童医学中心非肿瘤受检人群",
+      "area_zh": "上海",
+      "group_zh": "临床研究",
+      "name_status": "descriptive",
+      "follow_up_zh": "部分随访",
+      "scale_zh": "约 2 万人",
+      "method_zh": "WES",
+      "note_zh": "约2万份个体 WES 数据用于二次发现分析，仅发现相关变异者进入后续家系验证及随访。同中心同期另有 104 人的歌舞伎综合征纵向研究（PMID 40146326），可能重叠，不另计。",
+      "evidence_location_zh": "论文摘要",
+      "source_pmid": "42413599",
+      "threshold_met": true,
+      "province_codes": [
+        "SH"
+      ]
+    }
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "NAME": "Guangzhou Twin Eye Study",
+  "SHORT NAME": "GTES",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "family-based",
+  "SAMPLE SIZE": "~1.1k genome-wide genotypes",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/32014069/",
+  "DESCRIPTION": "GTES participants with axial length data in a multi-cohort GWAS. Only the explicitly reported GTES subset is counted.",
+  "PARTICIPANTS": "GTES participants with axial length data in a multi-cohort GWAS. Only the explicitly reported GTES subset is counted.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Ding X, Wang W, Scheetz J, et al. The Guangzhou Twin Eye Study: 2019 Update. Twin Res Hum Genet (2019). doi:10.1017/thg.2019.118. PMID 32014069",
+  "TAGS": [
+    "Biobank / cohort",
+    "Family-based",
+    "Genome-wide genotyping",
+    "GWAS",
+    "Longitudinal",
+    "Twin study",
+    "Prospective cohort"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "Novel loci for ocular axial length identified through extreme-phenotype genome-wide association study in Chinese populations.",
+        "authors_short": "Han X, Pan S, Liu J, et al",
+        "journal": "Br J Ophthalmol",
+        "pmid": "37524447",
+        "doi": "10.1136/bjo-2023-323596",
+        "id": "pmid:37524447",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37524447/",
+        "year": 2024,
+        "citation": "Han X, Pan S, Liu J, et al. Novel loci for ocular axial length identified through extreme-phenotype genome-wide association study in Chinese populations. Br J Ophthalmol (2024). doi:10.1136/bjo-2023-323596. PMID 37524447"
+      },
+      {
+        "title": "The Guangzhou Twin Eye Study: 2019 Update.",
+        "authors_short": "Ding X, Wang W, Scheetz J, et al",
+        "journal": "Twin Res Hum Genet",
+        "pmid": "32014069",
+        "doi": "10.1017/thg.2019.118",
+        "id": "pmid:32014069",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32014069/",
+        "year": 2019,
+        "citation": "Ding X, Wang W, Scheetz J, et al. The Guangzhou Twin Eye Study: 2019 Update. Twin Res Hum Genet (2019). doi:10.1017/thg.2019.118. PMID 32014069"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "genotype",
+        "scale": {
+          "op": "~",
+          "value": 1100
+        },
+        "unit": "people",
+        "stage": "analysis",
+        "scope": "GTES participants with axial length data in a multi-cohort GWAS. Only the explicitly reported GTES subset is counted.",
+        "source": "https://doi.org/10.1136/bjo-2023-323596",
+        "ref": "pmid:37524447",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:32014069",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Family-based",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [
+      {
+        "target": "biobanks/asia/chinese-national-twin-registry",
+        "ref": "pmid:37524447",
+        "relation": "check_overlap"
+      }
+    ],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "广州双生子眼病研究",
+      "area_zh": "广东广州",
+      "group_zh": "家系与双生子",
+      "method_zh": "全基因组分型",
+      "name_status": "named",
+      "follow_up_zh": "明确随访",
+      "scale_zh": "约 1,100 人",
+      "note_zh": "双生子队列有年度检查。仅取论文明确列出的 GTES 1,051 人。摘要各组数字与总数不一致，未据此拆分其他组或推算总数。",
+      "source_pmid": "37524447",
+      "evidence_location_zh": "论文摘要",
+      "threshold_met": true,
+      "province_codes": [
+        "GD"
+      ]
+    },
+    "overlap_check": [
+      "biobanks/asia/chinese-national-twin-registry"
+    ]
+  }
+}

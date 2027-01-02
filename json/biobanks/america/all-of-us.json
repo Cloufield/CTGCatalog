@@ -4,13 +4,212 @@
   "SECTION": "Biobanks",
   "TOPIC": "AMERICA",
   "CONTINENT": "AMERICA",
-  "SAMPLE SIZE": "~413k",
-  "MANUAL_CITATION": "Investigators, A. U. R. P. (2019). The “All of Us” research program. New England Journal of Medicine, 381(7), 668-676.\nBick, A. G., Metcalf, G. A., Mayo, K. R., Lichtenstein, L., Rura, S., Carroll, R. J., ... & Denny, J. C. (2024). Genomic data in the All of Us research program. Nature.",
-  "URL": "https://precisionhealth.umich.edu/our-research/michigangenomics/",
-  "DESCRIPTION": " The All of Us Research Program is a historic effort to collect and study data from one million or more people living in the United States. The goal of the program is better health for all of us. The program began national enrollment in 2018 and is expected to last at least 10 years.",
-  "_meta": {
-    "source_sheet": "Biobanks"
-  },
+  "SAMPLE SIZE": ">700k in CDRv9 / ~500k short-read WGS",
+  "MANUAL_CITATION": "Investigators, A. U. R. P. (2019). The “All of Us” research program. New England Journal of Medicine, 381(7), 668-676.\nBick, A. G., Metcalf, G. A., Mayo, K. R., Lichtenstein, L., Rura, S., Carroll, R. J., ... & Denny, J. C. (2024). Genomic data in the All of Us research program. Nature.\nAll of Us Genomics & Multi-omics Quality Report – User Support. https://support.researchallofus.org/hc/en-us/articles/50655639562900-All-of-Us-Genomics-Multi-omics-Quality-Report",
+  "URL": "https://www.researchallofus.org/",
+  "DESCRIPTION": "US programme linking surveys, electronic health records and molecular data. CDRv9 includes genotyping, short- and long-read sequencing and omics subsets.",
   "MAIN_ANCESTRY": "AFR,AMR,EAS,EUR,SAS",
-  "PARTICIPANTS": "US residents (nationally diverse recruitment)"
+  "PARTICIPANTS": "US residents (nationally diverse recruitment)",
+  "DATA ACCESS": "https://www.researchallofus.org/data-tools/data-access/",
+  "LAST_REVIEWED": "2027-01",
+  "STUDY TYPE": "population cohort",
+  "CITATION": "All of Us Research Program Investigators, Denny JC, Rutter JL, et al. The \"All of Us\" Research Program. N Engl J Med (2019). doi:10.1056/nejmsr1809937. PMID 31412182",
+  "TAGS": [
+    "Biobank / cohort",
+    "Population cohort",
+    "Genotyping array",
+    "WGS",
+    "Long-read sequencing",
+    "Structural variants",
+    "Transcriptomics",
+    "Proteomics"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "release",
+        "n": 747000,
+        "relation": ">",
+        "scope": "CDRv9, participants with any data",
+        "source": "https://support.researchallofus.org/hc/en-us/articles/56768309323412-Data-Release-Notes",
+        "ref": "url:1203846980db6a2f",
+        "unit": "people",
+        "stage": "release",
+        "scale": {
+          "op": ">",
+          "value": 700000
+        },
+        "summary_order": 1
+      },
+      {
+        "metric": "array",
+        "n": 553949,
+        "relation": "=",
+        "scope": "CDRv9, genotyping",
+        "source": "https://support.researchallofus.org/hc/en-us/articles/50655639562900-All-of-Us-Genomics-Multi-omics-Quality-Report",
+        "ref": "url:0ce91d9ac36b3bb3",
+        "unit": "people",
+        "stage": "release",
+        "scale": {
+          "op": "~",
+          "value": 600000
+        }
+      },
+      {
+        "metric": "srWGS",
+        "n": 535662,
+        "relation": "=",
+        "scope": "CDRv9, SNP and indel calls",
+        "source": "https://support.researchallofus.org/hc/en-us/articles/50655639562900-All-of-Us-Genomics-Multi-omics-Quality-Report",
+        "ref": "url:0ce91d9ac36b3bb3",
+        "unit": "people",
+        "stage": "release",
+        "scale": {
+          "op": "~",
+          "value": 500000
+        },
+        "summary_order": 2
+      },
+      {
+        "metric": "lrWGS",
+        "n": 14521,
+        "relation": "=",
+        "scope": "CDRv9, long-read data",
+        "source": "https://support.researchallofus.org/hc/en-us/articles/50655639562900-All-of-Us-Genomics-Multi-omics-Quality-Report",
+        "ref": "url:0ce91d9ac36b3bb3",
+        "unit": "people",
+        "stage": "release",
+        "scale": {
+          "op": "~",
+          "value": 15000
+        }
+      },
+      {
+        "metric": "SV",
+        "n": 96405,
+        "relation": "=",
+        "scope": "CDRv9, short-read structural variant calls",
+        "source": "https://support.researchallofus.org/hc/en-us/articles/50655639562900-All-of-Us-Genomics-Multi-omics-Quality-Report",
+        "ref": "url:0ce91d9ac36b3bb3",
+        "unit": "people",
+        "stage": "release",
+        "scale": {
+          "op": "~",
+          "value": 100000
+        }
+      },
+      {
+        "metric": "RNA-seq",
+        "n": 8980,
+        "relation": "=",
+        "scope": "CDRv9, RNA sequencing",
+        "source": "https://support.researchallofus.org/hc/en-us/articles/50655639562900-All-of-Us-Genomics-Multi-omics-Quality-Report",
+        "ref": "url:0ce91d9ac36b3bb3",
+        "unit": "people",
+        "stage": "release",
+        "scale": {
+          "op": "~",
+          "value": 9000
+        }
+      },
+      {
+        "metric": "proteomics",
+        "n": 9969,
+        "relation": "=",
+        "scope": "CDRv9, protein measurements",
+        "source": "https://support.researchallofus.org/hc/en-us/articles/50655639562900-All-of-Us-Genomics-Multi-omics-Quality-Report",
+        "ref": "url:0ce91d9ac36b3bb3",
+        "unit": "people",
+        "stage": "release",
+        "scale": {
+          "op": "~",
+          "value": 10000
+        }
+      }
+    ],
+    "resource_source": "https://support.researchallofus.org/hc/en-us/articles/50655639562900-All-of-Us-Genomics-Multi-omics-Quality-Report",
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "pmid:31412182",
+        "type": "article",
+        "title": "The \"All of Us\" Research Program.",
+        "citation": "All of Us Research Program Investigators, Denny JC, Rutter JL, et al. The \"All of Us\" Research Program. N Engl J Med (2019). doi:10.1056/nejmsr1809937. PMID 31412182",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31412182/",
+        "year": 2019,
+        "authors_short": "All of Us Research Program Investigators, Denny JC, Rutter JL, et al",
+        "pmid": "31412182",
+        "pmcid": "PMC8291101",
+        "journal": "N Engl J Med",
+        "volume": "381",
+        "issue": "7",
+        "pages": "668-676",
+        "doi": "10.1056/nejmsr1809937"
+      },
+      {
+        "id": "pmid:38374255",
+        "type": "article",
+        "title": "Genomic data in the All of Us Research Program.",
+        "citation": "All of Us Research Program Genomics Investigators. Genomic data in the All of Us Research Program. Nature (2024). doi:10.1038/s41586-023-06957-x. PMID 38374255",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38374255/",
+        "year": 2024,
+        "authors_short": "All of Us Research Program Genomics Investigators",
+        "pmid": "38374255",
+        "pmcid": "PMC10937371",
+        "journal": "Nature",
+        "volume": "627",
+        "issue": "8003",
+        "pages": "340-346",
+        "doi": "10.1038/s41586-023-06957-x"
+      },
+      {
+        "id": "url:1203846980db6a2f",
+        "type": "release",
+        "url": "https://support.researchallofus.org/hc/en-us/articles/56768309323412-Data-Release-Notes",
+        "title": "All of Us Research Program. Data release notes, CDRv9",
+        "accessed": "2027-01-02",
+        "citation": "All of Us Research Program. Data release notes, CDRv9. https://support.researchallofus.org/hc/en-us/articles/56768309323412-Data-Release-Notes (accessed 2027-01-02)."
+      },
+      {
+        "id": "url:0ce91d9ac36b3bb3",
+        "type": "release",
+        "url": "https://support.researchallofus.org/hc/en-us/articles/50655639562900-All-of-Us-Genomics-Multi-omics-Quality-Report",
+        "title": "All of Us Research Program. Genomics and multi-omics quality report, CDRv9",
+        "accessed": "2027-01-02",
+        "citation": "All of Us Research Program. Genomics and multi-omics quality report, CDRv9. https://support.researchallofus.org/hc/en-us/articles/50655639562900-All-of-Us-Genomics-Multi-omics-Quality-Report (accessed 2027-01-02)."
+      }
+    ],
+    "primary_reference": "pmid:31412182",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Population cohort",
+      "geography": "single",
+      "country_code": "US",
+      "access_links": [
+        "https://www.researchallofus.org/data-tools/data-access/"
+      ]
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "url:0ce91d9ac36b3bb3"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "quantified",
+        "refs": [
+          "url:0ce91d9ac36b3bb3"
+        ]
+      }
+    },
+    "size_status": "reported"
+  }
 }

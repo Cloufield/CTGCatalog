@@ -1,0 +1,99 @@
+{
+  "NAME": "Taiwan diabetic retinopathy GWAS (PMID 21310492)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "case-control study",
+  "SAMPLE SIZE": "~750 array",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/21310492/",
+  "DESCRIPTION": "Illumina HumanHap550-Duo genotyping in participants with type 2 diabetes, comparing those with and without retinopathy.",
+  "PARTICIPANTS": "Illumina HumanHap550-Duo genotyping in participants with type 2 diabetes, comparing those with and without retinopathy.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Huang YC, Lin JM, Lin HJ, et al. Genome-wide association study of diabetic retinopathy in a Taiwanese population. Ophthalmology (2011). doi:10.1016/j.ophtha.2010.07.020. PMID 21310492",
+  "TAGS": [
+    "Biobank / cohort",
+    "Case-control study",
+    "Genotyping array",
+    "Study-defined sample",
+    "GWAS"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "pmid": "21310492",
+        "title": "Genome-wide association study of diabetic retinopathy in a Taiwanese population.",
+        "authors_short": "Huang YC, Lin JM, Lin HJ, et al",
+        "journal": "Ophthalmology",
+        "doi": "10.1016/j.ophtha.2010.07.020",
+        "id": "pmid:21310492",
+        "year": 2011,
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/21310492/",
+        "citation": "Huang YC, Lin JM, Lin HJ, et al. Genome-wide association study of diabetic retinopathy in a Taiwanese population. Ophthalmology (2011). doi:10.1016/j.ophtha.2010.07.020. PMID 21310492"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "array",
+        "unit": "people",
+        "stage": "analysis",
+        "n": 749,
+        "relation": "=",
+        "scale": {
+          "op": "~",
+          "value": 750
+        },
+        "scope": "Illumina HumanHap550-Duo genotyping in participants with type 2 diabetes, comparing those with and without retinopathy.",
+        "source": "https://doi.org/10.1016/j.ophtha.2010.07.020",
+        "ref": "pmid:21310492",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:21310492",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Case-control study",
+      "geography": "single",
+      "country_code": "TW",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "pmid:21310492"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "台湾糖尿病视网膜病变研究",
+      "area_zh": "台湾",
+      "group_zh": "专病与临床队列",
+      "method_zh": "芯片",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 750 人",
+      "note_zh": "仅列 749 名二型糖尿病参加者，其中视网膜病变 174 人、无病变 575 人。另 100 名非糖尿病对照未加。",
+      "evidence_location_zh": "论文摘要",
+      "threshold_met": true,
+      "source_pmid": "21310492",
+      "cases": 174,
+      "controls": 575
+    }
+  }
+}

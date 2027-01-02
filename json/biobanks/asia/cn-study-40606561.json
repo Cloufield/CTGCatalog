@@ -1,0 +1,101 @@
+{
+  "NAME": "Lhasa high-altitude polycythaemia GWAS cases (PMID 40606561)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "case-control study",
+  "SAMPLE SIZE": "~200 array-genotyped cases",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/40606561/",
+  "DESCRIPTION": "Cases typed on a genome-wide array. Mixed external controls and targeted replication were excluded from this count.",
+  "PARTICIPANTS": "Cases typed on a genome-wide array. Mixed external controls and targeted replication were excluded from this count.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Basang Z, Zhang S, Ke X, et al. Differences in Pathogenetic Mechanism Between Tibetan and Han High-Altitude Polycythemia Based on a Whole Genome-Wide Association Study. Phenomics (2025). doi:10.1007/s43657-024-00180-y. PMID 40606561",
+  "TAGS": [
+    "Biobank / cohort",
+    "Case-control study",
+    "Genotyping array",
+    "GWAS",
+    "Study-defined sample"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "Differences in Pathogenetic Mechanism Between Tibetan and Han High-Altitude Polycythemia Based on a Whole Genome-Wide Association Study.",
+        "authors_short": "Basang Z, Zhang S, Ke X, et al",
+        "journal": "Phenomics",
+        "pmid": "40606561",
+        "doi": "10.1007/s43657-024-00180-y",
+        "pmcid": "PMC12209065",
+        "id": "pmid:40606561",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40606561/",
+        "year": 2025,
+        "citation": "Basang Z, Zhang S, Ke X, et al. Differences in Pathogenetic Mechanism Between Tibetan and Han High-Altitude Polycythemia Based on a Whole Genome-Wide Association Study. Phenomics (2025). doi:10.1007/s43657-024-00180-y. PMID 40606561"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "array",
+        "scale": {
+          "op": "~",
+          "value": 200
+        },
+        "unit": "people",
+        "stage": "analysis",
+        "scope": "Cases typed on a genome-wide array. Mixed external controls and targeted replication were excluded from this count.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12209065/",
+        "ref": "pmid:40606561",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:40606561",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Case-control study",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "pmid:40606561"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "拉萨高原红细胞增多症研究",
+      "area_zh": "西藏拉萨",
+      "group_zh": "专病与临床队列",
+      "method_zh": "芯片",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 200 人（病例）",
+      "note_zh": "只列明确接受全基因组芯片的 198 名病例（98 名藏族和 100 名汉族）。对照来源混合，另 700 名验证病例仅做选定位点。",
+      "source_pmid": "40606561",
+      "evidence_location_zh": "论文方法",
+      "threshold_met": true,
+      "topic_zh": "高原与运动",
+      "vo2max_confirmed": false,
+      "province_codes": [
+        "XZ"
+      ]
+    }
+  }
+}

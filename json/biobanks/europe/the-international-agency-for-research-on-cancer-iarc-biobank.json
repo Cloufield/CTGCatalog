@@ -4,13 +4,112 @@
   "SECTION": "Biobanks",
   "TOPIC": "EUROPE",
   "CONTINENT": "EUROPE",
-  "SAMPLE SIZE": "~560k",
+  "SAMPLE SIZE": "~600k donors / ~5M specimens",
   "MANUAL_CITATION": "Mendy, M., Caboux, E., Wild, C. P., & IARC Biobank Steering Committee Members. (2019). Centralization of the IARC biobank: combining multiple sample collections into a common platform. Biopreservation and Biobanking, 17(5), 433-443.",
-  "URL": "https://ibb.iarc.fr/",
-  "DESCRIPTION": " The IARC BioBank (IBB) is one of the largest, most varied and richest International collections of samples in the world. The Biobank is publicly funded, (approximately 60% of its budget is provided by IARC Participating States through the regular budget and the remainder is from research grants) and hosts over 50 different studies, led or coordinated by IARC scientists. The IBB contains both population-based collections from research projects focusing on gene-environment interactions (as in the European Prospective Investigation into Cancer and Nutrition (EPIC) study) and disease-based collections which focus on biomarkers (as in the International Head and Neck Cancer Epidemiology (INHANCE)). Study designs include case-series, prevalence studies, case-control and cohort studies, etc. The IBB contains 5.1 million biological samples from 562,000 individuals. 4 million of the samples are from the EPIC study (over 370,000 individuals) and about one million samples from other collections (close to 200,000 individuals). Most of the samples are body fluids, including plasma, serum and urine as well as extracted DNA samples.",
-  "_meta": {
-    "source_sheet": "Biobanks"
-  },
+  "URL": "https://ibb.iarc.who.int/",
+  "DESCRIPTION": "IARC biobank brings together specimens from international studies, including EPIC. Multiple samples may come from one donor.",
   "MAIN_ANCESTRY": "Global (ancestry varies by contributing study)",
-  "PARTICIPANTS": "Participants from many international IARC-led studies"
+  "PARTICIPANTS": "Participants from many international IARC-led studies",
+  "LAST_REVIEWED": "2027-01",
+  "STUDY TYPE": "biobank network or infrastructure",
+  "CITATION": "Mendy M, Caboux E, Wild CP, et al. Centralization of the IARC Biobank: Combining Multiple Sample Collections into a Common Platform. Biopreserv Biobank (2019). doi:10.1089/bio.2018.0036. PMID 31091138",
+  "TAGS": [
+    "Biobank / cohort",
+    "Biobank infrastructure"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "biospecimen_donors",
+        "n": 562000,
+        "relation": "=",
+        "scope": "All studies, IARC inventory",
+        "source": "https://ibb.iarc.who.int/",
+        "ref": "url:48fc72c0d3d207c3",
+        "unit": "people",
+        "stage": "inventory",
+        "scale": {
+          "op": "~",
+          "value": 600000
+        },
+        "summary_order": 1
+      },
+      {
+        "metric": "specimens",
+        "n": 5100000,
+        "relation": "~",
+        "scope": "Samples, including EPIC",
+        "source": "https://ibb.iarc.who.int/",
+        "ref": "url:48fc72c0d3d207c3",
+        "unit": "specimens",
+        "stage": "inventory",
+        "scale": {
+          "op": "~",
+          "value": 5000000
+        },
+        "summary_order": 2
+      }
+    ],
+    "overlap_check": [
+      "biobanks/europe/epic-interact"
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "pmid:31091138",
+        "type": "article",
+        "title": "Centralization of the IARC Biobank: Combining Multiple Sample Collections into a Common Platform.",
+        "citation": "Mendy M, Caboux E, Wild CP, et al. Centralization of the IARC Biobank: Combining Multiple Sample Collections into a Common Platform. Biopreserv Biobank (2019). doi:10.1089/bio.2018.0036. PMID 31091138",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31091138/",
+        "year": 2019,
+        "authors_short": "Mendy M, Caboux E, Wild CP, et al",
+        "pmid": "31091138",
+        "journal": "Biopreserv Biobank",
+        "volume": "17",
+        "issue": "5",
+        "pages": "433-443",
+        "doi": "10.1089/bio.2018.0036"
+      },
+      {
+        "id": "url:48fc72c0d3d207c3",
+        "type": "project",
+        "url": "https://ibb.iarc.who.int/",
+        "title": "International Agency for Research on Cancer. IARC Biobank inventory",
+        "accessed": "2027-01-02",
+        "citation": "International Agency for Research on Cancer. IARC Biobank inventory. https://ibb.iarc.who.int/ (accessed 2027-01-02)."
+      }
+    ],
+    "primary_reference": "pmid:31091138",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Biobank infrastructure",
+      "geography": "multinational",
+      "country_code": null,
+      "access_links": []
+    },
+    "relationships": [
+      {
+        "target": "biobanks/europe/epic-interact",
+        "relation": "check_overlap",
+        "ref": "url:48fc72c0d3d207c3"
+      }
+    ],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported"
+  }
 }

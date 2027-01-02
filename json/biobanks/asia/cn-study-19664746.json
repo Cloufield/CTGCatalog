@@ -1,0 +1,98 @@
+{
+  "NAME": "Taiwan nasopharyngeal carcinoma GWAS (PMID 19664746)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "case-control study",
+  "SAMPLE SIZE": "~560 genome-wide genotypes",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/19664746/",
+  "DESCRIPTION": "Genome-wide association study of 277 nasopharyngeal cancer cases and 285 controls in Taiwan.",
+  "PARTICIPANTS": "Genome-wide association study of 277 nasopharyngeal cancer cases and 285 controls in Taiwan.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Tse KP, Su WH, Chang KP, et al. Genome-wide association study reveals multiple nasopharyngeal carcinoma-associated loci within the HLA region at chromosome 6p21.3. Am J Hum Genet (2009). doi:10.1016/j.ajhg.2009.07.007. PMID 19664746",
+  "TAGS": [
+    "Biobank / cohort",
+    "Case-control study",
+    "Genome-wide genotyping",
+    "Study-defined sample",
+    "GWAS"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "pmid": "19664746",
+        "pmcid": "PMC2725267",
+        "title": "Genome-wide association study reveals multiple nasopharyngeal carcinoma-associated loci within the HLA region at chromosome 6p21.3.",
+        "authors_short": "Tse KP, Su WH, Chang KP, et al",
+        "journal": "Am J Hum Genet",
+        "doi": "10.1016/j.ajhg.2009.07.007",
+        "id": "pmid:19664746",
+        "year": 2009,
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/19664746/",
+        "citation": "Tse KP, Su WH, Chang KP, et al. Genome-wide association study reveals multiple nasopharyngeal carcinoma-associated loci within the HLA region at chromosome 6p21.3. Am J Hum Genet (2009). doi:10.1016/j.ajhg.2009.07.007. PMID 19664746"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "genotype",
+        "unit": "people",
+        "stage": "analysis",
+        "n": 562,
+        "relation": "=",
+        "scale": {
+          "op": "~",
+          "value": 560
+        },
+        "scope": "Genome-wide association study of 277 nasopharyngeal cancer cases and 285 controls in Taiwan.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2725267/",
+        "ref": "pmid:19664746",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:19664746",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Case-control study",
+      "geography": "single",
+      "country_code": "TW",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "台湾鼻咽癌遗传研究",
+      "area_zh": "台湾",
+      "group_zh": "专病与临床队列",
+      "method_zh": "全基因组分型",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 560 人",
+      "note_zh": "原发分析包括 277 名患者、285 名对照，约 48 万个 SNP。",
+      "evidence_location_zh": "论文摘要",
+      "threshold_met": true,
+      "source_pmid": "19664746",
+      "cases": 277,
+      "controls": 285
+    }
+  }
+}

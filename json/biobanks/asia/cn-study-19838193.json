@@ -1,0 +1,115 @@
+{
+  "NAME": "Chinese systemic lupus erythematosus GWAS (PMID 19838193)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "case-control study",
+  "SAMPLE SIZE": "~2.3k array",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/19838193/",
+  "DESCRIPTION": "Chinese systemic lupus erythematosus GWAS. Discovery analysis, 1,047 cases and 1,205 controls.",
+  "PARTICIPANTS": "Chinese systemic lupus erythematosus GWAS. Discovery analysis, 1,047 cases and 1,205 controls.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Han JW, Zheng HF, Cui Y, et al. Genome-wide association study in a Chinese Han population identifies nine new susceptibility loci for systemic lupus erythematosus. Nat Genet (2009). doi:10.1038/ng.472. PMID 19838193",
+  "TAGS": [
+    "Biobank / cohort",
+    "Case-control study",
+    "Genotyping array",
+    "GWAS",
+    "Study-defined sample"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "Genome-wide association study in a Chinese Han population identifies nine new susceptibility loci for systemic lupus erythematosus.",
+        "authors_short": "Han JW, Zheng HF, Cui Y, et al",
+        "journal": "Nat Genet",
+        "pmid": "19838193",
+        "doi": "10.1038/ng.472",
+        "id": "pmid:19838193",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/19838193/",
+        "year": 2009,
+        "citation": "Han JW, Zheng HF, Cui Y, et al. Genome-wide association study in a Chinese Han population identifies nine new susceptibility loci for systemic lupus erythematosus. Nat Genet (2009). doi:10.1038/ng.472. PMID 19838193"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "array",
+        "scale": {
+          "op": "~",
+          "value": 2300
+        },
+        "unit": "people",
+        "stage": "analysis",
+        "scope": "Chinese systemic lupus erythematosus GWAS. Discovery analysis, 1,047 cases and 1,205 controls.",
+        "source": "https://doi.org/10.1038/ng.472",
+        "ref": "pmid:19838193",
+        "summary_order": 1,
+        "n": 2252,
+        "relation": "="
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:19838193",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Case-control study",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [
+      {
+        "target": "biobanks/asia/cn-study-19169255",
+        "ref": "pmid:19838193",
+        "relation": "check_overlap"
+      },
+      {
+        "target": "biobanks/asia/cn-study-20526339",
+        "ref": "pmid:19838193",
+        "relation": "check_overlap"
+      }
+    ],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "pmid:19838193"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "系统性红斑狼疮易感性研究",
+      "area_zh": "中国汉族人群",
+      "group_zh": "专病与临床队列",
+      "method_zh": "芯片",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 2,300 人",
+      "note_zh": "发现阶段 1,047 例病例、1,205 名对照。采用 Illumina 芯片。",
+      "source_pmid": "19838193",
+      "evidence_location_zh": "论文摘要",
+      "threshold_met": true,
+      "topic_zh": "其他专病",
+      "cases": 1047,
+      "controls": 1205
+    },
+    "overlap_check": [
+      "biobanks/asia/cn-study-19169255",
+      "biobanks/asia/cn-study-20526339"
+    ]
+  }
+}

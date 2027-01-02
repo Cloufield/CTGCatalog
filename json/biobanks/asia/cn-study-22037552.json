@@ -1,0 +1,107 @@
+{
+  "NAME": "Han Chinese schizophrenia two-stage GWAS (PMID 22037552)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "case-control study",
+  "SAMPLE SIZE": "~2.3k genome-wide genotypes",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/22037552/",
+  "DESCRIPTION": "Han Chinese schizophrenia two-stage GWAS. Discovery analysis, 746 cases and 1,599 controls.",
+  "PARTICIPANTS": "Han Chinese schizophrenia two-stage GWAS. Discovery analysis, 746 cases and 1,599 controls.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Yue WH, Wang HF, Sun LD, et al. Genome-wide association study identifies a susceptibility locus for schizophrenia in Han Chinese at 11p11.2. Nat Genet (2011). doi:10.1038/ng.979. PMID 22037552",
+  "TAGS": [
+    "Biobank / cohort",
+    "Case-control study",
+    "Genome-wide genotyping",
+    "GWAS",
+    "Study-defined sample"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "Genome-wide association study identifies a susceptibility locus for schizophrenia in Han Chinese at 11p11.2.",
+        "authors_short": "Yue WH, Wang HF, Sun LD, et al",
+        "journal": "Nat Genet",
+        "pmid": "22037552",
+        "doi": "10.1038/ng.979",
+        "id": "pmid:22037552",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/22037552/",
+        "year": 2011,
+        "citation": "Yue WH, Wang HF, Sun LD, et al. Genome-wide association study identifies a susceptibility locus for schizophrenia in Han Chinese at 11p11.2. Nat Genet (2011). doi:10.1038/ng.979. PMID 22037552"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "genotype",
+        "scale": {
+          "op": "~",
+          "value": 2300
+        },
+        "unit": "people",
+        "stage": "analysis",
+        "scope": "Han Chinese schizophrenia two-stage GWAS. Discovery analysis, 746 cases and 1,599 controls.",
+        "source": "https://doi.org/10.1038/ng.979",
+        "ref": "pmid:22037552",
+        "summary_order": 1,
+        "n": 2345,
+        "relation": "="
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:22037552",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Case-control study",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [
+      {
+        "target": "biobanks/asia/chinese-antipsychotics-pharmacogenomics",
+        "ref": "pmid:22037552",
+        "relation": "check_overlap"
+      }
+    ],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "汉族精神分裂症两阶段研究",
+      "area_zh": "中国汉族人群",
+      "group_zh": "专病与临床队列",
+      "method_zh": "全基因组分型",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 2,300 人",
+      "note_zh": "发现阶段 746 例病例、1,599 名对照。未加第二阶段验证人群。",
+      "source_pmid": "22037552",
+      "evidence_location_zh": "论文摘要",
+      "threshold_met": true,
+      "topic_zh": "眼科与脑科学",
+      "cases": 746,
+      "controls": 1599
+    },
+    "overlap_check": [
+      "biobanks/asia/chinese-antipsychotics-pharmacogenomics"
+    ]
+  }
+}

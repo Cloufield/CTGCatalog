@@ -3,12 +3,93 @@
   "SECTION": "Biobanks",
   "TOPIC": "AMERICA",
   "CONTINENT": "AMERICA",
-  "SAMPLE SIZE": "N/A (multi-study platform)",
+  "SAMPLE SIZE": "~6k in release",
   "URL": "https://www.mcgill.ca/genepi/bioportal",
-  "DESCRIPTION": "BioPortal is a unique research platform at the Jewish General Hospital (JGH)/Lady Davis Institute in Montreal built in partnership with the CERC Chair in Genomic Medicine at McGill.",
-  "_meta": {
-    "source_sheet": "Biobanks"
-  },
+  "DESCRIPTION": "McGill and the Jewish General Hospital link diabetes phenotypes, retinal imaging and biospecimens. The release lists proteomic profiles and describes genotyping as forthcoming.",
   "MAIN_ANCESTRY": "AMR,EUR",
-  "PARTICIPANTS": "Montreal-area Canadian research participants"
+  "PARTICIPANTS": "Montreal patients with diabetes and controls",
+  "DATA ACCESS": "https://www.mcgill.ca/genepi/bioportal",
+  "MANUAL_CITATION": "BioPortal | Genetic epidemiology - McGill University. https://www.mcgill.ca/genepi/bioportal",
+  "LAST_REVIEWED": "2027-01",
+  "STUDY TYPE": "biobank network or infrastructure",
+  "CITATION": "McGill University. BioPortal data release. https://www.mcgill.ca/genepi/bioportal (accessed 2027-01-02).",
+  "TAGS": [
+    "Biobank / cohort",
+    "Biobank infrastructure",
+    "Imaging",
+    "Proteomics"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "release",
+        "n": 6000,
+        "relation": "=",
+        "scope": "McGill release, genotypes pending",
+        "source": "https://www.mcgill.ca/genepi/bioportal",
+        "ref": "url:ceff3e52781923d1",
+        "unit": "people",
+        "stage": "release",
+        "scale": {
+          "op": "~",
+          "value": 6000
+        },
+        "summary_order": 1
+      },
+      {
+        "metric": "proteomics",
+        "n": 1543,
+        "relation": "=",
+        "scope": "Olink HT participants",
+        "source": "https://www.mcgill.ca/genepi/bioportal",
+        "ref": "url:ceff3e52781923d1",
+        "unit": "people",
+        "stage": "release",
+        "scale": {
+          "op": "~",
+          "value": 1500
+        }
+      }
+    ],
+    "resource_source": "https://www.mcgill.ca/genepi/bioportal",
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "url:ceff3e52781923d1",
+        "type": "release",
+        "url": "https://www.mcgill.ca/genepi/bioportal",
+        "title": "McGill University. BioPortal data release",
+        "accessed": "2027-01-02",
+        "citation": "McGill University. BioPortal data release. https://www.mcgill.ca/genepi/bioportal (accessed 2027-01-02)."
+      }
+    ],
+    "primary_reference": "url:ceff3e52781923d1",
+    "citation_role": "website",
+    "resource": {
+      "version": 1,
+      "type": "Biobank infrastructure",
+      "geography": "single",
+      "country_code": "CA",
+      "access_links": [
+        "https://www.mcgill.ca/genepi/bioportal"
+      ]
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported"
+  }
 }

@@ -1,0 +1,120 @@
+{
+  "NAME": "Macau population genetic risk pilot study (PMID 29382849)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/29382849/",
+  "DESCRIPTION": "A population sample genotyped using the Illumina OmniZhongHua-8 array to study genetic risk across complex traits.",
+  "PARTICIPANTS": "Macau residents, predominantly young people.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Tsui NBY, Cheng G, Chung T, et al. Population-Wide Genetic Risk Prediction of Complex Diseases: A Pilot Feasibility Study in Macau Population for Precision Public Healthcare Planning. Sci Rep (2018). doi:10.1038/s41598-017-19017-y. PMID 29382849",
+  "TAGS": [
+    "Biobank / cohort",
+    "Population cohort",
+    "Genotyping array",
+    "Study-defined sample"
+  ],
+  "SAMPLE SIZE": "~1.4k array",
+  "STUDY TYPE": "population cohort",
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "Population-Wide Genetic Risk Prediction of Complex Diseases: A Pilot Feasibility Study in Macau Population for Precision Public Healthcare Planning.",
+        "authors_short": "Tsui NBY, Cheng G, Chung T, et al",
+        "journal": "Sci Rep",
+        "pmid": "29382849",
+        "pmcid": "PMC5789865",
+        "doi": "10.1038/s41598-017-19017-y",
+        "id": "pmid:29382849",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29382849/",
+        "year": 2018,
+        "citation": "Tsui NBY, Cheng G, Chung T, et al. Population-Wide Genetic Risk Prediction of Complex Diseases: A Pilot Feasibility Study in Macau Population for Precision Public Healthcare Planning. Sci Rep (2018). doi:10.1038/s41598-017-19017-y. PMID 29382849"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "array",
+        "unit": "people",
+        "stage": "analysis",
+        "scope": "A population sample genotyped using the Illumina OmniZhongHua-8 array to study genetic risk across complex traits.",
+        "source": "https://doi.org/10.1038/s41598-017-19017-y",
+        "ref": "pmid:29382849",
+        "scale": {
+          "op": "~",
+          "value": 1400
+        },
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:29382849",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Population cohort",
+      "geography": "single",
+      "country_code": "MO",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "pmid:29382849"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "澳门居民复杂疾病遗传风险研究",
+      "area_zh": "澳门",
+      "group_zh": "社区与人群",
+      "method_zh": "芯片",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 1,400 人",
+      "note_zh": "1,366 名澳门居民有全基因组分型数据。澳门出生的 1,024 人是其中的子集。",
+      "source_pmid": "29382849",
+      "evidence_location_zh": "论文正文",
+      "threshold_met": true,
+      "also_global": true
+    },
+    "regional_exception": {
+      "reviewed_on": "2027-01-02",
+      "ref": "pmid:29382849",
+      "searches": [
+        {
+          "source": "PubMed baseline and updates through pubmed26n1783, local FTS5",
+          "query": "{title abstract keywords}:(Macau OR Macao OR Macanese) AND {title abstract keywords}:(genotyp* OR WES OR WGS OR GWAS* OR \"genome wide\" OR \"exome sequencing\" OR \"genome sequencing\" OR \"genetic risk\" OR \"polygenic\" OR \"SNP array\" OR \"whole exome\" OR \"whole genome\" OR \"genomic data\" OR \"genomics\" OR \"exomes\" OR \"genomes\" OR \"BeadChip\")",
+          "hits": 44
+        },
+        {
+          "source": "Web",
+          "query": "\"Macau\" \"Macau population\" genome-wide SNP human genotyping participants Macau Chinese Illumina genotyped genome sequencing Macau population genetics 2025 2026 Macau residents"
+        },
+        {
+          "source": "Web",
+          "query": "\"Macao residents\" genotyping human whole genome sequencing GWAS Macao biobank participant Chinese GWAS genetic risk population Macau Chinese exome sequencing Macao"
+        },
+        {
+          "source": "Web",
+          "query": "澳門居民 澳門人 全基因組測序 基因分型 研究 澳門人群 基因資料庫 GWAS 千人 遺傳疾病 澳門基因組"
+        }
+      ],
+      "summary": "Only one eligible published local genomic cohort identified in this search. PMID 29173771 studied a targeted SNP panel. A Greater Bay Area label alone cannot establish recruitment of a qualifying Macao cohort."
+    }
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "NAME": "Single-centre developmental delay trio study (PMID 42974803)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "clinical series",
+  "SAMPLE SIZE": "~120 probands in trio WGS",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/42974803/",
+  "DESCRIPTION": "Children with developmental delay or intellectual disability enrolled in 2018–2023 for trio genome sequencing.",
+  "PARTICIPANTS": "Children with developmental delay or intellectual disability enrolled in 2018–2023 for trio genome sequencing.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Zhang J, Chen Z, Zhang Y, et al. Evaluation of Diagnostic Yield and Clinical Utility of Trio Whole-Genome Sequencing in Children With GDD/IDD in China. Clin Genet (2027). doi:10.1111/cge.70255. PMID 42974803",
+  "TAGS": [
+    "Biobank / cohort",
+    "Clinical series",
+    "Family-based",
+    "Study-defined sample",
+    "WGS"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "Evaluation of Diagnostic Yield and Clinical Utility of Trio Whole-Genome Sequencing in Children With GDD/IDD in China.",
+        "authors_short": "Zhang J, Chen Z, Zhang Y, et al",
+        "journal": "Clin Genet",
+        "pmid": "42974803",
+        "doi": "10.1111/cge.70255",
+        "id": "pmid:42974803",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42974803/",
+        "year": 2027,
+        "citation": "Zhang J, Chen Z, Zhang Y, et al. Evaluation of Diagnostic Yield and Clinical Utility of Trio Whole-Genome Sequencing in Children With GDD/IDD in China. Clin Genet (2027). doi:10.1111/cge.70255. PMID 42974803"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "WGS",
+        "scale": {
+          "op": "~",
+          "value": 120
+        },
+        "unit": "people",
+        "stage": "assayed",
+        "scope": "Children with developmental delay or intellectual disability enrolled in 2018–2023 for trio genome sequencing.",
+        "source": "https://doi.org/10.1111/cge.70255",
+        "ref": "pmid:42974803",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:42974803",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Clinical series",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "quantified",
+        "refs": [
+          "pmid:42974803"
+        ]
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "发育迟缓及智力障碍儿童家系研究",
+      "area_zh": "中国单中心",
+      "group_zh": "临床研究",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 120 人",
+      "method_zh": "WGS",
+      "note_zh": "以接受家系 WGS 的患儿计，不把父母额外计入。",
+      "evidence_location_zh": "论文摘要",
+      "source_pmid": "42974803",
+      "threshold_met": true
+    }
+  }
+}

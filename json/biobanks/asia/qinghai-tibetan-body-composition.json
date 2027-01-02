@@ -1,0 +1,99 @@
+{
+  "NAME": "Qinghai Tibetan body composition GWAS",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "population cohort",
+  "SAMPLE SIZE": "~1.2k array",
+  "URL": "https://doi.org/10.1186/s40246-026-01063-1",
+  "DESCRIPTION": "Asian Screening Array genotypes and 33 body composition phenotypes from 1,231 Qinghai Tibetan participants.",
+  "PARTICIPANTS": "Asian Screening Array genotypes and 33 body composition phenotypes from 1,231 Qinghai Tibetan participants.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Qi W, Jiao H, Zhou A, et al. FRMD6 is associated with peripheral fat distribution in Qinghai Tibetans. Hum Genomics (2026). doi:10.1186/s40246-026-01063-1",
+  "TAGS": [
+    "Biobank / cohort",
+    "Population cohort",
+    "Genotyping array",
+    "Study-defined sample",
+    "GWAS"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "id": "doi:10.1186/s40246-026-01063-1",
+        "doi": "10.1186/s40246-026-01063-1",
+        "type": "article",
+        "url": "https://doi.org/10.1186/s40246-026-01063-1",
+        "title": "FRMD6 is associated with peripheral fat distribution in Qinghai Tibetans.",
+        "authors_short": "Qi W, Jiao H, Zhou A, et al",
+        "journal": "Hum Genomics",
+        "year": 2026,
+        "citation": "Qi W, Jiao H, Zhou A, et al. FRMD6 is associated with peripheral fat distribution in Qinghai Tibetans. Hum Genomics (2026). doi:10.1186/s40246-026-01063-1"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "array",
+        "unit": "people",
+        "stage": "analysis",
+        "n": 1231,
+        "relation": "=",
+        "scale": {
+          "op": "~",
+          "value": 1200
+        },
+        "scope": "Asian Screening Array genotypes and 33 body composition phenotypes from 1,231 Qinghai Tibetan participants.",
+        "source": "https://doi.org/10.1186/s40246-026-01063-1",
+        "ref": "doi:10.1186/s40246-026-01063-1",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "doi:10.1186/s40246-026-01063-1",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Population cohort",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "doi:10.1186/s40246-026-01063-1"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "青海藏族人群体脂分布研究",
+      "area_zh": "青海",
+      "group_zh": "社区与人群",
+      "method_zh": "芯片",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 1,200 人",
+      "note_zh": "1,231 名青海藏族参加者接受亚洲筛查芯片分型，研究 33 项体成分指标。",
+      "evidence_location_zh": "期刊论文摘要",
+      "threshold_met": true,
+      "source_doi": "10.1186/s40246-026-01063-1",
+      "province_codes": [
+        "QH"
+      ]
+    }
+  }
+}

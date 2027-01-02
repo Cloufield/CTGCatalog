@@ -4,13 +4,80 @@
   "SECTION": "Biobanks",
   "TOPIC": "EUROPE",
   "CONTINENT": "EUROPE",
-  "SAMPLE SIZE": "~15k",
+  "SAMPLE SIZE": "~15k at baseline",
   "DESCRIPTION": "Population-based cohort from Mainz with cardiovascular focus, omics, and imaging; genome-wide data support GWAS on cardiometabolic and related traits.",
   "MANUAL_CITATION": "Wild, P. S., Zeller, T., Beutel, M., Blettner, M., Dugi, K. A., Durek, P., ... & Blankenberg, S. (2012). The Gutenberg Health Study. Bundesgesundheitsblatt - Gesundheitsforschung - Gesundheitsschutz, 55(6), 824-829.",
   "URL": "https://www.gutenberg-health-study.org/",
-  "_meta": {
-    "source_sheet": "Biobanks"
-  },
   "MAIN_ANCESTRY": "EUR",
-  "PARTICIPANTS": "German adults (population-based Mainz region)"
+  "PARTICIPANTS": "German adults (population-based Mainz region)",
+  "LAST_REVIEWED": "2027-01",
+  "STUDY TYPE": "population cohort",
+  "CITATION": "Mirshahi A, Ponto KA, Höhn R, et al. [Ophthalmological aspects of the Gutenberg Health Study (GHS): an interdisciplinary prospective population-based cohort study]. Ophthalmologe (2013). doi:10.1007/s00347-012-2666-0. PMID 23504093",
+  "TAGS": [
+    "Biobank / cohort",
+    "Population cohort"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "baseline",
+        "n": 15010,
+        "relation": "=",
+        "scope": "Participants aged 35–74 at inclusion",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/23504093/",
+        "ref": "pmid:23504093",
+        "unit": "people",
+        "stage": "baseline",
+        "scale": {
+          "op": "~",
+          "value": 15000
+        },
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "pmid:23504093",
+        "type": "article",
+        "title": "[Ophthalmological aspects of the Gutenberg Health Study (GHS): an interdisciplinary prospective population-based cohort study].",
+        "citation": "Mirshahi A, Ponto KA, Höhn R, et al. [Ophthalmological aspects of the Gutenberg Health Study (GHS): an interdisciplinary prospective population-based cohort study]. Ophthalmologe (2013). doi:10.1007/s00347-012-2666-0. PMID 23504093",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23504093/",
+        "year": 2013,
+        "authors_short": "Mirshahi A, Ponto KA, Höhn R, et al",
+        "pmid": "23504093",
+        "journal": "Ophthalmologe",
+        "volume": "110",
+        "issue": "3",
+        "pages": "210-217",
+        "doi": "10.1007/s00347-012-2666-0"
+      }
+    ],
+    "primary_reference": "pmid:23504093",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Population cohort",
+      "geography": "single",
+      "country_code": "DE",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported"
+  }
 }

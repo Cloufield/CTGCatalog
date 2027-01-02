@@ -4,14 +4,95 @@
   "SECTION": "Biobanks",
   "TOPIC": "ASIA",
   "CONTINENT": "ASIA",
-  "SAMPLE SIZE": "~1.4K",
+  "SAMPLE SIZE": ">6k samples / ~3k cases in severity GWAS",
   "MANUAL_YEAR": 2024,
-  "MANUAL_CITATION": "Wang, Q. S., Hasegawa, T., Namkoong, H., Saiki, R., Edahiro, R., Sonehara, K., ... & Japan COVID-19 Task Force. (2024). Statistically and functionally fine-mapped blood eQTLs and pQTLs from 1,405 humans reveal distinct regulation patterns and disease relevance. Nature genetics, 56(10), 2054-2067.",
+  "MANUAL_CITATION": "Wang, Q. S., Hasegawa, T., Namkoong, H., Saiki, R., Edahiro, R., Sonehara, K., ... & Japan COVID-19 Task Force. (2024). Statistically and functionally fine-mapped blood eQTLs and pQTLs from 1,405 humans reveal distinct regulation patterns and disease relevance. Nature genetics, 56(10), 2054-2067.\nMUC19 is a genetic factor for severe COVID-19 in individuals of East Asian ancestry. doi:10.1038/s41564-026-02515-z",
   "URL": "https://japan-omics.jp/",
-  "DESCRIPTION": "Multi-institution Japanese consortium formed during the COVID-19 pandemic; contributes multi-omics and GWAS-related data surfaced through resources such as the Japan Omics Browser.",
-  "_meta": {
-    "source_sheet": "Biobanks"
-  },
+  "DESCRIPTION": "Japanese consortium studying host genetics of COVID-19. The severity GWAS scale refers to cases only and excludes controls.",
   "MAIN_ANCESTRY": "EAS",
-  "PARTICIPANTS": "Japanese individuals (COVID-19 host genetics)"
+  "PARTICIPANTS": "Japanese individuals (COVID-19 host genetics)",
+  "LAST_REVIEWED": "2027-01",
+  "STUDY TYPE": "cohort consortium",
+  "CITATION": "Nagao G, Kai C, Asakura T, et al. MUC19 is a genetic factor for severe COVID-19 in individuals of East Asian ancestry. Nat Microbiol (2026). doi:10.1038/s41564-026-02515-z. PMID 43199529",
+  "TAGS": [
+    "Biobank / cohort",
+    "Cohort consortium",
+    "Disease cohort",
+    "GWAS"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "specimens",
+        "n": 6000,
+        "relation": ">",
+        "scope": "Task force COVID-19 samples",
+        "source": "https://www.nature.com/articles/s41564-026-02515-z",
+        "ref": "pmid:43199529",
+        "unit": "specimens",
+        "stage": "inventory",
+        "scale": {
+          "op": ">",
+          "value": 6000
+        },
+        "summary_order": 1
+      },
+      {
+        "metric": "GWAS_cases",
+        "n": 3087,
+        "relation": "=",
+        "scope": "Severe disease analysis, excluding controls",
+        "source": "https://www.nature.com/articles/s41564-026-02515-z",
+        "ref": "pmid:43199529",
+        "unit": "people",
+        "stage": "analysis",
+        "scale": {
+          "op": "~",
+          "value": 3000
+        },
+        "summary_order": 2
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "pmid:43199529",
+        "type": "article",
+        "title": "MUC19 is a genetic factor for severe COVID-19 in individuals of East Asian ancestry.",
+        "citation": "Nagao G, Kai C, Asakura T, et al. MUC19 is a genetic factor for severe COVID-19 in individuals of East Asian ancestry. Nat Microbiol (2026). doi:10.1038/s41564-026-02515-z. PMID 43199529",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43199529/",
+        "year": 2026,
+        "authors_short": "Nagao G, Kai C, Asakura T, et al",
+        "pmid": "43199529",
+        "journal": "Nat Microbiol",
+        "doi": "10.1038/s41564-026-02515-z"
+      }
+    ],
+    "primary_reference": "pmid:43199529",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Cohort consortium",
+      "geography": "single",
+      "country_code": "JP",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported"
+  }
 }

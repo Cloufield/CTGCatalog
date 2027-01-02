@@ -1,0 +1,134 @@
+{
+  "NAME": "Longgang Study",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "birth cohort",
+  "SAMPLE SIZE": "~47k NIPT-derived genotypes",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/39266554/",
+  "DESCRIPTION": "Longgang District Maternity and Child Healthcare Hospital, Shenzhen. Subclinical hypothyroidism analysis only, with 3,666 cases and 43,525 controls.",
+  "PARTICIPANTS": "Longgang District Maternity and Child Healthcare Hospital, Shenzhen. Subclinical hypothyroidism analysis only, with 3,666 cases and 43,525 controls.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Wei Y, Zhen J, Hu L, et al. Genome-wide association studies of thyroid-related hormones, dysfunction, and autoimmunity among 85,421 Chinese pregnancies. Nat Commun (2024). doi:10.1038/s41467-024-52236-2. PMID 39266554",
+  "TAGS": [
+    "Biobank / cohort",
+    "Birth cohort",
+    "NIPT-derived genotypes",
+    "GWAS"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "pmid": "39266554",
+        "pmcid": "PMC11393459",
+        "title": "Genome-wide association studies of thyroid-related hormones, dysfunction, and autoimmunity among 85,421 Chinese pregnancies.",
+        "authors_short": "Wei Y, Zhen J, Hu L, et al",
+        "journal": "Nat Commun",
+        "doi": "10.1038/s41467-024-52236-2",
+        "id": "pmid:39266554",
+        "year": 2024,
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39266554/",
+        "citation": "Wei Y, Zhen J, Hu L, et al. Genome-wide association studies of thyroid-related hormones, dysfunction, and autoimmunity among 85,421 Chinese pregnancies. Nat Commun (2024). doi:10.1038/s41467-024-52236-2. PMID 39266554"
+      },
+      {
+        "pmid": "40325049",
+        "pmcid": "PMC12053562",
+        "title": "Genetic architecture and risk prediction of gestational diabetes mellitus in Chinese pregnancies.",
+        "authors_short": "Gu Y, Zheng H, Wang P, et al",
+        "journal": "Nat Commun",
+        "doi": "10.1038/s41467-025-59442-6",
+        "id": "pmid:40325049",
+        "year": 2025,
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40325049/",
+        "citation": "Gu Y, Zheng H, Wang P, et al. Genetic architecture and risk prediction of gestational diabetes mellitus in Chinese pregnancies. Nat Commun (2025). doi:10.1038/s41467-025-59442-6. PMID 40325049"
+      },
+      {
+        "pmid": "39547589",
+        "title": "Genetic study of intrahepatic cholestasis of pregnancy in Chinese women unveils East Asian etiology linked to historic HBV epidemic.",
+        "authors_short": "Liu Y, Wei Y, Chen X, et al",
+        "journal": "J Hepatol",
+        "doi": "10.1016/j.jhep.2024.11.008",
+        "id": "pmid:39547589",
+        "year": 2025,
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39547589/",
+        "citation": "Liu Y, Wei Y, Chen X, et al. Genetic study of intrahepatic cholestasis of pregnancy in Chinese women unveils East Asian etiology linked to historic HBV epidemic. J Hepatol (2025). doi:10.1016/j.jhep.2024.11.008. PMID 39547589"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "NIPT_GWAS",
+        "unit": "people",
+        "stage": "analysis",
+        "n": 47191,
+        "relation": "=",
+        "scale": {
+          "op": "~",
+          "value": 47000
+        },
+        "scope": "Longgang District Maternity and Child Healthcare Hospital, Shenzhen. Subclinical hypothyroidism analysis only, with 3,666 cases and 43,525 controls.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11393459/",
+        "ref": "pmid:39266554",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:39266554",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Birth cohort",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [
+      {
+        "target": "biobanks/asia/cn-study-39389015",
+        "ref": "pmid:39266554",
+        "relation": "check_overlap"
+      }
+    ],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "深圳龙岗孕妇基因组研究",
+      "area_zh": "广东深圳龙岗",
+      "group_zh": "出生与母婴",
+      "method_zh": "NIPT 母体分型",
+      "name_status": "named",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 47,000 人",
+      "note_zh": "龙岗院区 70,608 人有 NIPT 结果。以亚临床甲减分析的 3,666 例和 43,525 名对照估算。两院联合研究的 85,421、98,269 及 116,144 均不另计。",
+      "evidence_location_zh": "论文方法 Longgang and Baoan Study 与甲状腺功能异常分组",
+      "threshold_met": true,
+      "source_pmid": "39266554",
+      "province_codes": [
+        "GD"
+      ],
+      "cases": 3666,
+      "controls": 43525
+    },
+    "overlap_check": [
+      "biobanks/asia/cn-study-39389015"
+    ]
+  }
+}

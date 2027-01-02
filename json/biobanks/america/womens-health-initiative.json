@@ -4,13 +4,132 @@
   "SECTION": "Biobanks",
   "TOPIC": "AMERICA",
   "CONTINENT": "AMERICA",
-  "SAMPLE SIZE": "~161k",
-  "DESCRIPTION": "Large U.S. women’s health trial and observational study with biospecimens and long follow-up; genotype data support GWAS on cancer, cardiovascular, and aging-related traits.",
-  "MANUAL_CITATION": "Design of the Women's Health Initiative clinical trial and observational study. Controlled Clinical Trials, 1998, 19(1), 61-109.",
+  "SAMPLE SIZE": "~160k enrolled / ~8k and ~3k in two genetic analysis groups",
+  "DESCRIPTION": "US women’s health trials and observational study with long-term follow-up. Reported genetic subsets concern an admixture mapping analysis among African American and Hispanic/Latina women.",
+  "MANUAL_CITATION": "Design of the Women's Health Initiative clinical trial and observational study. Controlled Clinical Trials, 1998, 19(1), 61-109.\nGenome-wide Significance Thresholds for Admixture Mapping Studies. PMID 30773276",
   "URL": "https://www.whi.org/",
-  "_meta": {
-    "source_sheet": "Biobanks"
-  },
   "MAIN_ANCESTRY": "AFR,AMR,EAS,EUR",
-  "PARTICIPANTS": "US postmenopausal women (multi-ethnic)"
+  "PARTICIPANTS": "US postmenopausal women (multi-ethnic)",
+  "LAST_REVIEWED": "2027-01",
+  "STUDY TYPE": "trial and observational study",
+  "CITATION": "Design of the Women's Health Initiative clinical trial and observational study. The Women's Health Initiative Study Group. Control Clin Trials (1998). doi:10.1016/s0197-2456(97)00078-0. PMID 9492970",
+  "TAGS": [
+    "Biobank / cohort",
+    "Clinical trial",
+    "Population cohort"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "genotype",
+        "n": 8064,
+        "relation": "=",
+        "scope": "Admixture mapping study, unrelated African American women",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/30773276/",
+        "ref": "pmid:30773276",
+        "unit": "people",
+        "stage": "analysis",
+        "scale": {
+          "op": "~",
+          "value": 8000
+        },
+        "summary_order": 2
+      },
+      {
+        "metric": "genotype",
+        "n": 3425,
+        "relation": "=",
+        "scope": "Admixture mapping study, unrelated Hispanic/Latina women",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/30773276/",
+        "ref": "pmid:30773276",
+        "unit": "people",
+        "stage": "analysis",
+        "scale": {
+          "op": "~",
+          "value": 3000
+        },
+        "summary_order": 3
+      },
+      {
+        "metric": "enrolled",
+        "stage": "enrolled",
+        "unit": "people",
+        "scale": {
+          "op": "~",
+          "value": 160000
+        },
+        "scope": "Trial and observational study together",
+        "source": "https://portal.whi.org/about-whi",
+        "ref": "url:8c8e2e1e62e4aca7",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "pmid:9492970",
+        "type": "article",
+        "title": "Design of the Women's Health Initiative clinical trial and observational study. The Women's Health Initiative Study Group.",
+        "citation": "Design of the Women's Health Initiative clinical trial and observational study. The Women's Health Initiative Study Group. Control Clin Trials (1998). doi:10.1016/s0197-2456(97)00078-0. PMID 9492970",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9492970/",
+        "year": 1998,
+        "pmid": "9492970",
+        "journal": "Control Clin Trials",
+        "volume": "19",
+        "issue": "1",
+        "pages": "61-109",
+        "doi": "10.1016/s0197-2456(97)00078-0"
+      },
+      {
+        "id": "pmid:30773276",
+        "type": "article",
+        "title": "Genome-wide Significance Thresholds for Admixture Mapping Studies.",
+        "citation": "Grinde KE, Brown LA, Reiner AP, et al. Genome-wide Significance Thresholds for Admixture Mapping Studies. Am J Hum Genet (2019). doi:10.1016/j.ajhg.2019.01.008. PMID 30773276",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30773276/",
+        "year": 2019,
+        "authors_short": "Grinde KE, Brown LA, Reiner AP, et al",
+        "pmid": "30773276",
+        "pmcid": "PMC6407497",
+        "journal": "Am J Hum Genet",
+        "volume": "104",
+        "issue": "3",
+        "pages": "454-465",
+        "doi": "10.1016/j.ajhg.2019.01.008"
+      },
+      {
+        "id": "url:8c8e2e1e62e4aca7",
+        "type": "project",
+        "url": "https://portal.whi.org/about-whi",
+        "title": "Women’s Health Initiative. About WHI",
+        "accessed": "2027-01-02",
+        "citation": "Women’s Health Initiative. About WHI. https://portal.whi.org/about-whi (accessed 2027-01-02)."
+      }
+    ],
+    "primary_reference": "pmid:9492970",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Clinical trial",
+      "geography": "single",
+      "country_code": "US",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported"
+  }
 }

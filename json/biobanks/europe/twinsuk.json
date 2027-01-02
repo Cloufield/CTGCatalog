@@ -4,13 +4,93 @@
   "SECTION": "Biobanks",
   "TOPIC": "EUROPE",
   "CONTINENT": "EUROPE",
-  "SAMPLE SIZE": "~14k twins",
+  "SAMPLE SIZE": "~15k twin volunteers",
   "DESCRIPTION": "UK adult twin registry with deep multi-omics and phenotyping; genotype and sequence data widely used in GWAS, heritability, and multi-trait genetic analyses.",
   "MANUAL_CITATION": "Moayyeri, A., Hammond, C. J., Hart, D. J., Spector, T. D., & Oellinger, W. (2013). Cohort Profile: TwinsUK and healthy ageing twin study. International Journal of Epidemiology, 42(1), 76-85.",
   "URL": "https://twinsuk.ac.uk/",
-  "_meta": {
-    "source_sheet": "Biobanks"
-  },
   "MAIN_ANCESTRY": "EUR",
-  "PARTICIPANTS": "UK adult female twins"
+  "PARTICIPANTS": "UK adult female twins",
+  "DATA ACCESS": "https://twinsuk.ac.uk/researchers/collaborations-faq/",
+  "LAST_REVIEWED": "2027-01",
+  "STUDY TYPE": "family cohort",
+  "CITATION": "Moayyeri A, Hammond CJ, Valdes AM, et al. Cohort Profile: TwinsUK and healthy ageing twin study. Int J Epidemiol (2013). doi:10.1093/ije/dyr207. PMID 22253318",
+  "TAGS": [
+    "Biobank / cohort",
+    "Family-based",
+    "Longitudinal"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "enrolled",
+        "n": 16000,
+        "relation": "~",
+        "scope": "Registry volunteers",
+        "source": "https://twinsuk.ac.uk/researchers/collaborations-faq/",
+        "ref": "url:cc173f57f8fcd343",
+        "unit": "people",
+        "stage": "enrolled",
+        "scale": {
+          "op": "~",
+          "value": 15000
+        },
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "pmid:22253318",
+        "type": "article",
+        "title": "Cohort Profile: TwinsUK and healthy ageing twin study.",
+        "citation": "Moayyeri A, Hammond CJ, Valdes AM, et al. Cohort Profile: TwinsUK and healthy ageing twin study. Int J Epidemiol (2013). doi:10.1093/ije/dyr207. PMID 22253318",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/22253318/",
+        "year": 2013,
+        "authors_short": "Moayyeri A, Hammond CJ, Valdes AM, et al",
+        "pmid": "22253318",
+        "pmcid": "PMC3600616",
+        "journal": "Int J Epidemiol",
+        "volume": "42",
+        "issue": "1",
+        "pages": "76-85",
+        "doi": "10.1093/ije/dyr207"
+      },
+      {
+        "id": "url:cc173f57f8fcd343",
+        "type": "project",
+        "url": "https://twinsuk.ac.uk/researchers/collaborations-faq/",
+        "title": "TwinsUK. Collaborations FAQ",
+        "accessed": "2027-01-02",
+        "citation": "TwinsUK. Collaborations FAQ. https://twinsuk.ac.uk/researchers/collaborations-faq/ (accessed 2027-01-02)."
+      }
+    ],
+    "primary_reference": "pmid:22253318",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Family-based",
+      "geography": "single",
+      "country_code": "GB",
+      "access_links": [
+        "https://twinsuk.ac.uk/researchers/collaborations-faq/"
+      ]
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported"
+  }
 }

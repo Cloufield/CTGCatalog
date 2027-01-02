@@ -4,27 +4,124 @@
   "SECTION": "Biobanks",
   "TOPIC": "ASIA",
   "CONTINENT": "ASIA",
-  "SAMPLE SIZE": "~17k",
-  "URL": "https://doi.org/10.1093/ije/dyag050",
-  "DESCRIPTION": "Open, representative cohort of adults aged 60 and over in Zhejiang Province, eastern China, started in 2014 and run by Zhejiang CDC. 17,317 people were enrolled in three phases (2014–2015, 2018, 2021) across 12 sites, with repeated surveys of health, function and cognition. Blood samples are banked, and the profile reports biological and genetic data collection; the genotyping platform is not described. Access is by contacting the study team.",
-  "PMID": 41955495,
-  "MAIN_ANCESTRY": "EAS",
-  "PARTICIPANTS": "Older adults (60+) in Zhejiang, China",
-  "ADDED": "2026-12",
-  "TITLE": "Cohort profile: Zhejiang Healthy Aging Cohort Study (ZHACS).",
-  "ISO": "Int J Epidemiol",
-  "JOURNAL": "International journal of epidemiology",
-  "YEAR": "2026",
-  "VOLUME": "55",
-  "ISSUE": "2",
-  "PAGE": "",
-  "Authors": "Gu X,Wu C,Zhang T,Xu L,Li F,Zhai Y,Wang X,Wu M,Xiao Y,He F,Lin J",
-  "ABSTRACT": "",
-  "DOI": "10.1093/ije/dyag050",
-  "PMC ID": "PMC13069897",
-  "CITATION": "Gu X, Wu C, Zhang T, Xu L, ...&, Lin J. (2026) Cohort profile: Zhejiang Healthy Aging Cohort Study (ZHACS). Int J Epidemiol, 55 (2) . doi:10.1093/ije/dyag050. PMID 41955495",
-  "FIRST_AUTHOR": "Gu X",
+  "STUDY TYPE": "population cohort",
+  "SAMPLE SIZE": "~1k WGS",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/41955495/",
+  "DESCRIPTION": "Matched cognitive impairment cases and controls from the Zhejiang Major Public Health Surveillance Program studied using low-pass whole-genome sequencing.",
+  "PARTICIPANTS": "Matched cognitive impairment cases and controls from the Zhejiang Major Public Health Surveillance Program studied using low-pass whole-genome sequencing.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Gu X, Wu C, Zhang T, et al. Cohort profile: Zhejiang Healthy Aging Cohort Study (ZHACS). Int J Epidemiol (2026). doi:10.1093/ije/dyag050. PMID 41955495",
+  "TAGS": [
+    "Biobank / cohort",
+    "Population cohort",
+    "WGS",
+    "GWAS",
+    "Longitudinal"
+  ],
   "_meta": {
-    "source_sheet": "Biobanks"
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "A genome-wide association study of cognitive impairment in a Chinese cohort of 1,040 individuals.",
+        "authors_short": "Wang MH, Zhang Y, Sun R, et al",
+        "journal": "Hum Genet",
+        "pmid": "42888346",
+        "doi": "10.1007/s00439-026-02887-6",
+        "pmcid": "PMC13675299",
+        "id": "pmid:42888346",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42888346/",
+        "year": 2026,
+        "citation": "Wang MH, Zhang Y, Sun R, et al. A genome-wide association study of cognitive impairment in a Chinese cohort of 1,040 individuals. Hum Genet (2026). doi:10.1007/s00439-026-02887-6. PMID 42888346"
+      },
+      {
+        "title": "Cohort profile: Zhejiang Healthy Aging Cohort Study (ZHACS).",
+        "authors_short": "Gu X, Wu C, Zhang T, et al",
+        "journal": "Int J Epidemiol",
+        "pmid": "41955495",
+        "doi": "10.1093/ije/dyag050",
+        "pmcid": "PMC13069897",
+        "id": "pmid:41955495",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41955495/",
+        "year": 2026,
+        "citation": "Gu X, Wu C, Zhang T, et al. Cohort profile: Zhejiang Healthy Aging Cohort Study (ZHACS). Int J Epidemiol (2026). doi:10.1093/ije/dyag050. PMID 41955495"
+      },
+      {
+        "title": "Health and well-being among older adults in Zhejiang Province, China.",
+        "authors_short": "Wu M, Feng W, Wu C, et al",
+        "journal": "Sci Rep",
+        "pmid": "41461757",
+        "doi": "10.1038/s41598-025-28706-y",
+        "pmcid": "PMC12749421",
+        "id": "pmid:41461757",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41461757/",
+        "year": 2025,
+        "citation": "Wu M, Feng W, Wu C, et al. Health and well-being among older adults in Zhejiang Province, China. Sci Rep (2025). doi:10.1038/s41598-025-28706-y. PMID 41461757"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "WGS",
+        "scale": {
+          "op": "~",
+          "value": 1000
+        },
+        "unit": "people",
+        "stage": "analysis",
+        "scope": "Matched cognitive impairment cases and controls from the Zhejiang Major Public Health Surveillance Program studied using low-pass whole-genome sequencing.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13675299/",
+        "ref": "pmid:42888346",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:41955495",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Population cohort",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "quantified",
+        "refs": [
+          "pmid:42888346"
+        ]
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "浙江健康老龄队列",
+      "area_zh": "浙江",
+      "group_zh": "社区与人群",
+      "method_zh": "WGS",
+      "name_status": "named",
+      "follow_up_zh": "明确随访",
+      "scale_zh": "约 1,000 人",
+      "note_zh": "前身为浙江省重大公共卫生监测项目（ZPHS）。认知研究对 1,040 名病例及对照做约 5× WGS。按原项目 ID 恢复收录。",
+      "source_pmid": "42888346",
+      "evidence_location_zh": "论文方法",
+      "threshold_met": true,
+      "also_global": true,
+      "province_codes": [
+        "ZJ"
+      ]
+    }
   }
 }

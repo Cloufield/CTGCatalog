@@ -1,0 +1,96 @@
+{
+  "NAME": "Han Chinese 3D facial morphology GWAS (PMID 33593615)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "population cohort",
+  "SAMPLE SIZE": "~2.7k genome-wide genotypes",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/33593615/",
+  "DESCRIPTION": "Han Chinese participants with three-dimensional facial phenotypes and genome-wide genotyping.",
+  "PARTICIPANTS": "Han Chinese participants with three-dimensional facial phenotypes and genome-wide genotyping.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Huang Y, Li D, Qiao L, et al. A genome-wide association study of facial morphology identifies novel genetic loci in Han Chinese. J Genet Genomics (2021). doi:10.1016/j.jgg.2020.10.004. PMID 33593615",
+  "TAGS": [
+    "Biobank / cohort",
+    "Population cohort",
+    "Genome-wide genotyping",
+    "Study-defined sample",
+    "GWAS"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "pmid": "33593615",
+        "title": "A genome-wide association study of facial morphology identifies novel genetic loci in Han Chinese.",
+        "authors_short": "Huang Y, Li D, Qiao L, et al",
+        "journal": "J Genet Genomics",
+        "doi": "10.1016/j.jgg.2020.10.004",
+        "id": "pmid:33593615",
+        "year": 2021,
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33593615/",
+        "citation": "Huang Y, Li D, Qiao L, et al. A genome-wide association study of facial morphology identifies novel genetic loci in Han Chinese. J Genet Genomics (2021). doi:10.1016/j.jgg.2020.10.004. PMID 33593615"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "genotype",
+        "unit": "people",
+        "stage": "analysis",
+        "n": 2659,
+        "relation": "=",
+        "scale": {
+          "op": "~",
+          "value": 2700
+        },
+        "scope": "Han Chinese participants with three-dimensional facial phenotypes and genome-wide genotyping.",
+        "source": "https://doi.org/10.1016/j.jgg.2020.10.004",
+        "ref": "pmid:33593615",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:33593615",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Population cohort",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "汉族三维面部形态研究",
+      "area_zh": "汉族人群",
+      "group_zh": "社区与人群",
+      "method_zh": "全基因组分型",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 2,700 人",
+      "note_zh": "三维面部形态全基因组关联分析共 2,659 人。",
+      "evidence_location_zh": "论文摘要",
+      "threshold_met": true,
+      "source_pmid": "33593615",
+      "site_status": "Chinese population, recruitment site not confirmed"
+    }
+  }
+}

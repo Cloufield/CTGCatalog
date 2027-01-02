@@ -3,14 +3,157 @@
   "SECTION": "Biobanks",
   "TOPIC": "AMERICA",
   "CONTINENT": "AMERICA",
-  "SAMPLE SIZE": "~27k",
-  "MANUAL_CITATION": "Johnson, R. D., Ding, Y., Bhattacharya, A., Chiu, A., Lajonchere, C., Geschwind, D. H., & Pasaniuc, B. (2022). The UCLA ATLAS Community Health Initiative: promoting precision health research in a diverse biobank. medRxiv.",
-  "URL": "https://icahn.mssm.edu/research/ipm/programs/biome-biobank",
-  "DESCRIPTION": "The UCLA ATLAS Precision Health Biobank, under the supervision of the Translational Pathology Core Laboratory (TCPL), collects biological samples from patients who have consented to participate in the UCLA ATLAS Community Health Initiative. As a collaborator with UCLA ATLAS Community Health Initiative, the UCLA ATLAS Precision Health Biobank manages the collection and distribution of biological samples by removing the personally identifiable information.",
+  "SAMPLE SIZE": ">200k consented / ~90k array in study",
+  "MANUAL_CITATION": "Johnson, R. D., Ding, Y., Bhattacharya, A., Chiu, A., Lajonchere, C., Geschwind, D. H., & Pasaniuc, B. (2022). The UCLA ATLAS Community Health Initiative: promoting precision health research in a diverse biobank. medRxiv.\nDiverse Genomes, Shared Health: Insights from a Health System Biobank. PMC12204455",
+  "URL": "https://www.uclahealth.org/precision-health/researchers/available-data-and-biosamples",
+  "DESCRIPTION": "UCLA ATLAS links donated samples to health records. The consent dashboard and the array and exome analyses in the 2026 Cell paper cover different, overlapping groups.",
   "MAIN_ANCESTRY": "AFR,AMR,EAS,EUR,SAS",
   "PARTICIPANTS": "UCLA Health patients",
-  "CITATION": "Johnson, R. D., Ding, Y., Bhattacharya, A., Chiu, A., Lajonchere, C., Geschwind, D. H., & Pasaniuc, B. (2022). The UCLA ATLAS Community Health Initiative: promoting precision health research in a diverse biobank. medRxiv.",
+  "CITATION": "Johnson R, Ding Y, Bhattacharya A, et al. The UCLA ATLAS Community Health Initiative: Promoting precision health research in a diverse biobank. Cell Genom (2023). doi:10.1016/j.xgen.2022.100243. PMID 36777178",
+  "SHORT NAME": "ATLAS",
+  "DATA ACCESS": "https://www.uclahealth.org/precision-health/researchers/available-data-and-biosamples",
+  "LAST_REVIEWED": "2027-01",
+  "STUDY TYPE": "health system biobank",
+  "TAGS": [
+    "Biobank / cohort",
+    "Health system biobank",
+    "Genotyping array",
+    "WES"
+  ],
   "_meta": {
-    "source_sheet": "Biobanks"
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "consented",
+        "n": 250000,
+        "relation": ">",
+        "scope": "February 2026",
+        "source": "https://www.uclahealth.org/precision-health/researchers/available-data-and-biosamples",
+        "ref": "url:04eaf46e163d519a",
+        "unit": "people",
+        "stage": "consented",
+        "scale": {
+          "op": ">",
+          "value": 200000
+        },
+        "summary_order": 1
+      },
+      {
+        "metric": "array",
+        "n": 92164,
+        "relation": "=",
+        "scope": "UCLA ATLAS analysis in Cell, 2026. Array-genotyped participants",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13353064/",
+        "ref": "pmid:41903539",
+        "unit": "people",
+        "stage": "analysis",
+        "scale": {
+          "op": "~",
+          "value": 90000
+        },
+        "summary_order": 2
+      },
+      {
+        "metric": "WES",
+        "n": 61797,
+        "relation": "=",
+        "scope": "UCLA ATLAS analysis in Cell, 2026. Participants with whole-exome sequencing",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13353064/",
+        "ref": "pmid:41903539",
+        "unit": "people",
+        "stage": "analysis",
+        "scale": {
+          "op": "~",
+          "value": 60000
+        }
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "pmid:36777178",
+        "type": "article",
+        "title": "The UCLA ATLAS Community Health Initiative: Promoting precision health research in a diverse biobank.",
+        "citation": "Johnson R, Ding Y, Bhattacharya A, et al. The UCLA ATLAS Community Health Initiative: Promoting precision health research in a diverse biobank. Cell Genom (2023). doi:10.1016/j.xgen.2022.100243. PMID 36777178",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36777178/",
+        "year": 2023,
+        "authors_short": "Johnson R, Ding Y, Bhattacharya A, et al",
+        "pmid": "36777178",
+        "pmcid": "PMC9903668",
+        "journal": "Cell Genom",
+        "volume": "3",
+        "issue": "1",
+        "pages": "100243",
+        "doi": "10.1016/j.xgen.2022.100243"
+      },
+      {
+        "id": "url:04eaf46e163d519a",
+        "type": "project",
+        "url": "https://www.uclahealth.org/precision-health/researchers/available-data-and-biosamples",
+        "title": "UCLA Health. ATLAS available data and biosamples",
+        "accessed": "2027-01-02",
+        "citation": "UCLA Health. ATLAS available data and biosamples. https://www.uclahealth.org/precision-health/researchers/available-data-and-biosamples (accessed 2027-01-02)."
+      },
+      {
+        "id": "pmid:40585105",
+        "type": "preprint",
+        "title": "Diverse Genomes, Shared Health: Insights from a Health System Biobank",
+        "citation": "Haas R, Margolis MP, Wei A, et al. Diverse Genomes, Shared Health: Insights from a Health System Biobank. medRxiv (2025). [Preprint] doi:10.1101/2025.06.11.25329386. PMID 40585105",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40585105/",
+        "year": 2025,
+        "authors_short": "Haas R, Margolis MP, Wei A, et al",
+        "pmid": "40585105",
+        "pmcid": "PMC12204455",
+        "journal": "medRxiv",
+        "doi": "10.1101/2025.06.11.25329386"
+      },
+      {
+        "title": "Advancing precision health discovery in a genetically diverse health system.",
+        "year": 2026,
+        "authors_short": "Haas R, Margolis MP, Wei A, et al",
+        "doi": "10.1016/j.cell.2026.03.007",
+        "pmcid": "PMC13353064",
+        "journal": "Cell",
+        "volume": "189",
+        "issue": "9",
+        "pages": "2533-2555.e31",
+        "id": "pmid:41903539",
+        "type": "article",
+        "pmid": "41903539",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41903539/",
+        "citation": "Haas R, Margolis MP, Wei A, et al. Advancing precision health discovery in a genetically diverse health system. Cell (2026). doi:10.1016/j.cell.2026.03.007. PMID 41903539"
+      }
+    ],
+    "primary_reference": "pmid:36777178",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Health system biobank",
+      "geography": "single",
+      "country_code": "US",
+      "access_links": [
+        "https://www.uclahealth.org/precision-health/researchers/available-data-and-biosamples"
+      ]
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "pmid:41903539"
+        ]
+      },
+      "WES": {
+        "status": "quantified",
+        "refs": [
+          "pmid:41903539"
+        ]
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported"
   }
 }

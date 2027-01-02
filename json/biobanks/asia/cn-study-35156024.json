@@ -1,0 +1,97 @@
+{
+  "NAME": "HKG",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "genomic reference resource",
+  "SAMPLE SIZE": "~200 WES",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/35156024/",
+  "DESCRIPTION": "New exomes from Hong Kong Cantonese individuals in the HKG variant database.",
+  "PARTICIPANTS": "New exomes from Hong Kong Cantonese individuals in the HKG variant database.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Ou M, Leung HC, Leung AW, et al. HKG: an open genetic variant database of 205 Hong Kong cantonese exomes. NAR Genom Bioinform (2022). doi:10.1093/nargab/lqac005. PMID 35156024",
+  "TAGS": [
+    "Biobank / cohort",
+    "Genomic reference resource",
+    "WES",
+    "Population genetics"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "pmid": "35156024",
+        "pmcid": "PMC8826781",
+        "title": "HKG: an open genetic variant database of 205 Hong Kong cantonese exomes.",
+        "authors_short": "Ou M, Leung HC, Leung AW, et al",
+        "journal": "NAR Genom Bioinform",
+        "doi": "10.1093/nargab/lqac005",
+        "id": "pmid:35156024",
+        "year": 2022,
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35156024/",
+        "citation": "Ou M, Leung HC, Leung AW, et al. HKG: an open genetic variant database of 205 Hong Kong cantonese exomes. NAR Genom Bioinform (2022). doi:10.1093/nargab/lqac005. PMID 35156024"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "WES",
+        "unit": "people",
+        "stage": "analysis",
+        "n": 205,
+        "relation": "=",
+        "scale": {
+          "op": "~",
+          "value": 200
+        },
+        "scope": "New exomes from Hong Kong Cantonese individuals in the HKG variant database.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8826781/",
+        "ref": "pmid:35156024",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:35156024",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Genomic reference resource",
+      "geography": "single",
+      "country_code": "HK",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "quantified",
+        "refs": [
+          "pmid:35156024"
+        ]
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "香港粤语人群变异数据库 HKG",
+      "area_zh": "香港",
+      "group_zh": "群体参考",
+      "method_zh": "WES",
+      "name_status": "named",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 200 人",
+      "note_zh": "仅计 HKG 新测序的 205 人，未计千人基因组对照。",
+      "evidence_location_zh": "论文摘要",
+      "threshold_met": true,
+      "source_pmid": "35156024"
+    }
+  }
+}

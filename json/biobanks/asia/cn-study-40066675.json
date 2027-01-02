@@ -1,0 +1,100 @@
+{
+  "NAME": "Guangdong fetal growth restriction exome series (PMID 40066675)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "clinical series",
+  "SAMPLE SIZE": "~140 WES",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/40066675/",
+  "DESCRIPTION": "Singleton fetuses with isolated growth restriction, negative chromosomal microarray results and WES at Guangdong Women and Children Hospital.",
+  "PARTICIPANTS": "Singleton fetuses with isolated growth restriction, negative chromosomal microarray results and WES at Guangdong Women and Children Hospital.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Shi X, Huang Y, Ding H, et al. Utility of whole exome sequencing in the evaluation of isolated fetal growth restriction in normal chromosomal microarray analysis. Ann Med (2025). doi:10.1080/07853890.2025.2476038. PMID 40066675",
+  "TAGS": [
+    "Biobank / cohort",
+    "Clinical series",
+    "WES",
+    "Study-defined sample"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "pmid": "40066675",
+        "pmcid": "PMC11899204",
+        "title": "Utility of whole exome sequencing in the evaluation of isolated fetal growth restriction in normal chromosomal microarray analysis.",
+        "authors_short": "Shi X, Huang Y, Ding H, et al",
+        "journal": "Ann Med",
+        "doi": "10.1080/07853890.2025.2476038",
+        "id": "pmid:40066675",
+        "year": 2025,
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40066675/",
+        "citation": "Shi X, Huang Y, Ding H, et al. Utility of whole exome sequencing in the evaluation of isolated fetal growth restriction in normal chromosomal microarray analysis. Ann Med (2025). doi:10.1080/07853890.2025.2476038. PMID 40066675"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "WES",
+        "unit": "people",
+        "stage": "analysis",
+        "n": 135,
+        "relation": "=",
+        "scale": {
+          "op": "~",
+          "value": 140
+        },
+        "scope": "Singleton fetuses with isolated growth restriction, negative chromosomal microarray results and WES at Guangdong Women and Children Hospital.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11899204/",
+        "ref": "pmid:40066675",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:40066675",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Clinical series",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "quantified",
+        "refs": [
+          "pmid:40066675"
+        ]
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "广东省妇幼保健院胎儿生长受限研究",
+      "area_zh": "广东",
+      "group_zh": "临床研究",
+      "method_zh": "WES",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 140 人",
+      "note_zh": "135 个单胎妊娠病例均有染色体微阵列及 WES 数据，按胎儿计。",
+      "evidence_location_zh": "论文摘要",
+      "threshold_met": true,
+      "source_pmid": "40066675",
+      "province_codes": [
+        "GD"
+      ]
+    }
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "NAME": "Health and Retirement Study",
+  "SECTION": "Biobanks",
+  "TOPIC": "AMERICA",
+  "CONTINENT": "AMERICA",
+  "STUDY TYPE": "population cohort",
+  "MAIN_ANCESTRY": "Multiple ancestries",
+  "PARTICIPANTS": "Older adults and spouses in the United States",
+  "ADDED": "2027-01",
+  "SAMPLE SIZE": "~20k array after QC",
+  "DESCRIPTION": "US longitudinal study of older adults and their spouses. The genotype release covers a subset passing quality control.",
+  "SHORT NAME": "HRS",
+  "URL": "https://hrs.isr.umich.edu/data-products/genetic-data/products",
+  "DATA ACCESS": "https://hrs.isr.umich.edu/data-products/genetic-data/products",
+  "MANUAL_CITATION": "Genetic Data Products | Health and Retirement Study. https://hrs.isr.umich.edu/data-products/genetic-data/products",
+  "CITATION": "Sonnega A, Faul JD, Ofstedal MB, et al. Cohort Profile: the Health and Retirement Study (HRS). Int J Epidemiol (2014). doi:10.1093/ije/dyu067. PMID 24671021",
+  "TAGS": [
+    "Biobank / cohort",
+    "Population cohort",
+    "Longitudinal",
+    "Genotyping array"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "array",
+        "n": 18916,
+        "relation": "=",
+        "scope": "Genotype v3, 2006–2012 after QC",
+        "source": "https://hrs.isr.umich.edu/data-products/genetic-data/products",
+        "ref": "url:3517472729823b45",
+        "unit": "people",
+        "stage": "after_qc",
+        "scale": {
+          "op": "~",
+          "value": 20000
+        },
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "pmid:24671021",
+        "type": "article",
+        "title": "Cohort Profile: the Health and Retirement Study (HRS).",
+        "citation": "Sonnega A, Faul JD, Ofstedal MB, et al. Cohort Profile: the Health and Retirement Study (HRS). Int J Epidemiol (2014). doi:10.1093/ije/dyu067. PMID 24671021",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24671021/",
+        "year": 2014,
+        "authors_short": "Sonnega A, Faul JD, Ofstedal MB, et al",
+        "pmid": "24671021",
+        "pmcid": "PMC3997380",
+        "journal": "Int J Epidemiol",
+        "volume": "43",
+        "issue": "2",
+        "pages": "576-585",
+        "doi": "10.1093/ije/dyu067"
+      },
+      {
+        "id": "url:3517472729823b45",
+        "type": "release",
+        "url": "https://hrs.isr.umich.edu/data-products/genetic-data/products",
+        "title": "University of Michigan. Health and Retirement Study genetic data products",
+        "accessed": "2027-01-02",
+        "citation": "University of Michigan. Health and Retirement Study genetic data products. https://hrs.isr.umich.edu/data-products/genetic-data/products (accessed 2027-01-02)."
+      }
+    ],
+    "primary_reference": "pmid:24671021",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Population cohort",
+      "geography": "single",
+      "country_code": "US",
+      "access_links": [
+        "https://hrs.isr.umich.edu/data-products/genetic-data/products"
+      ]
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "url:3517472729823b45"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported"
+  }
+}

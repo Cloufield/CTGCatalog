@@ -1,0 +1,99 @@
+{
+  "NAME": "Guizhou Multi-ethnic Genome Database",
+  "SHORT NAME": "GMGD",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "genomic reference resource",
+  "SAMPLE SIZE": "~480 WGS",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/42288740/",
+  "DESCRIPTION": "Participants from 11 minority populations in the genome-based secondary findings analysis.",
+  "PARTICIPANTS": "Participants from 11 minority populations in the genome-based secondary findings analysis.",
+  "MAIN_ANCESTRY": "China, multiple populations",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Luo Y, Lei C, Chi A, et al. Pathogenic variation distribution of ACMG 3.2 list genes in 11 ethnic groups in southwest China. BMC Genomics (2026). doi:10.1186/s12864-026-12934-1. PMID 42288740",
+  "TAGS": [
+    "Biobank / cohort",
+    "Genomic reference resource",
+    "Population genetics",
+    "WGS"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "Pathogenic variation distribution of ACMG 3.2 list genes in 11 ethnic groups in southwest China.",
+        "authors_short": "Luo Y, Lei C, Chi A, et al",
+        "journal": "BMC Genomics",
+        "pmid": "42288740",
+        "doi": "10.1186/s12864-026-12934-1",
+        "pmcid": "PMC13488281",
+        "id": "pmid:42288740",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42288740/",
+        "year": 2026,
+        "citation": "Luo Y, Lei C, Chi A, et al. Pathogenic variation distribution of ACMG 3.2 list genes in 11 ethnic groups in southwest China. BMC Genomics (2026). doi:10.1186/s12864-026-12934-1. PMID 42288740"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "WGS",
+        "scale": {
+          "op": "~",
+          "value": 480
+        },
+        "unit": "people",
+        "stage": "analysis",
+        "scope": "Participants from 11 minority populations in the genome-based secondary findings analysis.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13488281/",
+        "ref": "pmid:42288740",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:42288740",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Genomic reference resource",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "quantified",
+        "refs": [
+          "pmid:42288740"
+        ]
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "贵州多民族基因组数据库",
+      "area_zh": "贵州",
+      "group_zh": "群体参考",
+      "name_status": "named",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 480 人",
+      "method_zh": "WGS",
+      "note_zh": "来自数据库的11个人群研究子集。其他贵州人群研究是否共享样本尚未核实。",
+      "evidence_location_zh": "论文摘要",
+      "source_pmid": "42288740",
+      "threshold_met": true,
+      "province_codes": [
+        "GZ"
+      ]
+    }
+  }
+}

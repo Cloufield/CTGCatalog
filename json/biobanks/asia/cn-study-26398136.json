@@ -1,0 +1,100 @@
+{
+  "NAME": "Taiwan autism spectrum disorder GWAS (PMID 26398136)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "case-control study",
+  "SAMPLE SIZE": "~1.4k array",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/26398136/",
+  "DESCRIPTION": "Discovery sample of 315 autistic participants and 1,115 controls genotyped with the Affymetrix SNP 6.0 array.",
+  "PARTICIPANTS": "Discovery sample of 315 autistic participants and 1,115 controls genotyped with the Affymetrix SNP 6.0 array.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Kuo PH, Chuang LC, Su MH, et al. Genome-Wide Association Study for Autism Spectrum Disorder in Taiwanese Han Population. PLoS One (2015). doi:10.1371/journal.pone.0138695. PMID 26398136",
+  "TAGS": [
+    "Biobank / cohort",
+    "Case-control study",
+    "Genotyping array",
+    "Study-defined sample",
+    "GWAS"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "pmid": "26398136",
+        "pmcid": "PMC4580585",
+        "title": "Genome-Wide Association Study for Autism Spectrum Disorder in Taiwanese Han Population.",
+        "authors_short": "Kuo PH, Chuang LC, Su MH, et al",
+        "journal": "PLoS One",
+        "doi": "10.1371/journal.pone.0138695",
+        "id": "pmid:26398136",
+        "year": 2015,
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26398136/",
+        "citation": "Kuo PH, Chuang LC, Su MH, et al. Genome-Wide Association Study for Autism Spectrum Disorder in Taiwanese Han Population. PLoS One (2015). doi:10.1371/journal.pone.0138695. PMID 26398136"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "array",
+        "unit": "people",
+        "stage": "analysis",
+        "n": 1430,
+        "relation": "=",
+        "scale": {
+          "op": "~",
+          "value": 1400
+        },
+        "scope": "Discovery sample of 315 autistic participants and 1,115 controls genotyped with the Affymetrix SNP 6.0 array.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4580585/",
+        "ref": "pmid:26398136",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:26398136",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Case-control study",
+      "geography": "single",
+      "country_code": "TW",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "pmid:26398136"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "台湾孤独症谱系障碍研究",
+      "area_zh": "台湾",
+      "group_zh": "专病与临床队列",
+      "method_zh": "芯片",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 1,400 人",
+      "note_zh": "按 Affymetrix SNP 6.0 芯片发现组计，含 315 例病例及 1,115 名对照。",
+      "evidence_location_zh": "论文摘要",
+      "threshold_met": true,
+      "source_pmid": "26398136",
+      "cases": 315,
+      "controls": 1115
+    }
+  }
+}

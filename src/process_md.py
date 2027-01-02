@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import biobank_pages as banks
 from labels import display_label
 from i18n import IS_ZH, heading, listing_lead, pick, tr
 import html
@@ -485,6 +486,8 @@ def _write_summary_table_html(
     df: pd.DataFrame,
     *,
     citation_tooltips: list[str] | None = None,
+    reviews: list | None = None,
+    locations: list[str] | None = None,
 ) -> None:
     """HTML summary table so “Main citation” can be visually clipped (see extra.css)."""
     cite_col = "Main citation"
@@ -493,7 +496,8 @@ def _write_summary_table_html(
         file.write(f"<th>{html.escape(tr(str(col)))}</th>\n")
     file.write("</tr>\n</thead>\n<tbody>\n")
     for i, (_, row) in enumerate(df.iterrows()):
-        file.write("<tr>\n")
+        attrs = f' data-tiles="{html.escape(locations[i])}"' if locations else ""
+        file.write(f"<tr{attrs}>\n")
         for col in df.columns:
             raw = row[col]
             if pd.isna(raw):
@@ -502,6 +506,9 @@ def _write_summary_table_html(
                 val = str(raw)
             if col == "NAME":
                 inner = _summary_name_cell_to_html(raw)
+                if reviews and isinstance(reviews[i], dict):
+                    zh = html.escape(reviews[i]["name_zh"])
+                    inner += f'<br><span class="catalog-summary-name-zh" lang="zh-Hans">{zh}</span>'
                 file.write(f"<td>{inner}</td>\n")
             elif col == cite_col:
                 plain = _undo_markdown_pipe_escape(val)
@@ -561,7 +568,7 @@ def configure_table_columns(df_combined, filename):
             "NAME",
             "MAIN_ANCESTRY",
             "PARTICIPANTS",
-            "CONTINENT",
+            "BANK_LOCATION",
             "SAMPLE SIZE",
             "URL",
         ]
@@ -706,6 +713,10 @@ def overwrite_markdown(filename, df_combined, output_items):
     page_tags = _collect_unique_page_tags(df_work)
     summary_wrap = _summary_table_wrapper_class(filename)
     is_journals = _is_journals_catalog_doc(filename)
+    regional = Path(filename).stem == f"Biobanks_{banks.TOPIC}"
+    continent = Path(filename).stem.removeprefix("Biobanks_")
+    locations = df_work["BANK_LOCATION"] if continent in banks.LAYOUTS and Path(filename).stem.startswith("Biobanks_") else None
+    has_reviews = "CN_REVIEW" in df_work and df_work["CN_REVIEW"].notna().any()
 
     if is_journals and "ENTRY_COUNT" in df_work.columns:
         _ec = pd.to_numeric(df_work["ENTRY_COUNT"], errors="coerce")
@@ -752,8 +763,21 @@ def overwrite_markdown(filename, df_combined, output_items):
             _write_journals_stats_table_html(file, df_sorted)
             file.write("\n")
         else:
-            file.write(_catalog_listing_title(df_sorted))
-            file.write(_catalog_listing_lead(df_sorted))
+            if regional:
+                file.write(f"# {banks.TITLE}\n\n")
+                file.write(pick(
+                    "Each study includes genomic data for at least 100 people. Samples may overlap.",
+                    "每项研究至少有 100 人具备基因组数据。不同研究可能共用样本。"
+                ) + "\n\n")
+                file.write(banks.regional_controls(df_sorted["CN_REVIEW"]))
+            else:
+                file.write(_catalog_listing_title(df_sorted))
+                file.write(_catalog_listing_lead(df_sorted))
+                if Path(filename).stem == "Biobanks_ASIA":
+                    file.write(f"[{banks.TITLE} →](Biobanks_{banks.TOPIC}.md)\n\n")
+
+                if locations is not None:
+                    file.write(banks.continent_controls(continent, locations))
 
             # Direction card: prefer subtopic, then topic, then nothing
             if not df_sorted.empty:
@@ -777,12 +801,19 @@ def overwrite_markdown(filename, df_combined, output_items):
             # mis-parse closing tags (e.g. <p></tbody></table></p>) and break layout.
             file.write(f'<div class="{summary_wrap}">\n\n')
 
-    if not is_journals:
+    if regional:
+        with open(filename, "a") as file:
+            banks.regional_table(file, df_sorted)
+            file.write("\n</div>\n\n")
+    elif not is_journals:
         to_output = df_sorted.loc[:, table_columns].fillna("NA")
         if "Biobanks_" in filename or _sumstats_topic_page_summary_layout(filename):
             to_output = to_output.rename(
                 columns={"MAIN_ANCESTRY": "MAIN ANCESTRY"},
             )
+        if locations is not None:
+            to_output["BANK_LOCATION"] = to_output["BANK_LOCATION"].map(banks.country_name)
+            to_output = to_output.rename(columns={"BANK_LOCATION": pick("Country / region", "国家或地区")})
         if "CITATION" in to_output.columns:
             to_output = to_output.rename(columns={"CITATION": "Main citation"})
         if "ENTRY_COUNT" in to_output.columns:
@@ -807,7 +838,9 @@ def overwrite_markdown(filename, df_combined, output_items):
         with open(filename, "a") as file:
             file.write("\n")
             _write_summary_table_html(
-                file, to_output, citation_tooltips=cite_tooltips
+                file, to_output, citation_tooltips=cite_tooltips,
+                reviews=df_sorted["CN_REVIEW"].tolist() if has_reviews else None,
+                locations=df_sorted["BANK_LOCATION"].tolist() if locations is not None else None,
             )
             file.write("\n\n</div>\n\n")
 
@@ -822,13 +855,23 @@ def overwrite_markdown(filename, df_combined, output_items):
 def write_md(pop_pmid):
     pop_pmid = add_path(pop_pmid)
 
+    # Render the regional list last so shared entries retain their global manifest URLs.
+    regional_path = f"../docs/Biobanks_{banks.TOPIC}.md"
     for path in pop_pmid["PATH"].dropna().unique():
+        if path == regional_path:
+            continue
         if str(path).endswith("/.md"):
             continue
         df_combined = pop_pmid.loc[pop_pmid["PATH"] == path, :]
         overwrite_markdown(
             path, df_combined, _card_output_items_for_path(path)
         )
+
+    if "CN_REVIEW" in pop_pmid:
+        featured = pop_pmid.loc[pop_pmid["CN_REVIEW"].notna()].copy()
+        if not featured.empty:
+            featured["TOPIC"] = banks.TOPIC
+            overwrite_markdown(regional_path, featured, _card_output_items_for_path(regional_path))
 
 
 def format_path_full(series):

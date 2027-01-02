@@ -4,14 +4,143 @@
   "SECTION": "Biobanks",
   "TOPIC": "ASIA",
   "CONTINENT": "ASIA",
-  "SAMPLE SIZE": "~50K",
+  "SAMPLE SIZE": "~4k people with WGS",
   "STUDY TYPE": "trio or duo",
-  "MANUAL_CITATION": "Qiu, X., Lu, J. H., He, J. R., Lam, K. B. H., Shen, S. Y., Guo, Y., ... & Xia, H. M. (2017). The born in Guangzhou cohort study (BIGCS). European journal of epidemiology, 32, 337-346.\nHuang, S., Liu, S., Huang, M., He, J. R., Wang, C., Wang, T., ... & Qiu, X. (2024). The Born in Guangzhou Cohort Study enables generational genetic discoveries. Nature, 626(7999), 565-573.",
+  "MANUAL_CITATION": "Qiu, X., Lu, J. H., He, J. R., Lam, K. B. H., Shen, S. Y., Guo, Y., ... & Xia, H. M. (2017). The born in Guangzhou cohort study (BIGCS). European journal of epidemiology, 32, 337-346.\nHuang, S., Liu, S., Huang, M., He, J. R., Wang, C., Wang, T., ... & Qiu, X. (2024). The Born in Guangzhou Cohort Study enables generational genetic discoveries. Nature, 626(7999), 565-573.\nThe Born in Guangzhou Cohort Study enables generational genetic discoveries. doi:10.1038/s41586-023-06988-4",
   "URL": "http://www.bigcs.com.cn/en_index.html",
-  "DESCRIPTION": "The Born in Guangzhou Cohort Study (BIGCS) is a large-scale prospective observational study investigating the role of social, biological and environmental influences on pregnancy and child health and development in an urban setting in southern China. ",
-  "_meta": {
-    "source_sheet": "Biobanks"
-  },
+  "DESCRIPTION": "Guangzhou birth cohort studying social, biological and environmental influences on pregnancy and child health. The genomic dataset covers multiple generations.",
   "MAIN_ANCESTRY": "EAS",
-  "PARTICIPANTS": "Han Chinese mothers and infants (Guangzhou birth cohort)"
+  "PARTICIPANTS": "Han Chinese mothers and infants (Guangzhou birth cohort)",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Qiu X, Lu JH, He JR, et al. The Born in Guangzhou Cohort Study (BIGCS). Eur J Epidemiol (2017). doi:10.1007/s10654-017-0239-x. PMID 28321694",
+  "DATA ACCESS": "https://ngdc.cncb.ac.cn/gvm/getProjectDetail?project=GVP000003",
+  "TAGS": [
+    "Biobank / cohort",
+    "Birth cohort",
+    "Family-based",
+    "Prospective cohort",
+    "WGS"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "WGS",
+        "n": 4053,
+        "relation": "=",
+        "scope": "Participants across generations in the phase I genome study.",
+        "source": "https://doi.org/10.1038/s41586-023-06988-4",
+        "ref": "pmid:38297123",
+        "unit": "people",
+        "stage": "analysis",
+        "scale": {
+          "op": "~",
+          "value": 4000
+        },
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "pmid:28321694",
+        "type": "article",
+        "title": "The Born in Guangzhou Cohort Study (BIGCS).",
+        "citation": "Qiu X, Lu JH, He JR, et al. The Born in Guangzhou Cohort Study (BIGCS). Eur J Epidemiol (2017). doi:10.1007/s10654-017-0239-x. PMID 28321694",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28321694/",
+        "year": 2017,
+        "authors_short": "Qiu X, Lu JH, He JR, et al",
+        "pmid": "28321694",
+        "journal": "Eur J Epidemiol",
+        "volume": "32",
+        "issue": "4",
+        "pages": "337-346",
+        "doi": "10.1007/s10654-017-0239-x"
+      },
+      {
+        "id": "pmid:38297123",
+        "type": "article",
+        "title": "The Born in Guangzhou Cohort Study enables generational genetic discoveries.",
+        "citation": "Huang S, Liu S, Huang M, et al. The Born in Guangzhou Cohort Study enables generational genetic discoveries. Nature (2024). doi:10.1038/s41586-023-06988-4. PMID 38297123",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38297123/",
+        "year": 2024,
+        "authors_short": "Huang S, Liu S, Huang M, et al",
+        "pmid": "38297123",
+        "journal": "Nature",
+        "volume": "626",
+        "issue": "7999",
+        "pages": "565-573",
+        "doi": "10.1038/s41586-023-06988-4"
+      },
+      {
+        "id": "url:7d3e3ec7a93d7248",
+        "type": "repository",
+        "url": "https://ngdc.cncb.ac.cn/gvm/getProjectDetail?project=GVP000003",
+        "title": "National Genomics Data Center. BIGCS, GVP000003",
+        "accessed": "2027-01-02",
+        "citation": "National Genomics Data Center. BIGCS, GVP000003. https://ngdc.cncb.ac.cn/gvm/getProjectDetail?project=GVP000003 (accessed 2027-01-02)."
+      },
+      {
+        "title": "GDBIG: A Pioneering Birth Cohort Genomic Platform Facilitating Intergenerational Genetic Research.",
+        "authors_short": "Huang S, Wang C, Huang M, et al",
+        "journal": "Genomics Proteomics Bioinformatics",
+        "pmid": "40372478",
+        "doi": "10.1093/gpbjnl/qzaf045",
+        "pmcid": "PMC12944825",
+        "id": "pmid:40372478",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40372478/",
+        "year": 2025,
+        "citation": "Huang S, Wang C, Huang M, et al. GDBIG: A Pioneering Birth Cohort Genomic Platform Facilitating Intergenerational Genetic Research. Genomics Proteomics Bioinformatics (2025). doi:10.1093/gpbjnl/qzaf045. PMID 40372478"
+      }
+    ],
+    "primary_reference": "pmid:28321694",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Birth cohort",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": [
+        "https://ngdc.cncb.ac.cn/gvm/getProjectDetail?project=GVP000003"
+      ]
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "quantified",
+        "refs": [
+          "url:7d3e3ec7a93d7248",
+          "pmid:38297123"
+        ]
+      }
+    },
+    "size_status": "reported",
+    "legacy_size_note": "~50K",
+    "cn_review": {
+      "name_zh": "广州出生队列",
+      "area_zh": "广东广州",
+      "group_zh": "出生与母婴",
+      "method_zh": "WGS",
+      "scale_zh": "约 4,000 人",
+      "note_zh": "一期基因组研究覆盖多代个体，不能当作新生儿人数。",
+      "source_pmid": "38297123",
+      "name_status": "named",
+      "follow_up_zh": "前瞻性设计",
+      "evidence_location_zh": "论文",
+      "threshold_met": true,
+      "also_global": true,
+      "province_codes": [
+        "GD"
+      ]
+    }
+  }
 }

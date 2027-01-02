@@ -1,0 +1,139 @@
+{
+  "NAME": "Shanghai Women’s Health Study (SWHS)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "population cohort",
+  "SAMPLE SIZE": "~890 array (diabetes subset)",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/20862305/",
+  "DESCRIPTION": "Women with incident type 2 diabetes from SWHS in the discovery GWAS. The lung cancer subset is recorded separately and not added.",
+  "PARTICIPANTS": "Women with incident type 2 diabetes from SWHS in the discovery GWAS. The lung cancer subset is recorded separately and not added.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Shu XO, Long J, Cai Q, et al. Identification of new genetic risk variants for type 2 diabetes. PLoS Genet (2010). doi:10.1371/journal.pgen.1001127. PMID 20862305",
+  "TAGS": [
+    "Biobank / cohort",
+    "Population cohort",
+    "Genotyping array",
+    "Case-control study",
+    "Prospective cohort",
+    "Longitudinal"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "pmid": "25566987",
+        "pmcid": "PMC5537621",
+        "title": "Interactions between household air pollution and GWAS-identified lung cancer susceptibility markers in the Female Lung Cancer Consortium in Asia (FLCCA).",
+        "authors_short": "Hosgood HD, Song M, Hsiung CA, et al",
+        "journal": "Hum Genet",
+        "doi": "10.1007/s00439-014-1528-z",
+        "id": "pmid:25566987",
+        "year": 2015,
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25566987/",
+        "citation": "Hosgood HD, Song M, Hsiung CA, et al. Interactions between household air pollution and GWAS-identified lung cancer susceptibility markers in the Female Lung Cancer Consortium in Asia (FLCCA). Hum Genet (2015). doi:10.1007/s00439-014-1528-z. PMID 25566987"
+      },
+      {
+        "pmid": "20862305",
+        "pmcid": "PMC2940731",
+        "title": "Identification of new genetic risk variants for type 2 diabetes.",
+        "authors_short": "Shu XO, Long J, Cai Q, et al",
+        "journal": "PLoS Genet",
+        "doi": "10.1371/journal.pgen.1001127",
+        "id": "pmid:20862305",
+        "year": 2010,
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/20862305/",
+        "citation": "Shu XO, Long J, Cai Q, et al. Identification of new genetic risk variants for type 2 diabetes. PLoS Genet (2010). doi:10.1371/journal.pgen.1001127. PMID 20862305"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "array",
+        "unit": "people",
+        "stage": "analysis",
+        "n": 886,
+        "relation": "=",
+        "scale": {
+          "op": "~",
+          "value": 890
+        },
+        "scope": "Women with incident type 2 diabetes from SWHS in the discovery GWAS. The lung cancer subset is recorded separately and not added.",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/20862305/",
+        "ref": "pmid:20862305",
+        "summary_order": 1
+      },
+      {
+        "metric": "array",
+        "unit": "people",
+        "stage": "analysis",
+        "n": 154,
+        "relation": "=",
+        "scale": {
+          "op": "~",
+          "value": 150
+        },
+        "scope": "Nested lung cancer case-control subset of the prospective Shanghai Women’s Health Study. Only the 154 women in the FLCCA household air pollution analysis are counted here.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5537621/",
+        "ref": "pmid:25566987"
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:20862305",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Population cohort",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [
+      {
+        "target": "biobanks/asia/shanghai-endometrial-cancer-genetics",
+        "ref": "pmid:20862305",
+        "relation": "check_overlap"
+      }
+    ],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "pmid:25566987",
+          "pmid:20862305"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "上海女性健康研究",
+      "area_zh": "上海",
+      "group_zh": "社区与人群",
+      "method_zh": "芯片",
+      "name_status": "named",
+      "follow_up_zh": "明确随访",
+      "scale_zh": "约 890 人（糖尿病子集）",
+      "note_zh": "糖尿病发现阶段有 886 名 SWHS 女性接受芯片分型。另有肺癌分析子集 154 人（PMID 25566987）。两者不相加，均非全队列累计分型人数。",
+      "evidence_location_zh": "论文方法",
+      "threshold_met": true,
+      "source_pmid": "20862305",
+      "province_codes": [
+        "SH"
+      ]
+    },
+    "overlap_check": [
+      "biobanks/asia/shanghai-endometrial-cancer-genetics"
+    ]
+  }
+}

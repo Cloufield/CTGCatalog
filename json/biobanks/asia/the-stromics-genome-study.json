@@ -4,14 +4,98 @@
   "SECTION": "Biobanks",
   "TOPIC": "ASIA",
   "CONTINENT": "ASIA",
-  "SAMPLE SIZE": "~10k",
+  "SAMPLE SIZE": "~10k WGS",
   "STUDY TYPE": "prospective registry for patients presented to hospitals with acute ischaemic cerebrovascular events with long-term follow-up",
   "MANUAL_CITATION": "Cheng, S., Xu, Z., Bian, S., Chen, X., Shi, Y., Li, Y., ... & Wang, Y. (2023). The STROMICS genome study: deep whole-genome sequencing and analysis of 10K Chinese patients with ischemic stroke reveal complex genetic and phenotypic interplay. Cell Discovery, 9(1), 75.",
   "URL": "http://www.stromics.org.cn/",
-  "DESCRIPTION": "The Stroke Omics Atlas (STROMICS) is committed to using multi-omics and clinical big data to achieve accurate diagnosis and treatment for stroke patients, reduce treatment costs, and contribute to the health of the people.\nUsing artificial intelligence and cutting-edge high-throughput omics technologies (genomics, transcriptomics, epigenomics, proteomics, metabolomics, metagenomics, etc.), potential drug targets for stroke can be found on a large scale and with high efficiency, providing strong technical support for clinical transformation.\nRelying on the China National Clinical Research Center for Neurological Diseases and Center of excellence for Omics Research (CORe), STROMICS has realized the interdisciplinary integration of clinical medicine, bioinformatics, and multi-omics, creating a new paradigm of drug research and development.",
-  "_meta": {
-    "source_sheet": "Biobanks"
-  },
+  "DESCRIPTION": "STROMICS links whole genomes to clinical and molecular measurements from stroke patients in phase I of the Third China National Stroke Registry study.",
   "MAIN_ANCESTRY": "EAS",
-  "PARTICIPANTS": "Chinese adults (acute ischemic stroke registry)"
+  "PARTICIPANTS": "Chinese adults (acute ischemic stroke registry)",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Cheng S, Xu Z, Bian S, et al. The STROMICS genome study: deep whole-genome sequencing and analysis of 10K Chinese patients with ischemic stroke reveal complex genetic and phenotypic interplay. Cell Discov (2023). doi:10.1038/s41421-023-00582-8. PMID 37479695",
+  "TAGS": [
+    "Biobank / cohort",
+    "Disease cohort",
+    "WGS"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "WGS",
+        "n": 10241,
+        "relation": "=",
+        "scope": "CNSR-III, phase I",
+        "source": "https://www.nature.com/articles/s41421-023-00582-8",
+        "ref": "pmid:37479695",
+        "unit": "people",
+        "stage": "analysis",
+        "scale": {
+          "op": "~",
+          "value": 10000
+        },
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "pmid:37479695",
+        "type": "article",
+        "title": "The STROMICS genome study: deep whole-genome sequencing and analysis of 10K Chinese patients with ischemic stroke reveal complex genetic and phenotypic interplay.",
+        "citation": "Cheng S, Xu Z, Bian S, et al. The STROMICS genome study: deep whole-genome sequencing and analysis of 10K Chinese patients with ischemic stroke reveal complex genetic and phenotypic interplay. Cell Discov (2023). doi:10.1038/s41421-023-00582-8. PMID 37479695",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37479695/",
+        "year": 2023,
+        "authors_short": "Cheng S, Xu Z, Bian S, et al",
+        "pmid": "37479695",
+        "pmcid": "PMC10362040",
+        "journal": "Cell Discov",
+        "volume": "9",
+        "issue": "1",
+        "pages": "75",
+        "doi": "10.1038/s41421-023-00582-8"
+      }
+    ],
+    "primary_reference": "pmid:37479695",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Disease cohort",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "quantified",
+        "refs": [
+          "pmid:37479695"
+        ]
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "中国卒中多组学研究",
+      "area_zh": "中国多中心",
+      "group_zh": "专病与临床队列",
+      "method_zh": "WGS",
+      "scale_zh": "约 1 万人",
+      "note_zh": "一期卒中患者的全基因组测序数据。",
+      "source_pmid": "37479695",
+      "name_status": "named",
+      "follow_up_zh": "未标明随访",
+      "evidence_location_zh": "论文",
+      "threshold_met": true,
+      "also_global": true
+    }
+  }
 }

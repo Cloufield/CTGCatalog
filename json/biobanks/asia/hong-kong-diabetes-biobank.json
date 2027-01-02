@@ -1,0 +1,96 @@
+{
+  "NAME": "Hong Kong Diabetes Biobank",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/39531041/",
+  "DESCRIPTION": "HKDB participants after genotype quality control in the 2025 analysis. Illumina Global Screening Array + Asian Screening Array.",
+  "PARTICIPANTS": "Participants with type 2 diabetes in Hong Kong.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Yu G, Tam CHT, Lim CKP, et al. Type 2 diabetes pathway-specific polygenic risk scores elucidate heterogeneity in clinical presentation, disease progression and diabetic complications in 18,217 Chinese individuals with type 2 diabetes. Diabetologia (2025). doi:10.1007/s00125-024-06309-y. PMID 39531041",
+  "TAGS": [
+    "Biobank / cohort",
+    "Disease cohort",
+    "Genotyping array",
+    "Prospective cohort"
+  ],
+  "SAMPLE SIZE": "~12k array after QC",
+  "STUDY TYPE": "disease cohort",
+  "SHORT NAME": "HKDB",
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "Type 2 diabetes pathway-specific polygenic risk scores elucidate heterogeneity in clinical presentation, disease progression and diabetic complications in 18,217 Chinese individuals with type 2 diabetes.",
+        "authors_short": "Yu G, Tam CHT, Lim CKP, et al",
+        "journal": "Diabetologia",
+        "pmid": "39531041",
+        "pmcid": "PMC11832604",
+        "doi": "10.1007/s00125-024-06309-y",
+        "id": "pmid:39531041",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39531041/",
+        "year": 2025,
+        "citation": "Yu G, Tam CHT, Lim CKP, et al. Type 2 diabetes pathway-specific polygenic risk scores elucidate heterogeneity in clinical presentation, disease progression and diabetic complications in 18,217 Chinese individuals with type 2 diabetes. Diabetologia (2025). doi:10.1007/s00125-024-06309-y. PMID 39531041"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "array",
+        "unit": "people",
+        "stage": "after_qc",
+        "scope": "HKDB participants after genotype quality control in the 2025 analysis. Illumina Global Screening Array + Asian Screening Array.",
+        "source": "https://doi.org/10.1007/s00125-024-06309-y",
+        "ref": "pmid:39531041",
+        "scale": {
+          "op": "~",
+          "value": 12000
+        },
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:39531041",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Disease cohort",
+      "geography": "single",
+      "country_code": "HK",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "pmid:39531041"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "香港糖尿病生物样本库",
+      "area_zh": "香港",
+      "group_zh": "专病与临床队列",
+      "method_zh": "芯片",
+      "name_status": "named",
+      "follow_up_zh": "明确随访",
+      "scale_zh": "约 12,000 人",
+      "note_zh": "两期芯片数据质控后分别为 6,550 人和 5,644 人。与另一香港糖尿病队列共同发表，人数按队列分列。",
+      "source_pmid": "39531041",
+      "evidence_location_zh": "表 1 及研究方法",
+      "threshold_met": true
+    }
+  }
+}

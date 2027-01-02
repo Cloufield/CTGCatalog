@@ -3,12 +3,74 @@
   "SECTION": "Biobanks",
   "TOPIC": "AMERICA",
   "CONTINENT": "AMERICA",
-  "SAMPLE SIZE": "~34k",
+  "SAMPLE SIZE": ">150k enrolled",
   "URL": "https://medschool.cuanschutz.edu/cobiobank",
-  "DESCRIPTION": "Established in 2014 as a partnership between UCHealth and University of Colorado Anschutz Medical Campus, the Colorado Center for Personalized Medicine (CCPM) brings together multiple disciplines and institutions to uncover advancements in genomics that can improve diagnosis and treatment of disease, and identify more tailored approaches to population health management.To facilitate discoveries in personalized medicine, CCPM has created a Biobank that aims to be one of the largest academic medicine biospecimen repositories in the mountain and midwest regions of the U.S. The CCPM Biobank is able to link biospecimens and genotype information with patient health information from electronic medical records in an enterprise data warehouse (Health Data Compass) to support a broad range of research, operational, and clinical quality improvement agendas. ",
-  "_meta": {
-    "source_sheet": "Biobanks"
-  },
+  "DESCRIPTION": "UCHealth and the University of Colorado Anschutz Medical Campus collect DNA and link genotype data to electronic health records. The enrollment figure includes participants at different stages of sample collection and processing.",
   "MAIN_ANCESTRY": "AFR,AMR,EAS,EUR,SAS",
-  "PARTICIPANTS": "University of Colorado health-system patients"
+  "PARTICIPANTS": "University of Colorado health-system patients",
+  "SHORT NAME": "CCPM",
+  "LAST_REVIEWED": "2027-01",
+  "MANUAL_CITATION": "Colorado Center for Personalized Medicine. Provider information. https://medschool.cuanschutz.edu/cobiobank/providers",
+  "STUDY TYPE": "health system biobank",
+  "CITATION": "University of Colorado Anschutz. Colorado Biobank provider information. https://medschool.cuanschutz.edu/cobiobank/providers (accessed 2027-01-02).",
+  "TAGS": [
+    "Biobank / cohort",
+    "Health system biobank"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "enrolled",
+        "n": 190000,
+        "relation": ">",
+        "scope": "Program enrollment",
+        "source": "https://medschool.cuanschutz.edu/cobiobank/providers",
+        "ref": "url:d19f24a266f39c79",
+        "unit": "people",
+        "stage": "enrolled",
+        "scale": {
+          "op": ">",
+          "value": 150000
+        },
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "url:d19f24a266f39c79",
+        "type": "project",
+        "url": "https://medschool.cuanschutz.edu/cobiobank/providers",
+        "title": "University of Colorado Anschutz. Colorado Biobank provider information",
+        "accessed": "2027-01-02",
+        "citation": "University of Colorado Anschutz. Colorado Biobank provider information. https://medschool.cuanschutz.edu/cobiobank/providers (accessed 2027-01-02)."
+      }
+    ],
+    "primary_reference": "url:d19f24a266f39c79",
+    "citation_role": "website",
+    "resource": {
+      "version": 1,
+      "type": "Health system biobank",
+      "geography": "single",
+      "country_code": "US",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported"
+  }
 }

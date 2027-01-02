@@ -1,0 +1,109 @@
+{
+  "NAME": "10K Chinese People Genomic Diversity Project",
+  "SHORT NAME": "10K_CPGDP",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "genomic reference resource",
+  "SAMPLE SIZE": "~1.2k WGS or genotype",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/39862346/",
+  "DESCRIPTION": "Pilot participants in northern China studied by WGS or genome-wide genotyping.",
+  "PARTICIPANTS": "Pilot participants in northern China studied by WGS or genome-wide genotyping.",
+  "MAIN_ANCESTRY": "China, multiple populations",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "He G, Yao H, Duan S, et al. Pilot work of the 10K Chinese People Genomic Diversity Project along the Silk Road suggests a complex east-west admixture landscape and biological adaptations. Sci China Life Sci (2025). doi:10.1007/s11427-024-2748-4. PMID 39862346",
+  "TAGS": [
+    "Biobank / cohort",
+    "Genomic reference resource",
+    "Population genetics"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "Pilot work of the 10K Chinese People Genomic Diversity Project along the Silk Road suggests a complex east-west admixture landscape and biological adaptations.",
+        "authors_short": "He G, Yao H, Duan S, et al",
+        "journal": "Sci China Life Sci",
+        "pmid": "39862346",
+        "doi": "10.1007/s11427-024-2748-4",
+        "id": "pmid:39862346",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39862346/",
+        "year": 2025,
+        "citation": "He G, Yao H, Duan S, et al. Pilot work of the 10K Chinese People Genomic Diversity Project along the Silk Road suggests a complex east-west admixture landscape and biological adaptations. Sci China Life Sci (2025). doi:10.1007/s11427-024-2748-4. PMID 39862346"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "mixed_genomic",
+        "scale": {
+          "op": "~",
+          "value": 1200
+        },
+        "unit": "people",
+        "stage": "analysis",
+        "scope": "Pilot participants in northern China studied by WGS or genome-wide genotyping.",
+        "source": "https://doi.org/10.1007/s11427-024-2748-4",
+        "ref": "pmid:39862346",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:39862346",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Genomic reference resource",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [
+      {
+        "target": "biobanks/asia/cn-study-34992635",
+        "ref": "pmid:39862346",
+        "relation": "check_overlap"
+      },
+      {
+        "target": "biobanks/asia/cn-study-28595347",
+        "ref": "pmid:39862346",
+        "relation": "check_overlap"
+      }
+    ],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "combined",
+        "refs": [
+          "pmid:39862346"
+        ]
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "中国人群基因组多样性计划",
+      "area_zh": "中国北方丝路沿线",
+      "group_zh": "群体参考",
+      "name_status": "named",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 1,200 人",
+      "method_zh": "WGS 或分型",
+      "note_zh": "按试点研究已测序或分型人数合计，不以项目名称推定完成量。",
+      "evidence_location_zh": "论文摘要",
+      "source_pmid": "39862346",
+      "threshold_met": true
+    },
+    "overlap_check": [
+      "biobanks/asia/cn-study-34992635",
+      "biobanks/asia/cn-study-28595347"
+    ]
+  }
+}

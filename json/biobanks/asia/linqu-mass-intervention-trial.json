@@ -1,0 +1,101 @@
+{
+  "NAME": "Mass Intervention Trial in Linqu, Shandong Province",
+  "SHORT NAME": "MITS",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "population cohort",
+  "SAMPLE SIZE": "~1.7k array",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/42891186/",
+  "DESCRIPTION": "Mass Intervention Trial in Linqu, Shandong Province. Genomic subset reported in the cited study.",
+  "PARTICIPANTS": "Mass Intervention Trial in Linqu, Shandong Province. Genomic subset reported in the cited study.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Liu ZC, Wang YX, Xu HM, et al. Genetically determined heterogeneous treatment effects of Helicobacter pylori eradication for targeted gastric cancer prevention. Innovation (Camb) (2026). doi:10.1016/j.xinn.2026.101402. PMID 42891186",
+  "TAGS": [
+    "Biobank / cohort",
+    "Population cohort",
+    "Genotyping array",
+    "Clinical trial",
+    "Longitudinal"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "Genetically determined heterogeneous treatment effects of Helicobacter pylori eradication for targeted gastric cancer prevention.",
+        "authors_short": "Liu ZC, Wang YX, Xu HM, et al",
+        "journal": "Innovation (Camb)",
+        "pmid": "42891186",
+        "doi": "10.1016/j.xinn.2026.101402",
+        "pmcid": "PMC13673542",
+        "id": "pmid:42891186",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42891186/",
+        "year": 2026,
+        "citation": "Liu ZC, Wang YX, Xu HM, et al. Genetically determined heterogeneous treatment effects of Helicobacter pylori eradication for targeted gastric cancer prevention. Innovation (Camb) (2026). doi:10.1016/j.xinn.2026.101402. PMID 42891186"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "array",
+        "scale": {
+          "op": "~",
+          "value": 1700
+        },
+        "unit": "people",
+        "stage": "analysis",
+        "scope": "Mass Intervention Trial in Linqu, Shandong Province. Genomic subset reported in the cited study.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13673542/",
+        "ref": "pmid:42891186",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:42891186",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Population cohort",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "pmid:42891186"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "临朐大规模干预试验 · 胃癌预防",
+      "area_zh": "山东临朐",
+      "group_zh": "社区与人群",
+      "method_zh": "芯片",
+      "name_status": "named",
+      "follow_up_zh": "明确随访",
+      "scale_zh": "约 1,700 人",
+      "note_zh": "按遗传分析中的 1,740 人计。与山东干预试验分开，均有遗传与随访数据。",
+      "source_pmid": "42891186",
+      "evidence_location_zh": "论文方法",
+      "threshold_met": true,
+      "topic_zh": "胃癌与上消化道",
+      "province_codes": [
+        "SD"
+      ]
+    }
+  }
+}

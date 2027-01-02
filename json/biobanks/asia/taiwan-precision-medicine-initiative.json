@@ -1,16 +1,125 @@
 {
   "NAME": "Taiwan Precision Medicine Initiative",
-  "SHORT NAME": "TMPI",
+  "SHORT NAME": "TPMI",
   "SECTION": "Biobanks",
   "TOPIC": "ASIA",
   "CONTINENT": "ASIA",
-  "SAMPLE SIZE": "~460k",
+  "SAMPLE SIZE": "~600k enrolled / ~500k array",
   "MANUAL_CITATION": "Yang, H. C., Kwok, P. Y., Li, L. H., Liu, Y. M., Jong, Y. J., Lee, K. Y., ... & Wu, J. Y. (2025). The Taiwan Precision Medicine Initiative provides a cohort for large-scale studies. Nature, 1-34.",
   "URL": "https://tpmi.ibms.sinica.edu.tw/",
-  "DESCRIPTION": "The Taiwan Precision Medicine Initiative (TPMI) is a genomic research program designed toadvance precision healthcare. With over 500,000 Taiwanese residents already enrolled, TPMI maintains the mostcomprehensive dataset of genotypes and electronic medicalrecords for Han Chinese populations.",
-  "_meta": {
-    "source_sheet": "Biobanks"
-  },
+  "DESCRIPTION": "Taiwan Precision Medicine Initiative recruits through healthcare institutions. Its genotyping release combines two generations of the TPM array.",
   "MAIN_ANCESTRY": "EAS",
-  "PARTICIPANTS": "Han Chinese adults (precision medicine initiative)"
+  "PARTICIPANTS": "Han Chinese adults (precision medicine initiative)",
+  "LAST_REVIEWED": "2027-01",
+  "STUDY TYPE": "health system biobank",
+  "CITATION": "Yang HC, Kwok PY, Li LH, et al. The Taiwan Precision Medicine Initiative provides a cohort for large-scale studies. Nature (2025). doi:10.1038/s41586-025-09680-x. PMID 41092961",
+  "TAGS": [
+    "Biobank / cohort",
+    "Health system biobank",
+    "Genotyping array"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "enrolled",
+        "n": 565390,
+        "relation": "=",
+        "scope": "v37, 2023-12-28",
+        "source": "https://www.nature.com/articles/s41586-025-09680-x",
+        "ref": "pmid:41092961",
+        "unit": "people",
+        "stage": "enrolled",
+        "scale": {
+          "op": "~",
+          "value": 600000
+        },
+        "summary_order": 1
+      },
+      {
+        "metric": "array",
+        "n": 486956,
+        "relation": "=",
+        "scope": "v37, TPMv1 and TPMv2 combined",
+        "source": "https://www.nature.com/articles/s41586-025-09680-x",
+        "ref": "pmid:41092961",
+        "unit": "people",
+        "stage": "analysis",
+        "scale": {
+          "op": "~",
+          "value": 500000
+        },
+        "summary_order": 2
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "pmid:41092961",
+        "type": "article",
+        "title": "The Taiwan Precision Medicine Initiative provides a cohort for large-scale studies.",
+        "citation": "Yang HC, Kwok PY, Li LH, et al. The Taiwan Precision Medicine Initiative provides a cohort for large-scale studies. Nature (2025). doi:10.1038/s41586-025-09680-x. PMID 41092961",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41092961/",
+        "year": 2025,
+        "authors_short": "Yang HC, Kwok PY, Li LH, et al",
+        "pmid": "41092961",
+        "pmcid": "PMC12675286",
+        "journal": "Nature",
+        "volume": "648",
+        "issue": "8092",
+        "pages": "117-127",
+        "doi": "10.1038/s41586-025-09680-x"
+      }
+    ],
+    "primary_reference": "pmid:41092961",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Health system biobank",
+      "geography": "single",
+      "country_code": "TW",
+      "access_links": []
+    },
+    "relationships": [
+      {
+        "target": "biobanks/asia/cmuh-genotyping-cohorts",
+        "ref": "pmid:41092961",
+        "relation": "check_overlap"
+      }
+    ],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "pmid:41092961"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "台湾精准医疗计划",
+      "area_zh": "台湾",
+      "group_zh": "医疗系统",
+      "method_zh": "芯片",
+      "name_status": "named",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 49 万人",
+      "note_zh": "第 37 版数据中，约 57 万人入组，约 49 万人有 TPM 芯片数据。",
+      "source_pmid": "41092961",
+      "evidence_location_zh": "论文正文",
+      "threshold_met": true,
+      "also_global": true
+    },
+    "overlap_check": [
+      "biobanks/asia/cmuh-genotyping-cohorts"
+    ]
+  }
 }

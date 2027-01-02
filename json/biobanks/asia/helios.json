@@ -1,0 +1,149 @@
+{
+  "NAME": "Health for Life in Singapore",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "population cohort",
+  "MAIN_ANCESTRY": "EAS,SAS,Southeast Asian",
+  "PARTICIPANTS": "Chinese, Indian and Malay adults in Singapore",
+  "ADDED": "2027-01",
+  "SAMPLE SIZE": "~10k participants / ~10k WGS samples",
+  "DESCRIPTION": "Singapore population study combining clinical and behavioural measures with genomic and molecular profiling. HELIOS contributes to PRECISE-SG100K.",
+  "SHORT NAME": "HELIOS",
+  "URL": "https://www.nature.com/articles/s41467-025-65774-0",
+  "MANUAL_CITATION": "The Health for Life in Singapore (HELIOS) Study: delivering precision medicine research for Asian populations. doi:10.1038/s41467-025-65774-0\nAbout PRECISE-SG100K | Precision Health Research, Singapore (PRECISE). https://www.npm.sg/for-collaborators/research-programmes/phase-ii--precise-sg100k/about-precise-sg100k/",
+  "CITATION": "Wang X, Mina T, Sadhu N, et al. The Health for Life in Singapore (HELIOS) Study: delivering precision medicine research for Asian populations. Nat Commun (2025). doi:10.1038/s41467-025-65774-0. PMID 41469377",
+  "TAGS": [
+    "Biobank / cohort",
+    "Population cohort",
+    "WGS",
+    "Epigenomics",
+    "Transcriptomics"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "study",
+        "n": 10004,
+        "relation": "=",
+        "scope": "Study population in 2025 paper",
+        "source": "https://www.nature.com/articles/s41467-025-65774-0",
+        "ref": "pmid:41469377",
+        "unit": "people",
+        "stage": "analysis",
+        "scale": {
+          "op": "~",
+          "value": 10000
+        },
+        "summary_order": 1
+      },
+      {
+        "metric": "WGS",
+        "n": 10000,
+        "relation": "=",
+        "scope": "Merged WGS file, number of samples",
+        "source": "https://www.nature.com/articles/s41467-025-65774-0",
+        "ref": "pmid:41469377",
+        "unit": "samples",
+        "stage": "analysis",
+        "scale": {
+          "op": "~",
+          "value": 10000
+        },
+        "summary_order": 2
+      },
+      {
+        "metric": "methylation",
+        "n": 2342,
+        "relation": "=",
+        "scope": "Analysis samples after QC",
+        "source": "https://www.nature.com/articles/s41467-025-65774-0",
+        "ref": "pmid:41469377",
+        "unit": "samples",
+        "stage": "after_qc",
+        "scale": {
+          "op": "~",
+          "value": 2000
+        }
+      },
+      {
+        "metric": "RNA-seq",
+        "n": 1228,
+        "relation": "=",
+        "scope": "Analysis samples after QC",
+        "source": "https://www.nature.com/articles/s41467-025-65774-0",
+        "ref": "pmid:41469377",
+        "unit": "samples",
+        "stage": "after_qc",
+        "scale": {
+          "op": "~",
+          "value": 1000
+        }
+      }
+    ],
+    "overlap_check": [
+      "biobanks/asia/precise-sg100k"
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "pmid:41469377",
+        "type": "article",
+        "title": "The Health for Life in Singapore (HELIOS) Study: delivering precision medicine research for Asian populations.",
+        "citation": "Wang X, Mina T, Sadhu N, et al. The Health for Life in Singapore (HELIOS) Study: delivering precision medicine research for Asian populations. Nat Commun (2025). doi:10.1038/s41467-025-65774-0. PMID 41469377",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41469377/",
+        "year": 2025,
+        "authors_short": "Wang X, Mina T, Sadhu N, et al",
+        "pmid": "41469377",
+        "pmcid": "PMC12764833",
+        "journal": "Nat Commun",
+        "volume": "17",
+        "issue": "1",
+        "pages": "1",
+        "doi": "10.1038/s41467-025-65774-0"
+      },
+      {
+        "id": "url:1f798ef1b86aff7e",
+        "type": "project",
+        "url": "https://www.npm.sg/for-collaborators/research-programmes/phase-ii--precise-sg100k/about-precise-sg100k/",
+        "title": "Precision Health Research, Singapore. About PRECISE-SG100K",
+        "accessed": "2027-01-02",
+        "citation": "Precision Health Research, Singapore. About PRECISE-SG100K. https://www.npm.sg/for-collaborators/research-programmes/phase-ii--precise-sg100k/about-precise-sg100k/ (accessed 2027-01-02)."
+      }
+    ],
+    "primary_reference": "pmid:41469377",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Population cohort",
+      "geography": "single",
+      "country_code": "SG",
+      "access_links": []
+    },
+    "relationships": [
+      {
+        "target": "biobanks/asia/precise-sg100k",
+        "relation": "contributes_to",
+        "ref": "url:1f798ef1b86aff7e"
+      }
+    ],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "quantified",
+        "refs": [
+          "pmid:41469377"
+        ]
+      }
+    },
+    "size_status": "reported"
+  }
+}

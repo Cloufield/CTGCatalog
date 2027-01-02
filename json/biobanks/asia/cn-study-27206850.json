@@ -1,0 +1,111 @@
+{
+  "NAME": "Nanjing bladder cancer and Shanghai controls GWAS (PMID 27206850)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "case-control study",
+  "SAMPLE SIZE": "~1.6k genome-wide genotypes",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/27206850/",
+  "DESCRIPTION": "Nanjing bladder cancer and Shanghai controls GWAS. Discovery analysis, 599 cases and 1,008 controls.",
+  "PARTICIPANTS": "Nanjing bladder cancer and Shanghai controls GWAS. Discovery analysis, 599 cases and 1,008 controls.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Wang M, Li Z, Chu H, et al. Genome-Wide Association Study of Bladder Cancer in a Chinese Cohort Reveals a New Susceptibility Locus at 5q12.3. Cancer Res (2016). doi:10.1158/0008-5472.CAN-15-2564. PMID 27206850",
+  "TAGS": [
+    "Biobank / cohort",
+    "Case-control study",
+    "Genome-wide genotyping",
+    "GWAS",
+    "Study-defined sample"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "Genome-Wide Association Study of Bladder Cancer in a Chinese Cohort Reveals a New Susceptibility Locus at 5q12.3.",
+        "authors_short": "Wang M, Li Z, Chu H, et al",
+        "journal": "Cancer Res",
+        "pmid": "27206850",
+        "doi": "10.1158/0008-5472.CAN-15-2564",
+        "id": "pmid:27206850",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27206850/",
+        "year": 2016,
+        "citation": "Wang M, Li Z, Chu H, et al. Genome-Wide Association Study of Bladder Cancer in a Chinese Cohort Reveals a New Susceptibility Locus at 5q12.3. Cancer Res (2016). doi:10.1158/0008-5472.CAN-15-2564. PMID 27206850"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "genotype",
+        "scale": {
+          "op": "~",
+          "value": 1600
+        },
+        "unit": "people",
+        "stage": "analysis",
+        "scope": "Nanjing bladder cancer and Shanghai controls GWAS. Discovery analysis, 599 cases and 1,008 controls.",
+        "source": "https://doi.org/10.1158/0008-5472.CAN-15-2564",
+        "ref": "pmid:27206850",
+        "summary_order": 1,
+        "n": 1607,
+        "relation": "="
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:27206850",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Case-control study",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [
+      {
+        "target": "biobanks/asia/chinapca-discovery",
+        "ref": "pmid:27206850",
+        "relation": "shared_subset"
+      }
+    ],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "南京膀胱癌与上海对照研究",
+      "area_zh": "南京、上海",
+      "group_zh": "专病与临床队列",
+      "method_zh": "全基因组分型",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 1,600 人",
+      "note_zh": "发现阶段 599 例病例、1,008 名对照。取初筛分型组。上海对照与 ChinaPCa 共用，不得相加。",
+      "source_pmid": "27206850",
+      "evidence_location_zh": "论文方法",
+      "threshold_met": true,
+      "topic_zh": "其他肿瘤与筛查",
+      "cases": 599,
+      "controls": 1008,
+      "province_codes": [
+        "SH",
+        "JS"
+      ]
+    },
+    "overlap_check": [
+      "biobanks/asia/chinapca-discovery"
+    ]
+  }
+}

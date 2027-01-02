@@ -1,0 +1,104 @@
+{
+  "NAME": "Wuhan Huoshenshan Hospital COVID-19 severity GWAS (PMID 34465742)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "case-control study",
+  "SAMPLE SIZE": "~990 array",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/34465742/",
+  "DESCRIPTION": "Host genome-wide array data from 663 severe or critical cases and 322 mild or moderate controls at Huoshenshan Hospital in Wuhan after quality control.",
+  "PARTICIPANTS": "Host genome-wide array data from 663 severe or critical cases and 322 mild or moderate controls at Huoshenshan Hospital in Wuhan after quality control.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Li Y, Ke Y, Xia X, et al. Genome-wide association study of COVID-19 severity among the Chinese population. Cell Discov (2021). doi:10.1038/s41421-021-00318-6. PMID 34465742",
+  "TAGS": [
+    "Biobank / cohort",
+    "Case-control study",
+    "Genotyping array",
+    "Study-defined sample",
+    "GWAS"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "pmid": "34465742",
+        "pmcid": "PMC8408196",
+        "title": "Genome-wide association study of COVID-19 severity among the Chinese population.",
+        "authors_short": "Li Y, Ke Y, Xia X, et al",
+        "journal": "Cell Discov",
+        "doi": "10.1038/s41421-021-00318-6",
+        "id": "pmid:34465742",
+        "year": 2021,
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34465742/",
+        "citation": "Li Y, Ke Y, Xia X, et al. Genome-wide association study of COVID-19 severity among the Chinese population. Cell Discov (2021). doi:10.1038/s41421-021-00318-6. PMID 34465742"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "array",
+        "unit": "people",
+        "stage": "analysis",
+        "n": 985,
+        "relation": "=",
+        "scale": {
+          "op": "~",
+          "value": 990
+        },
+        "scope": "Host genome-wide array data from 663 severe or critical cases and 322 mild or moderate controls at Huoshenshan Hospital in Wuhan after quality control.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8408196/",
+        "ref": "pmid:34465742",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:34465742",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Case-control study",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "pmid:34465742"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "武汉火神山医院新冠重症宿主遗传研究",
+      "area_zh": "湖北武汉",
+      "group_zh": "专病与临床队列",
+      "method_zh": "芯片",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 990 人",
+      "note_zh": "人类宿主芯片分型质控后，重症或危重症 663 人、轻症或普通型 322 人。两家医院分别列出。",
+      "evidence_location_zh": "论文结果",
+      "threshold_met": true,
+      "source_pmid": "34465742",
+      "province_codes": [
+        "HB"
+      ],
+      "cases": 663,
+      "controls": 322,
+      "family_id": "wuhan-covid-severity"
+    }
+  }
+}

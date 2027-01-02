@@ -1,0 +1,99 @@
+{
+  "NAME": "Zhejiang and Jiangsu lung nodule LDCT study (PMID 41989865)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "population cohort",
+  "SAMPLE SIZE": "~36k genome-wide genotypes",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/41989865/",
+  "DESCRIPTION": "Zhejiang and Jiangsu lung nodule LDCT study. Genomic subset reported in the cited study.",
+  "PARTICIPANTS": "Zhejiang and Jiangsu lung nodule LDCT study. Genomic subset reported in the cited study.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Zhang J, Zhu C, Li Q, et al. Genetic insights into pulmonary nodules and lung cancer: similarities and differences revealed by GWAS studies. Hum Mol Genet (2026). doi:10.1093/hmg/ddag030. PMID 41989865",
+  "TAGS": [
+    "Biobank / cohort",
+    "Population cohort",
+    "Genome-wide genotyping",
+    "GWAS",
+    "Imaging",
+    "Study-defined sample"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "Genetic insights into pulmonary nodules and lung cancer: similarities and differences revealed by GWAS studies.",
+        "authors_short": "Zhang J, Zhu C, Li Q, et al",
+        "journal": "Hum Mol Genet",
+        "pmid": "41989865",
+        "doi": "10.1093/hmg/ddag030",
+        "id": "pmid:41989865",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41989865/",
+        "year": 2026,
+        "citation": "Zhang J, Zhu C, Li Q, et al. Genetic insights into pulmonary nodules and lung cancer: similarities and differences revealed by GWAS studies. Hum Mol Genet (2026). doi:10.1093/hmg/ddag030. PMID 41989865"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "genotype",
+        "scale": {
+          "op": "~",
+          "value": 36000
+        },
+        "unit": "people",
+        "stage": "analysis",
+        "scope": "Zhejiang and Jiangsu lung nodule LDCT study. Genomic subset reported in the cited study.",
+        "source": "https://doi.org/10.1093/hmg/ddag030",
+        "ref": "pmid:41989865",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:41989865",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Population cohort",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "浙苏低剂量 CT 肺结节筛查研究",
+      "area_zh": "浙江、江苏",
+      "group_zh": "社区与人群",
+      "method_zh": "全基因组分型",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 36,000 人",
+      "note_zh": "36,175 名低剂量 CT 筛查人群进行肺结节表型 GWAS。不能解读为肺癌确诊人数。",
+      "source_pmid": "41989865",
+      "evidence_location_zh": "论文摘要",
+      "threshold_met": true,
+      "topic_zh": "其他肿瘤与筛查",
+      "province_codes": [
+        "JS",
+        "ZJ"
+      ]
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "NAME": "Three Chinese oesophageal squamous cell carcinoma GWASs (PMID 25129146)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "case-control study",
+  "SAMPLE SIZE": "~11k array",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/25129146/",
+  "DESCRIPTION": "Three Chinese oesophageal squamous cell carcinoma GWASs. Discovery analysis, 5,337 cases and 5,787 controls.",
+  "PARTICIPANTS": "Three Chinese oesophageal squamous cell carcinoma GWASs. Discovery analysis, 5,337 cases and 5,787 controls.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Wu C, Wang Z, Song X, et al. Joint analysis of three genome-wide association studies of esophageal squamous cell carcinoma in Chinese populations. Nat Genet (2014). doi:10.1038/ng.3064. PMID 25129146",
+  "TAGS": [
+    "Biobank / cohort",
+    "Case-control study",
+    "Genotyping array",
+    "GWAS",
+    "Study-defined sample"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "Joint analysis of three genome-wide association studies of esophageal squamous cell carcinoma in Chinese populations.",
+        "authors_short": "Wu C, Wang Z, Song X, et al",
+        "journal": "Nat Genet",
+        "pmid": "25129146",
+        "doi": "10.1038/ng.3064",
+        "pmcid": "PMC4212832",
+        "id": "pmid:25129146",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25129146/",
+        "year": 2014,
+        "citation": "Wu C, Wang Z, Song X, et al. Joint analysis of three genome-wide association studies of esophageal squamous cell carcinoma in Chinese populations. Nat Genet (2014). doi:10.1038/ng.3064. PMID 25129146"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "array",
+        "scale": {
+          "op": "~",
+          "value": 11000
+        },
+        "unit": "people",
+        "stage": "analysis",
+        "scope": "Three Chinese oesophageal squamous cell carcinoma GWASs. Discovery analysis, 5,337 cases and 5,787 controls.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4212832/",
+        "ref": "pmid:25129146",
+        "summary_order": 1,
+        "n": 11124,
+        "relation": "="
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:25129146",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Case-control study",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [
+      {
+        "target": "biobanks/asia/gastric-cancer-sx-gwas",
+        "ref": "pmid:25129146",
+        "relation": "check_overlap"
+      }
+    ],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "pmid:25129146"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "食管鳞癌三组联合研究",
+      "area_zh": "中国 · 北京、河南与 NCI 研究",
+      "group_zh": "专病与临床队列",
+      "method_zh": "芯片",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 11,000 人",
+      "note_zh": "发现阶段 5,337 例病例、5,787 名对照。三组联合分析只建一条。随后的位点验证人群未计。NCI 组与胃癌 SX 组可能共用对照。",
+      "source_pmid": "25129146",
+      "evidence_location_zh": "论文方法",
+      "threshold_met": true,
+      "topic_zh": "胃癌与上消化道",
+      "cases": 5337,
+      "controls": 5787,
+      "province_codes": [
+        "BJ",
+        "HA"
+      ]
+    },
+    "overlap_check": [
+      "biobanks/asia/gastric-cancer-sx-gwas"
+    ]
+  }
+}

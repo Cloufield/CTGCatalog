@@ -1,0 +1,101 @@
+{
+  "NAME": "Westlake Precision Birth Cohort",
+  "SHORT NAME": "WeBirth",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "birth cohort",
+  "SAMPLE SIZE": "~900 array",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/39837327/",
+  "DESCRIPTION": "Pregnant women with gestational diabetes at Hangzhou Women's Hospital with genotyping and metabolomics.",
+  "PARTICIPANTS": "Pregnant women with gestational diabetes at Hangzhou Women's Hospital with genotyping and metabolomics.",
+  "MAIN_ANCESTRY": "EAS",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Cheng C, Xu F, Pan XF, et al. Genetic mapping of serum metabolome to chronic diseases among Han Chinese. Cell Genom (2025). doi:10.1016/j.xgen.2024.100743. PMID 39837327",
+  "TAGS": [
+    "Biobank / cohort",
+    "Birth cohort",
+    "Prospective cohort",
+    "Metabolomics",
+    "Genotyping array",
+    "GWAS"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "Genetic mapping of serum metabolome to chronic diseases among Han Chinese.",
+        "authors_short": "Cheng C, Xu F, Pan XF, et al",
+        "journal": "Cell Genom",
+        "pmid": "39837327",
+        "doi": "10.1016/j.xgen.2024.100743",
+        "pmcid": "PMC11872534",
+        "id": "pmid:39837327",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39837327/",
+        "year": 2025,
+        "citation": "Cheng C, Xu F, Pan XF, et al. Genetic mapping of serum metabolome to chronic diseases among Han Chinese. Cell Genom (2025). doi:10.1016/j.xgen.2024.100743. PMID 39837327"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "array",
+        "scale": {
+          "op": "~",
+          "value": 900
+        },
+        "unit": "people",
+        "stage": "analysis",
+        "scope": "Pregnant women with gestational diabetes at Hangzhou Women's Hospital with genotyping and metabolomics.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11872534/",
+        "ref": "pmid:39837327",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:39837327",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Birth cohort",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "pmid:39837327"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "西湖精准出生队列",
+      "area_zh": "浙江杭州",
+      "group_zh": "出生与母婴",
+      "name_status": "named",
+      "follow_up_zh": "前瞻性设计",
+      "scale_zh": "约 900 人",
+      "method_zh": "芯片",
+      "note_zh": "仅统计有分型和代谢组的孕妇，不加计子代。",
+      "evidence_location_zh": "论文正文或表格",
+      "source_pmid": "39837327",
+      "threshold_met": true,
+      "province_codes": [
+        "ZJ"
+      ]
+    }
+  }
+}

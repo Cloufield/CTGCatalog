@@ -1,0 +1,100 @@
+{
+  "NAME": "Taiwan Parkinson’s disease NeuroBooster study (PMID 42168222)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "case-control study",
+  "SAMPLE SIZE": "~4.4k array",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/42168222/",
+  "DESCRIPTION": "Taiwanese Parkinson’s disease study with NeuroBooster genotyping of 2,245 cases and 2,147 controls.",
+  "PARTICIPANTS": "Taiwanese Parkinson’s disease study with NeuroBooster genotyping of 2,245 cases and 2,147 controls.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Chu YT, Su YA, Lin CH, et al. Genome-wide association and population-tailored polygenic risk for Parkinson's disease in Taiwan. NPJ Parkinsons Dis (2026). doi:10.1038/s41531-026-01349-0. PMID 42168222",
+  "TAGS": [
+    "Biobank / cohort",
+    "Case-control study",
+    "Genotyping array",
+    "Study-defined sample",
+    "GWAS"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "pmid": "42168222",
+        "pmcid": "PMC13470500",
+        "title": "Genome-wide association and population-tailored polygenic risk for Parkinson's disease in Taiwan.",
+        "authors_short": "Chu YT, Su YA, Lin CH, et al",
+        "journal": "NPJ Parkinsons Dis",
+        "doi": "10.1038/s41531-026-01349-0",
+        "id": "pmid:42168222",
+        "year": 2026,
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42168222/",
+        "citation": "Chu YT, Su YA, Lin CH, et al. Genome-wide association and population-tailored polygenic risk for Parkinson's disease in Taiwan. NPJ Parkinsons Dis (2026). doi:10.1038/s41531-026-01349-0. PMID 42168222"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "array",
+        "unit": "people",
+        "stage": "analysis",
+        "n": 4392,
+        "relation": "=",
+        "scale": {
+          "op": "~",
+          "value": 4400
+        },
+        "scope": "Taiwanese Parkinson’s disease study with NeuroBooster genotyping of 2,245 cases and 2,147 controls.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13470500/",
+        "ref": "pmid:42168222",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:42168222",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Case-control study",
+      "geography": "single",
+      "country_code": "TW",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "pmid:42168222"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "台湾帕金森病芯片研究",
+      "area_zh": "台湾",
+      "group_zh": "专病与临床队列",
+      "method_zh": "芯片",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 4,400 人",
+      "note_zh": "芯片分型共 2,245 例和 2,147 名对照。台湾人体生物资料库仅提供填充参考。",
+      "evidence_location_zh": "论文摘要",
+      "threshold_met": true,
+      "source_pmid": "42168222",
+      "cases": 2245,
+      "controls": 2147
+    }
+  }
+}

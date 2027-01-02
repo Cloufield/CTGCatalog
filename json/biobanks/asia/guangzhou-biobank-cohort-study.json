@@ -1,0 +1,111 @@
+{
+  "NAME": "Guangzhou Biobank Cohort Study",
+  "SHORT NAME": "GBCS",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "population cohort",
+  "SAMPLE SIZE": "~3k participants before array QC",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/16844769/",
+  "DESCRIPTION": "Buffy-coat DNA samples entering the Illumina Asian Screening Array workflow in an ageing study, before QC.",
+  "PARTICIPANTS": "Buffy-coat DNA samples entering the Illumina Asian Screening Array workflow in an ageing study, before QC.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Jiang C, Thomas GN, Lam TH, et al. Cohort profile: The Guangzhou Biobank Cohort Study, a Guangzhou-Hong Kong-Birmingham collaboration. Int J Epidemiol (2006). doi:10.1093/ije/dyl131. PMID 16844769",
+  "TAGS": [
+    "Biobank / cohort",
+    "Population cohort",
+    "Longitudinal",
+    "Genotyping array"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "Cohort profile: The Guangzhou Biobank Cohort Study, a Guangzhou-Hong Kong-Birmingham collaboration.",
+        "authors_short": "Jiang C, Thomas GN, Lam TH, et al",
+        "journal": "Int J Epidemiol",
+        "pmid": "16844769",
+        "doi": "10.1093/ije/dyl131",
+        "id": "pmid:16844769",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/16844769/",
+        "year": 2006,
+        "citation": "Jiang C, Thomas GN, Lam TH, et al. Cohort profile: The Guangzhou Biobank Cohort Study, a Guangzhou-Hong Kong-Birmingham collaboration. Int J Epidemiol (2006). doi:10.1093/ije/dyl131. PMID 16844769"
+      },
+      {
+        "title": "Modifying Role of Sustainable Diets on the Association Between Particulate Matter and Biological Aging: The Guangzhou Biobank Cohort Study.",
+        "authors_short": "Li RQ, Peng SX, Zhang RH, et al",
+        "journal": "Aging Cell",
+        "pmid": "41757671",
+        "doi": "10.1111/acel.70422",
+        "pmcid": "PMC12947253",
+        "id": "pmid:41757671",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41757671/",
+        "year": 2026,
+        "citation": "Li RQ, Peng SX, Zhang RH, et al. Modifying Role of Sustainable Diets on the Association Between Particulate Matter and Biological Aging: The Guangzhou Biobank Cohort Study. Aging Cell (2026). doi:10.1111/acel.70422. PMID 41757671"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "array",
+        "scale": {
+          "op": "~",
+          "value": 3000
+        },
+        "unit": "people",
+        "stage": "assayed",
+        "scope": "Participants whose buffy-coat DNA was used for Illumina Asian Screening Array genotyping before QC.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12947253/",
+        "ref": "pmid:41757671",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:16844769",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Population cohort",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "pmid:41757671"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "广州生物库队列研究",
+      "area_zh": "广东广州",
+      "group_zh": "社区与人群",
+      "name_status": "named",
+      "follow_up_zh": "明确随访",
+      "scale_zh": "约 3,000 人",
+      "method_zh": "芯片",
+      "note_zh": "论文报告从约 3,000 名参与者提取 DNA 后进行芯片分型，按质控前人数计。",
+      "evidence_location_zh": "论文正文或表格",
+      "source_pmid": "41757671",
+      "threshold_met": true,
+      "province_codes": [
+        "GD"
+      ]
+    }
+  }
+}

@@ -4,13 +4,143 @@
   "SECTION": "Biobanks",
   "TOPIC": "ASIA",
   "CONTINENT": "ASIA",
-  "SAMPLE SIZE": "~270k",
+  "SAMPLE SIZE": "~300k array / ~15k WGS",
   "MANUAL_CITATION": "Nagai, A., Hirata, M., Kamatani, Y., Muto, K., Matsuda, K., Kiyohara, Y., ... & Kubo, M. (2017). Overview of the BioBank Japan Project: study design and profile. Journal of epidemiology, 27(Supplement_III), S2-S8.",
   "URL": "https://biobankjp.org/",
-  "DESCRIPTION": "In 2003, BioBank Japan (BBJ) started developing one of the world’s largest disease biobanks, creating a foundation for research aimed at achieving medical care tailored to the individual traits of each patient. From a total of 260,000 patients representing 440,000 cases of 51 primarily multifactorial (common) diseases, BBJ has collected DNA, serum, medical records (clinical information), etc. with their consent. No less than 5,800 items of screened information are available for research, including the patients’ survival information, with 95% of the patients tracked over an average of 10 years. In addition to large-scale genomic analyses, omics analyses including whole genome sequencing and metabolome/proteome analyses have been performed on the DNA, serum and other biological samples collected, producing significant research findings. The genomic information acquired through the analyses continues to be used as data. The biological samples and data are widely distributed and used by researchers.",
-  "_meta": {
-    "source_sheet": "Biobanks"
-  },
+  "DESCRIPTION": "Hospital-based Japanese biobank linking genetic, proteomic and metabolomic profiles to clinical records. Assay groups may overlap.",
   "MAIN_ANCESTRY": "EAS",
-  "PARTICIPANTS": "Japanese adults (hospital and population network)"
+  "PARTICIPANTS": "Japanese adults (hospital and population network)",
+  "DATA ACCESS": "https://biobankjp.org/en/researchers/2013",
+  "LAST_REVIEWED": "2027-01",
+  "STUDY TYPE": "health system biobank",
+  "CITATION": "Nagai A, Hirata M, Kamatani Y, et al. Overview of the BioBank Japan Project: Study design and profile. J Epidemiol (2017). doi:10.1016/j.je.2016.12.005. PMID 28189464",
+  "TAGS": [
+    "Biobank / cohort",
+    "Health system biobank",
+    "Genotyping array",
+    "WGS",
+    "Proteomics",
+    "Metabolomics"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "array",
+        "n": 269000,
+        "relation": "=",
+        "scope": "BBJ inventory, 2025-12-01",
+        "source": "https://biobankjp.org/en/researchers/2013",
+        "ref": "url:35c2fa4ae727a7d7",
+        "unit": "people",
+        "stage": "release",
+        "scale": {
+          "op": "~",
+          "value": 300000
+        },
+        "summary_order": 1
+      },
+      {
+        "metric": "WGS",
+        "n": 15646,
+        "relation": "=",
+        "scope": "BBJ inventory, 2025-12-01",
+        "source": "https://biobankjp.org/en/researchers/2013",
+        "ref": "url:35c2fa4ae727a7d7",
+        "unit": "people",
+        "stage": "release",
+        "scale": {
+          "op": "~",
+          "value": 15000
+        },
+        "summary_order": 2
+      },
+      {
+        "metric": "proteomics",
+        "n": 3050,
+        "relation": "=",
+        "scope": "BBJ inventory, 2025-12-01",
+        "source": "https://biobankjp.org/en/researchers/2013",
+        "ref": "url:35c2fa4ae727a7d7",
+        "unit": "people",
+        "stage": "release",
+        "scale": {
+          "op": "~",
+          "value": 3000
+        }
+      },
+      {
+        "metric": "metabolomics",
+        "n": 43830,
+        "relation": "=",
+        "scope": "BBJ inventory, 2025-12-01",
+        "source": "https://biobankjp.org/en/researchers/2013",
+        "ref": "url:35c2fa4ae727a7d7",
+        "unit": "people",
+        "stage": "release",
+        "scale": {
+          "op": "~",
+          "value": 40000
+        }
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "pmid:28189464",
+        "type": "article",
+        "title": "Overview of the BioBank Japan Project: Study design and profile.",
+        "citation": "Nagai A, Hirata M, Kamatani Y, et al. Overview of the BioBank Japan Project: Study design and profile. J Epidemiol (2017). doi:10.1016/j.je.2016.12.005. PMID 28189464",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28189464/",
+        "year": 2017,
+        "authors_short": "Nagai A, Hirata M, Kamatani Y, et al",
+        "pmid": "28189464",
+        "pmcid": "PMC5350590",
+        "journal": "J Epidemiol",
+        "volume": "27",
+        "issue": "3s",
+        "pages": "S2-S8",
+        "doi": "10.1016/j.je.2016.12.005"
+      },
+      {
+        "id": "url:35c2fa4ae727a7d7",
+        "type": "release",
+        "url": "https://biobankjp.org/en/researchers/2013",
+        "title": "BioBank Japan. Research data inventory, 1 December 2025",
+        "accessed": "2027-01-02",
+        "citation": "BioBank Japan. Research data inventory, 1 December 2025. https://biobankjp.org/en/researchers/2013 (accessed 2027-01-02)."
+      }
+    ],
+    "primary_reference": "pmid:28189464",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Health system biobank",
+      "geography": "single",
+      "country_code": "JP",
+      "access_links": [
+        "https://biobankjp.org/en/researchers/2013"
+      ]
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "url:35c2fa4ae727a7d7"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "quantified",
+        "refs": [
+          "url:35c2fa4ae727a7d7"
+        ]
+      }
+    },
+    "size_status": "reported"
+  }
 }

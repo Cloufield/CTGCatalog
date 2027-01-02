@@ -3,15 +3,145 @@
   "SECTION": "Biobanks",
   "TOPIC": "EUROPE",
   "CONTINENT": "EUROPE",
-  "SAMPLE SIZE": "~200k",
+  "SAMPLE SIZE": ">200k array / ~3k WGS",
   "MANUAL_CITATION": "Leitsalu, L., Haller, T., Esko, T., Tammesoo, M. L., Alavere, H., Snieder, H., ... & Metspalu, A. (2015). Cohort profile: Estonian biobank of the Estonian genome center, university of Tartu. International journal of epidemiology, 44(4), 1137-1147.",
   "URL": "https://genomics.ut.ee/en/content/estonian-biobank",
-  "DESCRIPTION": "The Estonian Biobank has established a population-based biobank of Estonia with a current cohort size of more than 200,000 individuals (genotyped with genome-wide arrays), reflecting the age, sex and geographical distribution of the adult Estonian population. Considering the fact that about 20% of Estonia's adult population has joined the programme, it is indeed a database that is very important for the development of medical science both domestically and internationally.",
+  "DESCRIPTION": "Population biobank at the University of Tartu with broadly available array data and smaller sequencing subsets.",
   "MAIN_ANCESTRY": "EUR",
   "PARTICIPANTS": "Estonian adults (national biobank)",
   "NOTE": "Cohort Profile Update (2026) on the Adverse Events Questionnaire of Medications and Vaccines (ADE-Q): Krebs K et al., Int J Epidemiol 2026, PMID 42875174.",
-  "LAST_REVIEWED": "2026-12",
+  "LAST_REVIEWED": "2027-01",
+  "SHORT NAME": "EstBB",
+  "STUDY TYPE": "population cohort",
+  "CITATION": "Leitsalu L, Haller T, Esko T, et al. Cohort Profile: Estonian Biobank of the Estonian Genome Center, University of Tartu. Int J Epidemiol (2015). doi:10.1093/ije/dyt268. PMID 24518929",
+  "TAGS": [
+    "Biobank / cohort",
+    "Population cohort",
+    "Genotyping array",
+    "WGS",
+    "WES"
+  ],
   "_meta": {
-    "source_sheet": "Biobanks"
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "array",
+        "n": 210000,
+        "relation": ">",
+        "scope": "University of Tartu inventory",
+        "source": "https://genomics.ut.ee/en/content/estonian-biobank",
+        "ref": "url:5ee4829379834c48",
+        "unit": "people",
+        "stage": "release",
+        "scale": {
+          "op": ">",
+          "value": 200000
+        },
+        "summary_order": 1
+      },
+      {
+        "metric": "WGS",
+        "n": 3000,
+        "relation": "=",
+        "scope": "University inventory subset",
+        "source": "https://genomics.ut.ee/en/content/estonian-biobank",
+        "ref": "url:5ee4829379834c48",
+        "unit": "people",
+        "stage": "release",
+        "scale": {
+          "op": "~",
+          "value": 3000
+        },
+        "summary_order": 2
+      },
+      {
+        "metric": "WES",
+        "n": 2500,
+        "relation": "=",
+        "scope": "University inventory subset",
+        "source": "https://genomics.ut.ee/en/content/estonian-biobank",
+        "ref": "url:5ee4829379834c48",
+        "unit": "people",
+        "stage": "release",
+        "scale": {
+          "op": "~",
+          "value": 3000
+        }
+      }
+    ],
+    "overlap_check": [
+      "biobanks/europe/genome-of-europe"
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "pmid:24518929",
+        "type": "article",
+        "title": "Cohort Profile: Estonian Biobank of the Estonian Genome Center, University of Tartu.",
+        "citation": "Leitsalu L, Haller T, Esko T, et al. Cohort Profile: Estonian Biobank of the Estonian Genome Center, University of Tartu. Int J Epidemiol (2015). doi:10.1093/ije/dyt268. PMID 24518929",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24518929/",
+        "year": 2015,
+        "authors_short": "Leitsalu L, Haller T, Esko T, et al",
+        "pmid": "24518929",
+        "journal": "Int J Epidemiol",
+        "volume": "44",
+        "issue": "4",
+        "pages": "1137-1147",
+        "doi": "10.1093/ije/dyt268"
+      },
+      {
+        "id": "url:5ee4829379834c48",
+        "type": "project",
+        "url": "https://genomics.ut.ee/en/content/estonian-biobank",
+        "title": "University of Tartu. Estonian Biobank data inventory",
+        "accessed": "2027-01-02",
+        "citation": "University of Tartu. Estonian Biobank data inventory. https://genomics.ut.ee/en/content/estonian-biobank (accessed 2027-01-02)."
+      },
+      {
+        "id": "url:77e605521878424e",
+        "type": "project",
+        "url": "https://genomeofeurope.eu/partners/",
+        "title": "Genome of Europe. Project partners",
+        "accessed": "2027-01-02",
+        "citation": "Genome of Europe. Project partners. https://genomeofeurope.eu/partners/ (accessed 2027-01-02)."
+      }
+    ],
+    "primary_reference": "pmid:24518929",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Population cohort",
+      "geography": "single",
+      "country_code": "EE",
+      "access_links": []
+    },
+    "relationships": [
+      {
+        "target": "biobanks/europe/genome-of-europe",
+        "relation": "check_overlap",
+        "ref": "url:77e605521878424e"
+      }
+    ],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "url:5ee4829379834c48"
+        ]
+      },
+      "WES": {
+        "status": "quantified",
+        "refs": [
+          "url:5ee4829379834c48"
+        ]
+      },
+      "WGS": {
+        "status": "quantified",
+        "refs": [
+          "url:5ee4829379834c48"
+        ]
+      }
+    },
+    "size_status": "reported"
   }
 }

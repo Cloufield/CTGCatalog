@@ -1,0 +1,99 @@
+{
+  "NAME": "Third Xiangya Hospital pharmacogenomics exome study (PMID 39672213)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "clinical series",
+  "SAMPLE SIZE": "~360 WES samples",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/39672213/",
+  "DESCRIPTION": "Exome samples from the Third Xiangya Hospital in Changsha used to study pharmacogenomic variation.",
+  "PARTICIPANTS": "Exome samples from the Third Xiangya Hospital in Changsha used to study pharmacogenomic variation.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Ye L, Meng X, Zhan Y, et al. Research on genetic variant characteristics in ADME genes based on whole-exome sequencing in the Han Chinese population. Eur J Pharm Sci (2025). doi:10.1016/j.ejps.2024.106987. PMID 39672213",
+  "TAGS": [
+    "Biobank / cohort",
+    "Clinical series",
+    "WES",
+    "Study-defined sample"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "pmid": "39672213",
+        "title": "Research on genetic variant characteristics in ADME genes based on whole-exome sequencing in the Han Chinese population.",
+        "authors_short": "Ye L, Meng X, Zhan Y, et al",
+        "journal": "Eur J Pharm Sci",
+        "doi": "10.1016/j.ejps.2024.106987",
+        "id": "pmid:39672213",
+        "year": 2025,
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39672213/",
+        "citation": "Ye L, Meng X, Zhan Y, et al. Research on genetic variant characteristics in ADME genes based on whole-exome sequencing in the Han Chinese population. Eur J Pharm Sci (2025). doi:10.1016/j.ejps.2024.106987. PMID 39672213"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "WES",
+        "unit": "samples",
+        "stage": "analysis",
+        "n": 357,
+        "relation": "=",
+        "scale": {
+          "op": "~",
+          "value": 360
+        },
+        "scope": "Exome samples from the Third Xiangya Hospital in Changsha used to study pharmacogenomic variation.",
+        "source": "https://doi.org/10.1016/j.ejps.2024.106987",
+        "ref": "pmid:39672213",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:39672213",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Clinical series",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "quantified",
+        "refs": [
+          "pmid:39672213"
+        ]
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "湘雅三医院药物代谢基因研究",
+      "area_zh": "湖南长沙",
+      "group_zh": "临床研究",
+      "method_zh": "WES",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 360 份样本",
+      "note_zh": "仅列湘雅三医院的 357 份 WES 样本。另分析的 5,000 份华表计划样本已单列。",
+      "evidence_location_zh": "论文摘要",
+      "threshold_met": true,
+      "source_pmid": "39672213",
+      "province_codes": [
+        "HN"
+      ]
+    }
+  }
+}

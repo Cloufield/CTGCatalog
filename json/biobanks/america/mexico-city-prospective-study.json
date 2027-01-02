@@ -3,14 +3,119 @@
   "SECTION": "Biobanks",
   "TOPIC": "AMERICA",
   "CONTINENT": "AMERICA",
-  "SAMPLE SIZE": "~150k",
+  "SAMPLE SIZE": ">150k recruited / ~140k in exome analysis / ~10k WGS in study",
   "MANUAL_CITATION": " Ziyatdinov, A., Torres, J., Alegre-Diaz, J., Backman, J., Mbatchou, J., Turner, M., ... & Tapia-Conyer, R. (2022). Genotyping, sequencing and analysis of 140,000 adults from the Mexico City Prospective Study. bioRxiv.",
   "URL": "https://www.ctsu.ox.ac.uk/research/prospective-blood-based-study-of-150-000-individuals-in-mexico",
-  "DESCRIPTION": " Between 1998 and 2004, CTSU, in collaboration with the Mexican Ministry of Health, established a study in Mexico City, in which over 150,000 middle-aged adults (including 100,000 women and 50,000 men) provided information about their lifestyle and disease history, had physical measurements recorded (including weight, waist and hip circumference, blood pressure) and had a blood sample taken.",
+  "DESCRIPTION": "Prospective cohort of adults from two districts in Mexico City. A genomic study reported genotyping and exome data, with whole genomes for a selected subset.",
   "MAIN_ANCESTRY": "AMR",
   "PARTICIPANTS": "Mexico City metropolitan adults",
-  "CITATION": "Ziyatdinov, A., Torres, J., Alegre-Diaz, J., Backman, J., Mbatchou, J., Turner, M., ... & Tapia-Conyer, R. (2022). Genotyping, sequencing and analysis of 140,000 adults from the Mexico City Prospective Study. bioRxiv.",
+  "CITATION": "Ziyatdinov A, Torres J, Alegre-Díaz J, et al. Genotyping, sequencing and analysis of 140,000 adults from Mexico City. Nature (2023). doi:10.1038/s41586-023-06595-3. PMID 37821707",
+  "SHORT NAME": "MCPS",
+  "LAST_REVIEWED": "2027-01",
+  "STUDY TYPE": "population cohort",
+  "TAGS": [
+    "Biobank / cohort",
+    "Population cohort",
+    "WGS",
+    "WES"
+  ],
   "_meta": {
-    "source_sheet": "Biobanks"
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "WGS",
+        "n": 9950,
+        "relation": "=",
+        "scope": "2023 sequencing subset",
+        "source": "https://www.nature.com/articles/s41586-023-06595-3",
+        "ref": "pmid:37821707",
+        "unit": "people",
+        "stage": "analysis",
+        "scale": {
+          "op": "~",
+          "value": 10000
+        },
+        "summary_order": 3
+      },
+      {
+        "metric": "WES",
+        "stage": "analysis",
+        "unit": "people",
+        "scale": {
+          "op": "~",
+          "value": 140000
+        },
+        "scope": "Genotyped and exome-sequenced group in published analysis",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/37821707/",
+        "ref": "pmid:37821707",
+        "summary_order": 2
+      },
+      {
+        "metric": "enrolled",
+        "stage": "enrolled",
+        "unit": "people",
+        "scale": {
+          "op": ">",
+          "value": 150000
+        },
+        "scope": "Mexico City prospective cohort recruitment",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/37821707/",
+        "ref": "pmid:37821707",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "pmid:37821707",
+        "type": "article",
+        "title": "Genotyping, sequencing and analysis of 140,000 adults from Mexico City.",
+        "citation": "Ziyatdinov A, Torres J, Alegre-Díaz J, et al. Genotyping, sequencing and analysis of 140,000 adults from Mexico City. Nature (2023). doi:10.1038/s41586-023-06595-3. PMID 37821707",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37821707/",
+        "year": 2023,
+        "authors_short": "Ziyatdinov A, Torres J, Alegre-Díaz J, et al",
+        "pmid": "37821707",
+        "pmcid": "PMC10600010",
+        "journal": "Nature",
+        "volume": "622",
+        "issue": "7984",
+        "pages": "784-793",
+        "doi": "10.1038/s41586-023-06595-3"
+      }
+    ],
+    "primary_reference": "pmid:37821707",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Population cohort",
+      "geography": "single",
+      "country_code": "MX",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "quantified",
+        "refs": [
+          "pmid:37821707"
+        ]
+      },
+      "WGS": {
+        "status": "quantified",
+        "refs": [
+          "pmid:37821707"
+        ]
+      }
+    },
+    "size_status": "reported",
+    "correction_links": {
+      "pmid:37821707": [
+        "https://pubmed.ncbi.nlm.nih.gov/38332034/"
+      ]
+    }
   }
 }

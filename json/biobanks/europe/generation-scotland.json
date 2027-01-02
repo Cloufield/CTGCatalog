@@ -3,13 +3,128 @@
   "SECTION": "Biobanks",
   "TOPIC": "EUROPE",
   "CONTINENT": "EUROPE",
-  "SAMPLE SIZE": "~24k",
-  "MANUAL_CITATION": " Smith, B. H., Campbell, A., Linksted, P., Fitzpatrick, B., Jackson, C., Kerr, S. M., ... & Morris, A. D. (2013). Cohort Profile: Generation Scotland: Scottish Family Health Study (GS: SFHS). The study, its participants and their potential for genetic research on health and illness. International journal of epidemiology, 42(3), 689-700.",
+  "SAMPLE SIZE": "~25k participants / ~20k array",
+  "MANUAL_CITATION": "Smith, B. H., Campbell, A., Linksted, P., Fitzpatrick, B., Jackson, C., Kerr, S. M., ... & Morris, A. D. (2013). Cohort Profile: Generation Scotland: Scottish Family Health Study (GS: SFHS). The study, its participants and their potential for genetic research on health and illness. International journal of epidemiology, 42(3), 689-700.\nGeneration Scotland: an update on Scotland's longitudinal family health study. PMID 38908846",
   "URL": "https://www.ed.ac.uk/generation-scotland",
-  "DESCRIPTION": " Generation Scotland is a research study looking at the health and well-being of volunteers and their families. Generation Scotland combines responses to questionnaires of health and well-being from birth through life. We combine this with NHS health records and innovative laboratory science to understand health trajectories. We work closely with researchers and our volunteers to create a rich evidence base for understanding health. Through this rigorous, ethical and safe approach to research, we seek to enable meaningful change in public health.   ",
-  "_meta": {
-    "source_sheet": "Biobanks"
-  },
+  "DESCRIPTION": "Scottish family study linking health records with genotyping and blood DNA methylation profiles.",
   "MAIN_ANCESTRY": "EUR",
-  "PARTICIPANTS": "Scottish adults and families"
+  "PARTICIPANTS": "Scottish adults and families",
+  "LAST_REVIEWED": "2027-01",
+  "STUDY TYPE": "family cohort",
+  "CITATION": "Milbourn H, McCartney D, Richmond A, et al. Generation Scotland: an update on Scotland's longitudinal family health study. BMJ Open (2024). doi:10.1136/bmjopen-2024-084719. PMID 38908846",
+  "TAGS": [
+    "Biobank / cohort",
+    "Family-based",
+    "Longitudinal",
+    "Genotyping array",
+    "Epigenomics"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "array",
+        "n": 20026,
+        "relation": "=",
+        "scope": "2024 cohort update",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/38908846/",
+        "ref": "pmid:38908846",
+        "unit": "people",
+        "stage": "analysis",
+        "scale": {
+          "op": "~",
+          "value": 20000
+        },
+        "summary_order": 2
+      },
+      {
+        "metric": "methylation",
+        "n": 18869,
+        "relation": "=",
+        "scope": "2024 blood DNA methylation",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/38908846/",
+        "ref": "pmid:38908846",
+        "unit": "people",
+        "stage": "analysis",
+        "scale": {
+          "op": "~",
+          "value": 20000
+        }
+      },
+      {
+        "metric": "enrolled",
+        "stage": "enrolled",
+        "unit": "people",
+        "scale": {
+          "op": "~",
+          "value": 25000
+        },
+        "scope": "Original family cohort in 2024 update",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/38908846/",
+        "ref": "pmid:38908846",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "pmid:38908846",
+        "type": "article",
+        "title": "Generation Scotland: an update on Scotland's longitudinal family health study.",
+        "citation": "Milbourn H, McCartney D, Richmond A, et al. Generation Scotland: an update on Scotland's longitudinal family health study. BMJ Open (2024). doi:10.1136/bmjopen-2024-084719. PMID 38908846",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38908846/",
+        "year": 2024,
+        "authors_short": "Milbourn H, McCartney D, Richmond A, et al",
+        "pmid": "38908846",
+        "pmcid": "PMC11340249",
+        "journal": "BMJ Open",
+        "volume": "14",
+        "issue": "6",
+        "pages": "e084719",
+        "doi": "10.1136/bmjopen-2024-084719"
+      },
+      {
+        "id": "pmid:22786799",
+        "type": "article",
+        "title": "Cohort Profile: Generation Scotland: Scottish Family Health Study (GS:SFHS). The study, its participants and their potential for genetic research on health and illness.",
+        "citation": "Smith BH, Campbell A, Linksted P, et al. Cohort Profile: Generation Scotland: Scottish Family Health Study (GS:SFHS). The study, its participants and their potential for genetic research on health and illness. Int J Epidemiol (2013). doi:10.1093/ije/dys084. PMID 22786799",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/22786799/",
+        "year": 2013,
+        "authors_short": "Smith BH, Campbell A, Linksted P, et al",
+        "pmid": "22786799",
+        "journal": "Int J Epidemiol",
+        "volume": "42",
+        "issue": "3",
+        "pages": "689-700",
+        "doi": "10.1093/ije/dys084"
+      }
+    ],
+    "primary_reference": "pmid:38908846",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Family-based",
+      "geography": "single",
+      "country_code": "GB",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "pmid:38908846"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported"
+  }
 }

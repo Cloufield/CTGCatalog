@@ -4,13 +4,81 @@
   "SECTION": "Biobanks",
   "TOPIC": "EUROPE",
   "CONTINENT": "EUROPE",
-  "SAMPLE SIZE": "~15k+",
+  "SAMPLE SIZE": "~20k enrolled",
   "DESCRIPTION": "Population-based cohort in Rotterdam (Erasmus MC) with longitudinal follow-up, imaging, and biosamples; among the most widely used European cohorts in cardiovascular and aging GWAS.",
   "MANUAL_CITATION": "Ikram, M. A., van der Heijden, R. J., Kors, J. A., Hofman, A., Franco, O. H., Uitterlinden, A. G., ... & Stricker, B. H. (2017). The Rotterdam Study: 2018 update on objectives, design and main results. European Journal of Epidemiology, 32(9), 807-850.",
   "URL": "https://www.erasmusmc.nl/en/research/epidemiology/rotterdam-study",
-  "_meta": {
-    "source_sheet": "Biobanks"
-  },
   "MAIN_ANCESTRY": "EUR",
-  "PARTICIPANTS": "Dutch adults (Rotterdam Study)"
+  "PARTICIPANTS": "Dutch adults (Rotterdam Study)",
+  "LAST_REVIEWED": "2027-01",
+  "STUDY TYPE": "population cohort",
+  "CITATION": "Ikram MA, Kieboom BCT, Brouwer WP, et al. The Rotterdam Study. Design update and major findings between 2020 and 2024. Eur J Epidemiol (2024). doi:10.1007/s10654-023-01094-1. PMID 38324224",
+  "TAGS": [
+    "Biobank / cohort",
+    "Population cohort",
+    "Longitudinal"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "enrolled",
+        "n": 17931,
+        "relation": "=",
+        "scope": "Cohort update covering 2020–2024",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/38324224/",
+        "ref": "pmid:38324224",
+        "unit": "people",
+        "stage": "enrolled",
+        "scale": {
+          "op": "~",
+          "value": 20000
+        },
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "pmid:38324224",
+        "type": "article",
+        "title": "The Rotterdam Study. Design update and major findings between 2020 and 2024.",
+        "citation": "Ikram MA, Kieboom BCT, Brouwer WP, et al. The Rotterdam Study. Design update and major findings between 2020 and 2024. Eur J Epidemiol (2024). doi:10.1007/s10654-023-01094-1. PMID 38324224",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38324224/",
+        "year": 2024,
+        "authors_short": "Ikram MA, Kieboom BCT, Brouwer WP, et al",
+        "pmid": "38324224",
+        "journal": "Eur J Epidemiol",
+        "volume": "39",
+        "issue": "2",
+        "pages": "183-206",
+        "doi": "10.1007/s10654-023-01094-1"
+      }
+    ],
+    "primary_reference": "pmid:38324224",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Population cohort",
+      "geography": "single",
+      "country_code": "NL",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported"
+  }
 }

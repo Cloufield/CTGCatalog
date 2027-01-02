@@ -1,0 +1,115 @@
+{
+  "NAME": "Guangzhou Nutrition and Health Study",
+  "SHORT NAME": "GNHS",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "population cohort",
+  "SAMPLE SIZE": "~900 array",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/37813622/",
+  "DESCRIPTION": "Community adults with Illumina ASA genotypes and serum metabolomics in the replication analysis.",
+  "PARTICIPANTS": "Community adults with Illumina ASA genotypes and serum metabolomics in the replication analysis.",
+  "MAIN_ANCESTRY": "EAS",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Ling CW, Zhong H, Zeng FF, et al. Cohort Profile: Guangzhou Nutrition and Health Study (GNHS): A Population-based Multi-omics Study. J Epidemiol (2024). doi:10.2188/jea.JE20230108. PMID 37813622",
+  "TAGS": [
+    "Biobank / cohort",
+    "Population cohort",
+    "Prospective cohort",
+    "Longitudinal",
+    "Metabolomics",
+    "Genotyping array",
+    "GWAS"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "Cohort Profile: Guangzhou Nutrition and Health Study (GNHS): A Population-based Multi-omics Study.",
+        "authors_short": "Ling CW, Zhong H, Zeng FF, et al",
+        "journal": "J Epidemiol",
+        "pmid": "37813622",
+        "doi": "10.2188/jea.JE20230108",
+        "pmcid": "PMC11078596",
+        "id": "pmid:37813622",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37813622/",
+        "year": 2024,
+        "citation": "Ling CW, Zhong H, Zeng FF, et al. Cohort Profile: Guangzhou Nutrition and Health Study (GNHS): A Population-based Multi-omics Study. J Epidemiol (2024). doi:10.2188/jea.JE20230108. PMID 37813622"
+      },
+      {
+        "title": "Genetic mapping of serum metabolome to chronic diseases among Han Chinese.",
+        "authors_short": "Cheng C, Xu F, Pan XF, et al",
+        "journal": "Cell Genom",
+        "pmid": "39837327",
+        "doi": "10.1016/j.xgen.2024.100743",
+        "pmcid": "PMC11872534",
+        "id": "pmid:39837327",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39837327/",
+        "year": 2025,
+        "citation": "Cheng C, Xu F, Pan XF, et al. Genetic mapping of serum metabolome to chronic diseases among Han Chinese. Cell Genom (2025). doi:10.1016/j.xgen.2024.100743. PMID 39837327"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "array",
+        "scale": {
+          "op": "~",
+          "value": 900
+        },
+        "unit": "people",
+        "stage": "analysis",
+        "scope": "Community adults with Illumina ASA genotypes and serum metabolomics in the replication analysis.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11872534/",
+        "ref": "pmid:39837327",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:37813622",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Population cohort",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "pmid:39837327"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "广州营养与健康研究",
+      "area_zh": "广东广州",
+      "group_zh": "社区与人群",
+      "name_status": "named",
+      "follow_up_zh": "明确随访",
+      "scale_zh": "约 900 人",
+      "method_zh": "芯片",
+      "note_zh": "约5千人参加基线调查，此处只计代谢组遗传研究中的验证子集。",
+      "evidence_location_zh": "论文正文或表格",
+      "source_pmid": "39837327",
+      "threshold_met": true,
+      "province_codes": [
+        "GD"
+      ]
+    }
+  }
+}

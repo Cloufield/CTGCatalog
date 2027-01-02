@@ -1,0 +1,102 @@
+{
+  "NAME": "Shandong nonobstructive azoospermia GWAS (PMID 22541561)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "case-control study",
+  "SAMPLE SIZE": "~2.7k genome-wide genotypes",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/22541561/",
+  "DESCRIPTION": "Shandong nonobstructive azoospermia GWAS. Discovery analysis, 802 cases and 1,863 controls.",
+  "PARTICIPANTS": "Shandong nonobstructive azoospermia GWAS. Discovery analysis, 802 cases and 1,863 controls.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Zhao H, Xu J, Zhang H, et al. A genome-wide association study reveals that variants within the HLA region are associated with risk for nonobstructive azoospermia. Am J Hum Genet (2012). doi:10.1016/j.ajhg.2012.04.001. PMID 22541561",
+  "TAGS": [
+    "Biobank / cohort",
+    "Case-control study",
+    "Genome-wide genotyping",
+    "GWAS",
+    "Study-defined sample"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "A genome-wide association study reveals that variants within the HLA region are associated with risk for nonobstructive azoospermia.",
+        "authors_short": "Zhao H, Xu J, Zhang H, et al",
+        "journal": "Am J Hum Genet",
+        "pmid": "22541561",
+        "doi": "10.1016/j.ajhg.2012.04.001",
+        "pmcid": "PMC3376492",
+        "id": "pmid:22541561",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/22541561/",
+        "year": 2012,
+        "citation": "Zhao H, Xu J, Zhang H, et al. A genome-wide association study reveals that variants within the HLA region are associated with risk for nonobstructive azoospermia. Am J Hum Genet (2012). doi:10.1016/j.ajhg.2012.04.001. PMID 22541561"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "genotype",
+        "scale": {
+          "op": "~",
+          "value": 2700
+        },
+        "unit": "people",
+        "stage": "analysis",
+        "scope": "Shandong nonobstructive azoospermia GWAS. Discovery analysis, 802 cases and 1,863 controls.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3376492/",
+        "ref": "pmid:22541561",
+        "summary_order": 1,
+        "n": 2665,
+        "relation": "="
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:22541561",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Case-control study",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "山东非梗阻性无精子症研究",
+      "area_zh": "山东病例及多地对照",
+      "group_zh": "专病与临床队列",
+      "method_zh": "全基因组分型",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 2,700 人",
+      "note_zh": "发现阶段 802 例病例、1,863 名对照。病例来自山东，只计全基因组阶段。",
+      "source_pmid": "22541561",
+      "evidence_location_zh": "论文方法",
+      "threshold_met": true,
+      "topic_zh": "生殖与母婴",
+      "cases": 802,
+      "controls": 1863,
+      "province_codes": [
+        "SD"
+      ]
+    }
+  }
+}

@@ -4,14 +4,127 @@
   "SECTION": "Biobanks",
   "TOPIC": "EUROPE",
   "CONTINENT": "EUROPE",
-  "SAMPLE SIZE": "~229k",
+  "SAMPLE SIZE": "~230k participants / ~90k array / ~2k WGS in panel",
   "STUDY TYPE": "population-based prospective Norwegian cohort",
   "MANUAL_CITATION": "Brumpton, B. M., Graham, S., Surakka, I., Skogholt, A. H., Løset, M., Fritsche, L. G., ... & Willer, C. J. (2022). The HUNT Study: a population-based cohort for genetic research. Cell Genomics, 2(10), 100193.",
   "URL": "https://www.ntnu.edu/hunt/hunt-biobank",
-  "DESCRIPTION": "HUNT Biobank is an established and modern research biobank with high-technology equipment for storage, analysis, sample handling and delivery of samples. Our samples satisfy high quality standards and are stored in accordance with the Data Inspectorates laws and regulations. HUNT Biobank engages in sample handling from The Nord-Trøndelag Health Study (HUNT), Cohort of Norway (CONOR), and can receive samples from other researchers and research projects for storage, analysis and processing of DNA. We do not store samples from private individuals.",
-  "_meta": {
-    "source_sheet": "Biobanks"
-  },
+  "DESCRIPTION": "Norwegian population study in Trøndelag. Array data span several survey waves and a smaller whole-genome panel supports imputation.",
   "MAIN_ANCESTRY": "EUR",
-  "PARTICIPANTS": "Norwegian adults (HUNT, Trøndelag)"
+  "PARTICIPANTS": "Norwegian adults (HUNT, Trøndelag)",
+  "DATA ACCESS": "https://www.ntnu.edu/hunt/biodata",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Brumpton BM, Graham S, Surakka I, et al. The HUNT study: A population-based cohort for genetic research. Cell Genom (2022). doi:10.1016/j.xgen.2022.100193. PMID 36777998",
+  "TAGS": [
+    "Biobank / cohort",
+    "Population cohort",
+    "Prospective cohort",
+    "Genotyping array",
+    "WGS"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "array",
+        "n": 88000,
+        "relation": "~",
+        "scope": "HUNT2–4",
+        "source": "https://www.ntnu.edu/hunt/biodata",
+        "ref": "url:c0a7d8a0e15303be",
+        "unit": "people",
+        "stage": "inventory",
+        "scale": {
+          "op": "~",
+          "value": 90000
+        },
+        "summary_order": 2
+      },
+      {
+        "metric": "WGS",
+        "n": 2200,
+        "relation": "=",
+        "scope": "Imputation reference subset",
+        "source": "https://www.ntnu.edu/hunt/biodata",
+        "ref": "url:c0a7d8a0e15303be",
+        "unit": "people",
+        "stage": "reference_panel",
+        "scale": {
+          "op": "~",
+          "value": 2000
+        },
+        "summary_order": 3
+      },
+      {
+        "metric": "enrolled",
+        "stage": "enrolled",
+        "unit": "people",
+        "scale": {
+          "op": "~",
+          "value": 230000
+        },
+        "scope": "HUNT cohort across four waves",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/36777998/",
+        "ref": "pmid:36777998",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "pmid:36777998",
+        "type": "article",
+        "title": "The HUNT study: A population-based cohort for genetic research.",
+        "citation": "Brumpton BM, Graham S, Surakka I, et al. The HUNT study: A population-based cohort for genetic research. Cell Genom (2022). doi:10.1016/j.xgen.2022.100193. PMID 36777998",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36777998/",
+        "year": 2022,
+        "authors_short": "Brumpton BM, Graham S, Surakka I, et al",
+        "pmid": "36777998",
+        "pmcid": "PMC9903730",
+        "journal": "Cell Genom",
+        "volume": "2",
+        "issue": "10",
+        "pages": "100193",
+        "doi": "10.1016/j.xgen.2022.100193"
+      },
+      {
+        "id": "url:c0a7d8a0e15303be",
+        "type": "project",
+        "url": "https://www.ntnu.edu/hunt/biodata",
+        "title": "NTNU. HUNT biological and genetic data",
+        "accessed": "2027-01-02",
+        "citation": "NTNU. HUNT biological and genetic data. https://www.ntnu.edu/hunt/biodata (accessed 2027-01-02)."
+      }
+    ],
+    "primary_reference": "pmid:36777998",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Population cohort",
+      "geography": "single",
+      "country_code": "NO",
+      "access_links": [
+        "https://www.ntnu.edu/hunt/biodata"
+      ]
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "url:c0a7d8a0e15303be"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "quantified",
+        "refs": [
+          "url:c0a7d8a0e15303be"
+        ]
+      }
+    },
+    "size_status": "reported"
+  }
 }

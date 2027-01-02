@@ -3,13 +3,124 @@
   "SECTION": "Biobanks",
   "TOPIC": "ASIA",
   "CONTINENT": "ASIA",
-  "SAMPLE SIZE": "~80K",
-  "MANUAL_CITATION": "Al Kuwari, H., Al Thani, A., Al Marri, A., Al Kaabi, A., Abderrahim, H., Afifi, N., ... & Elliott, P. (2015). The Qatar Biobank: background and methods. BMC public health, 15(1), 1-9.",
+  "SAMPLE SIZE": "~15k WGS in LDL-C study",
+  "MANUAL_CITATION": "Al Kuwari, H., Al Thani, A., Al Marri, A., Al Kaabi, A., Abderrahim, H., Afifi, N., ... & Elliott, P. (2015). The Qatar Biobank: background and methods. BMC public health, 15(1), 1-9.\nA multi-ancestry genome-wide association study and evaluation of polygenic scores of LDL-C levels. PMID 39909172",
   "URL": "https://www.qatarbiobank.org.qa/",
-  "DESCRIPTION": "Qatar Biobank is a national long-term health research initiative that recruits consenting adults in Qatar, collects biological samples and health data, and supports population and genomic research on diseases relevant to the region (often analyzed together with the Qatar Genome Program).",
-  "_meta": {
-    "source_sheet": "Biobanks"
-  },
+  "DESCRIPTION": "Qatar Biobank links biospecimens with health and lifestyle information. The LDL cholesterol study used a sequenced subset.",
   "MAIN_ANCESTRY": "Middle Eastern (Qatari Arab)",
-  "PARTICIPANTS": "Consenting adults in Qatar (national biobank)"
+  "PARTICIPANTS": "Consenting adults in Qatar (national biobank)",
+  "LAST_REVIEWED": "2027-01",
+  "STUDY TYPE": "population cohort",
+  "CITATION": "Al Thani A, Fthenou E, Paparrodopoulos S, et al. Qatar Biobank Cohort Study: Study Design and First Results. Am J Epidemiol (2019). doi:10.1093/aje/kwz084. PMID 30927351",
+  "TAGS": [
+    "Biobank / cohort",
+    "Population cohort",
+    "WGS"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "overlap_check": [
+      "biobanks/asia/qatar-genome-program"
+    ],
+    "counts": [
+      {
+        "metric": "WGS",
+        "n": 13701,
+        "relation": "=",
+        "scope": "LDL-C discovery and replication study",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/39909172/",
+        "ref": "pmid:39909172",
+        "unit": "people",
+        "stage": "analysis",
+        "scale": {
+          "op": "~",
+          "value": 15000
+        },
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "pmid:30927351",
+        "type": "article",
+        "title": "Qatar Biobank Cohort Study: Study Design and First Results.",
+        "citation": "Al Thani A, Fthenou E, Paparrodopoulos S, et al. Qatar Biobank Cohort Study: Study Design and First Results. Am J Epidemiol (2019). doi:10.1093/aje/kwz084. PMID 30927351",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30927351/",
+        "year": 2019,
+        "authors_short": "Al Thani A, Fthenou E, Paparrodopoulos S, et al",
+        "pmid": "30927351",
+        "journal": "Am J Epidemiol",
+        "volume": "188",
+        "issue": "8",
+        "pages": "1420-1433",
+        "doi": "10.1093/aje/kwz084"
+      },
+      {
+        "id": "pmid:39909172",
+        "type": "article",
+        "title": "A multi-ancestry genome-wide association study and evaluation of polygenic scores of LDL-C levels.",
+        "citation": "Ismail Umlai UK, Toor SM, Al-Sarraj YA, et al. A multi-ancestry genome-wide association study and evaluation of polygenic scores of LDL-C levels. J Lipid Res (2025). doi:10.1016/j.jlr.2025.100752. PMID 39909172",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39909172/",
+        "year": 2025,
+        "authors_short": "Ismail Umlai UK, Toor SM, Al-Sarraj YA, et al",
+        "pmid": "39909172",
+        "pmcid": "PMC11927683",
+        "journal": "J Lipid Res",
+        "volume": "66",
+        "issue": "3",
+        "pages": "100752",
+        "doi": "10.1016/j.jlr.2025.100752"
+      },
+      {
+        "id": "pmid:42972099",
+        "type": "article",
+        "title": "A catalog of transcriptome genetic regulation in a consanguineous Middle Eastern biobank.",
+        "citation": "Naeem H, Diboun I, Siddig Z, et al. A catalog of transcriptome genetic regulation in a consanguineous Middle Eastern biobank. Nat Genet (2026). doi:10.1038/s41588-026-02785-7. PMID 42972099",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42972099/",
+        "year": 2026,
+        "authors_short": "Naeem H, Diboun I, Siddig Z, et al",
+        "pmid": "42972099",
+        "pmcid": "PMC13754583",
+        "journal": "Nat Genet",
+        "volume": "58",
+        "issue": "11",
+        "pages": "2832-2844",
+        "doi": "10.1038/s41588-026-02785-7"
+      }
+    ],
+    "primary_reference": "pmid:30927351",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Population cohort",
+      "geography": "single",
+      "country_code": "QA",
+      "access_links": []
+    },
+    "relationships": [
+      {
+        "target": "biobanks/asia/qatar-genome-program",
+        "relation": "shared_subset",
+        "ref": "pmid:42972099"
+      }
+    ],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "quantified",
+        "refs": [
+          "pmid:39909172"
+        ]
+      }
+    },
+    "size_status": "reported"
+  }
 }

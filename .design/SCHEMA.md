@@ -142,6 +142,8 @@ Large programs are split by **page** (`SECTION` + `TOPIC` = one Markdown file) a
 
 ### Biobanks
 
+See [Biobank scales, tags and evidence](BIOBANKS.md) for the structured extension and validation command.
+
 | Field | Typical type | Notes |
 |-------|--------------|--------|
 | `CONTINENT` | string | `Catalog_statistics.md` biobank counts |

@@ -4,13 +4,95 @@
   "SECTION": "Biobanks",
   "TOPIC": "ASIA",
   "CONTINENT": "ASIA",
-  "SAMPLE SIZE": "~120K",
-  "MANUAL_CITATION": " Omae, Yosuke, Yu-ichi Goto, and Katsushi Tokunaga. \"National Center Biobank Network.\" Human Genome Variation 9.1 (2022): 1-6.",
+  "SAMPLE SIZE": ">200k participants / ~800k specimens",
+  "MANUAL_CITATION": "Omae, Yosuke, Yu-ichi Goto, and Katsushi Tokunaga. \"National Center Biobank Network.\" Human Genome Variation 9.1 (2022): 1-6.\nRecent achievements of the National Center Biobank Network (NCBN) bioresources through Japanese fiscal year 2025. PMID 42968993",
   "URL": "https://ncbiobank.org/en/home.php",
-  "DESCRIPTION": " Six National Centers in Japan conduct specialized medical research under the coordination of the National Center Biobank Network (NCBN) and develop therapeutics to improve and protect national health. They actively collaborate to establish a shared biobank and are developing a structure to facilitate industry-academia-government cooperation regarding bioresources through broad joint research. NCBN strives to promote the success of the National Centers and to create bright future for health and human life.",
-  "_meta": {
-    "source_sheet": "Biobanks"
-  },
+  "DESCRIPTION": "Japanese network of national centres pooling disease-related biospecimens. Participants can contribute multiple specimens.",
   "MAIN_ANCESTRY": "EAS",
-  "PARTICIPANTS": "Japanese patients (national hospital biobank network)"
+  "PARTICIPANTS": "Japanese patients (national hospital biobank network)",
+  "LAST_REVIEWED": "2027-01",
+  "STUDY TYPE": "biobank network or infrastructure",
+  "CITATION": "Omae Y, Tokunaga K. Recent achievements of the National Center Biobank Network (NCBN) bioresources through Japanese fiscal year 2025. Front Genet (2026). doi:10.3389/fgene.2026.1910504. PMID 42968993",
+  "TAGS": [
+    "Biobank / cohort",
+    "Biobank infrastructure"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "enrolled",
+        "n": 250000,
+        "relation": ">",
+        "scope": "March 2026, network-wide",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/42968993/",
+        "ref": "pmid:42968993",
+        "unit": "people",
+        "stage": "enrolled",
+        "scale": {
+          "op": ">",
+          "value": 200000
+        },
+        "summary_order": 1
+      },
+      {
+        "metric": "specimens",
+        "n": 800000,
+        "relation": "=",
+        "scope": "March 2026, biospecimens",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/42968993/",
+        "ref": "pmid:42968993",
+        "unit": "specimens",
+        "stage": "inventory",
+        "scale": {
+          "op": "~",
+          "value": 800000
+        },
+        "summary_order": 2
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "pmid:42968993",
+        "type": "article",
+        "title": "Recent achievements of the National Center Biobank Network (NCBN) bioresources through Japanese fiscal year 2025.",
+        "citation": "Omae Y, Tokunaga K. Recent achievements of the National Center Biobank Network (NCBN) bioresources through Japanese fiscal year 2025. Front Genet (2026). doi:10.3389/fgene.2026.1910504. PMID 42968993",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42968993/",
+        "year": 2026,
+        "authors_short": "Omae Y, Tokunaga K",
+        "pmid": "42968993",
+        "pmcid": "PMC13724202",
+        "journal": "Front Genet",
+        "volume": "17",
+        "pages": "1910504",
+        "doi": "10.3389/fgene.2026.1910504"
+      }
+    ],
+    "primary_reference": "pmid:42968993",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Biobank infrastructure",
+      "geography": "single",
+      "country_code": "JP",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported"
+  }
 }

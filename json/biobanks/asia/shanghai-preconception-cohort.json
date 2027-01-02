@@ -1,0 +1,113 @@
+{
+  "NAME": "Shanghai Preconception Cohort",
+  "SHORT NAME": "SPCC",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "birth cohort",
+  "SAMPLE SIZE": "~1k array",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/31767586/",
+  "DESCRIPTION": "Women sampled before pregnancy for a genome-wide study of folate-related biomarkers using Illumina arrays.",
+  "PARTICIPANTS": "Women sampled before pregnancy for a genome-wide study of folate-related biomarkers using Illumina arrays.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Wang D, Zhang Y, Jiang Y, et al. Shanghai Preconception Cohort (SPCC) for the association of periconceptional parental key nutritional factors with health outcomes of children with congenital heart disease: a cohort profile. BMJ Open (2019). doi:10.1136/bmjopen-2019-031076. PMID 31767586",
+  "TAGS": [
+    "Biobank / cohort",
+    "Birth cohort",
+    "Genotyping array",
+    "GWAS",
+    "Longitudinal",
+    "Prospective cohort"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "Genome-Wide Association Study Identifies Genetic Polymorphisms for Folate-Related Biomarkers in Chinese Preconception Women.",
+        "authors_short": "Yao Q, Chen X, Zhang Y, et al",
+        "journal": "J Nutr",
+        "pmid": "39374789",
+        "doi": "10.1016/j.tjnut.2024.10.006",
+        "id": "pmid:39374789",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39374789/",
+        "year": 2024,
+        "citation": "Yao Q, Chen X, Zhang Y, et al. Genome-Wide Association Study Identifies Genetic Polymorphisms for Folate-Related Biomarkers in Chinese Preconception Women. J Nutr (2024). doi:10.1016/j.tjnut.2024.10.006. PMID 39374789"
+      },
+      {
+        "title": "Shanghai Preconception Cohort (SPCC) for the association of periconceptional parental key nutritional factors with health outcomes of children with congenital heart disease: a cohort profile.",
+        "authors_short": "Wang D, Zhang Y, Jiang Y, et al",
+        "journal": "BMJ Open",
+        "pmid": "31767586",
+        "doi": "10.1136/bmjopen-2019-031076",
+        "pmcid": "PMC6887077",
+        "id": "pmid:31767586",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31767586/",
+        "year": 2019,
+        "citation": "Wang D, Zhang Y, Jiang Y, et al. Shanghai Preconception Cohort (SPCC) for the association of periconceptional parental key nutritional factors with health outcomes of children with congenital heart disease: a cohort profile. BMJ Open (2019). doi:10.1136/bmjopen-2019-031076. PMID 31767586"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "array",
+        "scale": {
+          "op": "~",
+          "value": 1000
+        },
+        "unit": "people",
+        "stage": "analysis",
+        "scope": "Women sampled before pregnancy for a genome-wide study of folate-related biomarkers using Illumina arrays.",
+        "source": "https://doi.org/10.1016/j.tjnut.2024.10.006",
+        "ref": "pmid:39374789",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:31767586",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Birth cohort",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "pmid:39374789"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "上海孕前队列",
+      "area_zh": "上海",
+      "group_zh": "出生与母婴",
+      "method_zh": "芯片",
+      "name_status": "named",
+      "follow_up_zh": "明确随访",
+      "scale_zh": "约 1,000 人",
+      "note_zh": "随机选取约 1,000 名备孕女性做芯片分型。随访信息来自项目介绍，未加计伴侣和子代。",
+      "source_pmid": "39374789",
+      "evidence_location_zh": "论文摘要",
+      "threshold_met": true,
+      "province_codes": [
+        "SH"
+      ]
+    }
+  }
+}

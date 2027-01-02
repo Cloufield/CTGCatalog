@@ -1,0 +1,100 @@
+{
+  "NAME": "Shenzhen Children’s Hospital epilepsy genome study (PMID 34145886)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "disease cohort",
+  "SAMPLE SIZE": "~320 WGS",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/34145886/",
+  "DESCRIPTION": "Children with epilepsy recruited by the neurology department of Shenzhen Children’s Hospital.",
+  "PARTICIPANTS": "Children with epilepsy recruited by the neurology department of Shenzhen Children’s Hospital.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Zou D, Wang L, Liao J, et al. Genome sequencing of 320 Chinese children with epilepsy: a clinical and molecular study. Brain (2021). doi:10.1093/brain/awab233. PMID 34145886",
+  "TAGS": [
+    "Biobank / cohort",
+    "Disease cohort",
+    "WGS",
+    "Study-defined sample"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "pmid": "34145886",
+        "pmcid": "PMC8719847",
+        "title": "Genome sequencing of 320 Chinese children with epilepsy: a clinical and molecular study.",
+        "authors_short": "Zou D, Wang L, Liao J, et al",
+        "journal": "Brain",
+        "doi": "10.1093/brain/awab233",
+        "id": "pmid:34145886",
+        "year": 2021,
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34145886/",
+        "citation": "Zou D, Wang L, Liao J, et al. Genome sequencing of 320 Chinese children with epilepsy: a clinical and molecular study. Brain (2021). doi:10.1093/brain/awab233. PMID 34145886"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "WGS",
+        "unit": "people",
+        "stage": "analysis",
+        "n": 320,
+        "relation": "=",
+        "scale": {
+          "op": "~",
+          "value": 320
+        },
+        "scope": "Children with epilepsy recruited by the neurology department of Shenzhen Children’s Hospital.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8719847/",
+        "ref": "pmid:34145886",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:34145886",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Disease cohort",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "quantified",
+        "refs": [
+          "pmid:34145886"
+        ]
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "深圳市儿童医院癫痫全基因组研究",
+      "area_zh": "广东深圳",
+      "group_zh": "专病与临床队列",
+      "method_zh": "WGS",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 320 人",
+      "note_zh": "深圳市儿童医院神经内科 320 名患儿接受全基因组测序。",
+      "evidence_location_zh": "论文方法",
+      "threshold_met": true,
+      "source_pmid": "34145886",
+      "province_codes": [
+        "GD"
+      ]
+    }
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "NAME": "Qingdao Twin Registry",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "family-based",
+  "SAMPLE SIZE": "~280 dizygotic twins in array study",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/41898785/",
+  "DESCRIPTION": "Dizygotic twins in the lung function and glucose study. Chip genotyping was described for 139 dizygotic pairs.",
+  "PARTICIPANTS": "Dizygotic twins in the lung function and glucose study. Chip genotyping was described for 139 dizygotic pairs.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Zhang X, Wang T, Xu C, et al. Exploratory Bivariate Genome-Wide Analysis in Northern Chinese Twins Suggests Potential Loci at 2q33.1 Harboring SPATS2L for Lung Function and Fasting Plasma Glucose. Genes (Basel) (2026). doi:10.3390/genes17030251. PMID 41898785",
+  "TAGS": [
+    "Biobank / cohort",
+    "Family-based",
+    "Twin study",
+    "Genotyping array"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "Exploratory Bivariate Genome-Wide Analysis in Northern Chinese Twins Suggests Potential Loci at 2q33.1 Harboring SPATS2L for Lung Function and Fasting Plasma Glucose.",
+        "authors_short": "Zhang X, Wang T, Xu C, et al",
+        "journal": "Genes (Basel)",
+        "pmid": "41898785",
+        "doi": "10.3390/genes17030251",
+        "pmcid": "PMC13025642",
+        "id": "pmid:41898785",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41898785/",
+        "year": 2026,
+        "citation": "Zhang X, Wang T, Xu C, et al. Exploratory Bivariate Genome-Wide Analysis in Northern Chinese Twins Suggests Potential Loci at 2q33.1 Harboring SPATS2L for Lung Function and Fasting Plasma Glucose. Genes (Basel) (2026). doi:10.3390/genes17030251. PMID 41898785"
+      },
+      {
+        "title": "The Chinese National Twin Registry: A Unique Data Source for Systems Epidemiology of Complex Disease.",
+        "authors_short": "Huang T, Gao W, Lv J, et al",
+        "journal": "Twin Res Hum Genet",
+        "pmid": "31708009",
+        "doi": "10.1017/thg.2019.85",
+        "id": "pmid:31708009",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31708009/",
+        "year": 2019,
+        "citation": "Huang T, Gao W, Lv J, et al. The Chinese National Twin Registry: A Unique Data Source for Systems Epidemiology of Complex Disease. Twin Res Hum Genet (2019). doi:10.1017/thg.2019.85. PMID 31708009"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "array",
+        "scale": {
+          "op": "~",
+          "value": 280
+        },
+        "unit": "people",
+        "stage": "assayed",
+        "scope": "Dizygotic twins in the lung function and glucose study. Chip genotyping was described for 139 dizygotic pairs.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13025642/",
+        "ref": "pmid:41898785",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:41898785",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Family-based",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [
+      {
+        "target": "biobanks/asia/chinese-national-twin-registry",
+        "relation": "check_overlap",
+        "ref": "pmid:31708009"
+      }
+    ],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "pmid:41898785"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "青岛双生子登记研究",
+      "area_zh": "山东青岛",
+      "group_zh": "家系与双生子",
+      "name_status": "named",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 280 人",
+      "method_zh": "芯片",
+      "note_zh": "按异卵双生子139对换算个体量级。未把同卵双生子一起计作实测，和全国登记系统的重叠待核。",
+      "evidence_location_zh": "论文正文或表格",
+      "source_pmid": "41898785",
+      "threshold_met": true,
+      "province_codes": [
+        "SD"
+      ]
+    },
+    "overlap_check": [
+      "biobanks/asia/chinese-national-twin-registry"
+    ]
+  }
+}

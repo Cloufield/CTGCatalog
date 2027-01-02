@@ -1,0 +1,101 @@
+{
+  "NAME": "Tibetan university student body composition GWAS (PMID 38807991)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "population cohort",
+  "SAMPLE SIZE": "~1k array",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/38807991/",
+  "DESCRIPTION": "Tibetan university student body composition GWAS. Genomic subset reported in the cited study.",
+  "PARTICIPANTS": "Tibetan university student body composition GWAS. Genomic subset reported in the cited study.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Li X, Xu S, Li X, et al. Novel insight into the genetic signatures of altitude adaptation related body composition in Tibetans. Front Public Health (2024). doi:10.3389/fpubh.2024.1355659. PMID 38807991",
+  "TAGS": [
+    "Biobank / cohort",
+    "Population cohort",
+    "Genotyping array",
+    "GWAS",
+    "Study-defined sample"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "Novel insight into the genetic signatures of altitude adaptation related body composition in Tibetans.",
+        "authors_short": "Li X, Xu S, Li X, et al",
+        "journal": "Front Public Health",
+        "pmid": "38807991",
+        "doi": "10.3389/fpubh.2024.1355659",
+        "pmcid": "PMC11130355",
+        "id": "pmid:38807991",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38807991/",
+        "year": 2024,
+        "citation": "Li X, Xu S, Li X, et al. Novel insight into the genetic signatures of altitude adaptation related body composition in Tibetans. Front Public Health (2024). doi:10.3389/fpubh.2024.1355659. PMID 38807991"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "array",
+        "scale": {
+          "op": "~",
+          "value": 1000
+        },
+        "unit": "people",
+        "stage": "analysis",
+        "scope": "Tibetan university student body composition GWAS. Genomic subset reported in the cited study.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11130355/",
+        "ref": "pmid:38807991",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:38807991",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Population cohort",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "pmid:38807991"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "西藏民族大学藏族新生体成分研究",
+      "area_zh": "西藏不同海拔来源 · 西藏民族大学招募",
+      "group_zh": "社区与人群",
+      "method_zh": "芯片",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 1,000 人",
+      "note_zh": "996 名藏族大学生接受 PMDA 芯片分型。原籍海拔与体成分为主要表型，不能据学校名称推断在西藏采样。",
+      "source_pmid": "38807991",
+      "evidence_location_zh": "论文方法",
+      "threshold_met": true,
+      "topic_zh": "高原与运动",
+      "vo2max_confirmed": false,
+      "province_codes": [
+        "XZ"
+      ]
+    }
+  }
+}

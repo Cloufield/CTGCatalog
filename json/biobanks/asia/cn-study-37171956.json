@@ -1,0 +1,108 @@
+{
+  "NAME": "High myopia exome case-control study (PMID 37171956)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "case-control study",
+  "SAMPLE SIZE": "~19k WES",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/37171956/",
+  "DESCRIPTION": "Han Chinese high myopia study with 9,613 cases and 9,606 controls, excluding the UK Biobank comparison.",
+  "PARTICIPANTS": "Han Chinese high myopia study with 9,613 cases and 9,606 controls, excluding the UK Biobank comparison.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Su J, Yuan J, Xu L, et al. Sequencing of 19,219 exomes identifies a low-frequency variant in FKBP5 promoter predisposing to high myopia in a Han Chinese population. Cell Rep (2023). doi:10.1016/j.celrep.2023.112510. PMID 37171956",
+  "TAGS": [
+    "Biobank / cohort",
+    "Case-control study",
+    "WES",
+    "Study-defined sample"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "pmid": "37171956",
+        "title": "Sequencing of 19,219 exomes identifies a low-frequency variant in FKBP5 promoter predisposing to high myopia in a Han Chinese population.",
+        "authors_short": "Su J, Yuan J, Xu L, et al",
+        "journal": "Cell Rep",
+        "doi": "10.1016/j.celrep.2023.112510",
+        "id": "pmid:37171956",
+        "year": 2023,
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37171956/",
+        "citation": "Su J, Yuan J, Xu L, et al. Sequencing of 19,219 exomes identifies a low-frequency variant in FKBP5 promoter predisposing to high myopia in a Han Chinese population. Cell Rep (2023). doi:10.1016/j.celrep.2023.112510. PMID 37171956"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "WES",
+        "unit": "people",
+        "stage": "analysis",
+        "n": 19219,
+        "relation": "=",
+        "scale": {
+          "op": "~",
+          "value": 19000
+        },
+        "scope": "Han Chinese high myopia study with 9,613 cases and 9,606 controls, excluding the UK Biobank comparison.",
+        "source": "https://doi.org/10.1016/j.celrep.2023.112510",
+        "ref": "pmid:37171956",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:37171956",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Case-control study",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [
+      {
+        "target": "biobanks/asia/magic-myopia-cohort",
+        "ref": "pmid:37171956",
+        "relation": "check_overlap"
+      }
+    ],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "quantified",
+        "refs": [
+          "pmid:37171956"
+        ]
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "高度近视病例对照外显子研究",
+      "area_zh": "汉族人群",
+      "group_zh": "专病与临床队列",
+      "method_zh": "WES",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 19,000 人",
+      "note_zh": "9,613 名高度近视患者与 9,606 名对照。未计英国样本，与 MAGIC 的病例可能重叠。",
+      "evidence_location_zh": "论文摘要",
+      "threshold_met": true,
+      "source_pmid": "37171956",
+      "cases": 9613,
+      "controls": 9606,
+      "site_status": "Chinese population, recruitment site not confirmed"
+    },
+    "overlap_check": [
+      "biobanks/asia/magic-myopia-cohort"
+    ]
+  }
+}

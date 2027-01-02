@@ -1,0 +1,101 @@
+{
+  "NAME": "Mainland Han Chinese type 2 diabetes GWAS (PMID 21799836)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "case-control study",
+  "SAMPLE SIZE": "~1.6k array",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/21799836/",
+  "DESCRIPTION": "Mainland Han Chinese type 2 diabetes GWAS. Discovery analysis, 793 cases and 806 controls.",
+  "PARTICIPANTS": "Mainland Han Chinese type 2 diabetes GWAS. Discovery analysis, 793 cases and 806 controls.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Cui B, Zhu X, Xu M, et al. A genome-wide association study confirms previously reported loci for type 2 diabetes in Han Chinese. PLoS One (2011). doi:10.1371/journal.pone.0022353. PMID 21799836",
+  "TAGS": [
+    "Biobank / cohort",
+    "Case-control study",
+    "Genotyping array",
+    "GWAS",
+    "Study-defined sample"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "A genome-wide association study confirms previously reported loci for type 2 diabetes in Han Chinese.",
+        "authors_short": "Cui B, Zhu X, Xu M, et al",
+        "journal": "PLoS One",
+        "pmid": "21799836",
+        "doi": "10.1371/journal.pone.0022353",
+        "pmcid": "PMC3142153",
+        "id": "pmid:21799836",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/21799836/",
+        "year": 2011,
+        "citation": "Cui B, Zhu X, Xu M, et al. A genome-wide association study confirms previously reported loci for type 2 diabetes in Han Chinese. PLoS One (2011). doi:10.1371/journal.pone.0022353. PMID 21799836"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "array",
+        "scale": {
+          "op": "~",
+          "value": 1600
+        },
+        "unit": "people",
+        "stage": "analysis",
+        "scope": "Mainland Han Chinese type 2 diabetes GWAS. Discovery analysis, 793 cases and 806 controls.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3142153/",
+        "ref": "pmid:21799836",
+        "summary_order": 1,
+        "n": 1599,
+        "relation": "="
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:21799836",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Case-control study",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "pmid:21799836"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "大陆汉族二型糖尿病研究",
+      "area_zh": "中国大陆",
+      "group_zh": "专病与临床队列",
+      "method_zh": "芯片",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 1,600 人",
+      "note_zh": "发现阶段 793 例病例、806 名对照。Illumina 两种芯片。",
+      "source_pmid": "21799836",
+      "evidence_location_zh": "论文摘要",
+      "threshold_met": true,
+      "topic_zh": "心血管与代谢",
+      "cases": 793,
+      "controls": 806
+    }
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "NAME": "Adolescent idiopathic scoliosis GWAS in Chinese girls (PMID 26394188)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "case-control study",
+  "SAMPLE SIZE": "~2.5k genome-wide genotypes",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/26394188/",
+  "DESCRIPTION": "Adolescent idiopathic scoliosis GWAS in Chinese girls. Discovery analysis, 960 cases and 1,499 controls.",
+  "PARTICIPANTS": "Adolescent idiopathic scoliosis GWAS in Chinese girls. Discovery analysis, 960 cases and 1,499 controls.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Zhu Z, Tang NL, Xu L, et al. Genome-wide association study identifies new susceptibility loci for adolescent idiopathic scoliosis in Chinese girls. Nat Commun (2015). doi:10.1038/ncomms9355. PMID 26394188",
+  "TAGS": [
+    "Biobank / cohort",
+    "Case-control study",
+    "Genome-wide genotyping",
+    "GWAS",
+    "Study-defined sample"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "Genome-wide association study identifies new susceptibility loci for adolescent idiopathic scoliosis in Chinese girls.",
+        "authors_short": "Zhu Z, Tang NL, Xu L, et al",
+        "journal": "Nat Commun",
+        "pmid": "26394188",
+        "doi": "10.1038/ncomms9355",
+        "pmcid": "PMC4595747",
+        "id": "pmid:26394188",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26394188/",
+        "year": 2015,
+        "citation": "Zhu Z, Tang NL, Xu L, et al. Genome-wide association study identifies new susceptibility loci for adolescent idiopathic scoliosis in Chinese girls. Nat Commun (2015). doi:10.1038/ncomms9355. PMID 26394188"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "genotype",
+        "scale": {
+          "op": "~",
+          "value": 2500
+        },
+        "unit": "people",
+        "stage": "analysis",
+        "scope": "Adolescent idiopathic scoliosis GWAS in Chinese girls. Discovery analysis, 960 cases and 1,499 controls.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4595747/",
+        "ref": "pmid:26394188",
+        "summary_order": 1,
+        "n": 2459,
+        "relation": "="
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:26394188",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Case-control study",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "女生特发性脊柱侧弯研究",
+      "area_zh": "中国汉族女生",
+      "group_zh": "专病与临床队列",
+      "method_zh": "全基因组分型",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 2,500 人",
+      "note_zh": "发现阶段 960 例病例、1,499 名对照。仅计质控后进入发现分析的受试者。",
+      "source_pmid": "26394188",
+      "evidence_location_zh": "论文方法",
+      "threshold_met": true,
+      "topic_zh": "其他专病",
+      "cases": 960,
+      "controls": 1499
+    }
+  }
+}

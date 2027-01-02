@@ -3,14 +3,120 @@
   "SECTION": "Biobanks",
   "TOPIC": "EUROPE",
   "CONTINENT": "EUROPE",
-  "SAMPLE SIZE": "~500k",
-  "MANUAL_CITATION": "Kurki, M. I., Karjalainen, J., Palta, P., Sipilä, T. P., Kristiansson, K., Donner, K., ... & Nelis, M. (2022). FinnGen: Unique genetic insights from combining isolated population and national health register data. medRxiv.",
+  "SAMPLE SIZE": "~500k in R13 core GWAS",
+  "MANUAL_CITATION": "FinnGen provides genetic insights from a well-phenotyped isolated population. PMID 36653562",
   "URL": "https://www.finngen.fi/en",
-  "DESCRIPTION": " FinnGen study launched in Finland in the autumn of 2017 is a unique study that combines genome information with digital health care data. The FinnGen study is an unprecedented global research project representing one of the largest studies of this type. Project aims to improve human health through genetic research, and ultimately identify new therapeutic targets and diagnostics for treating numerous diseases. The collaborative nature of the project is exceptional compare to many ongoing studies, and all the partners are working closely together to ensure appropriate transparency, data security and ownership.",
+  "DESCRIPTION": "FinnGen combines genotypes from Finnish biobanks with national registries. The core GWAS is a subset of the full release.",
   "MAIN_ANCESTRY": "EUR",
   "PARTICIPANTS": "Finnish adults (national FinnGen)",
-  "CITATION": "Kurki, M. I., Karjalainen, J., Palta, P., Sipilä, T. P., Kristiansson, K., Donner, K., ... & Nelis, M. (2022). FinnGen: Unique genetic insights from combining isolated population and national health register data. medRxiv.",
+  "CITATION": "Kurki MI, Karjalainen J, Palta P, et al. FinnGen provides genetic insights from a well-phenotyped isolated population. Nature (2023). doi:10.1038/s41586-022-05473-8. PMID 36653562",
+  "DATA ACCESS": "https://www.finngen.fi/en/access_results",
+  "LAST_REVIEWED": "2027-01",
+  "STUDY TYPE": "registry-linked biobank collaboration",
+  "TAGS": [
+    "Biobank / cohort",
+    "Registry-linked biobank",
+    "GWAS"
+  ],
   "_meta": {
-    "source_sheet": "Biobanks"
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "release",
+        "n": 519972,
+        "relation": "=",
+        "scope": "R13 total sample size",
+        "source": "https://docs.finngen.fi/finngen-data-specifics/finngen-data-freezes-and-releases",
+        "ref": "url:231f64b0d2dcaaeb",
+        "unit": "samples",
+        "stage": "release",
+        "scale": {
+          "op": "~",
+          "value": 500000
+        }
+      },
+      {
+        "metric": "GWAS",
+        "n": 500186,
+        "relation": "=",
+        "scope": "R13 core GWAS",
+        "source": "https://www.finngen.fi/en/access_results",
+        "ref": "url:485b1b084446955d",
+        "unit": "samples",
+        "stage": "analysis",
+        "scale": {
+          "op": "~",
+          "value": 500000
+        },
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "pmid:36653562",
+        "type": "article",
+        "title": "FinnGen provides genetic insights from a well-phenotyped isolated population.",
+        "citation": "Kurki MI, Karjalainen J, Palta P, et al. FinnGen provides genetic insights from a well-phenotyped isolated population. Nature (2023). doi:10.1038/s41586-022-05473-8. PMID 36653562",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36653562/",
+        "year": 2023,
+        "authors_short": "Kurki MI, Karjalainen J, Palta P, et al",
+        "pmid": "36653562",
+        "pmcid": "PMC9849126",
+        "journal": "Nature",
+        "volume": "613",
+        "issue": "7944",
+        "pages": "508-518",
+        "doi": "10.1038/s41586-022-05473-8"
+      },
+      {
+        "id": "url:231f64b0d2dcaaeb",
+        "type": "release",
+        "url": "https://docs.finngen.fi/finngen-data-specifics/finngen-data-freezes-and-releases",
+        "title": "FinnGen. Data freezes and releases, R13",
+        "accessed": "2027-01-02",
+        "citation": "FinnGen. Data freezes and releases, R13. https://docs.finngen.fi/finngen-data-specifics/finngen-data-freezes-and-releases (accessed 2027-01-02)."
+      },
+      {
+        "id": "url:485b1b084446955d",
+        "type": "release",
+        "url": "https://www.finngen.fi/en/access_results",
+        "title": "FinnGen. Access results, R13 core GWAS",
+        "accessed": "2027-01-02",
+        "citation": "FinnGen. Access results, R13 core GWAS. https://www.finngen.fi/en/access_results (accessed 2027-01-02)."
+      }
+    ],
+    "primary_reference": "pmid:36653562",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Registry-linked biobank",
+      "geography": "single",
+      "country_code": "FI",
+      "access_links": [
+        "https://www.finngen.fi/en/access_results"
+      ]
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "correction_links": {
+      "pmid:36653562": [
+        "https://pubmed.ncbi.nlm.nih.gov/36829046/"
+      ]
+    }
   }
 }

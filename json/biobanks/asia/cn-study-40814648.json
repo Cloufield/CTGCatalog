@@ -1,0 +1,95 @@
+{
+  "NAME": "Chinese multicentre paediatric nephrolithiasis study (PMID 40814648)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "clinical series",
+  "SAMPLE SIZE": "~460 WES",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/40814648/",
+  "DESCRIPTION": "Consecutive paediatric nephrolithiasis patients with whole-exome sequencing in a multicentre series.",
+  "PARTICIPANTS": "Consecutive paediatric nephrolithiasis patients with whole-exome sequencing in a multicentre series.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Wang X, Zhao Y, Zhao Y, et al. Whole Exome Sequencing in Chinese Pediatric Patients With Nephrolithiasis. Kidney Int Rep (2025). doi:10.1016/j.ekir.2025.04.056. PMID 40814648",
+  "TAGS": [
+    "Biobank / cohort",
+    "Clinical series",
+    "WES",
+    "Study-defined sample"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "Whole Exome Sequencing in Chinese Pediatric Patients With Nephrolithiasis.",
+        "authors_short": "Wang X, Zhao Y, Zhao Y, et al",
+        "journal": "Kidney Int Rep",
+        "pmid": "40814648",
+        "doi": "10.1016/j.ekir.2025.04.056",
+        "pmcid": "PMC12347844",
+        "id": "pmid:40814648",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40814648/",
+        "year": 2025,
+        "citation": "Wang X, Zhao Y, Zhao Y, et al. Whole Exome Sequencing in Chinese Pediatric Patients With Nephrolithiasis. Kidney Int Rep (2025). doi:10.1016/j.ekir.2025.04.056. PMID 40814648"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "WES",
+        "scale": {
+          "op": "~",
+          "value": 460
+        },
+        "unit": "people",
+        "stage": "analysis",
+        "scope": "Consecutive paediatric nephrolithiasis patients with whole-exome sequencing in a multicentre series.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12347844/",
+        "ref": "pmid:40814648",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:40814648",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Clinical series",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "quantified",
+        "refs": [
+          "pmid:40814648"
+        ]
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "儿童肾结石多中心研究",
+      "area_zh": "中国多中心",
+      "group_zh": "临床研究",
+      "method_zh": "WES",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 460 人",
+      "note_zh": "约 460 名患儿完成 WES。多中心合计，不按作者单位拆分。",
+      "source_pmid": "40814648",
+      "evidence_location_zh": "论文方法",
+      "threshold_met": true
+    }
+  }
+}

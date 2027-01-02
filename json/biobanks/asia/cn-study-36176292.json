@@ -1,0 +1,105 @@
+{
+  "NAME": "Student spatial working memory study in Xi’an and Luxian (PMID 36176292)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "population cohort",
+  "SAMPLE SIZE": "~450 array",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/36176292/",
+  "DESCRIPTION": "Students with complete genome-wide genotypes, phenotypes and covariates in a spatial working memory GWAS.",
+  "PARTICIPANTS": "Students with complete genome-wide genotypes, phenotypes and covariates in a spatial working memory GWAS.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Zhang L, Zhu Z, Yang Q, et al. A genome-wide association study identified one variant associated with static spatial working memory in Chinese population. Front Genet (2022). doi:10.3389/fgene.2022.915275. PMID 36176292",
+  "TAGS": [
+    "Biobank / cohort",
+    "Population cohort",
+    "Genotyping array",
+    "GWAS",
+    "Study-defined sample"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "A genome-wide association study identified one variant associated with static spatial working memory in Chinese population.",
+        "authors_short": "Zhang L, Zhu Z, Yang Q, et al",
+        "journal": "Front Genet",
+        "pmid": "36176292",
+        "doi": "10.3389/fgene.2022.915275",
+        "pmcid": "PMC9514234",
+        "id": "pmid:36176292",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36176292/",
+        "year": 2022,
+        "citation": "Zhang L, Zhu Z, Yang Q, et al. A genome-wide association study identified one variant associated with static spatial working memory in Chinese population. Front Genet (2022). doi:10.3389/fgene.2022.915275. PMID 36176292"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "array",
+        "scale": {
+          "op": "~",
+          "value": 450
+        },
+        "unit": "people",
+        "stage": "analysis",
+        "scope": "Students with complete genome-wide genotypes, phenotypes and covariates in a spatial working memory GWAS.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9514234/",
+        "ref": "pmid:36176292",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:36176292",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Population cohort",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "pmid:36176292"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "西安与四川学生空间工作记忆研究",
+      "area_zh": "西安、四川泸县",
+      "group_zh": "社区与人群",
+      "method_zh": "芯片",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 450 人（多地合计）",
+      "note_zh": "陕西师大、西安交大、西安一中与四川泸县二中招募。520 人接受芯片分型，451 人有完整分析数据。未见分校人数。",
+      "source_pmid": "36176292",
+      "evidence_location_zh": "论文方法",
+      "threshold_met": true,
+      "xian_scope": "pooled",
+      "xian_minimum_confirmed": null,
+      "northwest_involved": true,
+      "assayed_people": 520,
+      "complete_data_people": 451,
+      "province_codes": [
+        "SC",
+        "SN"
+      ]
+    }
+  }
+}

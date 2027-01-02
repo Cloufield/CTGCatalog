@@ -1,0 +1,111 @@
+{
+  "NAME": "Wenzhou keratoconus genome study (PMID 39762938)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "case-control study",
+  "SAMPLE SIZE": "~1.6k WGS",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/39762938/",
+  "DESCRIPTION": "Keratoconus cases and controls at the Eye Hospital of Wenzhou Medical University.",
+  "PARTICIPANTS": "Keratoconus cases and controls at the Eye Hospital of Wenzhou Medical University.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Yao Y, Li X, Wu L, et al. Whole-genome sequencing identifies novel loci for keratoconus and facilitates risk stratification in a Han Chinese population. Eye Vis (Lond) (2025). doi:10.1186/s40662-024-00421-1. PMID 39762938",
+  "TAGS": [
+    "Biobank / cohort",
+    "Case-control study",
+    "WGS",
+    "Study-defined sample"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "pmid": "39762938",
+        "pmcid": "PMC11706019",
+        "title": "Whole-genome sequencing identifies novel loci for keratoconus and facilitates risk stratification in a Han Chinese population.",
+        "authors_short": "Yao Y, Li X, Wu L, et al",
+        "journal": "Eye Vis (Lond)",
+        "doi": "10.1186/s40662-024-00421-1",
+        "id": "pmid:39762938",
+        "year": 2025,
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39762938/",
+        "citation": "Yao Y, Li X, Wu L, et al. Whole-genome sequencing identifies novel loci for keratoconus and facilitates risk stratification in a Han Chinese population. Eye Vis (Lond) (2025). doi:10.1186/s40662-024-00421-1. PMID 39762938"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "WGS",
+        "unit": "people",
+        "stage": "analysis",
+        "n": 1609,
+        "relation": "=",
+        "scale": {
+          "op": "~",
+          "value": 1600
+        },
+        "scope": "Keratoconus cases and controls at the Eye Hospital of Wenzhou Medical University.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11706019/",
+        "ref": "pmid:39762938",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:39762938",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Case-control study",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [
+      {
+        "target": "biobanks/asia/cn-study-39326774",
+        "ref": "pmid:39762938",
+        "relation": "check_overlap"
+      }
+    ],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "quantified",
+        "refs": [
+          "pmid:39762938"
+        ]
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "温州圆锥角膜全基因组研究",
+      "area_zh": "浙江温州",
+      "group_zh": "专病与临床队列",
+      "method_zh": "WGS",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 1,600 人",
+      "note_zh": "温州医科大学附属眼视光医院 830 名患者与 779 名对照接受 WGS。",
+      "evidence_location_zh": "论文方法",
+      "threshold_met": true,
+      "source_pmid": "39762938",
+      "province_codes": [
+        "ZJ"
+      ],
+      "cases": 830,
+      "controls": 779
+    },
+    "overlap_check": [
+      "biobanks/asia/cn-study-39326774"
+    ]
+  }
+}

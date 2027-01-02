@@ -1,0 +1,157 @@
+{
+  "NAME": "Shenzhen Baoan maternal NIPT study (PMID 38372780)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "population cohort",
+  "SAMPLE SIZE": "~30k NIPT-derived genotypes",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/38372780/",
+  "DESCRIPTION": "Pregnant women at Baoan Women's and Children's Hospital with NIPT-derived maternal genotype data and biochemical measures.",
+  "PARTICIPANTS": "Pregnant women at Baoan Women's and Children's Hospital with NIPT-derived maternal genotype data and biochemical measures.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Zhen J, Gu Y, Wang P, et al. Genome-wide association and Mendelian randomisation analysis among 30,699 Chinese pregnant women identifies novel genetic and molecular risk factors for gestational diabetes and glycaemic traits. Diabetologia (2024). doi:10.1007/s00125-023-06065-5. PMID 38372780",
+  "TAGS": [
+    "Biobank / cohort",
+    "Population cohort",
+    "GWAS",
+    "Study-defined sample",
+    "NIPT-derived genotypes"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "Genome-wide association and Mendelian randomisation analysis among 30,699 Chinese pregnant women identifies novel genetic and molecular risk factors for gestational diabetes and glycaemic traits.",
+        "authors_short": "Zhen J, Gu Y, Wang P, et al",
+        "journal": "Diabetologia",
+        "pmid": "38372780",
+        "doi": "10.1007/s00125-023-06065-5",
+        "pmcid": "PMC10904416",
+        "id": "pmid:38372780",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38372780/",
+        "year": 2024,
+        "citation": "Zhen J, Gu Y, Wang P, et al. Genome-wide association and Mendelian randomisation analysis among 30,699 Chinese pregnant women identifies novel genetic and molecular risk factors for gestational diabetes and glycaemic traits. Diabetologia (2024). doi:10.1007/s00125-023-06065-5. PMID 38372780"
+      },
+      {
+        "pmid": "39266554",
+        "pmcid": "PMC11393459",
+        "title": "Genome-wide association studies of thyroid-related hormones, dysfunction, and autoimmunity among 85,421 Chinese pregnancies.",
+        "authors_short": "Wei Y, Zhen J, Hu L, et al",
+        "journal": "Nat Commun",
+        "doi": "10.1038/s41467-024-52236-2",
+        "id": "pmid:39266554",
+        "year": 2024,
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39266554/",
+        "citation": "Wei Y, Zhen J, Hu L, et al. Genome-wide association studies of thyroid-related hormones, dysfunction, and autoimmunity among 85,421 Chinese pregnancies. Nat Commun (2024). doi:10.1038/s41467-024-52236-2. PMID 39266554"
+      },
+      {
+        "pmid": "40325049",
+        "pmcid": "PMC12053562",
+        "title": "Genetic architecture and risk prediction of gestational diabetes mellitus in Chinese pregnancies.",
+        "authors_short": "Gu Y, Zheng H, Wang P, et al",
+        "journal": "Nat Commun",
+        "doi": "10.1038/s41467-025-59442-6",
+        "id": "pmid:40325049",
+        "year": 2025,
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40325049/",
+        "citation": "Gu Y, Zheng H, Wang P, et al. Genetic architecture and risk prediction of gestational diabetes mellitus in Chinese pregnancies. Nat Commun (2025). doi:10.1038/s41467-025-59442-6. PMID 40325049"
+      },
+      {
+        "pmid": "39547589",
+        "title": "Genetic study of intrahepatic cholestasis of pregnancy in Chinese women unveils East Asian etiology linked to historic HBV epidemic.",
+        "authors_short": "Liu Y, Wei Y, Chen X, et al",
+        "journal": "J Hepatol",
+        "doi": "10.1016/j.jhep.2024.11.008",
+        "id": "pmid:39547589",
+        "year": 2025,
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39547589/",
+        "citation": "Liu Y, Wei Y, Chen X, et al. Genetic study of intrahepatic cholestasis of pregnancy in Chinese women unveils East Asian etiology linked to historic HBV epidemic. J Hepatol (2025). doi:10.1016/j.jhep.2024.11.008. PMID 39547589"
+      },
+      {
+        "pmid": "39389014",
+        "pmcid": "PMC11602577",
+        "title": "Novel insights into the genetic architecture of pregnancy glycemic traits from 14,744 Chinese maternities.",
+        "authors_short": "Zhu H, Xiao H, Li L, et al",
+        "journal": "Cell Genom",
+        "doi": "10.1016/j.xgen.2024.100631",
+        "id": "pmid:39389014",
+        "year": 2024,
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39389014/",
+        "citation": "Zhu H, Xiao H, Li L, et al. Novel insights into the genetic architecture of pregnancy glycemic traits from 14,744 Chinese maternities. Cell Genom (2024). doi:10.1016/j.xgen.2024.100631. PMID 39389014"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "NIPT_GWAS",
+        "scale": {
+          "op": "~",
+          "value": 30000
+        },
+        "unit": "people",
+        "stage": "analysis",
+        "scope": "Pregnant women at Baoan Women's and Children's Hospital with NIPT-derived maternal genotype data and biochemical measures.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10904416/",
+        "ref": "pmid:38372780",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:38372780",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Population cohort",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [
+      {
+        "target": "biobanks/asia/cn-study-39389015",
+        "ref": "pmid:38372780",
+        "relation": "check_overlap"
+      }
+    ],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "深圳宝安孕妇低深度基因组研究",
+      "area_zh": "广东深圳宝安",
+      "group_zh": "出生与母婴",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 3 万人",
+      "method_zh": "NIPT 母体分型",
+      "note_zh": "利用产前无创筛查数据推断母体遗传信息。单列为低深度数据，不能当作常规高深度 WGS。 甲状腺、妊娠期肝内胆汁淤积和妊娠糖尿病论文含龙岗样本，武汉血糖研究亦用宝安验证样本，均未重复加计。",
+      "evidence_location_zh": "论文摘要",
+      "source_pmid": "38372780",
+      "threshold_met": true,
+      "province_codes": [
+        "GD"
+      ]
+    },
+    "overlap_check": [
+      "biobanks/asia/cn-study-39389015"
+    ]
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "NAME": "Genomic Health Initiative",
+  "SECTION": "Biobanks",
+  "TOPIC": "AMERICA",
+  "CONTINENT": "AMERICA",
+  "STUDY TYPE": "health system cohort",
+  "MAIN_ANCESTRY": "Multiple ancestries",
+  "PARTICIPANTS": "NorthShore health system patients, Illinois",
+  "ADDED": "2027-01",
+  "SAMPLE SIZE": ">50k enrolled / ~15k genotyped in study",
+  "DESCRIPTION": "NorthShore programme linking genetic data to electronic health records. The migraine study describes a genotyped subset before analytical exclusions.",
+  "SHORT NAME": "GHI",
+  "URL": "https://www.frontiersin.org/journals/genetics/articles/10.3389/fgene.2023.1308738/full",
+  "MANUAL_CITATION": "Personalized medicine in a community health system: the NorthShore experience. https://www.frontiersin.org/journals/genetics/articles/10.3389/fgene.2023.1308738/full\nAn Integrative Migraine Polygenic Risk Score Is Associated with Age at Onset But Not Chronification. PMID 39518622",
+  "CITATION": "David SP, Dunnenberger HM, Choi S, et al. Personalized medicine in a community health system: the NorthShore experience. Front Genet (2023). doi:10.3389/fgene.2023.1308738. PMID 38090148",
+  "TAGS": [
+    "Biobank / cohort",
+    "Health system biobank"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "enrolled",
+        "n": 50000,
+        "relation": ">",
+        "scope": "NorthShore program report",
+        "source": "https://www.frontiersin.org/journals/genetics/articles/10.3389/fgene.2023.1308738/full",
+        "ref": "pmid:38090148",
+        "unit": "people",
+        "stage": "enrolled",
+        "scale": {
+          "op": ">",
+          "value": 50000
+        },
+        "summary_order": 1
+      },
+      {
+        "metric": "genotype",
+        "n": 16776,
+        "relation": "=",
+        "scope": "Migraine study before analytic exclusions",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11547092/",
+        "ref": "pmid:39518622",
+        "unit": "people",
+        "stage": "analysis",
+        "scale": {
+          "op": "~",
+          "value": 15000
+        },
+        "summary_order": 2
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "pmid:38090148",
+        "type": "article",
+        "title": "Personalized medicine in a community health system: the NorthShore experience.",
+        "citation": "David SP, Dunnenberger HM, Choi S, et al. Personalized medicine in a community health system: the NorthShore experience. Front Genet (2023). doi:10.3389/fgene.2023.1308738. PMID 38090148",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38090148/",
+        "year": 2023,
+        "authors_short": "David SP, Dunnenberger HM, Choi S, et al",
+        "pmid": "38090148",
+        "pmcid": "PMC10713750",
+        "journal": "Front Genet",
+        "volume": "14",
+        "pages": "1308738",
+        "doi": "10.3389/fgene.2023.1308738"
+      },
+      {
+        "id": "pmid:39518622",
+        "type": "article",
+        "title": "An Integrative Migraine Polygenic Risk Score Is Associated with Age at Onset But Not Chronification.",
+        "citation": "Chase BA, Frigerio R, Rubin S, et al. An Integrative Migraine Polygenic Risk Score Is Associated with Age at Onset But Not Chronification. J Clin Med (2024). doi:10.3390/jcm13216483. PMID 39518622",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39518622/",
+        "year": 2024,
+        "authors_short": "Chase BA, Frigerio R, Rubin S, et al",
+        "pmid": "39518622",
+        "pmcid": "PMC11547092",
+        "journal": "J Clin Med",
+        "volume": "13",
+        "issue": "21",
+        "pages": "6483",
+        "doi": "10.3390/jcm13216483"
+      }
+    ],
+    "primary_reference": "pmid:38090148",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Health system biobank",
+      "geography": "single",
+      "country_code": "US",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported"
+  }
+}

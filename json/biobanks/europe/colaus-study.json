@@ -4,13 +4,84 @@
   "SECTION": "Biobanks",
   "TOPIC": "EUROPE",
   "CONTINENT": "EUROPE",
-  "SAMPLE SIZE": "~6.7k (CoLaus); PsyCoLaus psychiatric sub-study",
-  "DESCRIPTION": "Swiss population-based cohort (Lausanne) focused on cardiovascular risk (CoLaus) with parallel PsyCoLaus mental-health deep phenotyping; genotype data used in GWAS and omics analyses.",
+  "SAMPLE SIZE": "~6k array in CoLaus",
+  "DESCRIPTION": "Lausanne population cohort investigating cardiovascular risk and psychiatric health. The genotyping estimate refers to the initial CoLaus study.",
   "MANUAL_CITATION": "Firmann, M., Mayor, V., Vidal, P. M., Bochud, M., Pécoud, A., Hayoz, D., ... & Waeber, G. (2008). The CoLaus study: a population-based study to investigate the epidemiology and genetic determinants of cardiovascular risk factors and metabolic syndrome. BMC Cardiovascular Disorders, 8(1), 6.",
   "URL": "https://www.colaus-psycolaus.ch/",
-  "_meta": {
-    "source_sheet": "Biobanks"
-  },
   "MAIN_ANCESTRY": "EUR",
-  "PARTICIPANTS": "Swiss adults (Lausanne population cohort)"
+  "PARTICIPANTS": "Swiss adults (Lausanne population cohort)",
+  "LAST_REVIEWED": "2027-01",
+  "STUDY TYPE": "population cohort",
+  "CITATION": "Firmann M, Mayor V, Vidal PM, et al. The CoLaus study: a population-based study to investigate the epidemiology and genetic determinants of cardiovascular risk factors and metabolic syndrome. BMC Cardiovasc Disord (2008). doi:10.1186/1471-2261-8-6. PMID 18366642",
+  "TAGS": [
+    "Biobank / cohort",
+    "Population cohort",
+    "Genotyping array"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "array",
+        "n": 6188,
+        "relation": "=",
+        "scope": "CoLaus original population study, Affymetrix 500K",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/18366642/",
+        "ref": "pmid:18366642",
+        "unit": "people",
+        "stage": "analysis",
+        "scale": {
+          "op": "~",
+          "value": 6000
+        },
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "pmid:18366642",
+        "type": "article",
+        "title": "The CoLaus study: a population-based study to investigate the epidemiology and genetic determinants of cardiovascular risk factors and metabolic syndrome.",
+        "citation": "Firmann M, Mayor V, Vidal PM, et al. The CoLaus study: a population-based study to investigate the epidemiology and genetic determinants of cardiovascular risk factors and metabolic syndrome. BMC Cardiovasc Disord (2008). doi:10.1186/1471-2261-8-6. PMID 18366642",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/18366642/",
+        "year": 2008,
+        "authors_short": "Firmann M, Mayor V, Vidal PM, et al",
+        "pmid": "18366642",
+        "pmcid": "PMC2311269",
+        "journal": "BMC Cardiovasc Disord",
+        "volume": "8",
+        "pages": "6",
+        "doi": "10.1186/1471-2261-8-6"
+      }
+    ],
+    "primary_reference": "pmid:18366642",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Population cohort",
+      "geography": "single",
+      "country_code": "CH",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "pmid:18366642"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "legacy_size_note": "~6.7k (CoLaus); PsyCoLaus psychiatric sub-study"
+  }
 }

@@ -1,0 +1,110 @@
+{
+  "NAME": "Healthy Zhejiang One Million People Cohort",
+  "SHORT NAME": "HOPE",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "population cohort",
+  "SAMPLE SIZE": "~11k WGS",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/40728933/",
+  "DESCRIPTION": "Sequenced participants in a subjective cognitive decline study, including discovery and validation sets.",
+  "PARTICIPANTS": "Sequenced participants in a subjective cognitive decline study, including discovery and validation sets.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Wang M, Sun L, Xu X, et al. Whole-genome Sequence Analysis Revealed Novel Subjective Cognitive Decline-associated Genes in 10,763 Chinese. Genomics Proteomics Bioinformatics (2025). doi:10.1093/gpbjnl/qzaf063. PMID 40728933",
+  "TAGS": [
+    "Biobank / cohort",
+    "Population cohort",
+    "WGS"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "Whole-genome Sequence Analysis Revealed Novel Subjective Cognitive Decline-associated Genes in 10,763 Chinese.",
+        "authors_short": "Wang M, Sun L, Xu X, et al",
+        "journal": "Genomics Proteomics Bioinformatics",
+        "pmid": "40728933",
+        "doi": "10.1093/gpbjnl/qzaf063",
+        "pmcid": "PMC12561000",
+        "id": "pmid:40728933",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40728933/",
+        "year": 2025,
+        "citation": "Wang M, Sun L, Xu X, et al. Whole-genome Sequence Analysis Revealed Novel Subjective Cognitive Decline-associated Genes in 10,763 Chinese. Genomics Proteomics Bioinformatics (2025). doi:10.1093/gpbjnl/qzaf063. PMID 40728933"
+      },
+      {
+        "title": "Identification of Novel Noncoding Genetic Variants of Serum Urate Using Whole-Genome Sequencing in 7,339 Chinese Participants.",
+        "authors_short": "Tan Q, Zhou H, Jia J, et al",
+        "journal": "Arthritis Rheumatol",
+        "pmid": "41873804",
+        "doi": "10.1002/art.70150",
+        "id": "pmid:41873804",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41873804/",
+        "year": 2026,
+        "citation": "Tan Q, Zhou H, Jia J, et al. Identification of Novel Noncoding Genetic Variants of Serum Urate Using Whole-Genome Sequencing in 7,339 Chinese Participants. Arthritis Rheumatol (2026). doi:10.1002/art.70150. PMID 41873804"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "WGS",
+        "scale": {
+          "op": "~",
+          "value": 11000
+        },
+        "unit": "people",
+        "stage": "analysis",
+        "scope": "Sequenced participants in a subjective cognitive decline study, including discovery and validation sets.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12561000/",
+        "ref": "pmid:40728933",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:40728933",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Population cohort",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "quantified",
+        "refs": [
+          "pmid:40728933"
+        ]
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "健康浙江百万人队列",
+      "area_zh": "浙江",
+      "group_zh": "社区与人群",
+      "name_status": "named",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 1.1 万人",
+      "method_zh": "WGS",
+      "note_zh": "认知下降研究的发现与验证人群。另有尿酸研究，人数不叠加。",
+      "evidence_location_zh": "论文摘要",
+      "source_pmid": "40728933",
+      "threshold_met": true,
+      "province_codes": [
+        "ZJ"
+      ]
+    }
+  }
+}

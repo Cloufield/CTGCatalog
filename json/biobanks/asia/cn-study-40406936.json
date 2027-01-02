@@ -1,0 +1,108 @@
+{
+  "NAME": "Chongqing prenatal CMA-seq study (PMID 40406936)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "clinical series",
+  "SAMPLE SIZE": "~4k WGS samples",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/40406936/",
+  "DESCRIPTION": "Medium-coverage whole-genome sequencing of fetal samples from 3,973 high-risk pregnancies at a Chongqing maternity hospital, for chromosomal abnormalities.",
+  "PARTICIPANTS": "Medium-coverage whole-genome sequencing of fetal samples from 3,973 high-risk pregnancies at a Chongqing maternity hospital, for chromosomal abnormalities.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Jiang Y, Liu F, Zhong L, et al. Prenatal Diagnosis of Foetal Structural Anomalies Using Medium-Coverage Whole Genome Sequencing (CMA-Seq): A Large-Scale Comparative Study With CMA in 3973 Pregnancies. BJOG (2025). doi:10.1111/1471-0528.18222. PMID 40406936",
+  "TAGS": [
+    "Biobank / cohort",
+    "Clinical series",
+    "WGS",
+    "Study-defined sample"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "pmid": "40406936",
+        "title": "Prenatal Diagnosis of Foetal Structural Anomalies Using Medium-Coverage Whole Genome Sequencing (CMA-Seq): A Large-Scale Comparative Study With CMA in 3973 Pregnancies.",
+        "authors_short": "Jiang Y, Liu F, Zhong L, et al",
+        "journal": "BJOG",
+        "doi": "10.1111/1471-0528.18222",
+        "id": "pmid:40406936",
+        "year": 2025,
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40406936/",
+        "citation": "Jiang Y, Liu F, Zhong L, et al. Prenatal Diagnosis of Foetal Structural Anomalies Using Medium-Coverage Whole Genome Sequencing (CMA-Seq): A Large-Scale Comparative Study With CMA in 3973 Pregnancies. BJOG (2025). doi:10.1111/1471-0528.18222. PMID 40406936"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "WGS",
+        "unit": "samples",
+        "stage": "analysis",
+        "n": 3973,
+        "relation": "=",
+        "scale": {
+          "op": "~",
+          "value": 4000
+        },
+        "scope": "Medium-coverage whole-genome sequencing of fetal samples from 3,973 high-risk pregnancies at a Chongqing maternity hospital, for chromosomal abnormalities.",
+        "source": "https://doi.org/10.1111/1471-0528.18222",
+        "ref": "pmid:40406936",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:40406936",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Clinical series",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [
+      {
+        "target": "biobanks/asia/cn-study-40188065",
+        "ref": "pmid:40406936",
+        "relation": "check_overlap"
+      }
+    ],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "quantified",
+        "refs": [
+          "pmid:40406936"
+        ]
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "重庆产前结构异常中深度测序研究",
+      "area_zh": "重庆",
+      "group_zh": "临床研究",
+      "method_zh": "WGS",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 4,000 份样本",
+      "note_zh": "3,973 例高风险妊娠的羊水样本接受中深度全基因组测序，用于染色体异常检测。按胎儿样本计，未计母亲和荟萃分析人群。",
+      "evidence_location_zh": "论文摘要",
+      "threshold_met": true,
+      "source_pmid": "40406936",
+      "province_codes": [
+        "CQ"
+      ]
+    },
+    "overlap_check": [
+      "biobanks/asia/cn-study-40188065"
+    ]
+  }
+}

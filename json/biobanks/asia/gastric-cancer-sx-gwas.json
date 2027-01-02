@@ -1,0 +1,153 @@
+{
+  "NAME": "Chinese gastric cancer SX-GWAS",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "case-control study",
+  "SAMPLE SIZE": "~3.7k array",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/33002439/",
+  "DESCRIPTION": "Chinese gastric cancer SX-GWAS. Discovery analysis, 1,625 cases and 2,100 controls.",
+  "PARTICIPANTS": "Chinese gastric cancer SX-GWAS. Discovery analysis, 1,625 cases and 2,100 controls.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Jin G, Lv J, Yang M, et al. Genetic risk, incident gastric cancer, and healthy lifestyle: a meta-analysis of genome-wide association studies and prospective cohort study. Lancet Oncol (2020). doi:10.1016/S1470-2045(20)30460-5. PMID 33002439",
+  "TAGS": [
+    "Biobank / cohort",
+    "Case-control study",
+    "Genotyping array",
+    "GWAS"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "id": "pmid:33002439",
+        "pmid": "33002439",
+        "title": "Genetic risk, incident gastric cancer, and healthy lifestyle: a meta-analysis of genome-wide association studies and prospective cohort study.",
+        "authors_short": "Jin G, Lv J, Yang M, et al",
+        "journal": "Lancet Oncol",
+        "year": 2020,
+        "doi": "10.1016/S1470-2045(20)30460-5",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33002439/",
+        "citation": "Jin G, Lv J, Yang M, et al. Genetic risk, incident gastric cancer, and healthy lifestyle: a meta-analysis of genome-wide association studies and prospective cohort study. Lancet Oncol (2020). doi:10.1016/S1470-2045(20)30460-5. PMID 33002439"
+      },
+      {
+        "id": "pmid:33152310",
+        "pmid": "33152310",
+        "title": "Correction to Lancet Oncol 2020; 21: 1378-86.",
+        "journal": "Lancet Oncol",
+        "year": 2020,
+        "doi": "10.1016/S1470-2045(20)30596-9",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33152310/",
+        "citation": "Correction to Lancet Oncol 2020; 21: 1378-86. Lancet Oncol (2020). doi:10.1016/S1470-2045(20)30596-9. PMID 33152310"
+      },
+      {
+        "id": "url:gastric2020methods",
+        "title": "Jin et al. Supplementary appendix 1. Subjects and genotyping arrays of GWASs",
+        "url": "https://ora.ox.ac.uk/objects/uuid%3A03fc93e6-0027-48d5-a3d2-d908db4fc7c3/files/rx633f120n#page=1",
+        "type": "report",
+        "citation": "Jin et al. Supplementary appendix 1. Subjects and genotyping arrays of GWASs. https://ora.ox.ac.uk/objects/uuid%3A03fc93e6-0027-48d5-a3d2-d908db4fc7c3/files/rx633f120n#page=1"
+      },
+      {
+        "id": "url:gastric6counts",
+        "title": "Cancer Research and Treatment. Characteristics of subjects included in the six GWASs",
+        "url": "https://www.e-crt.org/upload/pdf/crt-2025-1194.pdf#page=55",
+        "type": "report",
+        "citation": "Cancer Research and Treatment. Characteristics of subjects included in the six GWASs. https://www.e-crt.org/upload/pdf/crt-2025-1194.pdf#page=55"
+      },
+      {
+        "title": "Meta-analysis of genome-wide association studies and functional assays decipher susceptibility genes for gastric cancer in Chinese populations.",
+        "authors_short": "Yan C, Zhu M, Ding Y, et al",
+        "journal": "Gut",
+        "pmid": "31383772",
+        "doi": "10.1136/gutjnl-2019-318760",
+        "id": "pmid:31383772",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31383772/",
+        "year": 2020,
+        "citation": "Yan C, Zhu M, Ding Y, et al. Meta-analysis of genome-wide association studies and functional assays decipher susceptibility genes for gastric cancer in Chinese populations. Gut (2020). doi:10.1136/gutjnl-2019-318760. PMID 31383772"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "array",
+        "scale": {
+          "op": "~",
+          "value": 3700
+        },
+        "unit": "people",
+        "stage": "analysis",
+        "scope": "Chinese gastric cancer SX-GWAS. Discovery analysis, 1,625 cases and 2,100 controls.",
+        "source": "https://www.e-crt.org/upload/pdf/crt-2025-1194.pdf#page=55",
+        "ref": "pmid:33002439",
+        "summary_order": 1,
+        "n": 3725,
+        "relation": "="
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:33002439",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Case-control study",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [
+      {
+        "target": "biobanks/asia/cn-study-25129146",
+        "ref": "pmid:33002439",
+        "relation": "check_overlap"
+      }
+    ],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "pmid:33002439"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "胃癌研究 · SX-GWAS",
+      "area_zh": "山西、河南林县",
+      "group_zh": "专病与临床队列",
+      "method_zh": "芯片",
+      "name_status": "named",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 3,700 人",
+      "note_zh": "发现阶段 1,625 例病例、2,100 名对照。Illumina 660W-Quad。来自山西上消化道肿瘤遗传项目和林县营养干预试验。SX 在此指山西。属于胃癌六组联合分析。 原文有勘误，见 PMID 33152310。",
+      "source_pmid": "33002439",
+      "evidence_location_zh": "六组人数表",
+      "threshold_met": true,
+      "topic_zh": "胃癌与上消化道",
+      "cases": 1625,
+      "controls": 2100,
+      "family_id": "gastric-six-2020",
+      "province_codes": [
+        "SX",
+        "HA"
+      ]
+    },
+    "correction_pmids": [
+      "33152310"
+    ],
+    "overlap_check": [
+      "biobanks/asia/cn-study-25129146"
+    ]
+  }
+}

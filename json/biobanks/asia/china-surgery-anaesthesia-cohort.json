@@ -1,0 +1,111 @@
+{
+  "NAME": "China Surgery and Anaesthesia Cohort",
+  "SHORT NAME": "CSAC",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "clinical series",
+  "SAMPLE SIZE": "~9k array",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/38198037/",
+  "DESCRIPTION": "Surgical patients with genotype data in the GWAS of chronic postsurgical pain.",
+  "PARTICIPANTS": "Surgical patients with genotype data in the GWAS of chronic postsurgical pain.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Yang L, Chen W, Chen D, et al. Cohort profile: the China surgery and anesthesia cohort (CSAC). Eur J Epidemiol (2024). doi:10.1007/s10654-023-01083-4. PMID 38198037",
+  "TAGS": [
+    "Biobank / cohort",
+    "Clinical series",
+    "Prospective cohort",
+    "Longitudinal",
+    "GWAS",
+    "Genotyping array"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "Cohort profile: the China surgery and anesthesia cohort (CSAC).",
+        "authors_short": "Yang L, Chen W, Chen D, et al",
+        "journal": "Eur J Epidemiol",
+        "pmid": "38198037",
+        "doi": "10.1007/s10654-023-01083-4",
+        "pmcid": "PMC10904502",
+        "id": "pmid:38198037",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38198037/",
+        "year": 2024,
+        "citation": "Yang L, Chen W, Chen D, et al. Cohort profile: the China surgery and anesthesia cohort (CSAC). Eur J Epidemiol (2024). doi:10.1007/s10654-023-01083-4. PMID 38198037"
+      },
+      {
+        "title": "Genetic variants associated with chronic postsurgical pain: evidence from the China Surgery and Anaesthesia Cohort study.",
+        "authors_short": "Song J, Zhang Y, Zeng H, et al",
+        "journal": "Br J Anaesth",
+        "pmid": "41015688",
+        "doi": "10.1016/j.bja.2025.07.078",
+        "pmcid": "PMC12597391",
+        "id": "pmid:41015688",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41015688/",
+        "year": 2025,
+        "citation": "Song J, Zhang Y, Zeng H, et al. Genetic variants associated with chronic postsurgical pain: evidence from the China Surgery and Anaesthesia Cohort study. Br J Anaesth (2025). doi:10.1016/j.bja.2025.07.078. PMID 41015688"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "array",
+        "scale": {
+          "op": "~",
+          "value": 9000
+        },
+        "unit": "people",
+        "stage": "analysis",
+        "scope": "Surgical patients with genotype data in the GWAS of chronic postsurgical pain.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12597391/",
+        "ref": "pmid:41015688",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:38198037",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Clinical series",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "pmid:41015688"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "中国手术与麻醉队列",
+      "area_zh": "中国多中心",
+      "group_zh": "专病与临床队列",
+      "name_status": "named",
+      "follow_up_zh": "明确随访",
+      "scale_zh": "约 9,000 人",
+      "method_zh": "芯片",
+      "note_zh": "多中心前瞻性术后疼痛随访，量级为有基因分型的分析人群。",
+      "evidence_location_zh": "论文正文或表格",
+      "source_pmid": "41015688",
+      "threshold_met": true
+    }
+  }
+}

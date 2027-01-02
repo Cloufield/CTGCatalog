@@ -1,0 +1,97 @@
+{
+  "NAME": "PRECISE-SG100K",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "cohort consortium",
+  "MAIN_ANCESTRY": "EAS,SAS,Southeast Asian",
+  "PARTICIPANTS": "Residents of Singapore from four population studies",
+  "ADDED": "2027-01",
+  "SAMPLE SIZE": "~100k across four studies",
+  "DESCRIPTION": "Phase II of Singapore’s National Precision Medicine programme brings together HELIOS, SPHS, SEED and SingHeart. The resource includes 30× short-read WGS with phased data access. The reported cohort size covers all contributing studies.",
+  "SHORT NAME": "SG100K",
+  "URL": "https://www.npm.sg/for-collaborators/research-programmes/phase-ii--precise-sg100k/about-precise-sg100k/",
+  "DATA ACCESS": "https://www.npm.sg/for-collaborators/research-programmes/phase-ii--precise-sg100k/about-precise-sg100k/",
+  "MANUAL_CITATION": "About PRECISE-SG100K | Precision Health Research, Singapore (PRECISE). https://www.npm.sg/for-collaborators/research-programmes/phase-ii--precise-sg100k/about-precise-sg100k/",
+  "CITATION": "Precision Health Research, Singapore. About PRECISE-SG100K. https://www.npm.sg/for-collaborators/research-programmes/phase-ii--precise-sg100k/about-precise-sg100k/ (accessed 2027-01-02).",
+  "TAGS": [
+    "Biobank / cohort",
+    "Cohort consortium",
+    "WGS"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "cohort",
+        "n": 100000,
+        "relation": "~",
+        "scope": "Combined cohort size across four studies",
+        "source": "https://www.npm.sg/for-collaborators/research-programmes/phase-ii--precise-sg100k/about-precise-sg100k/",
+        "ref": "url:1f798ef1b86aff7e",
+        "unit": "people",
+        "stage": "cohort",
+        "scale": {
+          "op": "~",
+          "value": 100000
+        },
+        "summary_order": 1
+      }
+    ],
+    "overlap_check": [
+      "biobanks/asia/helios",
+      "biobanks/asia/seed"
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "url:1f798ef1b86aff7e",
+        "type": "project",
+        "url": "https://www.npm.sg/for-collaborators/research-programmes/phase-ii--precise-sg100k/about-precise-sg100k/",
+        "title": "Precision Health Research, Singapore. About PRECISE-SG100K",
+        "accessed": "2027-01-02",
+        "citation": "Precision Health Research, Singapore. About PRECISE-SG100K. https://www.npm.sg/for-collaborators/research-programmes/phase-ii--precise-sg100k/about-precise-sg100k/ (accessed 2027-01-02)."
+      }
+    ],
+    "primary_reference": "url:1f798ef1b86aff7e",
+    "citation_role": "website",
+    "resource": {
+      "version": 1,
+      "type": "Cohort consortium",
+      "geography": "single",
+      "country_code": "SG",
+      "access_links": [
+        "https://www.npm.sg/for-collaborators/research-programmes/phase-ii--precise-sg100k/about-precise-sg100k/"
+      ]
+    },
+    "relationships": [
+      {
+        "target": "biobanks/asia/helios",
+        "relation": "includes",
+        "ref": "url:1f798ef1b86aff7e"
+      },
+      {
+        "target": "biobanks/asia/seed",
+        "relation": "includes",
+        "ref": "url:1f798ef1b86aff7e"
+      }
+    ],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "reported",
+        "refs": [
+          "url:1f798ef1b86aff7e"
+        ]
+      }
+    },
+    "size_status": "reported"
+  }
+}

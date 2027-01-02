@@ -1,0 +1,101 @@
+{
+  "NAME": "Xijing Hospital epilepsy WES subgroup (PMID 33391346)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "clinical series",
+  "SAMPLE SIZE": "~120 WES",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/33391346/",
+  "DESCRIPTION": "Patients undergoing whole-exome sequencing at Xijing Hospital Comprehensive Epilepsy Center in 2015–2019, excluding panel-only tests.",
+  "PARTICIPANTS": "Patients undergoing whole-exome sequencing at Xijing Hospital Comprehensive Epilepsy Center in 2015–2019, excluding panel-only tests.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Jiang YL, Song C, Wang Y, et al. Clinical Utility of Exome Sequencing and Reinterpreting Genetic Test Results in Children and Adults With Epilepsy. Front Genet (2020). doi:10.3389/fgene.2020.591434. PMID 33391346",
+  "TAGS": [
+    "Biobank / cohort",
+    "Clinical series",
+    "Study-defined sample",
+    "WES"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "Clinical Utility of Exome Sequencing and Reinterpreting Genetic Test Results in Children and Adults With Epilepsy.",
+        "authors_short": "Jiang YL, Song C, Wang Y, et al",
+        "journal": "Front Genet",
+        "pmid": "33391346",
+        "doi": "10.3389/fgene.2020.591434",
+        "pmcid": "PMC7775549",
+        "id": "pmid:33391346",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33391346/",
+        "year": 2020,
+        "citation": "Jiang YL, Song C, Wang Y, et al. Clinical Utility of Exome Sequencing and Reinterpreting Genetic Test Results in Children and Adults With Epilepsy. Front Genet (2020). doi:10.3389/fgene.2020.591434. PMID 33391346"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "WES",
+        "scale": {
+          "op": "~",
+          "value": 120
+        },
+        "unit": "people",
+        "stage": "assayed",
+        "scope": "Patients undergoing whole-exome sequencing at Xijing Hospital Comprehensive Epilepsy Center in 2015–2019, excluding panel-only tests.",
+        "source": "https://www.frontiersin.org/journals/genetics/articles/10.3389/fgene.2020.591434/full",
+        "ref": "pmid:33391346",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:33391346",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Clinical series",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "quantified",
+        "refs": [
+          "pmid:33391346"
+        ]
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "西京医院疑似遗传性癫痫病例组",
+      "area_zh": "陕西西安 · 西京医院",
+      "group_zh": "临床研究",
+      "method_zh": "WES",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 120 人",
+      "note_zh": "连续入组 200 人，其中 120 人做 WES，另 80 人只做靶向基因检测。按患者计，不另计父母。",
+      "source_pmid": "33391346",
+      "evidence_location_zh": "论文方法",
+      "xian_scope": "local",
+      "xian_minimum_confirmed": true,
+      "threshold_met": true,
+      "northwest_involved": true,
+      "province_codes": [
+        "SN"
+      ]
+    }
+  }
+}

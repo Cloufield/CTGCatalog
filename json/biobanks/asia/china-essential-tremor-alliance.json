@@ -1,0 +1,93 @@
+{
+  "NAME": "China Essential Tremor Alliance Cohort",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "case-control study",
+  "SAMPLE SIZE": "~5.1k WGS",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/41178571/",
+  "DESCRIPTION": "Patients with essential tremor and healthy controls in a whole-genome sequencing study of the China Essential Tremor Alliance.",
+  "PARTICIPANTS": "Patients with essential tremor and healthy controls in a whole-genome sequencing study of the China Essential Tremor Alliance.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Li M, Zhao Y, Wang Y, et al. Genetic Variation Analysis of Essential Tremor: Insights from the China Essential Tremor Alliance Cohort. Mov Disord (2026). doi:10.1002/mds.70106. PMID 41178571",
+  "TAGS": [
+    "Biobank / cohort",
+    "Case-control study",
+    "WGS"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "Genetic Variation Analysis of Essential Tremor: Insights from the China Essential Tremor Alliance Cohort.",
+        "authors_short": "Li M, Zhao Y, Wang Y, et al",
+        "journal": "Mov Disord",
+        "pmid": "41178571",
+        "doi": "10.1002/mds.70106",
+        "id": "pmid:41178571",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41178571/",
+        "year": 2026,
+        "citation": "Li M, Zhao Y, Wang Y, et al. Genetic Variation Analysis of Essential Tremor: Insights from the China Essential Tremor Alliance Cohort. Mov Disord (2026). doi:10.1002/mds.70106. PMID 41178571"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "WGS",
+        "scale": {
+          "op": "~",
+          "value": 5100
+        },
+        "unit": "people",
+        "stage": "analysis",
+        "scope": "Patients with essential tremor and healthy controls in a whole-genome sequencing study of the China Essential Tremor Alliance.",
+        "source": "https://doi.org/10.1002/mds.70106",
+        "ref": "pmid:41178571",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:41178571",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Case-control study",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "quantified",
+        "refs": [
+          "pmid:41178571"
+        ]
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "中国特发性震颤联盟队列",
+      "area_zh": "中国多中心",
+      "group_zh": "专病与临床队列",
+      "method_zh": "WGS",
+      "name_status": "named",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 5,100 人",
+      "note_zh": "约 3,100 名患者与 2,000 名健康对照均做 WGS。论文后续分析聚焦特定基因。对照与其他运动障碍研究的交叉使用情况待核。",
+      "source_pmid": "41178571",
+      "evidence_location_zh": "论文摘要",
+      "threshold_met": true
+    }
+  }
+}

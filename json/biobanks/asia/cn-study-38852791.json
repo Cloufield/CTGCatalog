@@ -1,0 +1,99 @@
+{
+  "NAME": "Zhengzhou diagnostic proband exome study (PMID 38852791)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "clinical series",
+  "SAMPLE SIZE": "~2.2k WES",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/38852791/",
+  "DESCRIPTION": "Consecutive probands tested at the Genetics and Prenatal Diagnosis Center of the First Affiliated Hospital of Zhengzhou University.",
+  "PARTICIPANTS": "Consecutive probands tested at the Genetics and Prenatal Diagnosis Center of the First Affiliated Hospital of Zhengzhou University.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Sun G, Huang W, Wang L, et al. Molecular findings in patients for whole exome sequencing and mitochondrial genome assessment. Clin Chim Acta (2024). doi:10.1016/j.cca.2024.119774. PMID 38852791",
+  "TAGS": [
+    "Biobank / cohort",
+    "Clinical series",
+    "WES",
+    "Study-defined sample"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "pmid": "38852791",
+        "title": "Molecular findings in patients for whole exome sequencing and mitochondrial genome assessment.",
+        "authors_short": "Sun G, Huang W, Wang L, et al",
+        "journal": "Clin Chim Acta",
+        "doi": "10.1016/j.cca.2024.119774",
+        "id": "pmid:38852791",
+        "year": 2024,
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38852791/",
+        "citation": "Sun G, Huang W, Wang L, et al. Molecular findings in patients for whole exome sequencing and mitochondrial genome assessment. Clin Chim Acta (2024). doi:10.1016/j.cca.2024.119774. PMID 38852791"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "WES",
+        "unit": "people",
+        "stage": "analysis",
+        "n": 2226,
+        "relation": "=",
+        "scale": {
+          "op": "~",
+          "value": 2200
+        },
+        "scope": "Consecutive probands tested at the Genetics and Prenatal Diagnosis Center of the First Affiliated Hospital of Zhengzhou University.",
+        "source": "https://doi.org/10.1016/j.cca.2024.119774",
+        "ref": "pmid:38852791",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:38852791",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Clinical series",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "quantified",
+        "refs": [
+          "pmid:38852791"
+        ]
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "郑州大学第一附属医院遗传病先证者外显子研究",
+      "area_zh": "河南郑州",
+      "group_zh": "临床研究",
+      "method_zh": "WES",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 2,200 人",
+      "note_zh": "单中心 2,226 名连续受检先证者，含成人和儿童。同次分析的线粒体基因组不另计。",
+      "evidence_location_zh": "论文方法",
+      "threshold_met": true,
+      "source_pmid": "38852791",
+      "province_codes": [
+        "HA"
+      ]
+    }
+  }
+}

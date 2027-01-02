@@ -4,13 +4,183 @@
   "SECTION": "Biobanks",
   "TOPIC": "AMERICA",
   "CONTINENT": "AMERICA",
-  "SAMPLE SIZE": "~900k",
+  "SAMPLE SIZE": "≥1M enrolled / ~100k WGS available",
   "MANUAL_CITATION": "Gaziano, J. M., Concato, J., Brophy, M., Fiore, L., Pyarajan, S., Breeling, J., ... & O'Leary, T. J. (2016). Million Veteran Program: A mega-biobank to study genetic influences on health and disease. Journal of clinical epidemiology, 70, 214-223.\nHunter-Zinck, H., Shi, Y., Li, M., Gorman, B. R., Ji, S. G., Sun, N., ... & Pyarajan, S. (2020). Genotyping array design and data quality control in the Million Veteran Program. The American Journal of Human Genetics, 106(4), 535-548.",
   "URL": "https://www.mvp.va.gov/pwa/",
-  "DESCRIPTION": " The Million Veteran Program (MVP) is a national research program to learn how genes, lifestyle, and military exposures affect health and illness. Since launching in 2011, over 900,000 Veteran partners have joined one of the world's largest programs on genetics and health.",
-  "_meta": {
-    "source_sheet": "Biobanks"
-  },
+  "DESCRIPTION": "The US Department of Veterans Affairs links genomic and molecular data from veterans with health records. Research releases in GenISIS cover a subset of the assayed samples.",
   "MAIN_ANCESTRY": "AFR,AMR,EAS,EUR,SAS",
-  "PARTICIPANTS": "US military veterans (VA healthcare)"
+  "PARTICIPANTS": "US military veterans (VA healthcare)",
+  "DATA ACCESS": "https://www.mvp.va.gov/pwa/mvp-data-available-research",
+  "LAST_REVIEWED": "2027-01",
+  "STUDY TYPE": "health system biobank",
+  "CITATION": "Gaziano JM, Concato J, Brophy M, et al. Million Veteran Program: A mega-biobank to study genetic influences on health and disease. J Clin Epidemiol (2016). doi:10.1016/j.jclinepi.2015.09.016. PMID 26441289",
+  "TAGS": [
+    "Biobank / cohort",
+    "Health system biobank",
+    "Genotyping array",
+    "WGS",
+    "Epigenomics",
+    "Metabolomics"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "enrolled",
+        "n": 1090000,
+        "relation": ">=",
+        "scope": "VA enrollment snapshot",
+        "source": "https://www.mvp.va.gov/pwa/mvp-data-available-research",
+        "ref": "url:3529d3bd6d1ce4d4",
+        "unit": "people",
+        "stage": "enrolled",
+        "scale": {
+          "op": ">=",
+          "value": 1000000
+        },
+        "summary_order": 1
+      },
+      {
+        "metric": "array",
+        "n": 1000000,
+        "relation": ">",
+        "scope": "Samples assayed",
+        "source": "https://www.mvp.va.gov/pwa/mvp-data-available-research",
+        "ref": "url:3529d3bd6d1ce4d4",
+        "unit": "samples",
+        "stage": "assayed",
+        "scale": {
+          "op": ">",
+          "value": 1000000
+        }
+      },
+      {
+        "metric": "array",
+        "n": 650000,
+        "relation": ">",
+        "scope": "Curated and available for research",
+        "source": "https://www.mvp.va.gov/pwa/mvp-data-available-research",
+        "ref": "url:3529d3bd6d1ce4d4",
+        "unit": "samples",
+        "stage": "available",
+        "scale": {
+          "op": ">",
+          "value": 600000
+        }
+      },
+      {
+        "metric": "WGS",
+        "n": 190000,
+        "relation": "~",
+        "scope": "Samples sequenced",
+        "source": "https://www.mvp.va.gov/pwa/mvp-data-available-research",
+        "ref": "url:3529d3bd6d1ce4d4",
+        "unit": "samples",
+        "stage": "assayed",
+        "scale": {
+          "op": "~",
+          "value": 200000
+        }
+      },
+      {
+        "metric": "WGS",
+        "n": 102000,
+        "relation": "=",
+        "scope": "Available for research",
+        "source": "https://www.mvp.va.gov/pwa/mvp-data-available-research",
+        "ref": "url:3529d3bd6d1ce4d4",
+        "unit": "samples",
+        "stage": "available",
+        "scale": {
+          "op": "~",
+          "value": 100000
+        },
+        "summary_order": 2
+      },
+      {
+        "metric": "methylation",
+        "n": 45000,
+        "relation": "=",
+        "scope": "Available for research",
+        "source": "https://www.mvp.va.gov/pwa/mvp-data-available-research",
+        "ref": "url:3529d3bd6d1ce4d4",
+        "unit": "samples",
+        "stage": "available",
+        "scale": {
+          "op": "~",
+          "value": 50000
+        }
+      },
+      {
+        "metric": "metabolomics",
+        "n": 57000,
+        "relation": ">",
+        "scope": "Samples available for research",
+        "source": "https://www.mvp.va.gov/pwa/mvp-data-available-research",
+        "ref": "url:3529d3bd6d1ce4d4",
+        "unit": "samples",
+        "stage": "available",
+        "scale": {
+          "op": ">",
+          "value": 50000
+        }
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "pmid:26441289",
+        "type": "article",
+        "title": "Million Veteran Program: A mega-biobank to study genetic influences on health and disease.",
+        "citation": "Gaziano JM, Concato J, Brophy M, et al. Million Veteran Program: A mega-biobank to study genetic influences on health and disease. J Clin Epidemiol (2016). doi:10.1016/j.jclinepi.2015.09.016. PMID 26441289",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26441289/",
+        "year": 2016,
+        "authors_short": "Gaziano JM, Concato J, Brophy M, et al",
+        "pmid": "26441289",
+        "journal": "J Clin Epidemiol",
+        "volume": "70",
+        "pages": "214-223",
+        "doi": "10.1016/j.jclinepi.2015.09.016"
+      },
+      {
+        "id": "url:3529d3bd6d1ce4d4",
+        "type": "release",
+        "url": "https://www.mvp.va.gov/pwa/mvp-data-available-research",
+        "title": "US Department of Veterans Affairs. Million Veteran Program data available for research",
+        "accessed": "2027-01-02",
+        "citation": "US Department of Veterans Affairs. Million Veteran Program data available for research. https://www.mvp.va.gov/pwa/mvp-data-available-research (accessed 2027-01-02)."
+      }
+    ],
+    "primary_reference": "pmid:26441289",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Health system biobank",
+      "geography": "single",
+      "country_code": "US",
+      "access_links": [
+        "https://www.mvp.va.gov/pwa/mvp-data-available-research"
+      ]
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "url:3529d3bd6d1ce4d4"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "quantified",
+        "refs": [
+          "url:3529d3bd6d1ce4d4"
+        ]
+      }
+    },
+    "size_status": "reported"
+  }
 }

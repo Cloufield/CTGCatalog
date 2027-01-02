@@ -1,0 +1,118 @@
+{
+  "NAME": "Xi’an and Changsha bone geometry and lean mass GWAS (PMID 22087292)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "population cohort",
+  "SAMPLE SIZE": "~1600 array",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/22087292/",
+  "DESCRIPTION": "Han adults pooled across Xi’an, Changsha and nearby areas in the discovery GWAS of femoral neck geometry and appendicular lean mass.",
+  "PARTICIPANTS": "Han adults pooled across Xi’an, Changsha and nearby areas in the discovery GWAS of femoral neck geometry and appendicular lean mass.",
+  "MAIN_ANCESTRY": "EAS",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Sun L, Tan LJ, Lei SF, et al. Bivariate genome-wide association analyses of femoral neck bone geometry and appendicular lean mass. PLoS One (2011). doi:10.1371/journal.pone.0027325. PMID 22087292",
+  "TAGS": [
+    "Biobank / cohort",
+    "Population cohort",
+    "Study-defined sample",
+    "Genotyping array",
+    "GWAS"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "Bivariate genome-wide association analyses of femoral neck bone geometry and appendicular lean mass.",
+        "authors_short": "Sun L, Tan LJ, Lei SF, et al",
+        "journal": "PLoS One",
+        "pmid": "22087292",
+        "doi": "10.1371/journal.pone.0027325",
+        "pmcid": "PMC3210160",
+        "id": "pmid:22087292",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/22087292/",
+        "year": 2011,
+        "citation": "Sun L, Tan LJ, Lei SF, et al. Bivariate genome-wide association analyses of femoral neck bone geometry and appendicular lean mass. PLoS One (2011). doi:10.1371/journal.pone.0027325. PMID 22087292"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "array",
+        "scale": {
+          "op": "~",
+          "value": 1600
+        },
+        "unit": "people",
+        "stage": "assayed",
+        "scope": "Han adults pooled across Xi’an, Changsha and nearby areas in the discovery GWAS of femoral neck geometry and appendicular lean mass.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3210160/",
+        "ref": "pmid:22087292",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:22087292",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Population cohort",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [
+      {
+        "target": "biobanks/asia/cn-study-19030899",
+        "relation": "check_overlap",
+        "ref": "pmid:22087292"
+      },
+      {
+        "target": "biobanks/asia/cn-study-20072603",
+        "relation": "check_overlap",
+        "ref": "pmid:22087292"
+      }
+    ],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "pmid:22087292"
+        ]
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "西安与长沙骨几何及瘦体重研究",
+      "area_zh": "西安、长沙及周边",
+      "group_zh": "社区与人群",
+      "method_zh": "芯片",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 1,600 人（两地合计）",
+      "note_zh": "两地共 1,627 人接受 Affymetrix SNP 6.0 分型。未核到西安单独人数，不能确认西安部分达到百人。",
+      "source_pmid": "22087292",
+      "evidence_location_zh": "论文方法",
+      "xian_scope": "pooled",
+      "threshold_met": true,
+      "xian_minimum_confirmed": null,
+      "northwest_involved": true,
+      "province_codes": [
+        "HN",
+        "SN"
+      ]
+    },
+    "overlap_check": [
+      "biobanks/asia/cn-study-19030899",
+      "biobanks/asia/cn-study-20072603"
+    ]
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "NAME": "Ankylosing spondylitis Han Chinese GWAS (PMID 22138694)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "case-control study",
+  "SAMPLE SIZE": "~6.1k genome-wide genotypes",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/22138694/",
+  "DESCRIPTION": "Ankylosing spondylitis Han Chinese GWAS. Discovery analysis, 1,837 cases and 4,231 controls.",
+  "PARTICIPANTS": "Ankylosing spondylitis Han Chinese GWAS. Discovery analysis, 1,837 cases and 4,231 controls.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Lin Z, Bei JX, Shen M, et al. A genome-wide association study in Han Chinese identifies new susceptibility loci for ankylosing spondylitis. Nat Genet (2011). doi:10.1038/ng.1005. PMID 22138694",
+  "TAGS": [
+    "Biobank / cohort",
+    "Case-control study",
+    "Genome-wide genotyping",
+    "GWAS",
+    "Study-defined sample"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "A genome-wide association study in Han Chinese identifies new susceptibility loci for ankylosing spondylitis.",
+        "authors_short": "Lin Z, Bei JX, Shen M, et al",
+        "journal": "Nat Genet",
+        "pmid": "22138694",
+        "doi": "10.1038/ng.1005",
+        "id": "pmid:22138694",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/22138694/",
+        "year": 2011,
+        "citation": "Lin Z, Bei JX, Shen M, et al. A genome-wide association study in Han Chinese identifies new susceptibility loci for ankylosing spondylitis. Nat Genet (2011). doi:10.1038/ng.1005. PMID 22138694"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "genotype",
+        "scale": {
+          "op": "~",
+          "value": 6100
+        },
+        "unit": "people",
+        "stage": "analysis",
+        "scope": "Ankylosing spondylitis Han Chinese GWAS. Discovery analysis, 1,837 cases and 4,231 controls.",
+        "source": "https://doi.org/10.1038/ng.1005",
+        "ref": "pmid:22138694",
+        "summary_order": 1,
+        "n": 6068,
+        "relation": "="
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:22138694",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Case-control study",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "强直性脊柱炎遗传研究",
+      "area_zh": "中国汉族人群",
+      "group_zh": "专病与临床队列",
+      "method_zh": "全基因组分型",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 6,100 人",
+      "note_zh": "发现阶段 1,837 例病例、4,231 名对照。",
+      "source_pmid": "22138694",
+      "evidence_location_zh": "论文摘要",
+      "threshold_met": true,
+      "topic_zh": "其他专病",
+      "cases": 1837,
+      "controls": 4231
+    }
+  }
+}

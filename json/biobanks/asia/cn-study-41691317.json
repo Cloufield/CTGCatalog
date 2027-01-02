@@ -1,0 +1,98 @@
+{
+  "NAME": "Peking Union carrier-screening series (PMID 41691317)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "clinical series",
+  "SAMPLE SIZE": "~5k WES",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/41691317/",
+  "DESCRIPTION": "Healthy carrier-screening participants from eastern China visiting Peking Union Medical College Hospital, 2013–2023.",
+  "PARTICIPANTS": "Healthy carrier-screening participants from eastern China visiting Peking Union Medical College Hospital, 2013–2023.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Hao N, Lü Y, Bian J, et al. Genetic spectrum analysis of high-carrier-frequency monogenic disorders based on whole-exome sequencing in the Chinese general population. Hum Genomics (2026). doi:10.1186/s40246-026-00933-y. PMID 41691317",
+  "TAGS": [
+    "Biobank / cohort",
+    "Clinical series",
+    "Study-defined sample",
+    "WES"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "Genetic spectrum analysis of high-carrier-frequency monogenic disorders based on whole-exome sequencing in the Chinese general population.",
+        "authors_short": "Hao N, Lü Y, Bian J, et al",
+        "journal": "Hum Genomics",
+        "pmid": "41691317",
+        "doi": "10.1186/s40246-026-00933-y",
+        "pmcid": "PMC13011434",
+        "id": "pmid:41691317",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41691317/",
+        "year": 2026,
+        "citation": "Hao N, Lü Y, Bian J, et al. Genetic spectrum analysis of high-carrier-frequency monogenic disorders based on whole-exome sequencing in the Chinese general population. Hum Genomics (2026). doi:10.1186/s40246-026-00933-y. PMID 41691317"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "WES",
+        "scale": {
+          "op": "~",
+          "value": 5000
+        },
+        "unit": "people",
+        "stage": "assayed",
+        "scope": "Healthy carrier-screening participants from eastern China visiting Peking Union Medical College Hospital, 2013–2023.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13011434/",
+        "ref": "pmid:41691317",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:41691317",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Clinical series",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "quantified",
+        "refs": [
+          "pmid:41691317"
+        ]
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "北京协和医院华东受检人群",
+      "area_zh": "华东来源，北京就诊",
+      "group_zh": "临床研究",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 5,000 人",
+      "method_zh": "WES",
+      "note_zh": "以华东来源受检者计。检测机构和人群来源分开记录。",
+      "evidence_location_zh": "论文摘要",
+      "source_pmid": "41691317",
+      "threshold_met": true,
+      "province_codes": [
+        "BJ"
+      ]
+    }
+  }
+}

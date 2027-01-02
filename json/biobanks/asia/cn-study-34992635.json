@@ -1,0 +1,109 @@
+{
+  "NAME": "Gansu five-population genotyping study (PMID 34992635)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "genomic reference resource",
+  "SAMPLE SIZE": "~140 array",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/34992635/",
+  "DESCRIPTION": "Unrelated participants from five groups in Gansu genotyped using Illumina genome-wide arrays.",
+  "PARTICIPANTS": "Unrelated participants from five groups in Gansu genotyped using Illumina genome-wide arrays.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Ma B, Chen J, Yang X, et al. The Genetic Structure and East-West Population Admixture in Northwest China Inferred From Genome-Wide Array Genotyping. Front Genet (2021). doi:10.3389/fgene.2021.795570. PMID 34992635",
+  "TAGS": [
+    "Biobank / cohort",
+    "Genomic reference resource",
+    "Genotyping array",
+    "Population genetics",
+    "Study-defined sample"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "The Genetic Structure and East-West Population Admixture in Northwest China Inferred From Genome-Wide Array Genotyping.",
+        "authors_short": "Ma B, Chen J, Yang X, et al",
+        "journal": "Front Genet",
+        "pmid": "34992635",
+        "doi": "10.3389/fgene.2021.795570",
+        "pmcid": "PMC8724515",
+        "id": "pmid:34992635",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34992635/",
+        "year": 2021,
+        "citation": "Ma B, Chen J, Yang X, et al. The Genetic Structure and East-West Population Admixture in Northwest China Inferred From Genome-Wide Array Genotyping. Front Genet (2021). doi:10.3389/fgene.2021.795570. PMID 34992635"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "array",
+        "scale": {
+          "op": "~",
+          "value": 140
+        },
+        "unit": "people",
+        "stage": "analysis",
+        "scope": "Unrelated participants from five groups in Gansu genotyped using Illumina genome-wide arrays.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8724515/",
+        "ref": "pmid:34992635",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:34992635",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Genomic reference resource",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [
+      {
+        "target": "biobanks/asia/10k-chinese-people-genomic-diversity",
+        "ref": "pmid:34992635",
+        "relation": "check_overlap"
+      }
+    ],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "pmid:34992635"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "甘肃五个人群基因分型研究",
+      "area_zh": "甘肃肃南、临夏、兰州等地",
+      "group_zh": "群体参考",
+      "method_zh": "芯片",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 140 人",
+      "note_zh": "东乡、保安、裕固、撒拉和回族合计 140 人，未加计外部参考数据。",
+      "source_pmid": "34992635",
+      "evidence_location_zh": "论文方法",
+      "threshold_met": true,
+      "northwest_involved": true,
+      "province_codes": [
+        "GS"
+      ]
+    },
+    "overlap_check": [
+      "biobanks/asia/10k-chinese-people-genomic-diversity"
+    ]
+  }
+}

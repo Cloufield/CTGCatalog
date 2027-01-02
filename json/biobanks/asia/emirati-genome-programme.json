@@ -3,14 +3,101 @@
   "SECTION": "Biobanks",
   "TOPIC": "ASIA",
   "CONTINENT": "ASIA",
-  "SAMPLE SIZE": "~1M (~950k WGS)",
+  "SAMPLE SIZE": "~1M enrolled / ~1M genomes",
   "URL": "https://www.wam.ae/en/article/c3ncxnm-emirati-genome-programme-launches-personalised",
-  "DESCRIPTION": "National whole-genome sequencing programme of the United Arab Emirates, run by the Department of Health – Abu Dhabi with M42. It reached one million Emirati participants in 2026. A trusted research environment on the UAE sovereign cloud, launched in October 2026, links about 950,000 whole genomes with more than two billion clinical records and insurance claims; approved institutions work with de-identified data. Participants receive personalised reports on 214 conditions, and newborn WGS screening is planned from 2027. No cohort profile has been published yet.",
+  "DESCRIPTION": "National genome programme in the UAE. The programme recruitment announcement and the Abu Dhabi research environment describe different populations.",
   "NOTE": "Information from official announcements (2026); no peer-reviewed cohort description yet.",
-  "MAIN_ANCESTRY": "Middle Eastern (Emirati Arab)",
-  "PARTICIPANTS": "Emirati citizens (national programme)",
+  "MAIN_ANCESTRY": "Predominantly Emirati, other populations included",
+  "PARTICIPANTS": "UAE programme participants, predominantly Emirati",
   "ADDED": "2026-12",
+  "LAST_REVIEWED": "2027-01",
+  "MANUAL_CITATION": "Department of Health – Abu Dhabi. Trusted research environment. https://www.doh.gov.ae/en/news/doh-launches-trusted-research-environment-to-support-genomic-and-health-research",
+  "STUDY TYPE": "genome programme",
+  "CITATION": "Department of Health – Abu Dhabi. Trusted research environment for genomic and health research. https://www.doh.gov.ae/en/news/doh-launches-trusted-research-environment-to-support-genomic-and-health-research (accessed 2027-01-02).",
+  "TAGS": [
+    "Biobank / cohort",
+    "Genome programme",
+    "WGS"
+  ],
   "_meta": {
-    "source_sheet": "Biobanks"
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "enrolled",
+        "n": 1000000,
+        "relation": "=",
+        "scope": "Programme total, December 2026",
+        "source": "https://www.wam.ae/en/article/c3ncxnm-emirati-genome-programme-launches-personalised",
+        "ref": "url:b30b4f45dd27b0e5",
+        "unit": "people",
+        "stage": "enrolled",
+        "scale": {
+          "op": "~",
+          "value": 1000000
+        },
+        "summary_order": 1
+      },
+      {
+        "metric": "WGS",
+        "n": 950000,
+        "relation": "~",
+        "scope": "Nearly 950,000 genomes in research environment",
+        "source": "https://www.doh.gov.ae/en/news/doh-launches-trusted-research-environment-to-support-genomic-and-health-research",
+        "ref": "url:b4e76c23e7c84db7",
+        "unit": "genomes",
+        "stage": "inventory",
+        "scale": {
+          "op": "~",
+          "value": 1000000
+        },
+        "summary_order": 2
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "url:b4e76c23e7c84db7",
+        "type": "news",
+        "url": "https://www.doh.gov.ae/en/news/doh-launches-trusted-research-environment-to-support-genomic-and-health-research",
+        "title": "Department of Health – Abu Dhabi. Trusted research environment for genomic and health research",
+        "accessed": "2027-01-02",
+        "citation": "Department of Health – Abu Dhabi. Trusted research environment for genomic and health research. https://www.doh.gov.ae/en/news/doh-launches-trusted-research-environment-to-support-genomic-and-health-research (accessed 2027-01-02)."
+      },
+      {
+        "id": "url:b30b4f45dd27b0e5",
+        "type": "news",
+        "url": "https://www.wam.ae/en/article/c3ncxnm-emirati-genome-programme-launches-personalised",
+        "title": "Emirates News Agency. Emirati Genome Programme recruitment update",
+        "accessed": "2027-01-02",
+        "citation": "Emirates News Agency. Emirati Genome Programme recruitment update. https://www.wam.ae/en/article/c3ncxnm-emirati-genome-programme-launches-personalised (accessed 2027-01-02)."
+      }
+    ],
+    "primary_reference": "url:b4e76c23e7c84db7",
+    "citation_role": "website",
+    "resource": {
+      "version": 1,
+      "type": "Genome programme",
+      "geography": "single",
+      "country_code": "AE",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "quantified",
+        "refs": [
+          "url:b4e76c23e7c84db7"
+        ]
+      }
+    },
+    "size_status": "reported"
   }
 }

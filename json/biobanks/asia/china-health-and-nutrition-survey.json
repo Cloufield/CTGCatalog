@@ -1,0 +1,108 @@
+{
+  "NAME": "China Health and Nutrition Survey",
+  "SHORT NAME": "CHNS",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "population cohort",
+  "SAMPLE SIZE": "~7.2k array",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/29621232/",
+  "DESCRIPTION": "Participants in the genome-wide glycaemic trait analysis across nine provinces, maximum analysis set.",
+  "PARTICIPANTS": "Participants in the genome-wide glycaemic trait analysis across nine provinces, maximum analysis set.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Spracklen CN, Shi J, Vadlamudi S, et al. Identification and functional analysis of glycemic trait loci in the China Health and Nutrition Survey. PLoS Genet (2018). doi:10.1371/journal.pgen.1007275. PMID 29621232",
+  "TAGS": [
+    "Biobank / cohort",
+    "Population cohort",
+    "Genotyping array",
+    "GWAS",
+    "Longitudinal"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "Identification and functional analysis of glycemic trait loci in the China Health and Nutrition Survey.",
+        "authors_short": "Spracklen CN, Shi J, Vadlamudi S, et al",
+        "journal": "PLoS Genet",
+        "pmid": "29621232",
+        "doi": "10.1371/journal.pgen.1007275",
+        "pmcid": "PMC5886383",
+        "id": "pmid:29621232",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29621232/",
+        "year": 2018,
+        "citation": "Spracklen CN, Shi J, Vadlamudi S, et al. Identification and functional analysis of glycemic trait loci in the China Health and Nutrition Survey. PLoS Genet (2018). doi:10.1371/journal.pgen.1007275. PMID 29621232"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "array",
+        "scale": {
+          "op": "~",
+          "value": 7200
+        },
+        "unit": "people",
+        "stage": "analysis",
+        "scope": "Participants in the genome-wide glycaemic trait analysis across nine provinces, maximum analysis set.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5886383/",
+        "ref": "pmid:29621232",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:29621232",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Population cohort",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "pmid:29621232"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "中国健康与营养调查",
+      "area_zh": "广西、贵州、黑龙江、河南、湖北、湖南、江苏、辽宁、山东",
+      "group_zh": "社区与人群",
+      "method_zh": "芯片",
+      "name_status": "named",
+      "follow_up_zh": "明确随访",
+      "scale_zh": "约 7,200 人",
+      "note_zh": "家庭纵向调查。芯片质控后约 8,400 份样本，按血糖相关研究最多约 7,200 名分析对象列示。研究的表 2 列出了九省区的分层结果。",
+      "source_pmid": "29621232",
+      "evidence_location_zh": "论文正文",
+      "threshold_met": true,
+      "province_codes": [
+        "GX",
+        "GZ",
+        "HL",
+        "HA",
+        "HB",
+        "HN",
+        "JS",
+        "LN",
+        "SD"
+      ]
+    }
+  }
+}

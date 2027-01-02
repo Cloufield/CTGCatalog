@@ -4,13 +4,108 @@
   "SECTION": "Biobanks",
   "TOPIC": "ASIA",
   "CONTINENT": "ASIA",
-  "SAMPLE SIZE": "~1K",
+  "SAMPLE SIZE": "~1k WGS",
   "MANUAL_CITATION": "Jeon, S., Bhak, Y., Choi, Y., Jeon, Y., Kim, S., Jang, J., ... & Bhak, J. (2020). Korean Genome Project: 1094 Korean personal genomes with clinical information. Science advances, 6(22), eaaz7835.",
-  "DESCRIPTION": "Reference panel of ~1,000 Korean whole genomes with linked clinical information for population genetics, imputation, and precision-medicine applications.",
+  "DESCRIPTION": "Korea1K is an early Korean Genome Project release pairing whole genomes with clinical information. Korea4K is a later phase.",
   "URL": "https://koreangenome.org/Main_Page",
-  "_meta": {
-    "source_sheet": "Biobanks"
-  },
   "MAIN_ANCESTRY": "EAS",
-  "PARTICIPANTS": "Korean individuals (reference genomes)"
+  "PARTICIPANTS": "Korean individuals (reference genomes)",
+  "LAST_REVIEWED": "2027-01",
+  "STUDY TYPE": "reference resource",
+  "CITATION": "Jeon S, Bhak Y, Choi Y, et al. Korean Genome Project: 1094 Korean personal genomes with clinical information. Sci Adv (2020). doi:10.1126/sciadv.aaz7835. PMID 32766443",
+  "TAGS": [
+    "Biobank / cohort",
+    "Genomic reference resource",
+    "WGS"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "WGS",
+        "n": 1094,
+        "relation": "=",
+        "scope": "Korea1K release",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/32766443/",
+        "ref": "pmid:32766443",
+        "unit": "people",
+        "stage": "analysis",
+        "scale": {
+          "op": "~",
+          "value": 1000
+        },
+        "summary_order": 1
+      }
+    ],
+    "overlap_check": [
+      "biobanks/asia/korean-genome-project-phase-2"
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "pmid:32766443",
+        "type": "article",
+        "title": "Korean Genome Project: 1094 Korean personal genomes with clinical information.",
+        "citation": "Jeon S, Bhak Y, Choi Y, et al. Korean Genome Project: 1094 Korean personal genomes with clinical information. Sci Adv (2020). doi:10.1126/sciadv.aaz7835. PMID 32766443",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32766443/",
+        "year": 2020,
+        "authors_short": "Jeon S, Bhak Y, Choi Y, et al",
+        "pmid": "32766443",
+        "pmcid": "PMC7385432",
+        "journal": "Sci Adv",
+        "volume": "6",
+        "issue": "22",
+        "pages": "eaaz7835",
+        "doi": "10.1126/sciadv.aaz7835"
+      },
+      {
+        "id": "pmid:38626723",
+        "type": "article",
+        "title": "Korea4K: whole genome sequences of 4,157 Koreans with 107 phenotypes derived from extensive health check-ups.",
+        "citation": "Jeon S, Choi H, Jeon Y, et al. Korea4K: whole genome sequences of 4,157 Koreans with 107 phenotypes derived from extensive health check-ups. Gigascience (2024). doi:10.1093/gigascience/giae014. PMID 38626723",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38626723/",
+        "year": 2024,
+        "authors_short": "Jeon S, Choi H, Jeon Y, et al",
+        "pmid": "38626723",
+        "pmcid": "PMC11020240",
+        "journal": "Gigascience",
+        "volume": "13",
+        "pages": "giae014",
+        "doi": "10.1093/gigascience/giae014"
+      }
+    ],
+    "primary_reference": "pmid:32766443",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Genomic reference resource",
+      "geography": "single",
+      "country_code": "KR",
+      "access_links": []
+    },
+    "relationships": [
+      {
+        "target": "biobanks/asia/korean-genome-project-phase-2",
+        "relation": "earlier_phase",
+        "ref": "pmid:38626723"
+      }
+    ],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "quantified",
+        "refs": [
+          "pmid:32766443"
+        ]
+      }
+    },
+    "size_status": "reported"
+  }
 }

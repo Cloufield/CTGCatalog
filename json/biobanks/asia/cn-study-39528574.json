@@ -1,0 +1,98 @@
+{
+  "NAME": "Guangdong Medical University developmental delay and intellectual disability trios (PMID 39528574)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "family-based",
+  "SAMPLE SIZE": "~170 WES",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/39528574/",
+  "DESCRIPTION": "Children diagnosed at the Affiliated Hospital of Guangdong Medical University in 2020–2022 and tested by trio WES.",
+  "PARTICIPANTS": "Children diagnosed at the Affiliated Hospital of Guangdong Medical University in 2020–2022 and tested by trio WES.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Li C, Wang Y, Zeng C, et al. Trio-whole exome sequencing reveals the importance of de novo variants in children with intellectual disability and developmental delay. Sci Rep (2024). doi:10.1038/s41598-024-79431-x. PMID 39528574",
+  "TAGS": [
+    "Biobank / cohort",
+    "Family-based",
+    "WES",
+    "Study-defined sample"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "Trio-whole exome sequencing reveals the importance of de novo variants in children with intellectual disability and developmental delay.",
+        "authors_short": "Li C, Wang Y, Zeng C, et al",
+        "journal": "Sci Rep",
+        "pmid": "39528574",
+        "doi": "10.1038/s41598-024-79431-x",
+        "pmcid": "PMC11555314",
+        "id": "pmid:39528574",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39528574/",
+        "year": 2024,
+        "citation": "Li C, Wang Y, Zeng C, et al. Trio-whole exome sequencing reveals the importance of de novo variants in children with intellectual disability and developmental delay. Sci Rep (2024). doi:10.1038/s41598-024-79431-x. PMID 39528574"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "WES",
+        "scale": {
+          "op": "~",
+          "value": 170
+        },
+        "unit": "people",
+        "stage": "analysis",
+        "scope": "Children diagnosed at the Affiliated Hospital of Guangdong Medical University in 2020–2022 and tested by trio WES.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11555314/",
+        "ref": "pmid:39528574",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:39528574",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Family-based",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "quantified",
+        "refs": [
+          "pmid:39528574"
+        ]
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "广东医科大学附属医院发育迟缓及智力障碍家系",
+      "area_zh": "广东湛江",
+      "group_zh": "家系与双生子",
+      "method_zh": "WES",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 170 人",
+      "note_zh": "只计 173 名患儿。父母也接受检测，未按家系成员数扩增。",
+      "source_pmid": "39528574",
+      "evidence_location_zh": "论文方法",
+      "threshold_met": true,
+      "province_codes": [
+        "GD"
+      ]
+    }
+  }
+}

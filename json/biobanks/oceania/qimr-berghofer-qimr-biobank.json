@@ -4,12 +4,95 @@
   "SECTION": "Biobanks",
   "TOPIC": "OCEANIA",
   "CONTINENT": "OCEANIA",
-  "SAMPLE SIZE": "~17k",
+  "SAMPLE SIZE": "~20k in QSkin analysis",
   "URL": "https://genepi.qimr.edu.au/",
-  "DESCRIPTION": "Genetic epidemiology biobank at QIMR Berghofer Medical Research Institute (Brisbane, Australia), supporting large-scale cohort studies including skin cancer and related traits.",
+  "DESCRIPTION": "QIMR Berghofer supports several Australian genetic epidemiology collections. The figure describes QSkin participants in a tanning and sunburn study.",
+  "MAIN_ANCESTRY": "Multiple ancestries (collection-specific)",
+  "PARTICIPANTS": "Australian research volunteers, including QSkin participants",
+  "MANUAL_CITATION": "Dissecting the Genetic Architecture of Tanning and Sunburn as Skin Cancer Risk Factors. PMID 41167550",
+  "LAST_REVIEWED": "2027-01",
+  "STUDY TYPE": "biobank network or infrastructure",
+  "CITATION": "Helder M, Pandeya N, Ingold N, et al. Dissecting the Genetic Architecture of Tanning and Sunburn as Skin Cancer Risk Factors. J Invest Dermatol (2026). doi:10.1016/j.jid.2025.10.585. PMID 41167550",
+  "TAGS": [
+    "Biobank / cohort",
+    "Biobank infrastructure"
+  ],
   "_meta": {
-    "source_sheet": "Biobanks"
-  },
-  "MAIN_ANCESTRY": "AFR,AMR,EAS,EUR,SAS",
-  "PARTICIPANTS": "Australian research volunteers (QIMR Berghofer)"
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "genotype",
+        "n": 24163,
+        "relation": "=",
+        "scope": "QSkin tanning and sunburn study subset",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/41167550/",
+        "ref": "pmid:41167550",
+        "unit": "people",
+        "stage": "analysis",
+        "scale": {
+          "op": "~",
+          "value": 20000
+        },
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "pmid:41167550",
+        "type": "article",
+        "title": "Dissecting the Genetic Architecture of Tanning and Sunburn as Skin Cancer Risk Factors.",
+        "citation": "Helder M, Pandeya N, Ingold N, et al. Dissecting the Genetic Architecture of Tanning and Sunburn as Skin Cancer Risk Factors. J Invest Dermatol (2026). doi:10.1016/j.jid.2025.10.585. PMID 41167550",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41167550/",
+        "year": 2026,
+        "authors_short": "Helder M, Pandeya N, Ingold N, et al",
+        "pmid": "41167550",
+        "journal": "J Invest Dermatol",
+        "volume": "146",
+        "issue": "5",
+        "pages": "1312-1319.e4",
+        "doi": "10.1016/j.jid.2025.10.585"
+      },
+      {
+        "id": "pmid:22933644",
+        "type": "article",
+        "title": "Cohort profile: the QSkin Sun and Health Study.",
+        "citation": "Olsen CM, Green AC, Neale RE, et al. Cohort profile: the QSkin Sun and Health Study. Int J Epidemiol (2012). doi:10.1093/ije/dys107. PMID 22933644",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/22933644/",
+        "year": 2012,
+        "authors_short": "Olsen CM, Green AC, Neale RE, et al",
+        "pmid": "22933644",
+        "journal": "Int J Epidemiol",
+        "volume": "41",
+        "issue": "4",
+        "pages": "929-929i",
+        "doi": "10.1093/ije/dys107"
+      }
+    ],
+    "primary_reference": "pmid:41167550",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Biobank infrastructure",
+      "geography": "single",
+      "country_code": "AU",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported"
+  }
 }

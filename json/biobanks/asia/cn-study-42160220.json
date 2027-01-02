@@ -1,0 +1,100 @@
+{
+  "NAME": "Xinjiang pediatric Mendelian disorder exome study (PMID 42160220)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "clinical series",
+  "SAMPLE SIZE": "~570 WES",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/42160220/",
+  "DESCRIPTION": "Children assessed by WES for suspected Mendelian disorders at the First Affiliated Hospital of Xinjiang Medical University, 2016–2020.",
+  "PARTICIPANTS": "Children assessed by WES for suspected Mendelian disorders at the First Affiliated Hospital of Xinjiang Medical University, 2016–2020.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Li Y, Cao C, Luo Y, et al. Comparative Profiles of Pediatric Mendeliome: A Single-Center 572-Whole-Exome Sequencing Study in Xinjiang. Hum Hered (2026). doi:10.1159/000552488. PMID 42160220",
+  "TAGS": [
+    "Biobank / cohort",
+    "Clinical series",
+    "WES",
+    "Study-defined sample"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "pmid": "42160220",
+        "pmcid": "PMC13387733",
+        "title": "Comparative Profiles of Pediatric Mendeliome: A Single-Center 572-Whole-Exome Sequencing Study in Xinjiang.",
+        "authors_short": "Li Y, Cao C, Luo Y, et al",
+        "journal": "Hum Hered",
+        "doi": "10.1159/000552488",
+        "id": "pmid:42160220",
+        "year": 2026,
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42160220/",
+        "citation": "Li Y, Cao C, Luo Y, et al. Comparative Profiles of Pediatric Mendeliome: A Single-Center 572-Whole-Exome Sequencing Study in Xinjiang. Hum Hered (2026). doi:10.1159/000552488. PMID 42160220"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "WES",
+        "unit": "people",
+        "stage": "analysis",
+        "n": 572,
+        "relation": "=",
+        "scale": {
+          "op": "~",
+          "value": 570
+        },
+        "scope": "Children assessed by WES for suspected Mendelian disorders at the First Affiliated Hospital of Xinjiang Medical University, 2016–2020.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13387733/",
+        "ref": "pmid:42160220",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:42160220",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Clinical series",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "quantified",
+        "refs": [
+          "pmid:42160220"
+        ]
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "新疆医科大学第一附属医院儿童遗传病研究",
+      "area_zh": "新疆乌鲁木齐",
+      "group_zh": "临床研究",
+      "method_zh": "WES",
+      "name_status": "descriptive",
+      "follow_up_zh": "部分随访",
+      "scale_zh": "约 570 人",
+      "note_zh": "共 572 名疑似孟德尔遗传病患儿接受 WES。部分患儿有后续医疗管理随访。",
+      "evidence_location_zh": "论文摘要",
+      "threshold_met": true,
+      "source_pmid": "42160220",
+      "province_codes": [
+        "XJ"
+      ]
+    }
+  }
+}

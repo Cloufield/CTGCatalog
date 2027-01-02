@@ -1,0 +1,98 @@
+{
+  "NAME": "Tibetan Plateau resident and acclimatized newcomer study (PMID 42717232)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "population cohort",
+  "SAMPLE SIZE": "~230 WGS",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/42717232/",
+  "DESCRIPTION": "61 native highlanders and 164 acclimatized newcomers with blood multi-omics data.",
+  "PARTICIPANTS": "61 native highlanders and 164 acclimatized newcomers with blood multi-omics data.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Zhao C, Guan J, Liu J, et al. Identifying causal genetic variants for high-altitude adaptation through blood eQTL analysis in plateau populations. Commun Biol (2026). doi:10.1038/s42003-026-10840-6. PMID 42717232",
+  "TAGS": [
+    "Biobank / cohort",
+    "Population cohort",
+    "WGS",
+    "Multi-omics",
+    "Study-defined sample"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "Identifying causal genetic variants for high-altitude adaptation through blood eQTL analysis in plateau populations.",
+        "authors_short": "Zhao C, Guan J, Liu J, et al",
+        "journal": "Commun Biol",
+        "pmid": "42717232",
+        "doi": "10.1038/s42003-026-10840-6",
+        "pmcid": "PMC13558674",
+        "id": "pmid:42717232",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42717232/",
+        "year": 2026,
+        "citation": "Zhao C, Guan J, Liu J, et al. Identifying causal genetic variants for high-altitude adaptation through blood eQTL analysis in plateau populations. Commun Biol (2026). doi:10.1038/s42003-026-10840-6. PMID 42717232"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "WGS",
+        "scale": {
+          "op": "~",
+          "value": 230
+        },
+        "unit": "people",
+        "stage": "analysis",
+        "scope": "61 native highlanders and 164 acclimatized newcomers with blood multi-omics data.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13558674/",
+        "ref": "pmid:42717232",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:42717232",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Population cohort",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "quantified",
+        "refs": [
+          "pmid:42717232"
+        ]
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "高原世居与移居人群血液多组学研究",
+      "area_zh": "青藏高原",
+      "group_zh": "社区与人群",
+      "method_zh": "WGS",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 230 人",
+      "note_zh": "61 名世居者和 164 名高原习服移居者有 WGS 及转录组数据。研究血液生理表型。",
+      "source_pmid": "42717232",
+      "evidence_location_zh": "论文方法",
+      "threshold_met": true,
+      "topic_zh": "高原与运动",
+      "vo2max_confirmed": false
+    }
+  }
+}

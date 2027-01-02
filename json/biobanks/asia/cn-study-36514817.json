@@ -1,0 +1,124 @@
+{
+  "NAME": "Xi’an schoolchildren in the reading fluency GWAS (PMID 36514817)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "population cohort",
+  "SAMPLE SIZE": "~1.7k array",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/36514817/",
+  "DESCRIPTION": "Xi’an subsample of unrelated primary school children included in the reading GWAS, based on the two Xi’an columns of Table 1.",
+  "PARTICIPANTS": "Xi’an subsample of unrelated primary school children included in the reading GWAS, based on the two Xi’an columns of Table 1.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Wang Z, Zhao S, Zhang L, et al. A genome-wide association study identifies a new variant associated with word reading fluency in Chinese children. Genes Brain Behav (2023). doi:10.1111/gbb.12833. PMID 36514817",
+  "TAGS": [
+    "Biobank / cohort",
+    "Population cohort",
+    "Genotyping array",
+    "GWAS",
+    "Study-defined sample"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "A genome-wide association study identifies a new variant associated with word reading fluency in Chinese children.",
+        "authors_short": "Wang Z, Zhao S, Zhang L, et al",
+        "journal": "Genes Brain Behav",
+        "pmid": "36514817",
+        "doi": "10.1111/gbb.12833",
+        "pmcid": "PMC9994172",
+        "id": "pmid:36514817",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36514817/",
+        "year": 2023,
+        "citation": "Wang Z, Zhao S, Zhang L, et al. A genome-wide association study identifies a new variant associated with word reading fluency in Chinese children. Genes Brain Behav (2023). doi:10.1111/gbb.12833. PMID 36514817"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "array",
+        "scale": {
+          "op": "~",
+          "value": 1700
+        },
+        "unit": "people",
+        "stage": "analysis",
+        "scope": "Xi’an subsample of unrelated primary school children included in the reading GWAS, based on the two Xi’an columns of Table 1.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9994172/",
+        "ref": "pmid:36514817",
+        "summary_order": 1,
+        "n": 1674,
+        "relation": "="
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:36514817",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Population cohort",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [
+      {
+        "target": "biobanks/asia/cn-study-36811322",
+        "ref": "pmid:36514817",
+        "relation": "check_overlap"
+      }
+    ],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "pmid:36514817"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "西安儿童阅读能力研究",
+      "area_zh": "西安 · 两个招募点",
+      "group_zh": "社区与人群",
+      "method_zh": "芯片",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 1,700 人",
+      "note_zh": "表 1 的西安两列分别为 327+314 和 555+478，合计 1,674 人。全研究 2,284 人，另含庆阳和包头。各阅读测验有效人数不同。",
+      "source_pmid": "36514817",
+      "evidence_location_zh": "论文表 1",
+      "threshold_met": true,
+      "xian_scope": "local",
+      "xian_minimum_confirmed": true,
+      "northwest_involved": true,
+      "site_counts": [
+        {
+          "site": "Xi’an-YT",
+          "people": 641
+        },
+        {
+          "site": "Xi’an-CB",
+          "people": 1033
+        }
+      ],
+      "study_total": 2284,
+      "province_codes": [
+        "SN"
+      ]
+    },
+    "overlap_check": [
+      "biobanks/asia/cn-study-36811322"
+    ]
+  }
+}

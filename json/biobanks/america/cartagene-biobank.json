@@ -3,14 +3,161 @@
   "SECTION": "Biobanks",
   "TOPIC": "AMERICA",
   "CONTINENT": "AMERICA",
-  "SAMPLE SIZE": "~30K",
+  "SAMPLE SIZE": "~30k array / ~2k WGS",
   "DATA ACCESS": "https://cartagene.qc.ca/en/researchers.html",
   "MANUAL_CITATION": "Awadalla, P., Boileau, C., Payette, Y., Idaghdour, Y., Goulet, J. P., Knoppers, B., ... & Laberge, C. (2013). Cohort profile of the CARTaGENE study: Quebec’s population-based biobank for public health and personalized genomics. International journal of epidemiology, 42(5), 1285-1299.",
   "URL": "https://cartagene.qc.ca/en/",
-  "DESCRIPTION": "CARTaGENE is a public research platform of the CHU Sainte-Justine aiming to accelerate health research. CARTaGENE is made up of both biological samples and data on the health and lifestyle of 43,000 Quebec men and women between the ages of 40 and 69 at recruitment.",
-  "_meta": {
-    "source_sheet": "Biobanks"
-  },
+  "DESCRIPTION": "Quebec population biobank within CanPath. The 2022 inventory describes array, genome, exome and transcriptome datasets that may overlap.",
   "MAIN_ANCESTRY": "AMR,EUR",
-  "PARTICIPANTS": "Quebec residents (CartaGENE)"
+  "PARTICIPANTS": "Quebec residents (CartaGENE)",
+  "LAST_REVIEWED": "2027-01",
+  "STUDY TYPE": "population cohort",
+  "CITATION": "Awadalla P, Boileau C, Payette Y, et al. Cohort profile of the CARTaGENE study: Quebec's population-based biobank for public health and personalized genomics. Int J Epidemiol (2013). doi:10.1093/ije/dys160. PMID 23071140",
+  "TAGS": [
+    "Biobank / cohort",
+    "Population cohort",
+    "Genotyping array",
+    "WGS",
+    "WES",
+    "Transcriptomics"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "array",
+        "n": 30000,
+        "relation": "=",
+        "scope": "2022 inventory, regional cohort of CanPath",
+        "source": "https://cartagene.qc.ca/files/documents/methodological/Brochure_CaG_anglais_2022.pdf#page=4",
+        "ref": "url:b3ff719b3cec6785",
+        "unit": "people",
+        "stage": "release",
+        "scale": {
+          "op": "~",
+          "value": 30000
+        },
+        "summary_order": 1
+      },
+      {
+        "metric": "WGS",
+        "n": 2000,
+        "relation": "=",
+        "scope": "2022 inventory, regional cohort of CanPath",
+        "source": "https://cartagene.qc.ca/files/documents/methodological/Brochure_CaG_anglais_2022.pdf#page=4",
+        "ref": "url:b3ff719b3cec6785",
+        "unit": "people",
+        "stage": "release",
+        "scale": {
+          "op": "~",
+          "value": 2000
+        },
+        "summary_order": 2
+      },
+      {
+        "metric": "WES",
+        "n": 200,
+        "relation": "=",
+        "scope": "2022 inventory, regional cohort of CanPath",
+        "source": "https://cartagene.qc.ca/files/documents/methodological/Brochure_CaG_anglais_2022.pdf#page=4",
+        "ref": "url:b3ff719b3cec6785",
+        "unit": "people",
+        "stage": "release",
+        "scale": {
+          "op": "~",
+          "value": 200
+        }
+      },
+      {
+        "metric": "RNA-seq",
+        "n": 1000,
+        "relation": "=",
+        "scope": "2022 inventory, regional cohort of CanPath",
+        "source": "https://cartagene.qc.ca/files/documents/methodological/Brochure_CaG_anglais_2022.pdf#page=4",
+        "ref": "url:b3ff719b3cec6785",
+        "unit": "people",
+        "stage": "release",
+        "scale": {
+          "op": "~",
+          "value": 1000
+        }
+      }
+    ],
+    "overlap_check": [
+      "biobanks/america/canpath"
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "pmid:23071140",
+        "type": "article",
+        "title": "Cohort profile of the CARTaGENE study: Quebec's population-based biobank for public health and personalized genomics.",
+        "citation": "Awadalla P, Boileau C, Payette Y, et al. Cohort profile of the CARTaGENE study: Quebec's population-based biobank for public health and personalized genomics. Int J Epidemiol (2013). doi:10.1093/ije/dys160. PMID 23071140",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23071140/",
+        "year": 2013,
+        "authors_short": "Awadalla P, Boileau C, Payette Y, et al",
+        "pmid": "23071140",
+        "journal": "Int J Epidemiol",
+        "volume": "42",
+        "issue": "5",
+        "pages": "1285-1299",
+        "doi": "10.1093/ije/dys160"
+      },
+      {
+        "id": "url:b3ff719b3cec6785",
+        "type": "report",
+        "url": "https://cartagene.qc.ca/files/documents/methodological/Brochure_CaG_anglais_2022.pdf#page=4",
+        "title": "CARTaGENE. Cohort inventory brochure, 2022, p. 4",
+        "accessed": "2027-01-02",
+        "citation": "CARTaGENE. Cohort inventory brochure, 2022, p. 4. https://cartagene.qc.ca/files/documents/methodological/Brochure_CaG_anglais_2022.pdf#page=4 (accessed 2027-01-02)."
+      },
+      {
+        "id": "url:cc2539042dcf6e31",
+        "type": "repository",
+        "url": "https://portal.canpath.ca/study/genotype",
+        "title": "CanPath Portal. Genotype data across regional cohorts",
+        "accessed": "2027-01-02",
+        "citation": "CanPath Portal. Genotype data across regional cohorts. https://portal.canpath.ca/study/genotype (accessed 2027-01-02)."
+      }
+    ],
+    "primary_reference": "pmid:23071140",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Population cohort",
+      "geography": "single",
+      "country_code": "CA",
+      "access_links": [
+        "https://cartagene.qc.ca/en/researchers.html"
+      ]
+    },
+    "relationships": [
+      {
+        "target": "biobanks/america/canpath",
+        "relation": "contributes_to",
+        "ref": "url:cc2539042dcf6e31"
+      }
+    ],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "url:b3ff719b3cec6785"
+        ]
+      },
+      "WES": {
+        "status": "quantified",
+        "refs": [
+          "url:b3ff719b3cec6785"
+        ]
+      },
+      "WGS": {
+        "status": "quantified",
+        "refs": [
+          "url:b3ff719b3cec6785"
+        ]
+      }
+    },
+    "size_status": "reported"
+  }
 }

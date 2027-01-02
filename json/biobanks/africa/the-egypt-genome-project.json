@@ -3,14 +3,80 @@
   "SECTION": "Biobanks",
   "TOPIC": "AFRICA",
   "CONTINENT": "AFRICA",
-  "SAMPLE SIZE": "~100K",
-  "MANUAL_CITATION": "Elmonem, M.A., Soliman, N.A., Moustafa, A. et al. The Egypt Genome Project. Nat Genet (2024). https://doi.org/10.1038/s41588-024-01739-1",
+  "SAMPLE SIZE": "~100k target for healthy adults",
+  "MANUAL_CITATION": "Elmonem, M.A., Soliman, N.A., Moustafa, A. et al. The Egypt Genome Project. Nat Genet (2024). https://doi.org/10.1038/s41588-024-01739-1\nThe Egypt Genome Project. doi:10.1038/s41588-024-01739-1",
   "URL": "https://egp.sci.eg/",
-  "DESCRIPTION": "EGYPT CENTER FOR RESEARCH AND REGENERATIVE MEDICINE (ECRRM) IS ONE OF THE RESEARCH UNITS ASSOCIATED WITH THE MINISTRY OF DEFENSE. IT WAS ESTABLISHED BY A PRESIDENTIAL DECREE IN 2017 AND HAS A LEGAL ENTITY AFFILIATED WITH THE MINISTRY OF DEFENSE. THE CENTER WILL INITIATE THE EGYPTIAN GENOME REFERENCE PROJECT, UPON THE PRESIDENT AUTHORIZATION, IN COLLABORATION WITH THE ACADEMY OF SCIENTIFIC RESEARCH AND TECHNOLOGY AND THE MINISTRY OF HIGHER EDUCATION, TO HELP IN THE OVERALL ENHANCEMENT OF THE GENERAL HEALTH CARE IN EGYPT.",
+  "DESCRIPTION": "Egyptian genome programme with population and clinical arms. The target refers to apparently healthy adults.",
   "MAIN_ANCESTRY": "AFR",
   "PARTICIPANTS": "Egyptian participants (national reference effort)",
-  "CITATION": "Elmonem, M.A., Soliman, N.A., Moustafa, A. et al. The Egypt Genome Project. Nat Genet (2024). https://doi.org/10.1038/s41588-024-01739-1",
+  "CITATION": "Elmonem MA, Soliman NA, Moustafa A, et al. The Egypt Genome Project. Nat Genet (2024). doi:10.1038/s41588-024-01739-1. PMID 38684896",
+  "LAST_REVIEWED": "2027-01",
+  "STUDY TYPE": "genome programme",
+  "TAGS": [
+    "Biobank / cohort",
+    "Genome programme"
+  ],
   "_meta": {
-    "source_sheet": "Biobanks"
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "target",
+        "n": 100000,
+        "relation": "=",
+        "scope": "Planned healthy adult population arm",
+        "source": "https://www.nature.com/articles/s41588-024-01739-1",
+        "ref": "pmid:38684896",
+        "unit": "people",
+        "stage": "target",
+        "scale": {
+          "op": "~",
+          "value": 100000
+        },
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "pmid:38684896",
+        "type": "article",
+        "title": "The Egypt Genome Project.",
+        "citation": "Elmonem MA, Soliman NA, Moustafa A, et al. The Egypt Genome Project. Nat Genet (2024). doi:10.1038/s41588-024-01739-1. PMID 38684896",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38684896/",
+        "year": 2024,
+        "authors_short": "Elmonem MA, Soliman NA, Moustafa A, et al",
+        "pmid": "38684896",
+        "journal": "Nat Genet",
+        "volume": "56",
+        "issue": "6",
+        "pages": "1035-1037",
+        "doi": "10.1038/s41588-024-01739-1"
+      }
+    ],
+    "primary_reference": "pmid:38684896",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Genome programme",
+      "geography": "single",
+      "country_code": "EG",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "target_only"
   }
 }

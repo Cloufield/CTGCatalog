@@ -1,15 +1,113 @@
 {
-  "NAME": "Massachusetts General Brigham Biobank",
+  "NAME": "Mass General Brigham Biobank",
   "SECTION": "Biobanks",
   "TOPIC": "AMERICA",
   "CONTINENT": "AMERICA",
-  "SAMPLE SIZE": "~26K",
-  "MANUAL_CITATION": " Boutin, N. T., Schecter, S. B., Perez, E. F., Tchamitchian, N. S., Cerretani, X. R., Gainer, V. S., ... & Smoller, J. W. (2022). The Evolution of a Large Biobank at Mass General Brigham. Journal of Personalized Medicine, 12(8), 1323.\nCastro, V. M., Gainer, V., Wattanasin, N., Benoit, B., Cagan, A., Ghosh, B., ... & Murphy, S. N. (2022). The Mass General Brigham Biobank Portal: an i2b2-based data repository linking disparate and high-dimensional patient data to support multimodal analytics. Journal of the American Medical Informatics Association, 29(4), 643-651.",
+  "SAMPLE SIZE": ">150k consented / ~50k array in study",
+  "MANUAL_CITATION": "Boutin, N. T., Schecter, S. B., Perez, E. F., Tchamitchian, N. S., Cerretani, X. R., Gainer, V. S., ... & Smoller, J. W. (2022). The Evolution of a Large Biobank at Mass General Brigham. Journal of Personalized Medicine, 12(8), 1323.\nCastro, V. M., Gainer, V., Wattanasin, N., Benoit, B., Cagan, A., Ghosh, B., ... & Murphy, S. N. (2022). The Mass General Brigham Biobank Portal: an i2b2-based data repository linking disparate and high-dimensional patient data to support multimodal analytics. Journal of the American Medical Informatics Association, 29(4), 643-651.\nGenetics and context for precision health in Greater Boston. doi:10.1038/s41467-025-66598-8",
   "URL": "https://www.massgeneralbrigham.org/en/research-and-innovation/participate-in-research/biobank",
-  "DESCRIPTION": " The Mass General Brigham Biobank is a large research program designed to help researchers understand how people’s health is affected by their genes, lifestyle, and environment. By participating in the Mass General Brigham Biobank, you can help us better understand, treat, and even prevent the diseases that might affect your health and the health of future generations. ",
-  "_meta": {
-    "source_sheet": "Biobanks"
-  },
+  "DESCRIPTION": "Mass General Brigham links donated samples with clinical and survey data. The genetic analysis used an array-genotyped subset.",
   "MAIN_ANCESTRY": "AFR,AMR,EAS,EUR,SAS",
-  "PARTICIPANTS": "Mass General Brigham patients"
+  "PARTICIPANTS": "Mass General Brigham patients",
+  "SHORT NAME": "MGBB",
+  "DATA ACCESS": "https://research.massgeneralbrigham.org/en/researchers-and-collaborators/personalized-medicine/biobank/for-researchers",
+  "LAST_REVIEWED": "2027-01",
+  "STUDY TYPE": "health system biobank",
+  "CITATION": "Mass General Brigham Biobank. Information for researchers. https://research.massgeneralbrigham.org/en/researchers-and-collaborators/personalized-medicine/biobank/for-researchers (accessed 2027-01-02).",
+  "TAGS": [
+    "Biobank / cohort",
+    "Health system biobank",
+    "Genotyping array"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "consented",
+        "n": 160000,
+        "relation": ">",
+        "scope": "Institutional snapshot",
+        "source": "https://research.massgeneralbrigham.org/en/researchers-and-collaborators/personalized-medicine/biobank/for-researchers",
+        "ref": "url:b728f7826d99521f",
+        "unit": "people",
+        "stage": "consented",
+        "scale": {
+          "op": ">",
+          "value": 150000
+        },
+        "summary_order": 1
+      },
+      {
+        "metric": "array",
+        "n": 53306,
+        "relation": "=",
+        "scope": "2025 study",
+        "source": "https://www.nature.com/articles/s41467-025-66598-8",
+        "ref": "pmid:41298473",
+        "unit": "people",
+        "stage": "analysis",
+        "scale": {
+          "op": "~",
+          "value": 50000
+        },
+        "summary_order": 2
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "url:b728f7826d99521f",
+        "type": "project",
+        "url": "https://research.massgeneralbrigham.org/en/researchers-and-collaborators/personalized-medicine/biobank/for-researchers",
+        "title": "Mass General Brigham Biobank. Information for researchers",
+        "accessed": "2027-01-02",
+        "citation": "Mass General Brigham Biobank. Information for researchers. https://research.massgeneralbrigham.org/en/researchers-and-collaborators/personalized-medicine/biobank/for-researchers (accessed 2027-01-02)."
+      },
+      {
+        "id": "pmid:41298473",
+        "type": "article",
+        "title": "Genetics and context for precision health in Greater Boston.",
+        "citation": "Koyama S, Wang Y, Paruchuri K, et al. Genetics and context for precision health in Greater Boston. Nat Commun (2025). doi:10.1038/s41467-025-66598-8. PMID 41298473",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41298473/",
+        "year": 2025,
+        "authors_short": "Koyama S, Wang Y, Paruchuri K, et al",
+        "pmid": "41298473",
+        "pmcid": "PMC12749686",
+        "journal": "Nat Commun",
+        "volume": "16",
+        "issue": "1",
+        "pages": "11661",
+        "doi": "10.1038/s41467-025-66598-8"
+      }
+    ],
+    "primary_reference": "url:b728f7826d99521f",
+    "citation_role": "website",
+    "resource": {
+      "version": 1,
+      "type": "Health system biobank",
+      "geography": "single",
+      "country_code": "US",
+      "access_links": [
+        "https://research.massgeneralbrigham.org/en/researchers-and-collaborators/personalized-medicine/biobank/for-researchers"
+      ]
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "pmid:41298473"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported"
+  }
 }

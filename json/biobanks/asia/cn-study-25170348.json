@@ -1,0 +1,100 @@
+{
+  "NAME": "Harbin autism family CNV study (PMID 25170348)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "family-based",
+  "SAMPLE SIZE": "~100 array",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/25170348/",
+  "DESCRIPTION": "Autism probands recruited in Harbin and assessed by genome-wide copy number array with parental samples.",
+  "PARTICIPANTS": "Autism probands recruited in Harbin and assessed by genome-wide copy number array with parental samples.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Gazzellone MJ, Zhou X, Lionel AC, et al. Copy number variation in Han Chinese individuals with autism spectrum disorder. J Neurodev Disord (2014). doi:10.1186/1866-1955-6-34. PMID 25170348",
+  "TAGS": [
+    "Biobank / cohort",
+    "Family-based",
+    "Genotyping array",
+    "Study-defined sample"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "pmid": "25170348",
+        "pmcid": "PMC4147384",
+        "title": "Copy number variation in Han Chinese individuals with autism spectrum disorder.",
+        "authors_short": "Gazzellone MJ, Zhou X, Lionel AC, et al",
+        "journal": "J Neurodev Disord",
+        "doi": "10.1186/1866-1955-6-34",
+        "id": "pmid:25170348",
+        "year": 2014,
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25170348/",
+        "citation": "Gazzellone MJ, Zhou X, Lionel AC, et al. Copy number variation in Han Chinese individuals with autism spectrum disorder. J Neurodev Disord (2014). doi:10.1186/1866-1955-6-34. PMID 25170348"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "array",
+        "unit": "people",
+        "stage": "analysis",
+        "n": 104,
+        "relation": "=",
+        "scale": {
+          "op": "~",
+          "value": 100
+        },
+        "scope": "Autism probands recruited in Harbin and assessed by genome-wide copy number array with parental samples.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4147384/",
+        "ref": "pmid:25170348",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:25170348",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Family-based",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "pmid:25170348"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "哈尔滨孤独症家系拷贝数变异研究",
+      "area_zh": "黑龙江哈尔滨",
+      "group_zh": "家系与双生子",
+      "method_zh": "芯片",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 100 人",
+      "note_zh": "按哈尔滨招募的 104 名先证者计。未加计父母或外部对照。",
+      "evidence_location_zh": "论文摘要",
+      "threshold_met": true,
+      "source_pmid": "25170348",
+      "province_codes": [
+        "HL"
+      ]
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "NAME": "Hong Kong Children Eye Study (HKCES)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "population cohort",
+  "SAMPLE SIZE": "~860 array",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/40410244/",
+  "DESCRIPTION": "The HKCES-1 discovery sample included 864 children with Asian Screening Array data. Targeted replication samples are excluded.",
+  "PARTICIPANTS": "The HKCES-1 discovery sample included 864 children with Asian Screening Array data. Targeted replication samples are excluded.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Wang Y, Zhang Y, Chen H, et al. Genome-wide association study identified novel loci and gene-environment interaction for refractive error in children. NPJ Genom Med (2025). doi:10.1038/s41525-025-00504-5. PMID 40410244",
+  "TAGS": [
+    "Biobank / cohort",
+    "Population cohort",
+    "Genotyping array",
+    "GWAS"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "pmid": "40410244",
+        "pmcid": "PMC12102314",
+        "title": "Genome-wide association study identified novel loci and gene-environment interaction for refractive error in children.",
+        "authors_short": "Wang Y, Zhang Y, Chen H, et al",
+        "journal": "NPJ Genom Med",
+        "doi": "10.1038/s41525-025-00504-5",
+        "id": "pmid:40410244",
+        "year": 2025,
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40410244/",
+        "citation": "Wang Y, Zhang Y, Chen H, et al. Genome-wide association study identified novel loci and gene-environment interaction for refractive error in children. NPJ Genom Med (2025). doi:10.1038/s41525-025-00504-5. PMID 40410244"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "array",
+        "unit": "people",
+        "stage": "analysis",
+        "n": 864,
+        "relation": "=",
+        "scale": {
+          "op": "~",
+          "value": 860
+        },
+        "scope": "The HKCES-1 discovery sample included 864 children with Asian Screening Array data. Targeted replication samples are excluded.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12102314/",
+        "ref": "pmid:40410244",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:40410244",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Population cohort",
+      "geography": "single",
+      "country_code": "HK",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "pmid:40410244"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "香港儿童眼科研究",
+      "area_zh": "香港",
+      "group_zh": "社区与人群",
+      "method_zh": "芯片",
+      "name_status": "named",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 860 人",
+      "note_zh": "只计 HKCES-1 发现组的 864 名儿童。HKCES-2 和汕头近视研究为靶向位点验证，不计入。",
+      "evidence_location_zh": "论文方法",
+      "threshold_met": true,
+      "source_pmid": "40410244",
+      "family_id": "hk-refraction"
+    }
+  }
+}

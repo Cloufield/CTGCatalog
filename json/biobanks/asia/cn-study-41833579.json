@@ -1,0 +1,100 @@
+{
+  "NAME": "Shandong childhood hearing loss exome subset (PMID 41833579)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "clinical series",
+  "SAMPLE SIZE": "~200 WES",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/41833579/",
+  "DESCRIPTION": "Children with familial hearing loss selected for WES in a study of 3,353 children recruited in Shandong.",
+  "PARTICIPANTS": "Children with familial hearing loss selected for WES in a study of 3,353 children recruited in Shandong.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Xiao Y, Chen L, Han Y, et al. The landscape of gene mutations in a cohort of 3353 Han Chinese children with nonsyndromic hearing loss. EBioMedicine (2026). doi:10.1016/j.ebiom.2026.106211. PMID 41833579",
+  "TAGS": [
+    "Biobank / cohort",
+    "Clinical series",
+    "WES",
+    "Study-defined sample"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "pmid": "41833579",
+        "pmcid": "PMC12999288",
+        "title": "The landscape of gene mutations in a cohort of 3353 Han Chinese children with nonsyndromic hearing loss.",
+        "authors_short": "Xiao Y, Chen L, Han Y, et al",
+        "journal": "EBioMedicine",
+        "doi": "10.1016/j.ebiom.2026.106211",
+        "id": "pmid:41833579",
+        "year": 2026,
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41833579/",
+        "citation": "Xiao Y, Chen L, Han Y, et al. The landscape of gene mutations in a cohort of 3353 Han Chinese children with nonsyndromic hearing loss. EBioMedicine (2026). doi:10.1016/j.ebiom.2026.106211. PMID 41833579"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "WES",
+        "unit": "people",
+        "stage": "analysis",
+        "n": 204,
+        "relation": "=",
+        "scale": {
+          "op": "~",
+          "value": 200
+        },
+        "scope": "Children with familial hearing loss selected for WES in a study of 3,353 children recruited in Shandong.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12999288/",
+        "ref": "pmid:41833579",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:41833579",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Clinical series",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "quantified",
+        "refs": [
+          "pmid:41833579"
+        ]
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "山东儿童非综合征型听力损失研究",
+      "area_zh": "山东",
+      "group_zh": "临床研究",
+      "method_zh": "WES",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 200 人",
+      "note_zh": "在 3,353 名儿童中，只有 204 名家族性病例接受 WES。其他靶向检测和位点筛查不计入。",
+      "evidence_location_zh": "论文方法",
+      "threshold_met": true,
+      "source_pmid": "41833579",
+      "province_codes": [
+        "SD"
+      ]
+    }
+  }
+}

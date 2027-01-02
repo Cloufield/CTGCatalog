@@ -4,14 +4,100 @@
   "SECTION": "Biobanks",
   "TOPIC": "AFRICA",
   "CONTINENT": "AFRICA",
-  "SAMPLE SIZE": "~6k",
+  "SAMPLE SIZE": "~5k genotyped / ~2k WGS",
   "NOTE": "(MedicalResearchCouncil (MRC)/UgandaVirusResearchInstitute (UVRI) and LSHTM Uganda Research Unit)",
-  "MANUAL_CITATION": "Gurdasani, D., Carstensen, T., Fatumo, S., Chen, G., Franklin, C. S., Prado-Martinez, J., ... & Sandhu, M. S. (2019). Uganda genome resource enables insights into population history and genomic discovery in Africa. Cell, 179(4), 984-1002.",
+  "MANUAL_CITATION": "Gurdasani, D., Carstensen, T., Fatumo, S., Chen, G., Franklin, C. S., Prado-Martinez, J., ... & Sandhu, M. S. (2019). Uganda genome resource enables insights into population history and genomic discovery in Africa. Cell, 179(4), 984-1002.\nUganda Genome Resource: A rich research database for genomic studies of communicable and non-communicable diseases in Africa. PMID 36388767",
   "URL": "https://www.lshtm.ac.uk/research/units/mrc-uganda",
-  "DESCRIPTION": "Whole-genome and genotype resource from Ugandan cohorts (MRC/UVRI and LSHTM Uganda Research Unit), supporting African population history inference, imputation, and variant discovery.",
-  "_meta": {
-    "source_sheet": "Biobanks"
-  },
+  "DESCRIPTION": "Ugandan genomic resource derived from population cohorts. Genotype and whole-genome datasets include overlapping participants.",
   "MAIN_ANCESTRY": "AFR",
-  "PARTICIPANTS": "Ugandan participants (genome resource)"
+  "PARTICIPANTS": "Ugandan participants (genome resource)",
+  "LAST_REVIEWED": "2027-01",
+  "STUDY TYPE": "population cohort",
+  "CITATION": "Fatumo S, Mugisha J, Soremekun OS, et al. Uganda Genome Resource: A rich research database for genomic studies of communicable and non-communicable diseases in Africa. Cell Genom (2022). doi:10.1016/j.xgen.2022.100209. PMID 36388767",
+  "TAGS": [
+    "Biobank / cohort",
+    "Population cohort",
+    "WGS"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "genotype",
+        "n": 5000,
+        "relation": "~",
+        "scope": "GPC genotype resource",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/36388767/",
+        "ref": "pmid:36388767",
+        "unit": "people",
+        "stage": "analysis",
+        "scale": {
+          "op": "~",
+          "value": 5000
+        },
+        "summary_order": 1
+      },
+      {
+        "metric": "WGS",
+        "n": 2000,
+        "relation": "~",
+        "scope": "GPC whole genomes, overlapping genotype resource",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/36388767/",
+        "ref": "pmid:36388767",
+        "unit": "people",
+        "stage": "analysis",
+        "scale": {
+          "op": "~",
+          "value": 2000
+        },
+        "summary_order": 2
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "pmid:36388767",
+        "type": "article",
+        "title": "Uganda Genome Resource: A rich research database for genomic studies of communicable and non-communicable diseases in Africa.",
+        "citation": "Fatumo S, Mugisha J, Soremekun OS, et al. Uganda Genome Resource: A rich research database for genomic studies of communicable and non-communicable diseases in Africa. Cell Genom (2022). doi:10.1016/j.xgen.2022.100209. PMID 36388767",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36388767/",
+        "year": 2022,
+        "authors_short": "Fatumo S, Mugisha J, Soremekun OS, et al",
+        "pmid": "36388767",
+        "pmcid": "PMC9646479",
+        "journal": "Cell Genom",
+        "volume": "2",
+        "issue": "11",
+        "pages": "None",
+        "doi": "10.1016/j.xgen.2022.100209"
+      }
+    ],
+    "primary_reference": "pmid:36388767",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Population cohort",
+      "geography": "single",
+      "country_code": "UG",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "quantified",
+        "refs": [
+          "pmid:36388767"
+        ]
+      }
+    },
+    "size_status": "reported"
+  }
 }

@@ -1,0 +1,98 @@
+{
+  "NAME": "Chinese female endurance run and cardiorespiratory fitness GWAS (PMID 32572135)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "population cohort",
+  "SAMPLE SIZE": "~760 array",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/32572135/",
+  "DESCRIPTION": "Young Chinese women assessed with an endurance run, not direct oxygen uptake.",
+  "PARTICIPANTS": "Young Chinese women assessed with an endurance run, not direct oxygen uptake.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Zhao Y, Huang G, Chen Z, et al. Four Loci Are Associated with Cardiorespiratory Fitness and Endurance Performance in Young Chinese Females. Sci Rep (2020). doi:10.1038/s41598-020-67045-y. PMID 32572135",
+  "TAGS": [
+    "Biobank / cohort",
+    "Population cohort",
+    "Genotyping array",
+    "GWAS",
+    "Study-defined sample"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "Four Loci Are Associated with Cardiorespiratory Fitness and Endurance Performance in Young Chinese Females.",
+        "authors_short": "Zhao Y, Huang G, Chen Z, et al",
+        "journal": "Sci Rep",
+        "pmid": "32572135",
+        "doi": "10.1038/s41598-020-67045-y",
+        "pmcid": "PMC7723046",
+        "id": "pmid:32572135",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32572135/",
+        "year": 2020,
+        "citation": "Zhao Y, Huang G, Chen Z, et al. Four Loci Are Associated with Cardiorespiratory Fitness and Endurance Performance in Young Chinese Females. Sci Rep (2020). doi:10.1038/s41598-020-67045-y. PMID 32572135"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "array",
+        "scale": {
+          "op": "~",
+          "value": 760
+        },
+        "unit": "people",
+        "stage": "analysis",
+        "scope": "Young Chinese women assessed with an endurance run, not direct oxygen uptake.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7723046/",
+        "ref": "pmid:32572135",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:32572135",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Population cohort",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "pmid:32572135"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "中国青年女性耐力跑与心肺适能研究",
+      "area_zh": "中国人群 · 招募城市未核实",
+      "group_zh": "社区与人群",
+      "method_zh": "芯片",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 760 人",
+      "note_zh": "762 名年轻女性，使用两种芯片。表型为耐力跑成绩，不能等同直接测量的最大摄氧量。",
+      "source_pmid": "32572135",
+      "evidence_location_zh": "论文方法",
+      "threshold_met": true,
+      "topic_zh": "高原与运动",
+      "site_status": "Chinese population, recruitment site not confirmed"
+    }
+  }
+}

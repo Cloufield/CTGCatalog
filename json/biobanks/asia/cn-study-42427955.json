@@ -1,0 +1,100 @@
+{
+  "NAME": "Yinchuan childhood autism and intellectual disability series (PMID 42427955)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "clinical series",
+  "SAMPLE SIZE": "~130 WES",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/42427955/",
+  "DESCRIPTION": "Children assessed by whole-exome sequencing at Yinchuan First People’s Hospital.",
+  "PARTICIPANTS": "Children assessed by whole-exome sequencing at Yinchuan First People’s Hospital.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Dai Y, Yao R, Du T, et al. Genetic insights into autism spectrum disorder with intellectual disability: a regional population-based study from Northwest China. Front Pediatr (2026). doi:10.3389/fped.2026.1829150. PMID 42427955",
+  "TAGS": [
+    "Biobank / cohort",
+    "Clinical series",
+    "WES",
+    "Study-defined sample"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "pmid": "42427955",
+        "pmcid": "PMC13345918",
+        "title": "Genetic insights into autism spectrum disorder with intellectual disability: a regional population-based study from Northwest China.",
+        "authors_short": "Dai Y, Yao R, Du T, et al",
+        "journal": "Front Pediatr",
+        "doi": "10.3389/fped.2026.1829150",
+        "id": "pmid:42427955",
+        "year": 2026,
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42427955/",
+        "citation": "Dai Y, Yao R, Du T, et al. Genetic insights into autism spectrum disorder with intellectual disability: a regional population-based study from Northwest China. Front Pediatr (2026). doi:10.3389/fped.2026.1829150. PMID 42427955"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "WES",
+        "unit": "people",
+        "stage": "analysis",
+        "n": 125,
+        "relation": "=",
+        "scale": {
+          "op": "~",
+          "value": 130
+        },
+        "scope": "Children assessed by whole-exome sequencing at Yinchuan First People’s Hospital.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13345918/",
+        "ref": "pmid:42427955",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:42427955",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Clinical series",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "quantified",
+        "refs": [
+          "pmid:42427955"
+        ]
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "银川孤独症伴智力障碍儿童研究",
+      "area_zh": "宁夏银川",
+      "group_zh": "临床研究",
+      "method_zh": "WES",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 130 人",
+      "note_zh": "银川市第一人民医院 125 名儿童接受 WES。按受检人数计。",
+      "evidence_location_zh": "论文摘要",
+      "threshold_met": true,
+      "source_pmid": "42427955",
+      "province_codes": [
+        "NX"
+      ]
+    }
+  }
+}

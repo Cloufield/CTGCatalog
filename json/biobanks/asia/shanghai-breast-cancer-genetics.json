@@ -1,0 +1,99 @@
+{
+  "NAME": "Shanghai Breast Cancer Genetics Study",
+  "SHORT NAME": "SBCGS",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "case-control study",
+  "SAMPLE SIZE": "~4.6k array",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/23411593/",
+  "DESCRIPTION": "Women in the first-stage germline CNV study, including breast cancer cases and population controls.",
+  "PARTICIPANTS": "Women in the first-stage germline CNV study, including breast cancer cases and population controls.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Long J, Delahanty RJ, Li G, et al. A common deletion in the APOBEC3 genes and breast cancer risk. J Natl Cancer Inst (2013). doi:10.1093/jnci/djt018. PMID 23411593",
+  "TAGS": [
+    "Biobank / cohort",
+    "Case-control study",
+    "GWAS",
+    "Genotyping array"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "A common deletion in the APOBEC3 genes and breast cancer risk.",
+        "authors_short": "Long J, Delahanty RJ, Li G, et al",
+        "journal": "J Natl Cancer Inst",
+        "pmid": "23411593",
+        "doi": "10.1093/jnci/djt018",
+        "pmcid": "PMC3627644",
+        "id": "pmid:23411593",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23411593/",
+        "year": 2013,
+        "citation": "Long J, Delahanty RJ, Li G, et al. A common deletion in the APOBEC3 genes and breast cancer risk. J Natl Cancer Inst (2013). doi:10.1093/jnci/djt018. PMID 23411593"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "array",
+        "scale": {
+          "op": "~",
+          "value": 4600
+        },
+        "unit": "people",
+        "stage": "analysis",
+        "scope": "Women in the first-stage germline CNV study, including breast cancer cases and population controls.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3627644/",
+        "ref": "pmid:23411593",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:23411593",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Case-control study",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "pmid:23411593"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "上海乳腺癌遗传研究",
+      "area_zh": "上海",
+      "group_zh": "专病与临床队列",
+      "name_status": "named",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 4,600 人",
+      "method_zh": "芯片",
+      "note_zh": "只计第一阶段 Affymetrix 6.0 芯片病例及对照。排除后续单个位点验证。",
+      "evidence_location_zh": "论文正文或表格",
+      "source_pmid": "23411593",
+      "threshold_met": true,
+      "province_codes": [
+        "SH"
+      ]
+    }
+  }
+}

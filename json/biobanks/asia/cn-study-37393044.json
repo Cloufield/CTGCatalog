@@ -1,0 +1,119 @@
+{
+  "NAME": "Autism trio exome study of de novo variants (PMID 37393044)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "family-based",
+  "SAMPLE SIZE": "~1.1k WES",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/37393044/",
+  "DESCRIPTION": "One proband per trio. The analysis combined 772 new trios and 369 previously reported trios.",
+  "PARTICIPANTS": "One proband per trio. The analysis combined 772 new trios and 369 previously reported trios.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Wang J, Yu J, Wang M, et al. Discovery and Validation of Novel Genes in a Large Chinese Autism Spectrum Disorder Cohort. Biol Psychiatry (2023). doi:10.1016/j.biopsych.2023.06.025. PMID 37393044",
+  "TAGS": [
+    "Biobank / cohort",
+    "Family-based",
+    "WES",
+    "Study-defined sample"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "pmid": "37393044",
+        "title": "Discovery and Validation of Novel Genes in a Large Chinese Autism Spectrum Disorder Cohort.",
+        "authors_short": "Wang J, Yu J, Wang M, et al",
+        "journal": "Biol Psychiatry",
+        "doi": "10.1016/j.biopsych.2023.06.025",
+        "id": "pmid:37393044",
+        "year": 2023,
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37393044/",
+        "citation": "Wang J, Yu J, Wang M, et al. Discovery and Validation of Novel Genes in a Large Chinese Autism Spectrum Disorder Cohort. Biol Psychiatry (2023). doi:10.1016/j.biopsych.2023.06.025. PMID 37393044"
+      },
+      {
+        "pmid": "36881370",
+        "pmcid": "PMC10533446",
+        "title": "Identification of de novo Mutations in the Chinese Autism Spectrum Disorder Cohort via Whole-Exome Sequencing Unveils Brain Regions Implicated in Autism.",
+        "authors_short": "Yuan B, Wang M, Wu X, et al",
+        "journal": "Neurosci Bull",
+        "doi": "10.1007/s12264-023-01037-6",
+        "id": "pmid:36881370",
+        "year": 2023,
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36881370/",
+        "citation": "Yuan B, Wang M, Wu X, et al. Identification of de novo Mutations in the Chinese Autism Spectrum Disorder Cohort via Whole-Exome Sequencing Unveils Brain Regions Implicated in Autism. Neurosci Bull (2023). doi:10.1007/s12264-023-01037-6. PMID 36881370"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "WES",
+        "unit": "people",
+        "stage": "analysis",
+        "n": 1141,
+        "relation": "=",
+        "scale": {
+          "op": "~",
+          "value": 1100
+        },
+        "scope": "One proband per trio. The analysis combined 772 new trios and 369 previously reported trios.",
+        "source": "https://doi.org/10.1016/j.biopsych.2023.06.025",
+        "ref": "pmid:37393044",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:37393044",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Family-based",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [
+      {
+        "target": "biobanks/asia/cn-study-42463903",
+        "ref": "pmid:37393044",
+        "relation": "check_overlap"
+      }
+    ],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "quantified",
+        "refs": [
+          "pmid:37393044"
+        ]
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "孤独症家系新生变异外显子研究",
+      "area_zh": "未细分地区",
+      "group_zh": "家系与双生子",
+      "method_zh": "WES",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 1,100 人",
+      "note_zh": "每个家系只计一名先证者。772 个新增家系与早期 369 个家系合并为一条。",
+      "evidence_location_zh": "论文摘要",
+      "threshold_met": true,
+      "source_pmid": "37393044",
+      "site_status": "Chinese population, recruitment site not confirmed"
+    },
+    "overlap_check": [
+      "biobanks/asia/cn-study-42463903"
+    ]
+  }
+}

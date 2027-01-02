@@ -3,12 +3,146 @@
   "SECTION": "Biobanks",
   "TOPIC": "AMERICA",
   "CONTINENT": "AMERICA",
-  "SAMPLE SIZE": "~40k",
-  "URL": "https://www.uclahealth.org/precision-health/programs/ucla-atlas-community-health-initiative/ucla-atlas-precision-health-biobank",
-  "DESCRIPTION": "The Penn Medicine BioBank (PMBB) is a research program created to study the causes and treatments of many diseases. Any Penn Medicine patient (age 18 and up) can sign up. The PMBB is a collection of biological samples, such as blood or tissue, that are donated by patient volunteers. These samples are then connected to clinical information, such as diseases or lab measures. These data are then used by researchers to discover new ways to detect, treat, and maybe even prevent or cure disease. Some of these studies may be about how genes affect health and disease. Other studies look at how genes affect response to medicines.",
-  "_meta": {
-    "source_sheet": "Biobanks"
-  },
+  "SAMPLE SIZE": "~400k enrolled / ~70k with genetic data",
+  "URL": "https://pmbb.med.upenn.edu/",
+  "DESCRIPTION": "Penn Medicine links donated samples to health records. The dashboard covers multiple genetic platforms. Research freezes include array and sequencing-derived genotypes.",
   "MAIN_ANCESTRY": "AFR,AMR,EAS,EUR,SAS",
-  "PARTICIPANTS": "University of Pennsylvania Health System patients"
+  "PARTICIPANTS": "University of Pennsylvania Health System patients",
+  "SHORT NAME": "PMBB",
+  "MANUAL_CITATION": "The Penn Medicine BioBank: Towards a Genomics-Enabled Learning Healthcare System to Accelerate Precision Medicine in a Diverse Population. PMC9785650",
+  "LAST_REVIEWED": "2027-01",
+  "STUDY TYPE": "health system biobank",
+  "CITATION": "Verma A, Damrauer SM, Naseer N, et al. The Penn Medicine BioBank: Towards a Genomics-Enabled Learning Healthcare System to Accelerate Precision Medicine in a Diverse Population. J Pers Med (2022). doi:10.3390/jpm12121974. PMID 36556195",
+  "TAGS": [
+    "Biobank / cohort",
+    "Health system biobank",
+    "Genotyping array"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "enrolled",
+        "n": 365269,
+        "relation": "=",
+        "scope": "Dashboard snapshot",
+        "source": "https://pmbb.med.upenn.edu/",
+        "ref": "url:2c3b795b80ecdc8f",
+        "unit": "people",
+        "stage": "enrolled",
+        "scale": {
+          "op": "~",
+          "value": 400000
+        },
+        "summary_order": 1
+      },
+      {
+        "metric": "genotype",
+        "n": 70176,
+        "relation": "=",
+        "scope": "Dashboard participants with genetic data, mixed platforms",
+        "source": "https://pmbb.med.upenn.edu/",
+        "ref": "url:2c3b795b80ecdc8f",
+        "unit": "people",
+        "stage": "inventory",
+        "scale": {
+          "op": "~",
+          "value": 70000
+        },
+        "summary_order": 2
+      },
+      {
+        "metric": "array",
+        "n": 43913,
+        "relation": "=",
+        "scope": "Freeze 2.0 GSA subset in 2026 preprint",
+        "source": "https://www.medrxiv.org/content/10.64898/2026.10.15.26365624v1.full.pdf#page=6",
+        "ref": "doi:10.64898/2026.10.15.26365624",
+        "unit": "samples",
+        "stage": "analysis",
+        "scale": {
+          "op": "~",
+          "value": 40000
+        }
+      },
+      {
+        "metric": "GxS",
+        "n": 13257,
+        "relation": "=",
+        "scope": "Freeze 3.0 exome-derived genotypes in 2026 preprint",
+        "source": "https://www.medrxiv.org/content/10.64898/2026.10.15.26365624v1.full.pdf#page=6",
+        "ref": "doi:10.64898/2026.10.15.26365624",
+        "unit": "samples",
+        "stage": "analysis",
+        "scale": {
+          "op": "~",
+          "value": 15000
+        }
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "pmid:36556195",
+        "type": "article",
+        "title": "The Penn Medicine BioBank: Towards a Genomics-Enabled Learning Healthcare System to Accelerate Precision Medicine in a Diverse Population.",
+        "citation": "Verma A, Damrauer SM, Naseer N, et al. The Penn Medicine BioBank: Towards a Genomics-Enabled Learning Healthcare System to Accelerate Precision Medicine in a Diverse Population. J Pers Med (2022). doi:10.3390/jpm12121974. PMID 36556195",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36556195/",
+        "year": 2022,
+        "authors_short": "Verma A, Damrauer SM, Naseer N, et al",
+        "pmid": "36556195",
+        "pmcid": "PMC9785650",
+        "journal": "J Pers Med",
+        "volume": "12",
+        "issue": "12",
+        "pages": "1974",
+        "doi": "10.3390/jpm12121974"
+      },
+      {
+        "id": "url:2c3b795b80ecdc8f",
+        "type": "project",
+        "url": "https://pmbb.med.upenn.edu/",
+        "title": "Penn Medicine BioBank. Participant and genetic data dashboard",
+        "accessed": "2027-01-02",
+        "citation": "Penn Medicine BioBank. Participant and genetic data dashboard. https://pmbb.med.upenn.edu/ (accessed 2027-01-02)."
+      },
+      {
+        "id": "doi:10.64898/2026.10.15.26365624",
+        "type": "preprint",
+        "title": "A clinical laboratory test-wide association scan of polygenic scores identifies biomarkers of psychiatric disorders",
+        "citation": "Reed ML, Feuer KL, Penn Medicine BioBank, et al. A clinical laboratory test-wide association scan of polygenic scores identifies biomarkers of psychiatric disorders. Preprint (2026). doi:10.64898/2026.10.15.26365624.",
+        "url": "https://doi.org/10.64898/2026.10.15.26365624",
+        "year": 2026,
+        "authors_short": "Reed ML, Feuer KL, Penn Medicine BioBank, et al",
+        "doi": "10.64898/2026.10.15.26365624"
+      }
+    ],
+    "primary_reference": "pmid:36556195",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Health system biobank",
+      "geography": "single",
+      "country_code": "US",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "doi:10.64898/2026.10.15.26365624"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported"
+  }
 }

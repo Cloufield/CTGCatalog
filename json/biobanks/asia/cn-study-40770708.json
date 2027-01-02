@@ -1,0 +1,99 @@
+{
+  "NAME": "Taipei Medical University Hospital kidney disease exome study (PMID 40770708)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "case-control study",
+  "SAMPLE SIZE": "~500 WES",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/40770708/",
+  "DESCRIPTION": "Taipei Medical University Hospital participants with chronic or end-stage kidney disease and healthy controls.",
+  "PARTICIPANTS": "Taipei Medical University Hospital participants with chronic or end-stage kidney disease and healthy controls.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Lin MR, Wu IW, Chou WH, et al. Whole exome sequencing and polygenic risk assessment for kidney functions and clinical management in both hospital-based cohort and population-based Asian cohorts. J Biomed Sci (2025). doi:10.1186/s12929-025-01168-0. PMID 40770708",
+  "TAGS": [
+    "Biobank / cohort",
+    "Case-control study",
+    "WES",
+    "Study-defined sample"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "pmid": "40770708",
+        "pmcid": "PMC12330128",
+        "title": "Whole exome sequencing and polygenic risk assessment for kidney functions and clinical management in both hospital-based cohort and population-based Asian cohorts.",
+        "authors_short": "Lin MR, Wu IW, Chou WH, et al",
+        "journal": "J Biomed Sci",
+        "doi": "10.1186/s12929-025-01168-0",
+        "id": "pmid:40770708",
+        "year": 2025,
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40770708/",
+        "citation": "Lin MR, Wu IW, Chou WH, et al. Whole exome sequencing and polygenic risk assessment for kidney functions and clinical management in both hospital-based cohort and population-based Asian cohorts. J Biomed Sci (2025). doi:10.1186/s12929-025-01168-0. PMID 40770708"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "WES",
+        "unit": "people",
+        "stage": "analysis",
+        "n": 500,
+        "relation": "=",
+        "scale": {
+          "op": "~",
+          "value": 500
+        },
+        "scope": "Taipei Medical University Hospital participants with chronic or end-stage kidney disease and healthy controls.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12330128/",
+        "ref": "pmid:40770708",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:40770708",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Case-control study",
+      "geography": "single",
+      "country_code": "TW",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "quantified",
+        "refs": [
+          "pmid:40770708"
+        ]
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "台北医学大学附设医院肾脏病研究",
+      "area_zh": "台湾台北",
+      "group_zh": "专病与临床队列",
+      "method_zh": "WES",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 500 人",
+      "note_zh": "慢性肾病与终末期肾病各 200 人，健康对照 100 人。未计外部验证人群。",
+      "evidence_location_zh": "论文摘要",
+      "threshold_met": true,
+      "source_pmid": "40770708",
+      "cases": 400,
+      "controls": 100
+    }
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "NAME": "Genetic Epidemiological Study of Lung Adenocarcinoma (GELAC)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "case-control study",
+  "SAMPLE SIZE": "~2.1k array",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/25566987/",
+  "DESCRIPTION": "Never-smoking women recruited in six hospitals in Taiwan. The FLCCA analysis used 1,098 cases and 1,019 controls genotyped on Illumina 660W arrays.",
+  "PARTICIPANTS": "Never-smoking women recruited in six hospitals in Taiwan. The FLCCA analysis used 1,098 cases and 1,019 controls genotyped on Illumina 660W arrays.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Hosgood HD, Song M, Hsiung CA, et al. Interactions between household air pollution and GWAS-identified lung cancer susceptibility markers in the Female Lung Cancer Consortium in Asia (FLCCA). Hum Genet (2015). doi:10.1007/s00439-014-1528-z. PMID 25566987",
+  "TAGS": [
+    "Biobank / cohort",
+    "Case-control study",
+    "Genotyping array",
+    "GWAS"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "pmid": "25566987",
+        "pmcid": "PMC5537621",
+        "title": "Interactions between household air pollution and GWAS-identified lung cancer susceptibility markers in the Female Lung Cancer Consortium in Asia (FLCCA).",
+        "authors_short": "Hosgood HD, Song M, Hsiung CA, et al",
+        "journal": "Hum Genet",
+        "doi": "10.1007/s00439-014-1528-z",
+        "id": "pmid:25566987",
+        "year": 2015,
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25566987/",
+        "citation": "Hosgood HD, Song M, Hsiung CA, et al. Interactions between household air pollution and GWAS-identified lung cancer susceptibility markers in the Female Lung Cancer Consortium in Asia (FLCCA). Hum Genet (2015). doi:10.1007/s00439-014-1528-z. PMID 25566987"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "array",
+        "unit": "people",
+        "stage": "analysis",
+        "n": 2117,
+        "relation": "=",
+        "scale": {
+          "op": "~",
+          "value": 2100
+        },
+        "scope": "Never-smoking women recruited in six hospitals in Taiwan. The FLCCA analysis used 1,098 cases and 1,019 controls genotyped on Illumina 660W arrays.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5537621/",
+        "ref": "pmid:25566987",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:25566987",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Case-control study",
+      "geography": "single",
+      "country_code": "TW",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "pmid:25566987"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "台湾肺腺癌遗传流行病学研究",
+      "area_zh": "台湾六家医院",
+      "group_zh": "专病与临床队列",
+      "method_zh": "芯片",
+      "name_status": "named",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 2,100 人",
+      "note_zh": "仅计 FLCCA 燃料暴露研究中台湾组的 1,098 例病例和 1,019 名对照。",
+      "evidence_location_zh": "论文表 1",
+      "threshold_met": true,
+      "source_pmid": "25566987",
+      "cases": 1098,
+      "controls": 1019,
+      "family_id": "flcca"
+    }
+  }
+}

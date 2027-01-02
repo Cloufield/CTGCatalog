@@ -1,0 +1,97 @@
+{
+  "NAME": "Taiwan sporadic ALS GWAS (PMID 26580837)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "case-control study",
+  "SAMPLE SIZE": "~470 genome-wide genotypes",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/26580837/",
+  "DESCRIPTION": "Genome-wide analysis of sporadic amyotrophic lateral sclerosis in 94 cases and 376 matched controls.",
+  "PARTICIPANTS": "Genome-wide analysis of sporadic amyotrophic lateral sclerosis in 94 cases and 376 matched controls.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Chen CJ, Chen CM, Pai TW, et al. A genome-wide association study on amyotrophic lateral sclerosis in the Taiwanese Han population. Biomark Med (2016). doi:10.2217/bmm.15.115. PMID 26580837",
+  "TAGS": [
+    "Biobank / cohort",
+    "Case-control study",
+    "Genome-wide genotyping",
+    "Study-defined sample",
+    "GWAS"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "pmid": "26580837",
+        "title": "A genome-wide association study on amyotrophic lateral sclerosis in the Taiwanese Han population.",
+        "authors_short": "Chen CJ, Chen CM, Pai TW, et al",
+        "journal": "Biomark Med",
+        "doi": "10.2217/bmm.15.115",
+        "id": "pmid:26580837",
+        "year": 2016,
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26580837/",
+        "citation": "Chen CJ, Chen CM, Pai TW, et al. A genome-wide association study on amyotrophic lateral sclerosis in the Taiwanese Han population. Biomark Med (2016). doi:10.2217/bmm.15.115. PMID 26580837"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "genotype",
+        "unit": "people",
+        "stage": "analysis",
+        "n": 470,
+        "relation": "=",
+        "scale": {
+          "op": "~",
+          "value": 470
+        },
+        "scope": "Genome-wide analysis of sporadic amyotrophic lateral sclerosis in 94 cases and 376 matched controls.",
+        "source": "https://doi.org/10.2217/bmm.15.115",
+        "ref": "pmid:26580837",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:26580837",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Case-control study",
+      "geography": "single",
+      "country_code": "TW",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "台湾散发性肌萎缩侧索硬化研究",
+      "area_zh": "台湾",
+      "group_zh": "专病与临床队列",
+      "method_zh": "全基因组分型",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 470 人",
+      "note_zh": "病例和对照合计 470 人接受全基因组关联分析，其中病例 94 人。",
+      "evidence_location_zh": "论文摘要",
+      "threshold_met": true,
+      "source_pmid": "26580837",
+      "cases": 94,
+      "controls": 376
+    }
+  }
+}

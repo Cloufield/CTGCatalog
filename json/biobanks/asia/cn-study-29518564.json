@@ -1,0 +1,98 @@
+{
+  "NAME": "Southwest University creativity and brain connectivity study (PMID 29518564)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "population cohort",
+  "SAMPLE SIZE": "~240 genome-wide genotypes",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/29518564/",
+  "DESCRIPTION": "Two datasets collected by Southwest University in Chongqing with whole-brain connectivity and genome-wide SNP data.",
+  "PARTICIPANTS": "Two datasets collected by Southwest University in Chongqing with whole-brain connectivity and genome-wide SNP data.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Liu Z, Zhang J, Xie X, et al. Neural and genetic determinants of creativity. Neuroimage (2018). doi:10.1016/j.neuroimage.2018.02.067. PMID 29518564",
+  "TAGS": [
+    "Biobank / cohort",
+    "Population cohort",
+    "Genome-wide genotyping",
+    "Study-defined sample",
+    "Imaging"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "pmid": "29518564",
+        "title": "Neural and genetic determinants of creativity.",
+        "authors_short": "Liu Z, Zhang J, Xie X, et al",
+        "journal": "Neuroimage",
+        "doi": "10.1016/j.neuroimage.2018.02.067",
+        "id": "pmid:29518564",
+        "year": 2018,
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29518564/",
+        "citation": "Liu Z, Zhang J, Xie X, et al. Neural and genetic determinants of creativity. Neuroimage (2018). doi:10.1016/j.neuroimage.2018.02.067. PMID 29518564"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "genotype",
+        "unit": "people",
+        "stage": "analysis",
+        "n": 236,
+        "relation": "=",
+        "scale": {
+          "op": "~",
+          "value": 240
+        },
+        "scope": "Two datasets collected by Southwest University in Chongqing with whole-brain connectivity and genome-wide SNP data.",
+        "source": "https://doi.org/10.1016/j.neuroimage.2018.02.067",
+        "ref": "pmid:29518564",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:29518564",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Population cohort",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "西南大学创造力与脑连接研究",
+      "area_zh": "重庆",
+      "group_zh": "社区与人群",
+      "method_zh": "全基因组分型",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 240 人",
+      "note_zh": "重庆西南大学两批数据共 236 人，含脑连接表型和约 31 万个 SNP。",
+      "evidence_location_zh": "论文摘要",
+      "threshold_met": true,
+      "source_pmid": "29518564",
+      "province_codes": [
+        "CQ"
+      ]
+    }
+  }
+}

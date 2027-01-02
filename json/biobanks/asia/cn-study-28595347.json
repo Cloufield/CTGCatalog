@@ -1,0 +1,108 @@
+{
+  "NAME": "Xinjiang Uyghur study across 14 regions (PMID 28595347)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "genomic reference resource",
+  "SAMPLE SIZE": "~950 array",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/28595347/",
+  "DESCRIPTION": "Uyghur participants from fourteen regions of Xinjiang in an array study of population structure.",
+  "PARTICIPANTS": "Uyghur participants from fourteen regions of Xinjiang in an array study of population structure.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Feng Q, Lu Y, Ni X, et al. Genetic History of Xinjiang's Uyghurs Suggests Bronze Age Multiple-Way Contacts in Eurasia. Mol Biol Evol (2017). doi:10.1093/molbev/msx177. PMID 28595347",
+  "TAGS": [
+    "Biobank / cohort",
+    "Genomic reference resource",
+    "Genotyping array",
+    "Population genetics",
+    "Study-defined sample"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "Genetic History of Xinjiang's Uyghurs Suggests Bronze Age Multiple-Way Contacts in Eurasia.",
+        "authors_short": "Feng Q, Lu Y, Ni X, et al",
+        "journal": "Mol Biol Evol",
+        "pmid": "28595347",
+        "doi": "10.1093/molbev/msx177",
+        "id": "pmid:28595347",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28595347/",
+        "year": 2017,
+        "citation": "Feng Q, Lu Y, Ni X, et al. Genetic History of Xinjiang's Uyghurs Suggests Bronze Age Multiple-Way Contacts in Eurasia. Mol Biol Evol (2017). doi:10.1093/molbev/msx177. PMID 28595347"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "array",
+        "scale": {
+          "op": "~",
+          "value": 950
+        },
+        "unit": "people",
+        "stage": "analysis",
+        "scope": "Uyghur participants from fourteen regions of Xinjiang in an array study of population structure.",
+        "source": "https://doi.org/10.1093/molbev/msx177",
+        "ref": "pmid:28595347",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:28595347",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Genomic reference resource",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [
+      {
+        "target": "biobanks/asia/10k-chinese-people-genomic-diversity",
+        "ref": "pmid:28595347",
+        "relation": "check_overlap"
+      }
+    ],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "pmid:28595347"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "新疆十四地区维吾尔族研究",
+      "area_zh": "新疆十四地",
+      "group_zh": "群体参考",
+      "method_zh": "芯片",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 950 人",
+      "note_zh": "约 950 人接受全基因组芯片分型。与其他新疆或丝路参考资源可能共享样本。",
+      "source_pmid": "28595347",
+      "evidence_location_zh": "论文方法",
+      "threshold_met": true,
+      "northwest_involved": true,
+      "province_codes": [
+        "XJ"
+      ]
+    },
+    "overlap_check": [
+      "biobanks/asia/10k-chinese-people-genomic-diversity"
+    ]
+  }
+}

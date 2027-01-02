@@ -1,0 +1,99 @@
+{
+  "NAME": "Fangchenggang Area Male Health and Examination Survey",
+  "SHORT NAME": "FAMHES",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "population cohort",
+  "SAMPLE SIZE": "~2k array",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/24386095/",
+  "DESCRIPTION": "Male health examination participants in the post-QC lipid GWAS on Illumina OmniExpress.",
+  "PARTICIPANTS": "Male health examination participants in the post-QC lipid GWAS on Illumina OmniExpress.",
+  "MAIN_ANCESTRY": "EAS",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Zhou L, He M, Mo Z, et al. A genome wide association study identifies common variants associated with lipid levels in the Chinese population. PLoS One (2013). doi:10.1371/journal.pone.0082420. PMID 24386095",
+  "TAGS": [
+    "Biobank / cohort",
+    "Population cohort",
+    "GWAS",
+    "Genotyping array"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "A genome wide association study identifies common variants associated with lipid levels in the Chinese population.",
+        "authors_short": "Zhou L, He M, Mo Z, et al",
+        "journal": "PLoS One",
+        "pmid": "24386095",
+        "doi": "10.1371/journal.pone.0082420",
+        "pmcid": "PMC3875415",
+        "id": "pmid:24386095",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24386095/",
+        "year": 2013,
+        "citation": "Zhou L, He M, Mo Z, et al. A genome wide association study identifies common variants associated with lipid levels in the Chinese population. PLoS One (2013). doi:10.1371/journal.pone.0082420. PMID 24386095"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "array",
+        "scale": {
+          "op": "~",
+          "value": 2000
+        },
+        "unit": "people",
+        "stage": "analysis",
+        "scope": "Male health examination participants in the post-QC lipid GWAS on Illumina OmniExpress.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3875415/",
+        "ref": "pmid:24386095",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:24386095",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Population cohort",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "pmid:24386095"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "防城港男性健康调查",
+      "area_zh": "广西防城港",
+      "group_zh": "社区与人群",
+      "name_status": "named",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 2,000 人",
+      "method_zh": "芯片",
+      "note_zh": "采用分型质控后的男性体检人群。与同篇论文中的东风同济队列分列。",
+      "evidence_location_zh": "论文正文或表格",
+      "source_pmid": "24386095",
+      "threshold_met": true,
+      "province_codes": [
+        "GX"
+      ]
+    }
+  }
+}

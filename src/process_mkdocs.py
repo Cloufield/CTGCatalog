@@ -20,6 +20,7 @@ import re
 import pandas as pd
 import yaml
 
+import biobank_pages as banks
 from load_data import load_table_and_ref
 from process_major_databases import major_databases_not_in_nav_paths
 from redirects import not_in_nav_paths as redirect_not_in_nav_paths
@@ -33,7 +34,8 @@ from process_highlights import nav_lines as highlights_nav_lines
 def _load_biobanks_world_map_snippet():
     path = os.path.join(os.path.dirname(__file__), "templates", "biobanks_world_map.html")
     with open(path, encoding="utf-8") as f:
-        return f.read()
+        # Zensical resolves href from the Markdown source, but leaves xlink:href intact.
+        return f.read().replace(' href="../Biobanks_', ' href="Biobanks_')
 
 
 PART1_BASE='''site_name: CTGCatalog
@@ -95,6 +97,7 @@ theme:
 extra_css:
   - stylesheets/gwaslab-theme.css
   - stylesheets/extra.min.css
+  - stylesheets/biobank-filter.css
 
 markdown_extensions:
   - md_in_html
@@ -108,6 +111,7 @@ markdown_extensions:
       generic: true
 
 extra_javascript:
+  - javascripts/biobank-filter.js
   - javascripts/mathjax.js
   - https://unpkg.com/tablesort@5.3.0/dist/tablesort.min.js
   - javascripts/tablesort.js
@@ -377,6 +381,9 @@ def write_mkdcos(
     ):
         if raw_dir.empty:
             return
+        if biobanks_world_map:
+            intro = banks.hub_intro(raw_dir)
+            raw_dir = raw_dir.loc[raw_dir["TOPIC"] != banks.TOPIC]
         raw_dir = raw_dir.copy()
         raw_dir["PATH"] = raw_dir[folder_cols].apply(lambda x: format_path(x), axis=1)
 
@@ -417,12 +424,16 @@ def write_mkdcos(
                     + "\n\n</div>\n\n"
                 )
             if biobanks_world_map:
+                file.write(intro)
                 file.write(localize_html(_load_biobanks_world_map_snippet()))
                 file.write("\n\n")
             dir_card = get_section_direction(nav_map_key)
             if dir_card:
                 file.write(render_direction_card(dir_card))
-            file.write("## {} - {} \n".format(tr("Contents"), contents_title))
+            if biobanks_world_map:
+                file.write("## " + banks.GLOBAL + "\n")
+            else:
+                file.write("## {} - {} \n".format(tr("Contents"), contents_title))
             file.write("\n")
             file.write('<div class="catalog-section-contents" markdown="block">\n\n')
 
@@ -458,7 +469,10 @@ def write_mkdcos(
                     added_topic.append(row["TOPIC"])
 
                 link_key = "[{}]({})".format(display_label(string), link_string)
-                single_line = "{}- {} : {}\n".format(spaces, link_key, type_line)
+                if biobanks_world_map:
+                    single_line = f"- {link_key} ({type_dir.sum()})\n"
+                else:
+                    single_line = "{}- {} : {}\n".format(spaces, link_key, type_line)
                 file.write(single_line)
 
             file.write("\n</div>\n\n")
@@ -471,6 +485,9 @@ def write_mkdcos(
             level_root_dic,
             nav_label=nav_label,
         )
+        if biobanks_world_map:
+            nav_lines[1] = f"      - {banks.GLOBAL}: Biobanks.md\n"
+            nav_lines.append(f"      - {banks.TITLE}: Biobanks_{banks.TOPIC}.md\n")
         if nav_map_key == "AI":
             # Cross-cutting page written by entry_links (not derived from SECTION/TOPIC/SUBTOPIC).
             nav_lines.insert(2, " " * 6 + "- AI by GWAS step: AI_GWAS_links.md\n")

@@ -1,0 +1,100 @@
+{
+  "NAME": "Fuzhou prenatal ultrasound anomaly exome study (PMID 42936866)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "clinical series",
+  "SAMPLE SIZE": "~180 WES",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/42936866/",
+  "DESCRIPTION": "Fetuses with ultrasound abnormalities assessed by WES at Fujian Maternity and Child Health Hospital in Fuzhou.",
+  "PARTICIPANTS": "Fetuses with ultrasound abnormalities assessed by WES at Fujian Maternity and Child Health Hospital in Fuzhou.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Cai M, Lin N, Huang H, et al. Whole-exome sequencing reveals genetic etiology and pregnancy outcomes in fetuses with ultrasound-detected abnormalities at a tertiary center. Front Genet (2026). doi:10.3389/fgene.2026.1858421. PMID 42936866",
+  "TAGS": [
+    "Biobank / cohort",
+    "Clinical series",
+    "WES",
+    "Study-defined sample"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "pmid": "42936866",
+        "pmcid": "PMC13707123",
+        "title": "Whole-exome sequencing reveals genetic etiology and pregnancy outcomes in fetuses with ultrasound-detected abnormalities at a tertiary center.",
+        "authors_short": "Cai M, Lin N, Huang H, et al",
+        "journal": "Front Genet",
+        "doi": "10.3389/fgene.2026.1858421",
+        "id": "pmid:42936866",
+        "year": 2026,
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42936866/",
+        "citation": "Cai M, Lin N, Huang H, et al. Whole-exome sequencing reveals genetic etiology and pregnancy outcomes in fetuses with ultrasound-detected abnormalities at a tertiary center. Front Genet (2026). doi:10.3389/fgene.2026.1858421. PMID 42936866"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "WES",
+        "unit": "people",
+        "stage": "analysis",
+        "n": 179,
+        "relation": "=",
+        "scale": {
+          "op": "~",
+          "value": 180
+        },
+        "scope": "Fetuses with ultrasound abnormalities assessed by WES at Fujian Maternity and Child Health Hospital in Fuzhou.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13707123/",
+        "ref": "pmid:42936866",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:42936866",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Clinical series",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "quantified",
+        "refs": [
+          "pmid:42936866"
+        ]
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "福建省妇幼保健院胎儿超声异常研究",
+      "area_zh": "福建福州",
+      "group_zh": "临床研究",
+      "method_zh": "WES",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 180 人",
+      "note_zh": "2022 至 2023 年在福建省妇幼保健院接受产前诊断，按 179 个胎儿计。",
+      "evidence_location_zh": "论文方法",
+      "threshold_met": true,
+      "source_pmid": "42936866",
+      "province_codes": [
+        "FJ"
+      ]
+    }
+  }
+}

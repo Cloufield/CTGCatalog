@@ -4,13 +4,81 @@
   "SECTION": "Biobanks",
   "TOPIC": "EUROPE",
   "CONTINENT": "EUROPE",
-  "SAMPLE SIZE": "~10k",
+  "SAMPLE SIZE": "~10k at baseline",
   "DESCRIPTION": "Swiss Cohort Study on Air Pollution and Lung and Heart Diseases in Adults; longitudinal respiratory and cardiovascular phenotypes with genetic data for population and environmental health GWAS.",
   "MANUAL_CITATION": "Martin, B. W., Ackermann-Liebrich, U., Leuenberger, P., Künzli, N., Stutz, E. Z., Keller, R., ... & SAPALDIA Team (1997). SAPALDIA: methods and participation in the Swiss Cohort Study on Air Pollution and Lung and Heart Diseases in Adults. Sozial- und Präventivmedizin, 42(2), 67-84.",
   "URL": "https://www.sapaldia.ch/en/",
-  "_meta": {
-    "source_sheet": "Biobanks"
-  },
   "MAIN_ANCESTRY": "EUR",
-  "PARTICIPANTS": "Swiss adults (respiratory population cohort)"
+  "PARTICIPANTS": "Swiss adults (respiratory population cohort)",
+  "LAST_REVIEWED": "2027-01",
+  "STUDY TYPE": "population cohort",
+  "CITATION": "Ackermann-Liebrich U, Kuna-Dibbert B, Probst-Hensch NM, et al. Follow-up of the Swiss Cohort Study on Air Pollution and Lung Diseases in Adults (SAPALDIA 2) 1991-2003: methods and characterization of participants. Soz Praventivmed (2005). doi:10.1007/s00038-005-4075-5. PMID 16167509",
+  "TAGS": [
+    "Biobank / cohort",
+    "Population cohort",
+    "Longitudinal"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "baseline",
+        "n": 9651,
+        "relation": "=",
+        "scope": "1991 baseline participants",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/16167509/",
+        "ref": "pmid:16167509",
+        "unit": "people",
+        "stage": "baseline",
+        "scale": {
+          "op": "~",
+          "value": 10000
+        },
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "pmid:16167509",
+        "type": "article",
+        "title": "Follow-up of the Swiss Cohort Study on Air Pollution and Lung Diseases in Adults (SAPALDIA 2) 1991-2003: methods and characterization of participants.",
+        "citation": "Ackermann-Liebrich U, Kuna-Dibbert B, Probst-Hensch NM, et al. Follow-up of the Swiss Cohort Study on Air Pollution and Lung Diseases in Adults (SAPALDIA 2) 1991-2003: methods and characterization of participants. Soz Praventivmed (2005). doi:10.1007/s00038-005-4075-5. PMID 16167509",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/16167509/",
+        "year": 2005,
+        "authors_short": "Ackermann-Liebrich U, Kuna-Dibbert B, Probst-Hensch NM, et al",
+        "pmid": "16167509",
+        "journal": "Soz Praventivmed",
+        "volume": "50",
+        "issue": "4",
+        "pages": "245-263",
+        "doi": "10.1007/s00038-005-4075-5"
+      }
+    ],
+    "primary_reference": "pmid:16167509",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Population cohort",
+      "geography": "single",
+      "country_code": "CH",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported"
+  }
 }

@@ -4,14 +4,125 @@
   "SECTION": "Biobanks",
   "TOPIC": "ASIA",
   "CONTINENT": "ASIA",
-  "SAMPLE SIZE": "~6K",
+  "SAMPLE SIZE": "~6k WGS in study",
   "NOTE": "Part of Qatar Biobank",
-  "MANUAL_CITATION": "RAZALI, Rozaimi Mohamad, et al. Thousands of Qatari genomes inform human migration history and improve imputation of Arab haplotypes. Nature Communications, 2021, 12.1: 5929.",
-  "DESCRIPTION": "National sequencing initiative profiling thousands of Qatari genomes (linked with Qatar Biobank) to study migration history and improve imputation and analysis of Arab haplotypes.",
+  "MANUAL_CITATION": "RAZALI, Rozaimi Mohamad, et al. Thousands of Qatari genomes inform human migration history and improve imputation of Arab haplotypes. Nature Communications, 2021, 12.1: 5929.\nGenetic predisposition to cancer across people of different ancestries in Qatar: a population-based, cohort study. PMID 35150601",
+  "DESCRIPTION": "The Qatar Genome Programme studies genetic diversity, migration history and haplotype imputation. The cancer predisposition study reports an analysis of phase 1 participants. Qatar Biobank contributes to the programme.",
   "URL": "https://www.qatargenome.org.qa/",
-  "_meta": {
-    "source_sheet": "Biobanks"
-  },
   "MAIN_ANCESTRY": "Middle Eastern (Qatari Arab)",
-  "PARTICIPANTS": "Qatari individuals (national sequencing; linked with Qatar Biobank)"
+  "PARTICIPANTS": "Qatari individuals (national sequencing; linked with Qatar Biobank)",
+  "LAST_REVIEWED": "2027-01",
+  "STUDY TYPE": "genome programme",
+  "CITATION": "Razali RM, Rodriguez-Flores J, Ghorbani M, et al. Thousands of Qatari genomes inform human migration history and improve imputation of Arab haplotypes. Nat Commun (2021). doi:10.1038/s41467-021-25287-y. PMID 34642339",
+  "TAGS": [
+    "Biobank / cohort",
+    "Genome programme",
+    "WGS"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "WGS",
+        "n": 6142,
+        "relation": "=",
+        "scope": "Phase 1 Qatar Genome Programme participants in the cancer predisposition study",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/35150601/",
+        "ref": "pmid:35150601",
+        "unit": "people",
+        "stage": "analysis",
+        "scale": {
+          "op": "~",
+          "value": 6000
+        },
+        "summary_order": 1
+      }
+    ],
+    "overlap_check": [
+      "biobanks/asia/qatar-biobank"
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "title": "Thousands of Qatari genomes inform human migration history and improve imputation of Arab haplotypes.",
+        "year": 2021,
+        "authors_short": "Razali RM, Rodriguez-Flores J, Ghorbani M, et al",
+        "doi": "10.1038/s41467-021-25287-y",
+        "pmcid": "PMC8511259",
+        "journal": "Nat Commun",
+        "volume": "12",
+        "issue": "1",
+        "pages": "5929",
+        "id": "pmid:34642339",
+        "type": "article",
+        "pmid": "34642339",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34642339/",
+        "citation": "Razali RM, Rodriguez-Flores J, Ghorbani M, et al. Thousands of Qatari genomes inform human migration history and improve imputation of Arab haplotypes. Nat Commun (2021). doi:10.1038/s41467-021-25287-y. PMID 34642339"
+      },
+      {
+        "id": "pmid:35150601",
+        "type": "article",
+        "title": "Genetic predisposition to cancer across people of different ancestries in Qatar: a population-based, cohort study.",
+        "citation": "Saad M, Mokrab Y, Halabi N, et al. Genetic predisposition to cancer across people of different ancestries in Qatar: a population-based, cohort study. Lancet Oncol (2022). doi:10.1016/s1470-2045(21)00752-x. PMID 35150601",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35150601/",
+        "year": 2022,
+        "authors_short": "Saad M, Mokrab Y, Halabi N, et al",
+        "pmid": "35150601",
+        "journal": "Lancet Oncol",
+        "volume": "23",
+        "issue": "3",
+        "pages": "341-352",
+        "doi": "10.1016/s1470-2045(21)00752-x"
+      },
+      {
+        "id": "pmid:42972099",
+        "type": "article",
+        "title": "A catalog of transcriptome genetic regulation in a consanguineous Middle Eastern biobank.",
+        "citation": "Naeem H, Diboun I, Siddig Z, et al. A catalog of transcriptome genetic regulation in a consanguineous Middle Eastern biobank. Nat Genet (2026). doi:10.1038/s41588-026-02785-7. PMID 42972099",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42972099/",
+        "year": 2026,
+        "authors_short": "Naeem H, Diboun I, Siddig Z, et al",
+        "pmid": "42972099",
+        "pmcid": "PMC13754583",
+        "journal": "Nat Genet",
+        "volume": "58",
+        "issue": "11",
+        "pages": "2832-2844",
+        "doi": "10.1038/s41588-026-02785-7"
+      }
+    ],
+    "primary_reference": "pmid:34642339",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Genome programme",
+      "geography": "single",
+      "country_code": "QA",
+      "access_links": []
+    },
+    "relationships": [
+      {
+        "target": "biobanks/asia/qatar-biobank",
+        "relation": "shared_subset",
+        "ref": "pmid:42972099"
+      }
+    ],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "quantified",
+        "refs": [
+          "pmid:35150601"
+        ]
+      }
+    },
+    "size_status": "reported"
+  }
 }

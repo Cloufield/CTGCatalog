@@ -3,13 +3,110 @@
   "SECTION": "Biobanks",
   "TOPIC": "AMERICA",
   "CONTINENT": "AMERICA",
-  "SAMPLE SIZE": "~7k",
+  "SAMPLE SIZE": ">20k genotyped",
   "MANUAL_CITATION": "Kirsh, V. A., Skead, K., McDonald, K., Kreiger, N., Little, J., Menard, K., ... & Awadalla, P. (2022). Cohort Profile: The Ontario Health Study (OHS). International Journal of Epidemiology.",
   "URL": "https://canpath.ca/cohort/ontario-health-study/",
-  "DESCRIPTION": "The Ontario Health Study (OHS) is a resource for investigating the ways in which lifestyle, the environment and genetics affect people’s health. It is one of the regional cohorts that collectively form the Canadian Partnership for Tomorrow’s Health (CanPath)—a pan-Canadian cohort with >330 000 participants. The linking of Canada’s rich collection of administrative health data with the cohort’s data represents a powerful means to disseminate high-quality, timely data.",
-  "_meta": {
-    "source_sheet": "Biobanks"
-  },
+  "DESCRIPTION": "The Ontario Health Study contributes genetic data and health information to CanPath. Its participants are included in the regional aggregate.",
   "MAIN_ANCESTRY": "AMR,EUR",
-  "PARTICIPANTS": "Canadian adults (Ontario; CanPath)"
+  "PARTICIPANTS": "Canadian adults (Ontario; CanPath)",
+  "SHORT NAME": "OHS",
+  "DATA ACCESS": "https://www.ontariohealthstudy.ca/for-researchers/",
+  "LAST_REVIEWED": "2027-01",
+  "STUDY TYPE": "population cohort",
+  "CITATION": "Kirsh VA, Skead K, McDonald K, et al. Cohort Profile: The Ontario Health Study (OHS). Int J Epidemiol (2023). doi:10.1093/ije/dyac156. PMID 35962976",
+  "TAGS": [
+    "Biobank / cohort",
+    "Population cohort"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "genotype",
+        "n": 20000,
+        "relation": ">",
+        "scope": "Ontario study, included in CanPath",
+        "source": "https://www.ontariohealthstudy.ca/for-researchers/",
+        "ref": "url:5a315cf6674c949f",
+        "unit": "people",
+        "stage": "inventory",
+        "scale": {
+          "op": ">",
+          "value": 20000
+        },
+        "summary_order": 1
+      }
+    ],
+    "overlap_check": [
+      "biobanks/america/canpath"
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "pmid:35962976",
+        "type": "article",
+        "title": "Cohort Profile: The Ontario Health Study (OHS).",
+        "citation": "Kirsh VA, Skead K, McDonald K, et al. Cohort Profile: The Ontario Health Study (OHS). Int J Epidemiol (2023). doi:10.1093/ije/dyac156. PMID 35962976",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35962976/",
+        "year": 2023,
+        "authors_short": "Kirsh VA, Skead K, McDonald K, et al",
+        "pmid": "35962976",
+        "pmcid": "PMC10321700",
+        "journal": "Int J Epidemiol",
+        "volume": "52",
+        "issue": "2",
+        "pages": "e137-e151",
+        "doi": "10.1093/ije/dyac156"
+      },
+      {
+        "id": "url:5a315cf6674c949f",
+        "type": "project",
+        "url": "https://www.ontariohealthstudy.ca/for-researchers/",
+        "title": "Ontario Health Study. Information for researchers",
+        "accessed": "2027-01-02",
+        "citation": "Ontario Health Study. Information for researchers. https://www.ontariohealthstudy.ca/for-researchers/ (accessed 2027-01-02)."
+      },
+      {
+        "id": "url:cc2539042dcf6e31",
+        "type": "repository",
+        "url": "https://portal.canpath.ca/study/genotype",
+        "title": "CanPath Portal. Genotype data across regional cohorts",
+        "accessed": "2027-01-02",
+        "citation": "CanPath Portal. Genotype data across regional cohorts. https://portal.canpath.ca/study/genotype (accessed 2027-01-02)."
+      }
+    ],
+    "primary_reference": "pmid:35962976",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Population cohort",
+      "geography": "single",
+      "country_code": "CA",
+      "access_links": [
+        "https://www.ontariohealthstudy.ca/for-researchers/"
+      ]
+    },
+    "relationships": [
+      {
+        "target": "biobanks/america/canpath",
+        "relation": "contributes_to",
+        "ref": "url:cc2539042dcf6e31"
+      }
+    ],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported"
+  }
 }

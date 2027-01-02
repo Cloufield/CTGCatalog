@@ -4,13 +4,81 @@
   "SECTION": "Biobanks",
   "TOPIC": "ASIA",
   "CONTINENT": "ASIA",
-  "SAMPLE SIZE": "~11K",
+  "SAMPLE SIZE": "~10k at baseline",
   "MANUAL_CITATION": "JPSFC-AD Study Group. (2020). Study design and baseline characteristics of a population-based prospective cohort study of dementia in Japan: the Japan Prospective Studies Collaboration for Aging and Dementia (JPSC-AD). Environmental health and preventive medicine, 25(1), 64.",
   "URL": "https://www.eph.med.kyushu-u.ac.jp/jpsc/en/",
-  "DESCRIPTION": "Japan Prospective Studies Collaboration for Aging and Dementia (JPSC-AD） study is a collaborative prospective cohort study of approximately 10,000 elderly people from 8 newly-established community-based dementia cohort studies in Japan, in which the data is prospectively collected by using the pre-specified standardized protocol. The purpose of this study is to evaluate quantitatively environmental and genomic risk factors for dementia in Japanese and to establish effective preventive strategies for dementia, in order to realize healthy aging society.",
-  "_meta": {
-    "source_sheet": "Biobanks"
-  },
+  "DESCRIPTION": "Japanese collaboration of community cohorts studying ageing and dementia. The baseline estimate covers participating cohorts.",
   "MAIN_ANCESTRY": "EAS",
-  "PARTICIPANTS": "Japanese adults (aging and dementia collaboration)"
+  "PARTICIPANTS": "Japanese adults (aging and dementia collaboration)",
+  "LAST_REVIEWED": "2027-01",
+  "STUDY TYPE": "cohort consortium",
+  "CITATION": "Ninomiya T, Nakaji S, Maeda T, et al. Study design and baseline characteristics of a population-based prospective cohort study of dementia in Japan: the Japan Prospective Studies Collaboration for Aging and Dementia (JPSC-AD). Environ Health Prev Med (2020). doi:10.1186/s12199-020-00903-3. PMID 33129280",
+  "TAGS": [
+    "Biobank / cohort",
+    "Cohort consortium"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "baseline",
+        "n": 11410,
+        "relation": "=",
+        "scope": "Eight communities",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/33129280/",
+        "ref": "pmid:33129280",
+        "unit": "people",
+        "stage": "baseline",
+        "scale": {
+          "op": "~",
+          "value": 10000
+        },
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "pmid:33129280",
+        "type": "article",
+        "title": "Study design and baseline characteristics of a population-based prospective cohort study of dementia in Japan: the Japan Prospective Studies Collaboration for Aging and Dementia (JPSC-AD).",
+        "citation": "Ninomiya T, Nakaji S, Maeda T, et al. Study design and baseline characteristics of a population-based prospective cohort study of dementia in Japan: the Japan Prospective Studies Collaboration for Aging and Dementia (JPSC-AD). Environ Health Prev Med (2020). doi:10.1186/s12199-020-00903-3. PMID 33129280",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33129280/",
+        "year": 2020,
+        "authors_short": "Ninomiya T, Nakaji S, Maeda T, et al",
+        "pmid": "33129280",
+        "pmcid": "PMC7603740",
+        "journal": "Environ Health Prev Med",
+        "volume": "25",
+        "issue": "1",
+        "pages": "64",
+        "doi": "10.1186/s12199-020-00903-3"
+      }
+    ],
+    "primary_reference": "pmid:33129280",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Cohort consortium",
+      "geography": "single",
+      "country_code": "JP",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported"
+  }
 }

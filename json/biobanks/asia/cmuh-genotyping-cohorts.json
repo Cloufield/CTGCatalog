@@ -1,0 +1,120 @@
+{
+  "NAME": "HiGenome (China Medical University Hospital)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "health system biobank",
+  "SAMPLE SIZE": "~320k array",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/40465716/",
+  "DESCRIPTION": "HiGenome at China Medical University Hospital and affiliated branches in Taiwan. Of 413,000 participants, 323,397 passed ancestry and genotype quality filters. Earlier CMUH analyses and TPMI may overlap.",
+  "PARTICIPANTS": "HiGenome at China Medical University Hospital and affiliated branches in Taiwan. Of 413,000 participants, 323,397 passed ancestry and genotype quality filters. Earlier CMUH analyses and TPMI may overlap.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Liu TY, Lu HF, Chen YC, et al. Diversity and longitudinal records: Genetic architecture of disease associations and polygenic risk in the Taiwanese Han population. Sci Adv (2025). doi:10.1126/sciadv.adt0539. PMID 40465716",
+  "TAGS": [
+    "Biobank / cohort",
+    "Health system biobank",
+    "Genotyping array",
+    "GWAS"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "pmid": "40465716",
+        "pmcid": "PMC12136033",
+        "title": "Diversity and longitudinal records: Genetic architecture of disease associations and polygenic risk in the Taiwanese Han population.",
+        "authors_short": "Liu TY, Lu HF, Chen YC, et al",
+        "journal": "Sci Adv",
+        "doi": "10.1126/sciadv.adt0539",
+        "id": "pmid:40465716",
+        "year": 2025,
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40465716/",
+        "citation": "Liu TY, Lu HF, Chen YC, et al. Diversity and longitudinal records: Genetic architecture of disease associations and polygenic risk in the Taiwanese Han population. Sci Adv (2025). doi:10.1126/sciadv.adt0539. PMID 40465716"
+      },
+      {
+        "pmid": "38003606",
+        "pmcid": "PMC10671380",
+        "title": "Identification of 13 Novel Loci in a Genome-Wide Association Study on Taiwanese with Hepatocellular Carcinoma.",
+        "authors_short": "Liu TY, Liao CC, Chang YS, et al",
+        "journal": "Int J Mol Sci",
+        "doi": "10.3390/ijms242216417",
+        "id": "pmid:38003606",
+        "year": 2023,
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38003606/",
+        "citation": "Liu TY, Liao CC, Chang YS, et al. Identification of 13 Novel Loci in a Genome-Wide Association Study on Taiwanese with Hepatocellular Carcinoma. Int J Mol Sci (2023). doi:10.3390/ijms242216417. PMID 38003606"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "array",
+        "unit": "people",
+        "stage": "analysis",
+        "n": 323397,
+        "relation": "=",
+        "scale": {
+          "op": "~",
+          "value": 320000
+        },
+        "scope": "HiGenome at China Medical University Hospital and affiliated branches in Taiwan. Of 413,000 participants, 323,397 passed ancestry and genotype quality filters. Earlier CMUH analyses and TPMI may overlap.",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/40465716/",
+        "ref": "pmid:40465716",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:40465716",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Health system biobank",
+      "geography": "single",
+      "country_code": "TW",
+      "access_links": []
+    },
+    "relationships": [
+      {
+        "target": "biobanks/asia/taiwan-precision-medicine-initiative",
+        "ref": "pmid:38003606",
+        "relation": "check_overlap"
+      }
+    ],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "pmid:40465716",
+          "pmid:38003606"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "中国医药大学附设医院 HiGenome",
+      "area_zh": "台湾多院区",
+      "group_zh": "医疗系统",
+      "method_zh": "芯片",
+      "name_status": "named",
+      "follow_up_zh": "关联 2003–2021 年电子病历",
+      "scale_zh": "约 32 万人",
+      "note_zh": "约 41.3 万人中，323,397 人通过祖源及基因分型质控。早期院内研究的 173,135 人不另计。与 TPMI 可能重叠。",
+      "evidence_location_zh": "HiGenome 论文摘要与方法",
+      "threshold_met": true,
+      "source_pmid": "40465716"
+    },
+    "overlap_check": [
+      "biobanks/asia/taiwan-precision-medicine-initiative"
+    ]
+  }
+}

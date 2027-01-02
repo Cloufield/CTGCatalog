@@ -4,14 +4,128 @@
   "SECTION": "Biobanks",
   "TOPIC": "ASIA",
   "CONTINENT": "ASIA",
-  "SAMPLE SIZE": "~210K",
-  "DATA ACCESS": "https://koges.leelabsg.org/ , https://zenodo.org/record/7042518",
-  "MANUAL_CITATION": "Cho, S. Y., Hong, E. J., Nam, J. M., Han, B., Chu, C., & Park, O. (2012). Opening of the national biobank of Korea as the infrastructure of future biomedical science in Korea. Osong public health and research perspectives, 3(3), 177-184.\nNam, K., Kim, J., & Lee, S. (2022). Genome-wide study on 72,298 individuals in Korean biobank data for 76 traits. Cell Genomics, 100189.",
+  "SAMPLE SIZE": "~100k KNHANES donors / ~20k array",
+  "DATA ACCESS": "KoGES subsets: https://koges.leelabsg.org/ and https://zenodo.org/record/7042518",
+  "MANUAL_CITATION": "Cho, S. Y., Hong, E. J., Nam, J. M., Han, B., Chu, C., & Park, O. (2012). Opening of the national biobank of Korea as the infrastructure of future biomedical science in Korea. Osong public health and research perspectives, 3(3), 177-184.\nNam, K., Kim, J., & Lee, S. (2022). Genome-wide study on 72,298 individuals in Korean biobank data for 76 traits. Cell Genomics, 100189.\nData Resource Profile: The Statistics of the Korea National Health and Nutrition Examination Survey (KNHANES) Biobank Project. PMID 40524629",
   "URL": "https://nih.go.kr/NIH/cms/content/eng/14/65714_view.html",
-  "DESCRIPTION": "The NBK is the national control center for the collection, management, and utilization of human bioresources in Korea. And NBK manages KBN, it contributes to the development of policies related to human bioresources, standardization of human bioresource management, and advancement of domestic biobanks through developing and providing support for human bioresource technologies. For guaranteeing the fairness in bioresource distribution and development of an efficient distribution system, the NBK also serves as the human bioresource supply hub that supports national healthcare and medical R&D.",
-  "_meta": {
-    "source_sheet": "Biobanks"
-  },
+  "DESCRIPTION": "National biobank supporting the Korea Biobank Network. The displayed scale is limited to KNHANES specimens and KoreanChip data. KoGES is a separate collection.",
   "MAIN_ANCESTRY": "EAS",
-  "PARTICIPANTS": "Korean participants (linked with KoGES / national program)"
+  "PARTICIPANTS": "Korean population studies and clinical collections, including KNHANES and KoGES",
+  "LAST_REVIEWED": "2027-01",
+  "STUDY TYPE": "biobank network or infrastructure",
+  "CITATION": "Lee JE, Kim JH, Hong EJ, et al. National Biobank of Korea: Quality control Programs of Collected-human Biospecimens. Osong Public Health Res Perspect (2012). doi:10.1016/j.phrp.2012.07.007. PMID 24159512",
+  "TAGS": [
+    "Biobank / cohort",
+    "Biobank infrastructure",
+    "Genotyping array"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "overlap_check": [
+      "biobanks/asia/koges"
+    ],
+    "counts": [
+      {
+        "metric": "biospecimen_donors",
+        "n": 95455,
+        "relation": "=",
+        "scope": "KNHANES project only",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/40524629/",
+        "ref": "pmid:40524629",
+        "unit": "people",
+        "stage": "inventory",
+        "scale": {
+          "op": "~",
+          "value": 100000
+        },
+        "summary_order": 1
+      },
+      {
+        "metric": "array",
+        "n": 19300,
+        "relation": "~",
+        "scope": "KNHANES KoreanChip subset",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/40524629/",
+        "ref": "pmid:40524629",
+        "unit": "people",
+        "stage": "analysis",
+        "scale": {
+          "op": "~",
+          "value": 20000
+        },
+        "summary_order": 2
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "pmid:24159512",
+        "type": "article",
+        "title": "National Biobank of Korea: Quality control Programs of Collected-human Biospecimens.",
+        "citation": "Lee JE, Kim JH, Hong EJ, et al. National Biobank of Korea: Quality control Programs of Collected-human Biospecimens. Osong Public Health Res Perspect (2012). doi:10.1016/j.phrp.2012.07.007. PMID 24159512",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24159512/",
+        "year": 2012,
+        "authors_short": "Lee JE, Kim JH, Hong EJ, et al",
+        "pmid": "24159512",
+        "pmcid": "PMC3738702",
+        "journal": "Osong Public Health Res Perspect",
+        "volume": "3",
+        "issue": "3",
+        "pages": "185-189",
+        "doi": "10.1016/j.phrp.2012.07.007"
+      },
+      {
+        "id": "pmid:40524629",
+        "type": "article",
+        "title": "Data Resource Profile: The Statistics of the Korea National Health and Nutrition Examination Survey (KNHANES) Biobank Project.",
+        "citation": "Lee HA, Kim HR, Park H, et al. Data Resource Profile: The Statistics of the Korea National Health and Nutrition Examination Survey (KNHANES) Biobank Project. J Korean Med Sci (2025). doi:10.3346/jkms.2025.40.e189. PMID 40524629",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40524629/",
+        "year": 2025,
+        "authors_short": "Lee HA, Kim HR, Park H, et al",
+        "pmid": "40524629",
+        "pmcid": "PMC12170297",
+        "journal": "J Korean Med Sci",
+        "volume": "40",
+        "issue": "23",
+        "pages": "e189",
+        "doi": "10.3346/jkms.2025.40.e189"
+      }
+    ],
+    "primary_reference": "pmid:24159512",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Biobank infrastructure",
+      "geography": "single",
+      "country_code": "KR",
+      "access_links": [
+        "https://koges.leelabsg.org/",
+        "https://zenodo.org/record/7042518"
+      ]
+    },
+    "relationships": [
+      {
+        "target": "biobanks/asia/koges",
+        "relation": "stores_collection",
+        "ref": "pmid:24159512"
+      }
+    ],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "pmid:40524629"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported"
+  }
 }

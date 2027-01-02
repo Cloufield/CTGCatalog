@@ -4,9 +4,9 @@
   "SECTION": "Biobanks",
   "TOPIC": "ASIA",
   "CONTINENT": "ASIA",
-  "SAMPLE SIZE": "~56k mother–child pairs",
+  "SAMPLE SIZE": ">50k mother–child pairs",
   "URL": "https://www.ncchd.go.jp/center/activity/jbicc/",
-  "DESCRIPTION": "Consortium formed in 2019 that harmonises nine Japanese birth cohorts recruited from 2001 onward (including the Hokkaido Study and ToMMo BirThree), covering over 56,000 mother–child pairs from Hokkaido to Okinawa. Children are followed from infancy into adolescence. Six cohorts hold DNA, and blood, cord blood and stool samples are banked. Access is through collaboration coordinated by the National Center for Child Health and Development.",
+  "DESCRIPTION": "Japanese consortium of nine birth cohorts. Its scale refers to mother–child pairs, including families from Tohoku.",
   "PMID": 42849128,
   "MAIN_ANCESTRY": "EAS",
   "PARTICIPANTS": "Japanese mothers and children (nine birth cohorts)",
@@ -23,9 +23,87 @@
   "ABSTRACT": "",
   "DOI": "10.1093/ije/dyag213",
   "PMC ID": "PMC13649184",
-  "CITATION": "Aoyama T, Ishitsuka K, Kishi R, Iwata H, ...&, Morisaki N. (2026) Cohort profile: the Japan Birth Cohort Consortium. Int J Epidemiol, 55 (5) . doi:10.1093/ije/dyag213. PMID 42849128",
+  "CITATION": "Aoyama T, Ishitsuka K, Kishi R, et al. Cohort profile: the Japan Birth Cohort Consortium. Int J Epidemiol (2026). doi:10.1093/ije/dyag213. PMID 42849128",
   "FIRST_AUTHOR": "Aoyama T",
+  "LAST_REVIEWED": "2027-01",
+  "STUDY TYPE": "cohort consortium",
+  "TAGS": [
+    "Biobank / cohort",
+    "Cohort consortium",
+    "Birth cohort",
+    "Family-based"
+  ],
   "_meta": {
-    "source_sheet": "Biobanks"
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "pairs",
+        "n": 56000,
+        "relation": ">",
+        "scope": "Mother–child pairs across nine cohorts, 2026",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13649184/",
+        "ref": "pmid:42849128",
+        "unit": "mother_child_pairs",
+        "stage": "cohort",
+        "scale": {
+          "op": ">",
+          "value": 50000
+        },
+        "summary_order": 1
+      }
+    ],
+    "overlap_check": [
+      "biobanks/asia/tohoku-medical-megabank"
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "pmid:42849128",
+        "type": "article",
+        "title": "Cohort profile: the Japan Birth Cohort Consortium.",
+        "citation": "Aoyama T, Ishitsuka K, Kishi R, et al. Cohort profile: the Japan Birth Cohort Consortium. Int J Epidemiol (2026). doi:10.1093/ije/dyag213. PMID 42849128",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42849128/",
+        "year": 2026,
+        "authors_short": "Aoyama T, Ishitsuka K, Kishi R, et al",
+        "pmid": "42849128",
+        "pmcid": "PMC13649184",
+        "journal": "Int J Epidemiol",
+        "volume": "55",
+        "issue": "5",
+        "pages": "dyag213",
+        "doi": "10.1093/ije/dyag213"
+      }
+    ],
+    "primary_reference": "pmid:42849128",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Cohort consortium",
+      "geography": "single",
+      "country_code": "JP",
+      "access_links": []
+    },
+    "relationships": [
+      {
+        "target": "biobanks/asia/tohoku-medical-megabank",
+        "relation": "includes",
+        "ref": "pmid:42849128"
+      }
+    ],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported"
   }
 }

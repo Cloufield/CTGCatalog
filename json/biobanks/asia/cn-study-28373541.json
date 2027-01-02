@@ -1,0 +1,108 @@
+{
+  "NAME": "Seda and Litang Tibetan altitude adaptation study (PMID 28373541)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "genomic reference resource",
+  "SAMPLE SIZE": "~3k genome-wide genotypes",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/28373541/",
+  "DESCRIPTION": "Seda and Litang Tibetan altitude adaptation study. Genomic subset reported in the cited study.",
+  "PARTICIPANTS": "Seda and Litang Tibetan altitude adaptation study. Genomic subset reported in the cited study.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Yang J, Jin ZB, Chen J, et al. Genetic signatures of high-altitude adaptation in Tibetans. Proc Natl Acad Sci U S A (2017). doi:10.1073/pnas.1617042114. PMID 28373541",
+  "TAGS": [
+    "Biobank / cohort",
+    "Genomic reference resource",
+    "Genome-wide genotyping",
+    "Population genetics",
+    "Study-defined sample"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "Genetic signatures of high-altitude adaptation in Tibetans.",
+        "authors_short": "Yang J, Jin ZB, Chen J, et al",
+        "journal": "Proc Natl Acad Sci U S A",
+        "pmid": "28373541",
+        "doi": "10.1073/pnas.1617042114",
+        "pmcid": "PMC5402460",
+        "id": "pmid:28373541",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28373541/",
+        "year": 2017,
+        "citation": "Yang J, Jin ZB, Chen J, et al. Genetic signatures of high-altitude adaptation in Tibetans. Proc Natl Acad Sci U S A (2017). doi:10.1073/pnas.1617042114. PMID 28373541"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "genotype",
+        "scale": {
+          "op": "~",
+          "value": 3000
+        },
+        "unit": "people",
+        "stage": "analysis",
+        "scope": "Seda and Litang Tibetan altitude adaptation study. Genomic subset reported in the cited study.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5402460/",
+        "ref": "pmid:28373541",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:28373541",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Genomic reference resource",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [
+      {
+        "target": "biobanks/asia/cn-study-37055782",
+        "ref": "pmid:28373541",
+        "relation": "check_overlap"
+      }
+    ],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "色达与理塘高原适应研究",
+      "area_zh": "四川色达、理塘",
+      "group_zh": "群体参考",
+      "method_zh": "全基因组分型",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 3,000 人",
+      "note_zh": "仅列 3,008 名藏族参加者。另有 7,287 名非藏族参照，不加计。主要研究高原遗传适应。",
+      "source_pmid": "28373541",
+      "evidence_location_zh": "论文方法",
+      "threshold_met": true,
+      "topic_zh": "高原与运动",
+      "vo2max_confirmed": false,
+      "province_codes": [
+        "SC"
+      ]
+    },
+    "overlap_check": [
+      "biobanks/asia/cn-study-37055782"
+    ]
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "NAME": "Hong Kong Genome Project",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/42141198/",
+  "DESCRIPTION": "The 2026 report covers 2,227 rare disease probands and 18,261 participants in genomic screening.",
+  "PARTICIPANTS": "Hong Kong participants in the rare disease and population screening cohorts.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Ying D, Cheung CL, O CK, et al. Population-scale genomic medicine with the Hong Kong Genome Project. Nat Med (2026). doi:10.1038/s41591-026-04410-w. PMID 42141198",
+  "TAGS": [
+    "Biobank / cohort",
+    "Genome programme",
+    "WGS"
+  ],
+  "SAMPLE SIZE": "~20k participants in genome sequencing study",
+  "STUDY TYPE": "genome programme",
+  "SHORT NAME": "HKGP",
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "Population-scale genomic medicine with the Hong Kong Genome Project.",
+        "authors_short": "Ying D, Cheung CL, O CK, et al",
+        "journal": "Nat Med",
+        "pmid": "42141198",
+        "pmcid": "PMC13278956",
+        "doi": "10.1038/s41591-026-04410-w",
+        "id": "pmid:42141198",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42141198/",
+        "year": 2026,
+        "citation": "Ying D, Cheung CL, O CK, et al. Population-scale genomic medicine with the Hong Kong Genome Project. Nat Med (2026). doi:10.1038/s41591-026-04410-w. PMID 42141198"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "WGS",
+        "unit": "people",
+        "stage": "analysis",
+        "scope": "The 2026 report covers 2,227 rare disease probands and 18,261 participants in genomic screening.",
+        "source": "https://doi.org/10.1038/s41591-026-04410-w",
+        "ref": "pmid:42141198",
+        "scale": {
+          "op": "~",
+          "value": 20000
+        },
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:42141198",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Genome programme",
+      "geography": "single",
+      "country_code": "HK",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "quantified",
+        "refs": [
+          "pmid:42141198"
+        ]
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "香港基因组计划",
+      "area_zh": "香港",
+      "group_zh": "基因组计划",
+      "method_zh": "WGS",
+      "name_status": "named",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 2 万人",
+      "note_zh": "2026 年报告包括约 2,200 名罕见病先证者和约 1.8 万名人群筛查参与者。",
+      "source_pmid": "42141198",
+      "evidence_location_zh": "论文正文",
+      "threshold_met": true,
+      "also_global": true
+    }
+  }
+}

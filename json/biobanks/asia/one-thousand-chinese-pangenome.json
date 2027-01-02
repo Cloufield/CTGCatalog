@@ -1,0 +1,105 @@
+{
+  "NAME": "1000 Chinese Pangenome",
+  "SHORT NAME": "1KCP",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "genomic reference resource",
+  "SAMPLE SIZE": "~1.1k people with diploid assemblies",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/41922767/",
+  "DESCRIPTION": "Diploid genome assemblies, including de novo and pangenome-informed assemblies.",
+  "PARTICIPANTS": "Diploid genome assemblies, including de novo and pangenome-informed assemblies.",
+  "MAIN_ANCESTRY": "China, multiple populations",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Wang Y, Duan Z, Chen D, et al. The 1000 Chinese Pangenome empowers medical and population genetics. Nature (2026). doi:10.1038/s41586-026-10315-y. PMID 41922767",
+  "TAGS": [
+    "Biobank / cohort",
+    "Genomic reference resource",
+    "Pangenome",
+    "Population genetics",
+    "WGS"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "The 1000 Chinese Pangenome empowers medical and population genetics.",
+        "authors_short": "Wang Y, Duan Z, Chen D, et al",
+        "journal": "Nature",
+        "pmid": "41922767",
+        "doi": "10.1038/s41586-026-10315-y",
+        "pmcid": "PMC13233627",
+        "id": "pmid:41922767",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41922767/",
+        "year": 2026,
+        "citation": "Wang Y, Duan Z, Chen D, et al. The 1000 Chinese Pangenome empowers medical and population genetics. Nature (2026). doi:10.1038/s41586-026-10315-y. PMID 41922767"
+      },
+      {
+        "id": "project:PRJCA036466",
+        "type": "repository",
+        "title": "Diploid genomes of 1,116 Chinese individuals empower medical and population genetics",
+        "url": "https://ngdc.cncb.ac.cn/bioproject/browse/PRJCA036466",
+        "citation": "CNCB-NGDC. BioProject PRJCA036466. Diploid genomes of 1,116 Chinese individuals empower medical and population genetics."
+      }
+    ],
+    "counts": [
+      {
+        "metric": "WGS",
+        "scale": {
+          "op": "~",
+          "value": 1100
+        },
+        "unit": "people",
+        "stage": "release",
+        "scope": "Individuals represented by diploid assemblies in 1KCP, as reported in BioProject PRJCA036466.",
+        "source": "https://ngdc.cncb.ac.cn/bioproject/browse/PRJCA036466",
+        "ref": "project:PRJCA036466",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:41922767",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Genomic reference resource",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "quantified",
+        "refs": [
+          "project:PRJCA036466"
+        ]
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "千人中国泛基因组项目",
+      "area_zh": "中国多地区",
+      "group_zh": "群体参考",
+      "name_status": "named",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 1,100 人",
+      "method_zh": "WGS",
+      "note_zh": "人数依据国家基因组科学数据中心项目 PRJCA036466。含从头组装与泛基因组辅助组装。",
+      "evidence_location_zh": "项目登记",
+      "source_pmid": "41922767",
+      "threshold_met": true
+    },
+    "overlap_check": []
+  }
+}

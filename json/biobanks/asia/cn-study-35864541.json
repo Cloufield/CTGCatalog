@@ -1,0 +1,126 @@
+{
+  "NAME": "Yunnan four-population exome study (PMID 35864541)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "genomic reference resource",
+  "SAMPLE SIZE": "~240 WES",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/35864541/",
+  "DESCRIPTION": "High-coverage exomes from Achang, Jingpo, Dai and Deang participants in Yunnan.",
+  "PARTICIPANTS": "High-coverage exomes from Achang, Jingpo, Dai and Deang participants in Yunnan.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Yang Z, Chen H, Lu Y, et al. Genetic evidence of tri-genealogy hypothesis on the origin of ethnic minorities in Yunnan. BMC Biol (2022). doi:10.1186/s12915-022-01367-3. PMID 35864541",
+  "TAGS": [
+    "Biobank / cohort",
+    "Genomic reference resource",
+    "WES",
+    "Study-defined sample",
+    "Population genetics"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "pmid": "35864541",
+        "pmcid": "PMC9306206",
+        "title": "Genetic evidence of tri-genealogy hypothesis on the origin of ethnic minorities in Yunnan.",
+        "authors_short": "Yang Z, Chen H, Lu Y, et al",
+        "journal": "BMC Biol",
+        "doi": "10.1186/s12915-022-01367-3",
+        "id": "pmid:35864541",
+        "year": 2022,
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35864541/",
+        "citation": "Yang Z, Chen H, Lu Y, et al. Genetic evidence of tri-genealogy hypothesis on the origin of ethnic minorities in Yunnan. BMC Biol (2022). doi:10.1186/s12915-022-01367-3. PMID 35864541"
+      },
+      {
+        "pmid": "38001452",
+        "pmcid": "PMC10675901",
+        "title": "Author Correction: Genetic evidence of tri-genealogy hypothesis on the origin of ethnic minorities in Yunnan.",
+        "authors_short": "Yang Z, Chen H, Lu Y, et al",
+        "journal": "BMC Biol",
+        "doi": "10.1186/s12915-023-01657-4",
+        "id": "pmid:38001452",
+        "year": 2023,
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38001452/",
+        "citation": "Yang Z, Chen H, Lu Y, et al. Author Correction: Genetic evidence of tri-genealogy hypothesis on the origin of ethnic minorities in Yunnan. BMC Biol (2023). doi:10.1186/s12915-023-01657-4. PMID 38001452"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "WES",
+        "unit": "people",
+        "stage": "analysis",
+        "n": 242,
+        "relation": "=",
+        "scale": {
+          "op": "~",
+          "value": 240
+        },
+        "scope": "High-coverage exomes from Achang, Jingpo, Dai and Deang participants in Yunnan.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9306206/",
+        "ref": "pmid:35864541",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:35864541",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Genomic reference resource",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [
+      {
+        "target": "biobanks/asia/cn-study-41534590",
+        "ref": "pmid:35864541",
+        "relation": "check_overlap"
+      }
+    ],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "quantified",
+        "refs": [
+          "pmid:35864541"
+        ]
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "云南四个少数民族外显子研究",
+      "area_zh": "云南",
+      "group_zh": "群体参考",
+      "method_zh": "WES",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 240 人",
+      "note_zh": "阿昌、景颇、傣、德昂四个人群共 242 份外显子数据。与云南六人群全基因组项目是否存在样本交叉有待核对。 原文有勘误，见 PMID 38001452。",
+      "evidence_location_zh": "论文摘要",
+      "threshold_met": true,
+      "source_pmid": "35864541",
+      "province_codes": [
+        "YN"
+      ]
+    },
+    "correction_pmids": [
+      "38001452"
+    ],
+    "overlap_check": [
+      "biobanks/asia/cn-study-41534590"
+    ]
+  }
+}

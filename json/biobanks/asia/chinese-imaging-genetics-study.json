@@ -1,0 +1,112 @@
+{
+  "NAME": "Chinese Imaging Genetics Study",
+  "SHORT NAME": "CHIMGEN",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "population cohort",
+  "SAMPLE SIZE": "~4.2k array",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/31827248/",
+  "DESCRIPTION": "Healthy adults aged 18–30 from 17 centres with quality-controlled genotype and diffusion kurtosis imaging data.",
+  "PARTICIPANTS": "Healthy adults aged 18–30 from 17 centres with quality-controlled genotype and diffusion kurtosis imaging data.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Xu Q, Guo L, Cheng J, et al. CHIMGEN: a Chinese imaging genetics cohort to enhance cross-ethnic and cross-geographic brain research. Mol Psychiatry (2020). doi:10.1038/s41380-019-0627-6. PMID 31827248",
+  "TAGS": [
+    "Biobank / cohort",
+    "Population cohort",
+    "Genotyping array",
+    "Imaging",
+    "GWAS",
+    "Prospective cohort"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "Genome-wide association studies of brain diffusion kurtosis imaging phenotypes.",
+        "authors_short": "Fu J, Wang J, Xue H, et al",
+        "journal": "EBioMedicine",
+        "pmid": "42000319",
+        "doi": "10.1016/j.ebiom.2026.106261",
+        "pmcid": "PMC13099350",
+        "id": "pmid:42000319",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42000319/",
+        "year": 2026,
+        "citation": "Fu J, Wang J, Xue H, et al. Genome-wide association studies of brain diffusion kurtosis imaging phenotypes. EBioMedicine (2026). doi:10.1016/j.ebiom.2026.106261. PMID 42000319"
+      },
+      {
+        "title": "CHIMGEN: a Chinese imaging genetics cohort to enhance cross-ethnic and cross-geographic brain research.",
+        "authors_short": "Xu Q, Guo L, Cheng J, et al",
+        "journal": "Mol Psychiatry",
+        "pmid": "31827248",
+        "doi": "10.1038/s41380-019-0627-6",
+        "pmcid": "PMC7042768",
+        "id": "pmid:31827248",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31827248/",
+        "year": 2020,
+        "citation": "Xu Q, Guo L, Cheng J, et al. CHIMGEN: a Chinese imaging genetics cohort to enhance cross-ethnic and cross-geographic brain research. Mol Psychiatry (2020). doi:10.1038/s41380-019-0627-6. PMID 31827248"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "array",
+        "scale": {
+          "op": "~",
+          "value": 4200
+        },
+        "unit": "people",
+        "stage": "analysis",
+        "scope": "Healthy adults aged 18–30 from 17 centres with quality-controlled genotype and diffusion kurtosis imaging data.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13099350/",
+        "ref": "pmid:42000319",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:31827248",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Population cohort",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "pmid:42000319",
+          "pmid:31827248"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "中国影像遗传学研究",
+      "area_zh": "中国十七个研究中心",
+      "group_zh": "社区与人群",
+      "method_zh": "芯片",
+      "name_status": "named",
+      "follow_up_zh": "前瞻性设计",
+      "scale_zh": "约 4,200 人",
+      "note_zh": "项目有约 7,300 人具备遗传和影像资料。按本篇通过遗传和脑影像质控的约 4,200 人计。",
+      "source_pmid": "42000319",
+      "evidence_location_zh": "论文方法",
+      "threshold_met": true
+    }
+  }
+}

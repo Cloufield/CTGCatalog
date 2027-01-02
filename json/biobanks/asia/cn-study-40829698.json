@@ -1,0 +1,94 @@
+{
+  "NAME": "Southern China pediatric cataract series (PMID 40829698)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "clinical series",
+  "SAMPLE SIZE": "~150 WES",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/40829698/",
+  "DESCRIPTION": "Children with sporadic childhood cataracts recruited in southern China.",
+  "PARTICIPANTS": "Children with sporadic childhood cataracts recruited in southern China.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Luo Z, Yin S, Guo C, et al. Detection Rate of Cataract-Related Gene Variants in Sporadic Childhood Cataract Patients in Southern China. Am J Ophthalmol (2025). doi:10.1016/j.ajo.2025.08.032. PMID 40829698",
+  "TAGS": [
+    "Biobank / cohort",
+    "Clinical series",
+    "Study-defined sample",
+    "WES"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "Detection Rate of Cataract-Related Gene Variants in Sporadic Childhood Cataract Patients in Southern China.",
+        "authors_short": "Luo Z, Yin S, Guo C, et al",
+        "journal": "Am J Ophthalmol",
+        "pmid": "40829698",
+        "doi": "10.1016/j.ajo.2025.08.032",
+        "id": "pmid:40829698",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40829698/",
+        "year": 2025,
+        "citation": "Luo Z, Yin S, Guo C, et al. Detection Rate of Cataract-Related Gene Variants in Sporadic Childhood Cataract Patients in Southern China. Am J Ophthalmol (2025). doi:10.1016/j.ajo.2025.08.032. PMID 40829698"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "WES",
+        "scale": {
+          "op": "~",
+          "value": 150
+        },
+        "unit": "people",
+        "stage": "assayed",
+        "scope": "Children with sporadic childhood cataracts recruited in southern China.",
+        "source": "https://doi.org/10.1016/j.ajo.2025.08.032",
+        "ref": "pmid:40829698",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:40829698",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Clinical series",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "quantified",
+        "refs": [
+          "pmid:40829698"
+        ]
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "中国南方散发性儿童白内障样本",
+      "area_zh": "中国南方",
+      "group_zh": "临床研究",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 150 人",
+      "method_zh": "WES",
+      "note_zh": "WES 后聚焦白内障相关基因，未按候选基因数量统计。",
+      "evidence_location_zh": "论文摘要",
+      "source_pmid": "40829698",
+      "threshold_met": true
+    }
+  }
+}

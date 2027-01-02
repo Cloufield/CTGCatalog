@@ -1,0 +1,106 @@
+{
+  "NAME": "Autism family rare variant genome study (PMID 42463903)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "family-based",
+  "SAMPLE SIZE": "~3.1k WGS samples",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/42463903/",
+  "DESCRIPTION": "Whole-genome sequencing of 3,109 samples from 1,033 Chinese autism families, excluding external analyses.",
+  "PARTICIPANTS": "Whole-genome sequencing of 3,109 samples from 1,033 Chinese autism families, excluding external analyses.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Tan S, Lyu Y, Sun X, et al. Genomic landscape of rare variants in a Chinese autism cohort and discovery of novel risk genes. Mol Psychiatry (2026). doi:10.1038/s41380-026-03754-6. PMID 42463903",
+  "TAGS": [
+    "Biobank / cohort",
+    "Family-based",
+    "WGS",
+    "Study-defined sample"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "pmid": "42463903",
+        "title": "Genomic landscape of rare variants in a Chinese autism cohort and discovery of novel risk genes.",
+        "authors_short": "Tan S, Lyu Y, Sun X, et al",
+        "journal": "Mol Psychiatry",
+        "doi": "10.1038/s41380-026-03754-6",
+        "id": "pmid:42463903",
+        "year": 2026,
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42463903/",
+        "citation": "Tan S, Lyu Y, Sun X, et al. Genomic landscape of rare variants in a Chinese autism cohort and discovery of novel risk genes. Mol Psychiatry (2026). doi:10.1038/s41380-026-03754-6. PMID 42463903"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "WGS",
+        "unit": "samples",
+        "stage": "analysis",
+        "n": 3109,
+        "relation": "=",
+        "scale": {
+          "op": "~",
+          "value": 3100
+        },
+        "scope": "Whole-genome sequencing of 3,109 samples from 1,033 Chinese autism families, excluding external analyses.",
+        "source": "https://doi.org/10.1038/s41380-026-03754-6",
+        "ref": "pmid:42463903",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:42463903",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Family-based",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [
+      {
+        "target": "biobanks/asia/cn-study-37393044",
+        "ref": "pmid:42463903",
+        "relation": "check_overlap"
+      }
+    ],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "quantified",
+        "refs": [
+          "pmid:42463903"
+        ]
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "孤独症家系罕见变异全基因组研究",
+      "area_zh": "未细分地区",
+      "group_zh": "家系与双生子",
+      "method_zh": "WGS",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 3,100 份样本",
+      "note_zh": "1,033 个家系共 3,109 份测序样本，含家属。与其他孤独症家系研究可能重叠。",
+      "evidence_location_zh": "论文摘要",
+      "threshold_met": true,
+      "source_pmid": "42463903",
+      "site_status": "Chinese population, recruitment site not confirmed"
+    },
+    "overlap_check": [
+      "biobanks/asia/cn-study-37393044"
+    ]
+  }
+}

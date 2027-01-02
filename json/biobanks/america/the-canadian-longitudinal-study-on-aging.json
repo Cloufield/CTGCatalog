@@ -4,13 +4,138 @@
   "SECTION": "Biobanks",
   "TOPIC": "AMERICA",
   "CONTINENT": "AMERICA",
-  "SAMPLE SIZE": "~50k",
+  "SAMPLE SIZE": ">50k participants / ~30k in genetic dataset",
   "MANUAL_CITATION": "Raina, P. S., Wolfson, C., Kirkland, S. A., Griffith, L. E., Oremus, M., Patterson, C., ... & Brazil, K. (2009). The Canadian longitudinal study on aging (CLSA). Canadian Journal on Aging/La Revue canadienne du vieillissement, 28(3), 221-229.",
   "URL": "https://www.clsa-elcv.ca/",
-  "DESCRIPTION": "The Canadian Longitudinal Study on Aging (CLSA) is a large, national, long-term study that will follow approximately 50,000 individuals who are between the ages of 45 and 85 when recruited, for at least 20 years. The CLSA will collect information on the changing biological, medical, psychological, social, lifestyle and economic aspects of people’s lives. These factors will be studied to understand how, individually and in combination, they have an impact in both maintaining health and in the development of disease and disability as people age.",
-  "_meta": {
-    "source_sheet": "Biobanks"
-  },
+  "DESCRIPTION": "National Canadian study following health and ageing in adults. Genome-wide data are available for a subset of the cohort.",
   "MAIN_ANCESTRY": "AMR,EUR",
-  "PARTICIPANTS": "Canadian adults (national aging cohort)"
+  "PARTICIPANTS": "Canadian adults (national aging cohort)",
+  "DATA ACCESS": "https://www.clsa-elcv.ca/data-availability/",
+  "LAST_REVIEWED": "2027-01",
+  "STUDY TYPE": "population cohort",
+  "CITATION": "Raina P, Wolfson C, Kirkland S, et al. Cohort Profile: The Canadian Longitudinal Study on Aging (CLSA). Int J Epidemiol (2019). doi:10.1093/ije/dyz173. PMID 31633757",
+  "TAGS": [
+    "Biobank / cohort",
+    "Population cohort",
+    "Longitudinal",
+    "Genotyping array"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "array",
+        "n": 26622,
+        "relation": "=",
+        "scope": "CLSA genome-wide genetic dataset",
+        "source": "https://www.clsa-elcv.ca/data-availability/",
+        "ref": "url:48399d9f7dcc07d5",
+        "unit": "people",
+        "stage": "inventory",
+        "scale": {
+          "op": "~",
+          "value": 30000
+        },
+        "summary_order": 2
+      },
+      {
+        "metric": "enrolled",
+        "stage": "enrolled",
+        "unit": "people",
+        "scale": {
+          "op": ">",
+          "value": 50000
+        },
+        "scope": "National cohort",
+        "source": "https://www.clsa-elcv.ca/participants/",
+        "ref": "url:8d3d29ddcd26fddb",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "pmid:31633757",
+        "type": "article",
+        "title": "Cohort Profile: The Canadian Longitudinal Study on Aging (CLSA).",
+        "citation": "Raina P, Wolfson C, Kirkland S, et al. Cohort Profile: The Canadian Longitudinal Study on Aging (CLSA). Int J Epidemiol (2019). doi:10.1093/ije/dyz173. PMID 31633757",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31633757/",
+        "year": 2019,
+        "authors_short": "Raina P, Wolfson C, Kirkland S, et al",
+        "pmid": "31633757",
+        "pmcid": "PMC6929533",
+        "journal": "Int J Epidemiol",
+        "volume": "48",
+        "issue": "6",
+        "pages": "1752-1753j",
+        "doi": "10.1093/ije/dyz173"
+      },
+      {
+        "id": "pmid:35273064",
+        "type": "article",
+        "title": "Cohort profile: genomic data for 26 622 individuals from the Canadian Longitudinal Study on Aging (CLSA).",
+        "citation": "Forgetta V, Li R, Darmond-Zwaig C, et al. Cohort profile: genomic data for 26 622 individuals from the Canadian Longitudinal Study on Aging (CLSA). BMJ Open (2022). doi:10.1136/bmjopen-2021-059021. PMID 35273064",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35273064/",
+        "year": 2022,
+        "authors_short": "Forgetta V, Li R, Darmond-Zwaig C, et al",
+        "pmid": "35273064",
+        "pmcid": "PMC8915305",
+        "journal": "BMJ Open",
+        "volume": "12",
+        "issue": "3",
+        "pages": "e059021",
+        "doi": "10.1136/bmjopen-2021-059021"
+      },
+      {
+        "id": "url:48399d9f7dcc07d5",
+        "type": "project",
+        "url": "https://www.clsa-elcv.ca/data-availability/",
+        "title": "Canadian Longitudinal Study on Aging. Data availability",
+        "accessed": "2027-01-02",
+        "citation": "Canadian Longitudinal Study on Aging. Data availability. https://www.clsa-elcv.ca/data-availability/ (accessed 2027-01-02)."
+      },
+      {
+        "id": "url:8d3d29ddcd26fddb",
+        "type": "project",
+        "url": "https://www.clsa-elcv.ca/participants/",
+        "title": "Canadian Longitudinal Study on Aging. Participants",
+        "accessed": "2027-01-02",
+        "citation": "Canadian Longitudinal Study on Aging. Participants. https://www.clsa-elcv.ca/participants/ (accessed 2027-01-02)."
+      }
+    ],
+    "primary_reference": "pmid:31633757",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Population cohort",
+      "geography": "single",
+      "country_code": "CA",
+      "access_links": [
+        "https://www.clsa-elcv.ca/data-availability/"
+      ]
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "url:48399d9f7dcc07d5"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "correction_links": {
+      "pmid:31633757": [
+        "https://pubmed.ncbi.nlm.nih.gov/31605135/"
+      ]
+    }
+  }
 }

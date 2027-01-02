@@ -1,0 +1,130 @@
+{
+  "NAME": "Xi’an area adult stature GWAS (PMID 19030899)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "population cohort",
+  "SAMPLE SIZE": "~600 array",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/19030899/",
+  "DESCRIPTION": "Unrelated Han adults recruited in and around Xi’an for the discovery GWAS of stature.",
+  "PARTICIPANTS": "Unrelated Han adults recruited in and around Xi’an for the discovery GWAS of stature.",
+  "MAIN_ANCESTRY": "EAS",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Lei SF, Yang TL, Tan LJ, et al. Genome-wide association scan for stature in Chinese: evidence for ethnic specific loci. Hum Genet (2009). doi:10.1007/s00439-008-0590-9. PMID 19030899",
+  "TAGS": [
+    "Biobank / cohort",
+    "Population cohort",
+    "Study-defined sample",
+    "Genotyping array",
+    "GWAS"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "Genome-wide association scan for stature in Chinese: evidence for ethnic specific loci.",
+        "authors_short": "Lei SF, Yang TL, Tan LJ, et al",
+        "journal": "Hum Genet",
+        "pmid": "19030899",
+        "doi": "10.1007/s00439-008-0590-9",
+        "pmcid": "PMC2730511",
+        "id": "pmid:19030899",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/19030899/",
+        "year": 2009,
+        "citation": "Lei SF, Yang TL, Tan LJ, et al. Genome-wide association scan for stature in Chinese: evidence for ethnic specific loci. Hum Genet (2009). doi:10.1007/s00439-008-0590-9. PMID 19030899"
+      },
+      {
+        "title": "Genome wide association study: searching for genes underlying body mass index in the Chinese.",
+        "authors_short": "Yang F, Chen XD, Tan LJ, et al",
+        "journal": "Biomed Environ Sci",
+        "pmid": "24827717",
+        "doi": "10.3967/bes2014.061",
+        "pmcid": "PMC4537185",
+        "id": "pmid:24827717",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24827717/",
+        "year": 2014,
+        "citation": "Yang F, Chen XD, Tan LJ, et al. Genome wide association study: searching for genes underlying body mass index in the Chinese. Biomed Environ Sci (2014). doi:10.3967/bes2014.061. PMID 24827717"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "array",
+        "scale": {
+          "op": "~",
+          "value": 600
+        },
+        "unit": "people",
+        "stage": "assayed",
+        "scope": "Unrelated Han adults recruited in and around Xi’an for the discovery GWAS of stature.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2730511/",
+        "ref": "pmid:19030899",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:19030899",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Population cohort",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [
+      {
+        "target": "biobanks/asia/cn-study-20072603",
+        "relation": "check_overlap",
+        "ref": "pmid:19030899"
+      },
+      {
+        "target": "biobanks/asia/cn-study-22087292",
+        "relation": "check_overlap",
+        "ref": "pmid:19030899"
+      }
+    ],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "pmid:19030899"
+        ]
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "西安及周边成人身高研究",
+      "area_zh": "陕西西安及周边",
+      "group_zh": "社区与人群",
+      "method_zh": "芯片",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 600 人",
+      "note_zh": "618 名成人做 Affymetrix 500K 分型。另有西安及周边 597 人的 BMI 研究，使用相同芯片，样本交集不明。仅列为补充引文。",
+      "source_pmid": "19030899",
+      "evidence_location_zh": "论文方法",
+      "xian_scope": "local",
+      "xian_minimum_confirmed": true,
+      "threshold_met": true,
+      "northwest_involved": true,
+      "province_codes": [
+        "SN"
+      ]
+    },
+    "overlap_check": [
+      "biobanks/asia/cn-study-20072603",
+      "biobanks/asia/cn-study-22087292"
+    ]
+  }
+}

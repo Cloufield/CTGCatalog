@@ -1,0 +1,101 @@
+{
+  "NAME": "Guangdong Biobank Cohort (GDBC)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "population cohort",
+  "SAMPLE SIZE": "~2.5k array",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/41528651/",
+  "DESCRIPTION": "Adults in Zhongshan with genome-wide genotyping on the Illumina Global Screening Array. This subgroup comprised 2,530 of 35,081 cohort participants.",
+  "PARTICIPANTS": "Adults in Zhongshan with genome-wide genotyping on the Illumina Global Screening Array. This subgroup comprised 2,530 of 35,081 cohort participants.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "He YQ, Xue WQ, Diao H, et al. Guangdong Biobank Cohort (GDBC) study. Eur J Epidemiol (2026). doi:10.1007/s10654-025-01320-y. PMID 41528651",
+  "TAGS": [
+    "Biobank / cohort",
+    "Population cohort",
+    "Genotyping array",
+    "Prospective cohort",
+    "Longitudinal"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "pmid": "41528651",
+        "pmcid": "PMC12975853",
+        "title": "Guangdong Biobank Cohort (GDBC) study.",
+        "authors_short": "He YQ, Xue WQ, Diao H, et al",
+        "journal": "Eur J Epidemiol",
+        "doi": "10.1007/s10654-025-01320-y",
+        "id": "pmid:41528651",
+        "year": 2026,
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41528651/",
+        "citation": "He YQ, Xue WQ, Diao H, et al. Guangdong Biobank Cohort (GDBC) study. Eur J Epidemiol (2026). doi:10.1007/s10654-025-01320-y. PMID 41528651"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "array",
+        "unit": "people",
+        "stage": "analysis",
+        "n": 2530,
+        "relation": "=",
+        "scale": {
+          "op": "~",
+          "value": 2500
+        },
+        "scope": "Adults in Zhongshan with genome-wide genotyping on the Illumina Global Screening Array. This subgroup comprised 2,530 of 35,081 cohort participants.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12975853/",
+        "ref": "pmid:41528651",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:41528651",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Population cohort",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "pmid:41528651"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "广东生物样本库队列",
+      "area_zh": "广东中山",
+      "group_zh": "社区与人群",
+      "method_zh": "芯片",
+      "name_status": "named",
+      "follow_up_zh": "明确随访",
+      "scale_zh": "约 2,500 人",
+      "note_zh": "中山城乡约 3.5 万人入组，其中 2,530 人接受全基因组芯片分型。口腔微生物组样本不另加。",
+      "evidence_location_zh": "论文方法",
+      "threshold_met": true,
+      "source_pmid": "41528651",
+      "province_codes": [
+        "GD"
+      ]
+    }
+  }
+}

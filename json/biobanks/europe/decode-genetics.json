@@ -3,12 +3,84 @@
   "SECTION": "Biobanks",
   "TOPIC": "EUROPE",
   "CONTINENT": "EUROPE",
-  "SAMPLE SIZE": "~250k",
+  "SAMPLE SIZE": "~50k genomes in study",
   "URL": "https://www.decode.com/",
-  "DESCRIPTION": "deCODE leads the world in the discovery of genetic risk factors for common diseases. Our gene discovery engine is driven by our unique approach and resources, including detailed genetic and medical information on some 500,000 individuals from around the globe taking part in our discovery work and proprietary statistical algorithms and informatics tools for gathering, analyzing, visualizing and storing large amounts of data.",
-  "_meta": {
-    "source_sheet": "Biobanks"
-  },
+  "DESCRIPTION": "Icelandic genetic research programme. The PopDel analysis used a subset of whole genomes to detect deletions.",
   "MAIN_ANCESTRY": "EUR",
-  "PARTICIPANTS": "Icelandic participants (population and genealogy)"
+  "PARTICIPANTS": "Icelandic participants (population and genealogy)",
+  "MANUAL_CITATION": "PopDel identifies medium-size deletions simultaneously in tens of thousands of genomes. doi:10.1038/s41467-020-20850-5",
+  "LAST_REVIEWED": "2027-01",
+  "STUDY TYPE": "population biobank",
+  "CITATION": "Niehus S, Jónsson H, Schönberger J, et al. PopDel identifies medium-size deletions simultaneously in tens of thousands of genomes. Nat Commun (2021). doi:10.1038/s41467-020-20850-5. PMID 33526789",
+  "TAGS": [
+    "Biobank / cohort",
+    "Population biobank",
+    "WGS"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "WGS",
+        "n": 49962,
+        "relation": "=",
+        "scope": "Icelandic PopDel analysis subset",
+        "source": "https://www.nature.com/articles/s41467-020-20850-5",
+        "ref": "pmid:33526789",
+        "unit": "people",
+        "stage": "analysis",
+        "scale": {
+          "op": "~",
+          "value": 50000
+        },
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "pmid:33526789",
+        "type": "article",
+        "title": "PopDel identifies medium-size deletions simultaneously in tens of thousands of genomes.",
+        "citation": "Niehus S, Jónsson H, Schönberger J, et al. PopDel identifies medium-size deletions simultaneously in tens of thousands of genomes. Nat Commun (2021). doi:10.1038/s41467-020-20850-5. PMID 33526789",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33526789/",
+        "year": 2021,
+        "authors_short": "Niehus S, Jónsson H, Schönberger J, et al",
+        "pmid": "33526789",
+        "pmcid": "PMC7851401",
+        "journal": "Nat Commun",
+        "volume": "12",
+        "issue": "1",
+        "pages": "730",
+        "doi": "10.1038/s41467-020-20850-5"
+      }
+    ],
+    "primary_reference": "pmid:33526789",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Population biobank",
+      "geography": "single",
+      "country_code": "IS",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "quantified",
+        "refs": [
+          "pmid:33526789"
+        ]
+      }
+    },
+    "size_status": "reported"
+  }
 }

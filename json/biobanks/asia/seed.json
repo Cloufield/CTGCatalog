@@ -1,0 +1,154 @@
+{
+  "NAME": "Singapore Epidemiology of Eye Diseases",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "cohort consortium",
+  "MAIN_ANCESTRY": "EAS,SAS,Southeast Asian",
+  "PARTICIPANTS": "Chinese, Malay and Indian residents of Singapore",
+  "ADDED": "2027-01",
+  "SAMPLE SIZE": "~2k / ~3k / ~3k in Chinese, Malay and Indian array datasets",
+  "DESCRIPTION": "Three population studies examine eye health in Singapore. The repository lists separate array datasets for the Singapore Chinese, Malay and Indian Eye Studies. SEED also contributes to PRECISE-SG100K.",
+  "SHORT NAME": "SEED",
+  "URL": "https://www.npm.sg/for-collaborators/research-programmes/phase-ii--precise-sg100k/about-precise-sg100k/",
+  "MANUAL_CITATION": "A five-safes approach to a secure and scalable genomics data repository. PMC10139958\nAbout PRECISE-SG100K | Precision Health Research, Singapore (PRECISE). https://www.npm.sg/for-collaborators/research-programmes/phase-ii--precise-sg100k/about-precise-sg100k/",
+  "CITATION": "Majithia S, Tham YC, Chee ML, et al. Cohort Profile: The Singapore Epidemiology of Eye Diseases study (SEED). Int J Epidemiol (2021). doi:10.1093/ije/dyaa238. PMID 33393587",
+  "TAGS": [
+    "Biobank / cohort",
+    "Cohort consortium",
+    "Genotyping array"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "array",
+        "n": 1889,
+        "relation": "=",
+        "scope": "Singapore Chinese Eye Study",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10139958/",
+        "ref": "pmid:37123247",
+        "unit": "people",
+        "stage": "release",
+        "scale": {
+          "op": "~",
+          "value": 2000
+        },
+        "summary_order": 1
+      },
+      {
+        "metric": "array",
+        "n": 2542,
+        "relation": "=",
+        "scope": "Singapore Malay Eye Study",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10139958/",
+        "ref": "pmid:37123247",
+        "unit": "people",
+        "stage": "release",
+        "scale": {
+          "op": "~",
+          "value": 3000
+        },
+        "summary_order": 2
+      },
+      {
+        "metric": "array",
+        "n": 2538,
+        "relation": "=",
+        "scope": "Singapore Indian Eye Study",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10139958/",
+        "ref": "pmid:37123247",
+        "unit": "people",
+        "stage": "release",
+        "scale": {
+          "op": "~",
+          "value": 3000
+        },
+        "summary_order": 3
+      }
+    ],
+    "overlap_check": [
+      "biobanks/asia/precise-sg100k"
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "pmid:33393587",
+        "type": "article",
+        "title": "Cohort Profile: The Singapore Epidemiology of Eye Diseases study (SEED).",
+        "citation": "Majithia S, Tham YC, Chee ML, et al. Cohort Profile: The Singapore Epidemiology of Eye Diseases study (SEED). Int J Epidemiol (2021). doi:10.1093/ije/dyaa238. PMID 33393587",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33393587/",
+        "year": 2021,
+        "authors_short": "Majithia S, Tham YC, Chee ML, et al",
+        "pmid": "33393587",
+        "journal": "Int J Epidemiol",
+        "volume": "50",
+        "issue": "1",
+        "pages": "41-52",
+        "doi": "10.1093/ije/dyaa238"
+      },
+      {
+        "id": "pmid:37123247",
+        "type": "article",
+        "title": "A five-safes approach to a secure and scalable genomics data repository.",
+        "citation": "Shih CC, Chen J, Lee AS, et al. A five-safes approach to a secure and scalable genomics data repository. iScience (2023). doi:10.1016/j.isci.2023.106546. PMID 37123247",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37123247/",
+        "year": 2023,
+        "authors_short": "Shih CC, Chen J, Lee AS, et al",
+        "pmid": "37123247",
+        "pmcid": "PMC10139958",
+        "journal": "iScience",
+        "volume": "26",
+        "issue": "4",
+        "pages": "106546",
+        "doi": "10.1016/j.isci.2023.106546"
+      },
+      {
+        "id": "url:1f798ef1b86aff7e",
+        "type": "project",
+        "url": "https://www.npm.sg/for-collaborators/research-programmes/phase-ii--precise-sg100k/about-precise-sg100k/",
+        "title": "Precision Health Research, Singapore. About PRECISE-SG100K",
+        "accessed": "2027-01-02",
+        "citation": "Precision Health Research, Singapore. About PRECISE-SG100K. https://www.npm.sg/for-collaborators/research-programmes/phase-ii--precise-sg100k/about-precise-sg100k/ (accessed 2027-01-02)."
+      }
+    ],
+    "primary_reference": "pmid:33393587",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Cohort consortium",
+      "geography": "single",
+      "country_code": "SG",
+      "access_links": []
+    },
+    "relationships": [
+      {
+        "target": "biobanks/asia/precise-sg100k",
+        "relation": "contributes_to",
+        "ref": "url:1f798ef1b86aff7e"
+      }
+    ],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "pmid:37123247"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "correction_links": {
+      "pmid:33393587": [
+        "https://pubmed.ncbi.nlm.nih.gov/34179972/"
+      ]
+    }
+  }
+}

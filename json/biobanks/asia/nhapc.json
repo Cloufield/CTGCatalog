@@ -1,0 +1,95 @@
+{
+  "NAME": "Nutrition and Health of Aging Population in China",
+  "SHORT NAME": "NHAPC",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "population cohort",
+  "SAMPLE SIZE": "~2.9k genome-wide genotypes",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/25249183/",
+  "DESCRIPTION": "Nutrition and Health of Aging Population in China. Genomic subset reported in the cited study.",
+  "PARTICIPANTS": "Nutrition and Health of Aging Population in China. Genomic subset reported in the cited study.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Lu X, Wang L, Lin X, et al. Genome-wide association study in Chinese identifies novel loci for blood pressure and hypertension. Hum Mol Genet (2015). doi:10.1093/hmg/ddu478. PMID 25249183",
+  "TAGS": [
+    "Biobank / cohort",
+    "Population cohort",
+    "Genome-wide genotyping",
+    "GWAS"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "Genome-wide association study in Chinese identifies novel loci for blood pressure and hypertension.",
+        "authors_short": "Lu X, Wang L, Lin X, et al",
+        "journal": "Hum Mol Genet",
+        "pmid": "25249183",
+        "doi": "10.1093/hmg/ddu478",
+        "pmcid": "PMC4303798",
+        "id": "pmid:25249183",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25249183/",
+        "year": 2015,
+        "citation": "Lu X, Wang L, Lin X, et al. Genome-wide association study in Chinese identifies novel loci for blood pressure and hypertension. Hum Mol Genet (2015). doi:10.1093/hmg/ddu478. PMID 25249183"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "genotype",
+        "scale": {
+          "op": "~",
+          "value": 2900
+        },
+        "unit": "people",
+        "stage": "analysis",
+        "scope": "Nutrition and Health of Aging Population in China. Genomic subset reported in the cited study.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4303798/",
+        "ref": "pmid:25249183",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:25249183",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Population cohort",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "中国老龄人群营养与健康研究",
+      "area_zh": "中国",
+      "group_zh": "社区与人群",
+      "method_zh": "全基因组分型",
+      "name_status": "named",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 2,900 人",
+      "note_zh": "血压研究发现阶段 2,893 人。同文的 GenSalt、东风同济已收录，未重复新增。后续位点验证组不计。",
+      "source_pmid": "25249183",
+      "evidence_location_zh": "论文表 1",
+      "threshold_met": true,
+      "topic_zh": "心血管与代谢"
+    }
+  }
+}

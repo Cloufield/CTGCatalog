@@ -1,0 +1,100 @@
+{
+  "NAME": "Microcephaly and neurodevelopmental disorder exome study (PMID 37501076)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "clinical series",
+  "SAMPLE SIZE": "~100 WES",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/37501076/",
+  "DESCRIPTION": "A hospital exome subset of 103 patients with microcephaly and neurodevelopmental disorders.",
+  "PARTICIPANTS": "A hospital exome subset of 103 patients with microcephaly and neurodevelopmental disorders.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Wang C, Zhou W, Zhang L, et al. Diagnostic yield and novel candidate genes for neurodevelopmental disorders by exome sequencing in an unselected cohort with microcephaly. BMC Genomics (2023). doi:10.1186/s12864-023-09505-z. PMID 37501076",
+  "TAGS": [
+    "Biobank / cohort",
+    "Clinical series",
+    "WES",
+    "Study-defined sample"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "pmid": "37501076",
+        "pmcid": "PMC10373276",
+        "title": "Diagnostic yield and novel candidate genes for neurodevelopmental disorders by exome sequencing in an unselected cohort with microcephaly.",
+        "authors_short": "Wang C, Zhou W, Zhang L, et al",
+        "journal": "BMC Genomics",
+        "doi": "10.1186/s12864-023-09505-z",
+        "id": "pmid:37501076",
+        "year": 2023,
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37501076/",
+        "citation": "Wang C, Zhou W, Zhang L, et al. Diagnostic yield and novel candidate genes for neurodevelopmental disorders by exome sequencing in an unselected cohort with microcephaly. BMC Genomics (2023). doi:10.1186/s12864-023-09505-z. PMID 37501076"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "WES",
+        "unit": "people",
+        "stage": "analysis",
+        "n": 103,
+        "relation": "=",
+        "scale": {
+          "op": "~",
+          "value": 100
+        },
+        "scope": "A hospital exome subset of 103 patients with microcephaly and neurodevelopmental disorders.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10373276/",
+        "ref": "pmid:37501076",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:37501076",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Clinical series",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "quantified",
+        "refs": [
+          "pmid:37501076"
+        ]
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "小头畸形伴神经发育障碍外显子研究",
+      "area_zh": "江苏南京",
+      "group_zh": "临床研究",
+      "method_zh": "WES",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 100 人",
+      "note_zh": "南京医科大学附属儿童医院研究。院内外显子数据库中符合条件的 103 名患者入组。",
+      "evidence_location_zh": "论文方法",
+      "threshold_met": true,
+      "source_pmid": "37501076",
+      "province_codes": [
+        "JS"
+      ]
+    }
+  }
+}

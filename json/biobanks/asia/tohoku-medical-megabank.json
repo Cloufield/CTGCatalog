@@ -4,14 +4,172 @@
   "SECTION": "Biobanks",
   "TOPIC": "ASIA",
   "CONTINENT": "ASIA",
-  "SAMPLE SIZE": "~157k",
+  "SAMPLE SIZE": "~150k participants / >100k with WGS data / ~50k in panel",
   "DATA ACCESS": "https://jmorp.megabank.tohoku.ac.jp/",
   "MANUAL_CITATION": "Kuriyama, S., Yaegashi, N., Nagami, F., Arai, T., Kawaguchi, Y., Osumi, N., ... & Tohoku Medical Megabank Project Study Group. (2016). The Tohoku medical megabank project: design and mission. Journal of epidemiology, 26(9), 493-511.",
   "URL": "https://www.megabank.tohoku.ac.jp/english/",
-  "DESCRIPTION": "Tohoku University Tohoku Medical Megabank Organization was founded to establish an advanced medical system to foster the reconstruction from the Great East Japan Earthquake. The organization has been developing a biobank that combines medical and genome information during the process of rebuilding the community medical system and supporting health and welfare in the Tohoku area. The information from the brand-new biobank will create a new medical system, and, based on the findings of its analysis, the organization aims to attract more medical practitioners from all over the country to the area, promote industry-academic partnerships, create employment in related fields, and restore the medical system in Tohoku.",
-  "_meta": {
-    "source_sheet": "Biobanks"
-  },
+  "DESCRIPTION": "Tohoku Medical Megabank brings together community and multigenerational cohorts. The jMorp reference panel is one subset of the broader sequencing programme.",
   "MAIN_ANCESTRY": "EAS",
-  "PARTICIPANTS": "Japanese adults (Tōhoku region; megabank)"
+  "PARTICIPANTS": "Japanese adults (Tōhoku region; megabank)",
+  "LAST_REVIEWED": "2027-01",
+  "STUDY TYPE": "population cohort",
+  "CITATION": "Kuriyama S, Yaegashi N, Nagami F, et al. The Tohoku Medical Megabank Project: Design and Mission. J Epidemiol (2016). doi:10.2188/jea.je20150268. PMID 27374138",
+  "TAGS": [
+    "Biobank / cohort",
+    "Population cohort",
+    "Family-based",
+    "WGS"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "srWGS",
+        "n": 54000,
+        "relation": "~",
+        "scope": "jMorp 54KJPN resource, not total enrollment",
+        "source": "https://jmorp.megabank.tohoku.ac.jp/docs/guide-en/dataset_detail/tommo-54kjpn_snvindel/",
+        "ref": "url:b38e05ee319c0a99",
+        "unit": "genomes",
+        "stage": "inventory",
+        "scale": {
+          "op": "~",
+          "value": 50000
+        },
+        "summary_order": 3
+      },
+      {
+        "metric": "WGS",
+        "stage": "release",
+        "unit": "people",
+        "scale": {
+          "op": ">",
+          "value": 100000
+        },
+        "scope": "People with publicly announced whole-genome data release, broader than the 54KJPN panel",
+        "source": "https://www.megabank.tohoku.ac.jp/english/about/message/",
+        "ref": "url:c2a73cb258b59402",
+        "summary_order": 2
+      },
+      {
+        "metric": "enrolled",
+        "stage": "enrolled",
+        "unit": "people",
+        "scale": {
+          "op": "~",
+          "value": 150000
+        },
+        "scope": "Cohorts in ToMMo overview",
+        "source": "https://www.megabank.tohoku.ac.jp/english/about/message/",
+        "ref": "url:c2a73cb258b59402",
+        "summary_order": 1
+      }
+    ],
+    "overlap_check": [
+      "biobanks/asia/japan-birth-cohort-consortium"
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "pmid:27374138",
+        "type": "article",
+        "title": "The Tohoku Medical Megabank Project: Design and Mission.",
+        "citation": "Kuriyama S, Yaegashi N, Nagami F, et al. The Tohoku Medical Megabank Project: Design and Mission. J Epidemiol (2016). doi:10.2188/jea.je20150268. PMID 27374138",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27374138/",
+        "year": 2016,
+        "authors_short": "Kuriyama S, Yaegashi N, Nagami F, et al",
+        "pmid": "27374138",
+        "pmcid": "PMC5008970",
+        "journal": "J Epidemiol",
+        "volume": "26",
+        "issue": "9",
+        "pages": "493-511",
+        "doi": "10.2188/jea.je20150268"
+      },
+      {
+        "id": "pmid:40971469",
+        "type": "article",
+        "title": "Cohort Profile Update: The Tohoku Medical Megabank Project Birth and Three-Generation Cohort Study (TMM BirThree Cohort Study) 2023 update.",
+        "citation": "Obara T, Ishikuro M, Noda A, et al. Cohort Profile Update: The Tohoku Medical Megabank Project Birth and Three-Generation Cohort Study (TMM BirThree Cohort Study) 2023 update. Int J Epidemiol (2025). doi:10.1093/ije/dyaf148. PMID 40971469",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40971469/",
+        "year": 2025,
+        "authors_short": "Obara T, Ishikuro M, Noda A, et al",
+        "pmid": "40971469",
+        "pmcid": "PMC12448902",
+        "journal": "Int J Epidemiol",
+        "volume": "54",
+        "issue": "5",
+        "pages": "dyaf148",
+        "doi": "10.1093/ije/dyaf148"
+      },
+      {
+        "id": "url:b38e05ee319c0a99",
+        "type": "release",
+        "url": "https://jmorp.megabank.tohoku.ac.jp/docs/guide-en/dataset_detail/tommo-54kjpn_snvindel/",
+        "title": "jMorp. ToMMo 54KJPN SNV and indel dataset",
+        "accessed": "2027-01-02",
+        "citation": "jMorp. ToMMo 54KJPN SNV and indel dataset. https://jmorp.megabank.tohoku.ac.jp/docs/guide-en/dataset_detail/tommo-54kjpn_snvindel/ (accessed 2027-01-02)."
+      },
+      {
+        "id": "pmid:42849128",
+        "type": "article",
+        "title": "Cohort profile: the Japan Birth Cohort Consortium.",
+        "citation": "Aoyama T, Ishitsuka K, Kishi R, et al. Cohort profile: the Japan Birth Cohort Consortium. Int J Epidemiol (2026). doi:10.1093/ije/dyag213. PMID 42849128",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42849128/",
+        "year": 2026,
+        "authors_short": "Aoyama T, Ishitsuka K, Kishi R, et al",
+        "pmid": "42849128",
+        "pmcid": "PMC13649184",
+        "journal": "Int J Epidemiol",
+        "volume": "55",
+        "issue": "5",
+        "pages": "dyag213",
+        "doi": "10.1093/ije/dyag213"
+      },
+      {
+        "id": "url:c2a73cb258b59402",
+        "type": "project",
+        "url": "https://www.megabank.tohoku.ac.jp/english/about/message/",
+        "title": "Tohoku Medical Megabank Organization. Message from the Executive Director",
+        "accessed": "2027-01-02",
+        "citation": "Tohoku Medical Megabank Organization. Message from the Executive Director. https://www.megabank.tohoku.ac.jp/english/about/message/ (accessed 2027-01-02)."
+      }
+    ],
+    "primary_reference": "pmid:27374138",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Population cohort",
+      "geography": "single",
+      "country_code": "JP",
+      "access_links": [
+        "https://jmorp.megabank.tohoku.ac.jp/"
+      ]
+    },
+    "relationships": [
+      {
+        "target": "biobanks/asia/japan-birth-cohort-consortium",
+        "relation": "contributes_to",
+        "ref": "pmid:42849128"
+      }
+    ],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "quantified",
+        "refs": [
+          "url:b38e05ee319c0a99",
+          "url:c2a73cb258b59402"
+        ]
+      }
+    },
+    "size_status": "reported"
+  }
 }

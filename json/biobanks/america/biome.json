@@ -3,13 +3,84 @@
   "SECTION": "Biobanks",
   "TOPIC": "AMERICA",
   "CONTINENT": "AMERICA",
-  "SAMPLE SIZE": "~32k",
-  "MANUAL_CITATION": "Roden, D. M., Pulley, J. M., Basford, M. A., Bernard, G. R., Clayton, E. W., Balser, J. R., & Masys, D. R. (2008). Development of a large‐scale de‐identified DNA biobank to enable personalized medicine. Clinical Pharmacology & Therapeutics, 84(3), 362-369.",
-  "URL": "https://www.vumc.org/dbmi/biovu",
-  "DESCRIPTION": "The Institute for Personalized Medicine at the Icahn School of Medicine at Mount Sinai is leading the movement toward diagnosis and classification of disease according to the patient’s molecular profile. This approach accommodates differences at all possible levels of exposure (genome, environment, and lifestyle) and at all stages of the process, from prevention to post-treatment follow-up. At the center of this effort is BioMe, an electronic medical record-linked biobank that enables researchers to rapidly and efficiently conduct genetic, epidemiologic, molecular, and genomic studies on large collections of research specimens linked with medical information.",
-  "_meta": {
-    "source_sheet": "Biobanks"
-  },
+  "SAMPLE SIZE": "~30k in exome study",
+  "MANUAL_CITATION": "Genome-first evaluation with exome sequence and clinical data uncovers underdiagnosed genetic disorders in a large healthcare system. PMID 38642551",
+  "URL": "https://icahn.mssm.edu/research/ipm/programs/biome-biobank/facts",
+  "DESCRIPTION": "Mount Sinai health system biobank linking clinical records to genomic data. The reported exome analysis used a subset of participants.",
   "MAIN_ANCESTRY": "AFR,AMR,EAS,EUR,SAS",
-  "PARTICIPANTS": "New York City area health-system patients"
+  "PARTICIPANTS": "New York City area health-system patients",
+  "LAST_REVIEWED": "2027-01",
+  "STUDY TYPE": "health system biobank",
+  "CITATION": "Forrest IS, Duffy Á, Park JK, et al. Genome-first evaluation with exome sequence and clinical data uncovers underdiagnosed genetic disorders in a large healthcare system. Cell Rep Med (2024). doi:10.1016/j.xcrm.2024.101518. PMID 38642551",
+  "TAGS": [
+    "Biobank / cohort",
+    "Health system biobank",
+    "WES"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "WES",
+        "n": 29039,
+        "relation": "=",
+        "scope": "Exome and EHR study subset",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/38642551/",
+        "ref": "pmid:38642551",
+        "unit": "people",
+        "stage": "analysis",
+        "scale": {
+          "op": "~",
+          "value": 30000
+        },
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "pmid:38642551",
+        "type": "article",
+        "title": "Genome-first evaluation with exome sequence and clinical data uncovers underdiagnosed genetic disorders in a large healthcare system.",
+        "citation": "Forrest IS, Duffy Á, Park JK, et al. Genome-first evaluation with exome sequence and clinical data uncovers underdiagnosed genetic disorders in a large healthcare system. Cell Rep Med (2024). doi:10.1016/j.xcrm.2024.101518. PMID 38642551",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38642551/",
+        "year": 2024,
+        "authors_short": "Forrest IS, Duffy Á, Park JK, et al",
+        "pmid": "38642551",
+        "pmcid": "PMC11148562",
+        "journal": "Cell Rep Med",
+        "volume": "5",
+        "issue": "5",
+        "pages": "101518",
+        "doi": "10.1016/j.xcrm.2024.101518"
+      }
+    ],
+    "primary_reference": "pmid:38642551",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Health system biobank",
+      "geography": "single",
+      "country_code": "US",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "quantified",
+        "refs": [
+          "pmid:38642551"
+        ]
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported"
+  }
 }

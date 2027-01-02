@@ -1,0 +1,98 @@
+{
+  "NAME": "Jiangxi childhood obesity series (PMID 40329189)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "clinical series",
+  "SAMPLE SIZE": "~400 WES",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/40329189/",
+  "DESCRIPTION": "Children aged 7–14 with non-syndromic obesity at Jiangxi Provincial Children's Hospital, 2020–2022.",
+  "PARTICIPANTS": "Children aged 7–14 with non-syndromic obesity at Jiangxi Provincial Children's Hospital, 2020–2022.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Hui H, Yu Y, Yiwei L, et al. Genetic etiology and clinical features of non-syndromic pediatric obesity in the Chinese population: a large cohort study. BMC Pediatr (2025). doi:10.1186/s12887-025-05702-9. PMID 40329189",
+  "TAGS": [
+    "Biobank / cohort",
+    "Clinical series",
+    "Study-defined sample",
+    "WES"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "Genetic etiology and clinical features of non-syndromic pediatric obesity in the Chinese population: a large cohort study.",
+        "authors_short": "Hui H, Yu Y, Yiwei L, et al",
+        "journal": "BMC Pediatr",
+        "pmid": "40329189",
+        "doi": "10.1186/s12887-025-05702-9",
+        "pmcid": "PMC12057247",
+        "id": "pmid:40329189",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40329189/",
+        "year": 2025,
+        "citation": "Hui H, Yu Y, Yiwei L, et al. Genetic etiology and clinical features of non-syndromic pediatric obesity in the Chinese population: a large cohort study. BMC Pediatr (2025). doi:10.1186/s12887-025-05702-9. PMID 40329189"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "WES",
+        "scale": {
+          "op": "~",
+          "value": 400
+        },
+        "unit": "people",
+        "stage": "assayed",
+        "scope": "Children aged 7–14 with non-syndromic obesity at Jiangxi Provincial Children's Hospital, 2020–2022.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12057247/",
+        "ref": "pmid:40329189",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:40329189",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Clinical series",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "quantified",
+        "refs": [
+          "pmid:40329189"
+        ]
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "江西省儿童医院非综合征型肥胖病例组",
+      "area_zh": "江西",
+      "group_zh": "临床研究",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 400 人",
+      "method_zh": "WES",
+      "note_zh": "外显子检测后聚焦肥胖候选基因。",
+      "evidence_location_zh": "论文摘要",
+      "source_pmid": "40329189",
+      "threshold_met": true,
+      "province_codes": [
+        "JX"
+      ]
+    }
+  }
+}

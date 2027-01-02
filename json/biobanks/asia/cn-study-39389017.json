@@ -1,0 +1,111 @@
+{
+  "NAME": "Wuhan pregnancy phenotype study (PMID 39389017)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "birth cohort",
+  "SAMPLE SIZE": "~21k NIPT-derived genotypes",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/39389017/",
+  "DESCRIPTION": "Wuhan pregnancy phenotype study. Genomic subset reported in the cited study.",
+  "PARTICIPANTS": "Wuhan pregnancy phenotype study. Genomic subset reported in the cited study.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Xiao H, Li L, Yang M, et al. Genetic analyses of 104 phenotypes in 20,900 Chinese pregnant women reveal pregnancy-specific discoveries. Cell Genom (2024). doi:10.1016/j.xgen.2024.100633. PMID 39389017",
+  "TAGS": [
+    "Biobank / cohort",
+    "Birth cohort",
+    "NIPT-derived genotypes",
+    "GWAS",
+    "Study-defined sample"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "Genetic analyses of 104 phenotypes in 20,900 Chinese pregnant women reveal pregnancy-specific discoveries.",
+        "authors_short": "Xiao H, Li L, Yang M, et al",
+        "journal": "Cell Genom",
+        "pmid": "39389017",
+        "doi": "10.1016/j.xgen.2024.100633",
+        "pmcid": "PMC11602630",
+        "id": "pmid:39389017",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39389017/",
+        "year": 2024,
+        "citation": "Xiao H, Li L, Yang M, et al. Genetic analyses of 104 phenotypes in 20,900 Chinese pregnant women reveal pregnancy-specific discoveries. Cell Genom (2024). doi:10.1016/j.xgen.2024.100633. PMID 39389017"
+      },
+      {
+        "pmid": "39389014",
+        "pmcid": "PMC11602577",
+        "title": "Novel insights into the genetic architecture of pregnancy glycemic traits from 14,744 Chinese maternities.",
+        "authors_short": "Zhu H, Xiao H, Li L, et al",
+        "journal": "Cell Genom",
+        "doi": "10.1016/j.xgen.2024.100631",
+        "id": "pmid:39389014",
+        "year": 2024,
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39389014/",
+        "citation": "Zhu H, Xiao H, Li L, et al. Novel insights into the genetic architecture of pregnancy glycemic traits from 14,744 Chinese maternities. Cell Genom (2024). doi:10.1016/j.xgen.2024.100631. PMID 39389014"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "NIPT_GWAS",
+        "scale": {
+          "op": "~",
+          "value": 21000
+        },
+        "unit": "people",
+        "stage": "analysis",
+        "scope": "Wuhan pregnancy phenotype study. Genomic subset reported in the cited study.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11602630/",
+        "ref": "pmid:39389017",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:39389017",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Birth cohort",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "武汉孕妇产检表型研究",
+      "area_zh": "湖北武汉 · 武汉儿童医院",
+      "group_zh": "出生与母婴",
+      "method_zh": "NIPT 母体分型",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 21,000 人",
+      "note_zh": "2017–2020 年产检样本。按 20,900 名孕妇计，使用 NIPT 数据推断母体基因型。 同院的 14,744 人血糖研究另列为关联文献，样本可能重叠。",
+      "source_pmid": "39389017",
+      "evidence_location_zh": "论文方法",
+      "threshold_met": true,
+      "topic_zh": "生殖与母婴",
+      "province_codes": [
+        "HB"
+      ]
+    }
+  }
+}

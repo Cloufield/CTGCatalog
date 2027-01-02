@@ -1,0 +1,111 @@
+{
+  "NAME": "Shaanxi and Gansu primary school mathematics GWAS (PMID 36811322)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "population cohort",
+  "SAMPLE SIZE": "~1.1k array",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/36811322/",
+  "DESCRIPTION": "Primary school pupils analysed for 11 mathematical ability categories after genome-wide array genotyping.",
+  "PARTICIPANTS": "Primary school pupils analysed for 11 mathematical ability categories after genome-wide array genotyping.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Zhang L, Wang Z, Zhu Z, et al. A genome-wide association study identified new variants associated with mathematical abilities in Chinese children. Genes Brain Behav (2023). doi:10.1111/gbb.12843. PMID 36811322",
+  "TAGS": [
+    "Biobank / cohort",
+    "Population cohort",
+    "Genotyping array",
+    "GWAS",
+    "Study-defined sample"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "A genome-wide association study identified new variants associated with mathematical abilities in Chinese children.",
+        "authors_short": "Zhang L, Wang Z, Zhu Z, et al",
+        "journal": "Genes Brain Behav",
+        "pmid": "36811322",
+        "doi": "10.1111/gbb.12843",
+        "pmcid": "PMC10067424",
+        "id": "pmid:36811322",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36811322/",
+        "year": 2023,
+        "citation": "Zhang L, Wang Z, Zhu Z, et al. A genome-wide association study identified new variants associated with mathematical abilities in Chinese children. Genes Brain Behav (2023). doi:10.1111/gbb.12843. PMID 36811322"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "array",
+        "scale": {
+          "op": "~",
+          "value": 1100
+        },
+        "unit": "people",
+        "stage": "analysis",
+        "scope": "Primary school pupils analysed for 11 mathematical ability categories after genome-wide array genotyping.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10067424/",
+        "ref": "pmid:36811322",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:36811322",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Population cohort",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [
+      {
+        "target": "biobanks/asia/cn-study-36514817",
+        "ref": "pmid:36811322",
+        "relation": "check_overlap"
+      }
+    ],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "pmid:36811322"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "陕西与甘肃小学生数学能力研究",
+      "area_zh": "陕西、甘肃",
+      "group_zh": "社区与人群",
+      "method_zh": "芯片",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 1,100 人",
+      "note_zh": "两省约 1,100 名小学生进入分析。与阅读研究使用相近的招募人群及芯片，重叠情况待核。论文只列省份。",
+      "source_pmid": "36811322",
+      "evidence_location_zh": "论文方法",
+      "threshold_met": true,
+      "shaanxi_province_only": true,
+      "northwest_involved": true,
+      "province_codes": [
+        "SN",
+        "GS"
+      ]
+    },
+    "overlap_check": [
+      "biobanks/asia/cn-study-36514817"
+    ]
+  }
+}

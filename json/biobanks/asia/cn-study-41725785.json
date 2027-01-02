@@ -1,0 +1,101 @@
+{
+  "NAME": "Taiyuan dialysis exome study (PMID 41725785)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "disease cohort",
+  "SAMPLE SIZE": "~320 WES",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/41725785/",
+  "DESCRIPTION": "Adults on long-term dialysis undergoing WES at the Nephrology Dialysis Center of Taiyuan Hospital.",
+  "PARTICIPANTS": "Adults on long-term dialysis undergoing WES at the Nephrology Dialysis Center of Taiyuan Hospital.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Liu ZY, Zhang YL, Li Y, et al. Screening for genetic kidney diseases in a dialysis cohort via exome sequencing. Clin Kidney J (2026). doi:10.1093/ckj/sfag015. PMID 41725785",
+  "TAGS": [
+    "Biobank / cohort",
+    "Disease cohort",
+    "WES",
+    "Study-defined sample",
+    "Prospective cohort"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "pmid": "41725785",
+        "pmcid": "PMC12916740",
+        "title": "Screening for genetic kidney diseases in a dialysis cohort via exome sequencing.",
+        "authors_short": "Liu ZY, Zhang YL, Li Y, et al",
+        "journal": "Clin Kidney J",
+        "doi": "10.1093/ckj/sfag015",
+        "id": "pmid:41725785",
+        "year": 2026,
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41725785/",
+        "citation": "Liu ZY, Zhang YL, Li Y, et al. Screening for genetic kidney diseases in a dialysis cohort via exome sequencing. Clin Kidney J (2026). doi:10.1093/ckj/sfag015. PMID 41725785"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "WES",
+        "unit": "people",
+        "stage": "analysis",
+        "n": 317,
+        "relation": "=",
+        "scale": {
+          "op": "~",
+          "value": 320
+        },
+        "scope": "Adults on long-term dialysis undergoing WES at the Nephrology Dialysis Center of Taiyuan Hospital.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12916740/",
+        "ref": "pmid:41725785",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:41725785",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Disease cohort",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "quantified",
+        "refs": [
+          "pmid:41725785"
+        ]
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "太原透析患者肾脏病外显子研究",
+      "area_zh": "山西太原",
+      "group_zh": "专病与临床队列",
+      "method_zh": "WES",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 320 人",
+      "note_zh": "太原单中心 317 名接受长期透析的终末期肾病成人患者。",
+      "evidence_location_zh": "论文方法",
+      "threshold_met": true,
+      "source_pmid": "41725785",
+      "province_codes": [
+        "SX"
+      ]
+    }
+  }
+}

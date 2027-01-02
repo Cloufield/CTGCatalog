@@ -1,0 +1,94 @@
+{
+  "NAME": "Fudan pediatric cerebral palsy series (PMID 34788679)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "clinical series",
+  "SAMPLE SIZE": "~220 exome sequencing",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/34788679/",
+  "DESCRIPTION": "Children with cerebral palsy at the Children's Hospital of Fudan University, 2015–2019, with clinical and exome data.",
+  "PARTICIPANTS": "Children with cerebral palsy at the Children's Hospital of Fudan University, 2015–2019, with clinical and exome data.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Mei H, Yang L, Xiao T, et al. Genetic Spectrum Identified by Exome Sequencing in a Chinese Pediatric Cerebral Palsy Cohort. J Pediatr (2022). doi:10.1016/j.jpeds.2021.11.019. PMID 34788679",
+  "TAGS": [
+    "Biobank / cohort",
+    "Clinical series",
+    "Study-defined sample"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "Genetic Spectrum Identified by Exome Sequencing in a Chinese Pediatric Cerebral Palsy Cohort.",
+        "authors_short": "Mei H, Yang L, Xiao T, et al",
+        "journal": "J Pediatr",
+        "pmid": "34788679",
+        "doi": "10.1016/j.jpeds.2021.11.019",
+        "id": "pmid:34788679",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34788679/",
+        "year": 2022,
+        "citation": "Mei H, Yang L, Xiao T, et al. Genetic Spectrum Identified by Exome Sequencing in a Chinese Pediatric Cerebral Palsy Cohort. J Pediatr (2022). doi:10.1016/j.jpeds.2021.11.019. PMID 34788679"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "exome",
+        "scale": {
+          "op": "~",
+          "value": 220
+        },
+        "unit": "people",
+        "stage": "analysis",
+        "scope": "Children with cerebral palsy at the Children's Hospital of Fudan University, 2015–2019, with clinical and exome data.",
+        "source": "https://doi.org/10.1016/j.jpeds.2021.11.019",
+        "ref": "pmid:34788679",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:34788679",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Clinical series",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "复旦大学附属儿科医院脑瘫病例组",
+      "area_zh": "上海",
+      "group_zh": "临床研究",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 220 人",
+      "method_zh": "外显子测序",
+      "note_zh": "原文为 exome sequencing。保留外显子数据，不强行认定为全外显子 WES。",
+      "evidence_location_zh": "论文摘要",
+      "source_pmid": "34788679",
+      "threshold_met": true,
+      "province_codes": [
+        "SH"
+      ]
+    }
+  }
+}

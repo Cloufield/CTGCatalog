@@ -1,0 +1,98 @@
+{
+  "NAME": "Chinese pancreatic cancer susceptibility GWAS (PMID 22158540)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "case-control study",
+  "SAMPLE SIZE": "~3k genome-wide genotypes",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/22158540/",
+  "DESCRIPTION": "Chinese pancreatic cancer susceptibility GWAS. Discovery analysis, 981 cases and 1,991 controls.",
+  "PARTICIPANTS": "Chinese pancreatic cancer susceptibility GWAS. Discovery analysis, 981 cases and 1,991 controls.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Wu C, Miao X, Huang L, et al. Genome-wide association study identifies five loci associated with susceptibility to pancreatic cancer in Chinese populations. Nat Genet (2011). doi:10.1038/ng.1020. PMID 22158540",
+  "TAGS": [
+    "Biobank / cohort",
+    "Case-control study",
+    "Genome-wide genotyping",
+    "GWAS",
+    "Study-defined sample"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "Genome-wide association study identifies five loci associated with susceptibility to pancreatic cancer in Chinese populations.",
+        "authors_short": "Wu C, Miao X, Huang L, et al",
+        "journal": "Nat Genet",
+        "pmid": "22158540",
+        "doi": "10.1038/ng.1020",
+        "id": "pmid:22158540",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/22158540/",
+        "year": 2011,
+        "citation": "Wu C, Miao X, Huang L, et al. Genome-wide association study identifies five loci associated with susceptibility to pancreatic cancer in Chinese populations. Nat Genet (2011). doi:10.1038/ng.1020. PMID 22158540"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "genotype",
+        "scale": {
+          "op": "~",
+          "value": 3000
+        },
+        "unit": "people",
+        "stage": "analysis",
+        "scope": "Chinese pancreatic cancer susceptibility GWAS. Discovery analysis, 981 cases and 1,991 controls.",
+        "source": "https://doi.org/10.1038/ng.1020",
+        "ref": "pmid:22158540",
+        "summary_order": 1,
+        "n": 2972,
+        "relation": "="
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:22158540",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Case-control study",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "胰腺癌遗传易感性研究",
+      "area_zh": "中国人群",
+      "group_zh": "专病与临床队列",
+      "method_zh": "全基因组分型",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 3,000 人",
+      "note_zh": "发现阶段 981 例病例、1,991 名对照。约 66 万个常染色体位点，未加验证人群。",
+      "source_pmid": "22158540",
+      "evidence_location_zh": "论文摘要",
+      "threshold_met": true,
+      "topic_zh": "其他肿瘤与筛查",
+      "cases": 981,
+      "controls": 1991
+    }
+  }
+}

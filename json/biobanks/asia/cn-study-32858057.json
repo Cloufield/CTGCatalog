@@ -1,0 +1,99 @@
+{
+  "NAME": "Fujian developmental delay and intellectual disability SNP array study (PMID 32858057)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "clinical series",
+  "SAMPLE SIZE": "~100 array",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/32858057/",
+  "DESCRIPTION": "SNP array analysis of 102 patients with developmental delay or intellectual disability from Fujian.",
+  "PARTICIPANTS": "SNP array analysis of 102 patients with developmental delay or intellectual disability from Fujian.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Liang B, Wang Y, Lin N, et al. Single nucleotide polymorphism array analysis of 102 patients with developmental delay and/or intellectual disability from Fujian, China. Clin Chim Acta (2020). doi:10.1016/j.cca.2020.08.032. PMID 32858057",
+  "TAGS": [
+    "Biobank / cohort",
+    "Clinical series",
+    "Genotyping array",
+    "Study-defined sample"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "pmid": "32858057",
+        "title": "Single nucleotide polymorphism array analysis of 102 patients with developmental delay and/or intellectual disability from Fujian, China.",
+        "authors_short": "Liang B, Wang Y, Lin N, et al",
+        "journal": "Clin Chim Acta",
+        "doi": "10.1016/j.cca.2020.08.032",
+        "id": "pmid:32858057",
+        "year": 2020,
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32858057/",
+        "citation": "Liang B, Wang Y, Lin N, et al. Single nucleotide polymorphism array analysis of 102 patients with developmental delay and/or intellectual disability from Fujian, China. Clin Chim Acta (2020). doi:10.1016/j.cca.2020.08.032. PMID 32858057"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "array",
+        "unit": "people",
+        "stage": "analysis",
+        "n": 102,
+        "relation": "=",
+        "scale": {
+          "op": "~",
+          "value": 100
+        },
+        "scope": "SNP array analysis of 102 patients with developmental delay or intellectual disability from Fujian.",
+        "source": "https://doi.org/10.1016/j.cca.2020.08.032",
+        "ref": "pmid:32858057",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:32858057",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Clinical series",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "pmid:32858057"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "福建发育迟缓及智力障碍芯片研究",
+      "area_zh": "福建",
+      "group_zh": "临床研究",
+      "method_zh": "芯片",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 100 人",
+      "note_zh": "福建 102 名发育迟缓或智力障碍受检者接受 SNP 芯片检测，研究拷贝数变异。",
+      "evidence_location_zh": "论文摘要",
+      "threshold_met": true,
+      "source_pmid": "32858057",
+      "province_codes": [
+        "FJ"
+      ]
+    }
+  }
+}

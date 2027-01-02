@@ -3,13 +3,84 @@
   "SECTION": "Biobanks",
   "TOPIC": "ASIA",
   "CONTINENT": "ASIA",
-  "SAMPLE SIZE": "~10k",
+  "SAMPLE SIZE": "~1k WGS in pilot",
   "MANUAL_CITATION": " Jain, A., Bhoyar, R. C., Pandhare, K., Mishra, A., Sharma, D., Imran, M., ... & Sivasubbu, S. (2021). IndiGenomes: a comprehensive resource of genetic variants from over 1000 Indian genomes. Nucleic acids research, 49(D1), D1225-D1232.",
   "URL": "http://clingen.igib.res.in/indigen/",
-  "DESCRIPTION": "IndiGenomes is a curated resource of genetic variants from 1000+ whole genomes from across India, supporting South Asian reference genomics and downstream association and functional studies.",
-  "_meta": {
-    "source_sheet": "Biobanks"
-  },
+  "DESCRIPTION": "Population variation resource from the IndiGen pilot, based on whole genomes from India.",
   "MAIN_ANCESTRY": "SAS",
-  "PARTICIPANTS": "Indian subcontinent individuals (genome resource)"
+  "PARTICIPANTS": "Indian subcontinent individuals (genome resource)",
+  "LAST_REVIEWED": "2027-01",
+  "STUDY TYPE": "reference resource",
+  "CITATION": "Jain A, Bhoyar RC, Pandhare K, et al. IndiGenomes: a comprehensive resource of genetic variants from over 1000 Indian genomes. Nucleic Acids Res (2021). doi:10.1093/nar/gkaa923. PMID 33095885",
+  "TAGS": [
+    "Biobank / cohort",
+    "Genomic reference resource",
+    "WGS"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "WGS",
+        "n": 1029,
+        "relation": "=",
+        "scope": "IndiGen pilot",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/33095885/",
+        "ref": "pmid:33095885",
+        "unit": "people",
+        "stage": "analysis",
+        "scale": {
+          "op": "~",
+          "value": 1000
+        },
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "pmid:33095885",
+        "type": "article",
+        "title": "IndiGenomes: a comprehensive resource of genetic variants from over 1000 Indian genomes.",
+        "citation": "Jain A, Bhoyar RC, Pandhare K, et al. IndiGenomes: a comprehensive resource of genetic variants from over 1000 Indian genomes. Nucleic Acids Res (2021). doi:10.1093/nar/gkaa923. PMID 33095885",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33095885/",
+        "year": 2021,
+        "authors_short": "Jain A, Bhoyar RC, Pandhare K, et al",
+        "pmid": "33095885",
+        "pmcid": "PMC7778947",
+        "journal": "Nucleic Acids Res",
+        "volume": "49",
+        "issue": "d1",
+        "pages": "D1225-D1232",
+        "doi": "10.1093/nar/gkaa923"
+      }
+    ],
+    "primary_reference": "pmid:33095885",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Genomic reference resource",
+      "geography": "single",
+      "country_code": "IN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "quantified",
+        "refs": [
+          "pmid:33095885"
+        ]
+      }
+    },
+    "size_status": "reported"
+  }
 }

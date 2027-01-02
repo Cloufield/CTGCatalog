@@ -1,0 +1,107 @@
+{
+  "NAME": "Han Chinese long-read structural variation study (PMID 39929826)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "genomic reference resource",
+  "SAMPLE SIZE": "~950 long-read WGS",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/39929826/",
+  "DESCRIPTION": "Long-read whole genomes from 945 Han Chinese participants in a physical anthropology project.",
+  "PARTICIPANTS": "Long-read whole genomes from 945 Han Chinese participants in a physical anthropology project.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Gong J, Sun H, Wang K, et al. Long-read sequencing of 945 Han individuals identifies structural variants associated with phenotypic diversity and disease susceptibility. Nat Commun (2025). doi:10.1038/s41467-025-56661-9. PMID 39929826",
+  "TAGS": [
+    "Biobank / cohort",
+    "Genomic reference resource",
+    "WGS",
+    "Study-defined sample",
+    "Population genetics"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "pmid": "39929826",
+        "pmcid": "PMC11811171",
+        "title": "Long-read sequencing of 945 Han individuals identifies structural variants associated with phenotypic diversity and disease susceptibility.",
+        "authors_short": "Gong J, Sun H, Wang K, et al",
+        "journal": "Nat Commun",
+        "doi": "10.1038/s41467-025-56661-9",
+        "id": "pmid:39929826",
+        "year": 2025,
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39929826/",
+        "citation": "Gong J, Sun H, Wang K, et al. Long-read sequencing of 945 Han individuals identifies structural variants associated with phenotypic diversity and disease susceptibility. Nat Commun (2025). doi:10.1038/s41467-025-56661-9. PMID 39929826"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "lrWGS",
+        "unit": "people",
+        "stage": "analysis",
+        "n": 945,
+        "relation": "=",
+        "scale": {
+          "op": "~",
+          "value": 950
+        },
+        "scope": "Long-read whole genomes from 945 Han Chinese participants in a physical anthropology project.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11811171/",
+        "ref": "pmid:39929826",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:39929826",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Genomic reference resource",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [
+      {
+        "target": "biobanks/asia/national-survey-physical-traits",
+        "ref": "pmid:39929826",
+        "relation": "check_overlap"
+      }
+    ],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "quantified",
+        "refs": [
+          "pmid:39929826"
+        ]
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "汉族人群长读长结构变异研究",
+      "area_zh": "多地区",
+      "group_zh": "群体参考",
+      "method_zh": "长读长 WGS",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 950 人",
+      "note_zh": "按 945 名长读长测序参与者计。与体质特征调查的其他样本是否重叠待核。",
+      "evidence_location_zh": "论文摘要和参与者来源",
+      "threshold_met": true,
+      "source_pmid": "39929826"
+    },
+    "overlap_check": [
+      "biobanks/asia/national-survey-physical-traits"
+    ]
+  }
+}

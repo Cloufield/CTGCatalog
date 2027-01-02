@@ -1,0 +1,95 @@
+{
+  "NAME": "Hepatitis B related liver cancer family and case-control GWAS (PMID 29246937)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "family-based",
+  "SAMPLE SIZE": "~920 genome-wide genotypes",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/29246937/",
+  "DESCRIPTION": "Hepatitis B related liver cancer family and case-control GWAS. Genomic subset reported in the cited study.",
+  "PARTICIPANTS": "Hepatitis B related liver cancer family and case-control GWAS. Genomic subset reported in the cited study.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Li Y, Zhai Y, Song Q, et al. Genome-Wide Association Study Identifies a New Locus at 7q21.13 Associated with Hepatitis B Virus-Related Hepatocellular Carcinoma. Clin Cancer Res (2018). doi:10.1158/1078-0432.CCR-17-2537. PMID 29246937",
+  "TAGS": [
+    "Biobank / cohort",
+    "Family-based",
+    "Genome-wide genotyping",
+    "GWAS",
+    "Case-control study",
+    "Study-defined sample"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "Genome-Wide Association Study Identifies a New Locus at 7q21.13 Associated with Hepatitis B Virus-Related Hepatocellular Carcinoma.",
+        "authors_short": "Li Y, Zhai Y, Song Q, et al",
+        "journal": "Clin Cancer Res",
+        "pmid": "29246937",
+        "doi": "10.1158/1078-0432.CCR-17-2537",
+        "id": "pmid:29246937",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29246937/",
+        "year": 2018,
+        "citation": "Li Y, Zhai Y, Song Q, et al. Genome-Wide Association Study Identifies a New Locus at 7q21.13 Associated with Hepatitis B Virus-Related Hepatocellular Carcinoma. Clin Cancer Res (2018). doi:10.1158/1078-0432.CCR-17-2537. PMID 29246937"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "genotype",
+        "scale": {
+          "op": "~",
+          "value": 920
+        },
+        "unit": "people",
+        "stage": "analysis",
+        "scope": "Hepatitis B related liver cancer family and case-control GWAS. Genomic subset reported in the cited study.",
+        "source": "https://doi.org/10.1158/1078-0432.CCR-17-2537",
+        "ref": "pmid:29246937",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:29246937",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Family-based",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "乙肝相关肝细胞癌家系及病例对照研究",
+      "area_zh": "中国人群",
+      "group_zh": "家系与双生子",
+      "method_zh": "全基因组分型",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 920 人",
+      "note_zh": "205 名家系先证者及另一组 355 名病例、360 名对照进入扫描。保守按先证者和病例对照合计，双亲不加计。",
+      "source_pmid": "29246937",
+      "evidence_location_zh": "论文摘要",
+      "threshold_met": true,
+      "topic_zh": "其他肿瘤与筛查"
+    }
+  }
+}

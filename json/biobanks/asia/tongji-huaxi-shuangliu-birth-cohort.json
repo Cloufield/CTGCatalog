@@ -1,0 +1,114 @@
+{
+  "NAME": "Tongji-Huaxi-Shuangliu Birth Cohort",
+  "SHORT NAME": "THSBC",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "birth cohort",
+  "SAMPLE SIZE": "~900 array",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/39837327/",
+  "DESCRIPTION": "Pregnant women at Shuangliu Maternal and Child Health Hospital in the serum metabolomics GWAS.",
+  "PARTICIPANTS": "Pregnant women at Shuangliu Maternal and Child Health Hospital in the serum metabolomics GWAS.",
+  "MAIN_ANCESTRY": "EAS",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Cheng C, Xu F, Pan XF, et al. Genetic mapping of serum metabolome to chronic diseases among Han Chinese. Cell Genom (2025). doi:10.1016/j.xgen.2024.100743. PMID 39837327",
+  "TAGS": [
+    "Biobank / cohort",
+    "Birth cohort",
+    "Prospective cohort",
+    "Metabolomics",
+    "Genotyping array",
+    "GWAS"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "Genetic mapping of serum metabolome to chronic diseases among Han Chinese.",
+        "authors_short": "Cheng C, Xu F, Pan XF, et al",
+        "journal": "Cell Genom",
+        "pmid": "39837327",
+        "doi": "10.1016/j.xgen.2024.100743",
+        "pmcid": "PMC11872534",
+        "id": "pmid:39837327",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39837327/",
+        "year": 2025,
+        "citation": "Cheng C, Xu F, Pan XF, et al. Genetic mapping of serum metabolome to chronic diseases among Han Chinese. Cell Genom (2025). doi:10.1016/j.xgen.2024.100743. PMID 39837327"
+      },
+      {
+        "title": "Maternal exposure to ambient temperature and risk of preterm birth in Chengdu, China, from 2017 to 2020: a cohort study.",
+        "authors_short": "Huang Q, Pan XF, Yan S, et al",
+        "journal": "BMC Public Health",
+        "pmid": "39856616",
+        "doi": "10.1186/s12889-025-21403-5",
+        "pmcid": "PMC11761215",
+        "id": "pmid:39856616",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39856616/",
+        "year": 2025,
+        "citation": "Huang Q, Pan XF, Yan S, et al. Maternal exposure to ambient temperature and risk of preterm birth in Chengdu, China, from 2017 to 2020: a cohort study. BMC Public Health (2025). doi:10.1186/s12889-025-21403-5. PMID 39856616"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "array",
+        "scale": {
+          "op": "~",
+          "value": 900
+        },
+        "unit": "people",
+        "stage": "analysis",
+        "scope": "Pregnant women at Shuangliu Maternal and Child Health Hospital in the serum metabolomics GWAS.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11872534/",
+        "ref": "pmid:39837327",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:39837327",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Birth cohort",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "pmid:39837327"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "同济华西双流出生队列",
+      "area_zh": "四川成都双流",
+      "group_zh": "出生与母婴",
+      "name_status": "named",
+      "follow_up_zh": "前瞻性设计",
+      "scale_zh": "约 900 人",
+      "method_zh": "芯片",
+      "note_zh": "旧名 Tongji-Shuangliu Birth Cohort。只计代谢组论文中做过芯片检测的孕妇。",
+      "evidence_location_zh": "论文正文或表格",
+      "source_pmid": "39837327",
+      "threshold_met": true,
+      "province_codes": [
+        "SC"
+      ]
+    }
+  }
+}

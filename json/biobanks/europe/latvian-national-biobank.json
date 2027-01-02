@@ -1,0 +1,118 @@
+{
+  "NAME": "Genome Database of the Latvian Population",
+  "SECTION": "Biobanks",
+  "TOPIC": "EUROPE",
+  "CONTINENT": "EUROPE",
+  "STUDY TYPE": "population biobank",
+  "MAIN_ANCESTRY": "EUR",
+  "PARTICIPANTS": "Latvian National Biobank participants",
+  "ADDED": "2027-01",
+  "SAMPLE SIZE": ">30k enrolled / ~500 WGS in panel",
+  "DESCRIPTION": "Latvian population biobank linking biospecimens to clinical and phenotype data. A subset was sequenced to build a population reference panel.",
+  "SHORT NAME": "LGDB",
+  "URL": "https://www.latvianbiobank.lv/en/general-information",
+  "MANUAL_CITATION": "Genome Database of the Latvian Population (LGDB): Design, Goals, and Primary Results. PMID 29576601\nWhole-Genome Sequencing of 502 Individuals from Latvia: The First Step towards a Population-Specific Reference of Genetic Variation. https://www.mdpi.com/1422-0067/24/20/15345",
+  "CITATION": "Rovite V, Wolff-Sagi Y, Zaharenko L, et al. Genome Database of the Latvian Population (LGDB): Design, Goals, and Primary Results. J Epidemiol (2018). doi:10.2188/jea.je20170079. PMID 29576601",
+  "TAGS": [
+    "Biobank / cohort",
+    "Population biobank",
+    "WGS"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "enrolled",
+        "n": 31504,
+        "relation": ">",
+        "scope": "Cohort profile snapshot",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/29576601/",
+        "ref": "pmid:29576601",
+        "unit": "people",
+        "stage": "enrolled",
+        "scale": {
+          "op": ">",
+          "value": 30000
+        },
+        "summary_order": 1
+      },
+      {
+        "metric": "WGS",
+        "n": 502,
+        "relation": "=",
+        "scope": "2023 reference panel subset",
+        "source": "https://www.mdpi.com/1422-0067/24/20/15345",
+        "ref": "pmid:37895026",
+        "unit": "people",
+        "stage": "reference_panel",
+        "scale": {
+          "op": "~",
+          "value": 500
+        },
+        "summary_order": 2
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "pmid:29576601",
+        "type": "article",
+        "title": "Genome Database of the Latvian Population (LGDB): Design, Goals, and Primary Results.",
+        "citation": "Rovite V, Wolff-Sagi Y, Zaharenko L, et al. Genome Database of the Latvian Population (LGDB): Design, Goals, and Primary Results. J Epidemiol (2018). doi:10.2188/jea.je20170079. PMID 29576601",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29576601/",
+        "year": 2018,
+        "authors_short": "Rovite V, Wolff-Sagi Y, Zaharenko L, et al",
+        "pmid": "29576601",
+        "pmcid": "PMC6048300",
+        "journal": "J Epidemiol",
+        "volume": "28",
+        "issue": "8",
+        "pages": "353-360",
+        "doi": "10.2188/jea.je20170079"
+      },
+      {
+        "id": "pmid:37895026",
+        "type": "article",
+        "title": "Whole-Genome Sequencing of 502 Individuals from Latvia: The First Step towards a Population-Specific Reference of Genetic Variation.",
+        "citation": "Reščenko R, Brīvība M, Atava I, et al. Whole-Genome Sequencing of 502 Individuals from Latvia: The First Step towards a Population-Specific Reference of Genetic Variation. Int J Mol Sci (2023). doi:10.3390/ijms242015345. PMID 37895026",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37895026/",
+        "year": 2023,
+        "authors_short": "Reščenko R, Brīvība M, Atava I, et al",
+        "pmid": "37895026",
+        "pmcid": "PMC10607061",
+        "journal": "Int J Mol Sci",
+        "volume": "24",
+        "issue": "20",
+        "pages": "15345",
+        "doi": "10.3390/ijms242015345"
+      }
+    ],
+    "primary_reference": "pmid:29576601",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Population biobank",
+      "geography": "single",
+      "country_code": "LV",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "quantified",
+        "refs": [
+          "pmid:37895026"
+        ]
+      }
+    },
+    "size_status": "reported"
+  }
+}

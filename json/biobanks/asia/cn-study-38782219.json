@@ -1,0 +1,99 @@
+{
+  "NAME": "Beijing Anding Hospital escitalopram response GWAS (PMID 38782219)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "disease cohort",
+  "SAMPLE SIZE": "~200 genome-wide genotypes",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/38782219/",
+  "DESCRIPTION": "Patients with major depression recruited at Beijing Anding Hospital for an escitalopram response GWAS. Healthy comparators excluded from this estimate.",
+  "PARTICIPANTS": "Patients with major depression recruited at Beijing Anding Hospital for an escitalopram response GWAS. Healthy comparators excluded from this estimate.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Ren S, Peng H, Zhang J, et al. A genome-wide association study of escitalopram treatment outcomes in patients with major depressive disorder. Gene (2024). doi:10.1016/j.gene.2024.148596. PMID 38782219",
+  "TAGS": [
+    "Biobank / cohort",
+    "Disease cohort",
+    "Genome-wide genotyping",
+    "Study-defined sample",
+    "GWAS",
+    "Longitudinal"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "pmid": "38782219",
+        "title": "A genome-wide association study of escitalopram treatment outcomes in patients with major depressive disorder.",
+        "authors_short": "Ren S, Peng H, Zhang J, et al",
+        "journal": "Gene",
+        "doi": "10.1016/j.gene.2024.148596",
+        "id": "pmid:38782219",
+        "year": 2024,
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38782219/",
+        "citation": "Ren S, Peng H, Zhang J, et al. A genome-wide association study of escitalopram treatment outcomes in patients with major depressive disorder. Gene (2024). doi:10.1016/j.gene.2024.148596. PMID 38782219"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "genotype",
+        "unit": "people",
+        "stage": "analysis",
+        "n": 203,
+        "relation": "=",
+        "scale": {
+          "op": "~",
+          "value": 200
+        },
+        "scope": "Patients with major depression recruited at Beijing Anding Hospital for an escitalopram response GWAS. Healthy comparators excluded from this estimate.",
+        "source": "https://doi.org/10.1016/j.gene.2024.148596",
+        "ref": "pmid:38782219",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:38782219",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Disease cohort",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "北京安定医院抑郁症治疗反应研究",
+      "area_zh": "北京",
+      "group_zh": "专病与临床队列",
+      "method_zh": "全基因组分型",
+      "name_status": "descriptive",
+      "follow_up_zh": "明确随访",
+      "scale_zh": "约 200 人",
+      "note_zh": "按 203 名接受治疗的抑郁症患者计，随访 12 周。另招募的 176 名健康对照不加计。",
+      "evidence_location_zh": "论文摘要",
+      "threshold_met": true,
+      "source_pmid": "38782219",
+      "province_codes": [
+        "BJ"
+      ]
+    }
+  }
+}

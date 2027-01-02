@@ -1,0 +1,120 @@
+{
+  "NAME": "EPIC-InterAct",
+  "SECTION": "Biobanks",
+  "TOPIC": "EUROPE",
+  "CONTINENT": "EUROPE",
+  "STUDY TYPE": "case-cohort study",
+  "MAIN_ANCESTRY": "EUR",
+  "PARTICIPANTS": "European adults in the EPIC diabetes case-cohort study",
+  "ADDED": "2027-01",
+  "SAMPLE SIZE": "~20k in case-cohort GWAS",
+  "DESCRIPTION": "Nested case-cohort study of incident type 2 diabetes within EPIC. Two array platforms contributed to the GWAS.",
+  "SHORT NAME": "InterAct",
+  "URL": "https://www.nature.com/articles/s41597-020-00716-7",
+  "MANUAL_CITATION": "Genome-wide association analysis of type 2 diabetes in the EPIC-InterAct study. doi:10.1038/s41597-020-00716-7",
+  "CITATION": "InterAct Consortium, Langenberg C, Sharp S, et al. Design and cohort description of the InterAct Project: an examination of the interaction of genetic and lifestyle factors on the incidence of type 2 diabetes in the EPIC Study. Diabetologia (2011). doi:10.1007/s00125-011-2182-9. PMID 21717116",
+  "TAGS": [
+    "Biobank / cohort",
+    "Case-cohort study",
+    "Genotyping array"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "array",
+        "n": 22326,
+        "relation": "=",
+        "scope": "Published type 2 diabetes GWAS subset",
+        "source": "https://www.nature.com/articles/s41597-020-00716-7",
+        "ref": "pmid:33188205",
+        "unit": "people",
+        "stage": "analysis",
+        "scale": {
+          "op": "~",
+          "value": 20000
+        },
+        "summary_order": 1
+      }
+    ],
+    "overlap_check": [
+      "biobanks/europe/the-international-agency-for-research-on-cancer-iarc-biobank"
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "title": "Design and cohort description of the InterAct Project: an examination of the interaction of genetic and lifestyle factors on the incidence of type 2 diabetes in the EPIC Study.",
+        "year": 2011,
+        "authors_short": "InterAct Consortium, Langenberg C, Sharp S, et al",
+        "doi": "10.1007/s00125-011-2182-9",
+        "pmcid": "PMC4222062",
+        "journal": "Diabetologia",
+        "volume": "54",
+        "issue": "9",
+        "pages": "2272-82",
+        "id": "pmid:21717116",
+        "type": "article",
+        "pmid": "21717116",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/21717116/",
+        "citation": "InterAct Consortium, Langenberg C, Sharp S, et al. Design and cohort description of the InterAct Project: an examination of the interaction of genetic and lifestyle factors on the incidence of type 2 diabetes in the EPIC Study. Diabetologia (2011). doi:10.1007/s00125-011-2182-9. PMID 21717116"
+      },
+      {
+        "id": "pmid:33188205",
+        "type": "article",
+        "title": "Genome-wide association analysis of type 2 diabetes in the EPIC-InterAct study.",
+        "citation": "Cai L, Wheeler E, Kerrison ND, et al. Genome-wide association analysis of type 2 diabetes in the EPIC-InterAct study. Sci Data (2020). doi:10.1038/s41597-020-00716-7. PMID 33188205",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33188205/",
+        "year": 2020,
+        "authors_short": "Cai L, Wheeler E, Kerrison ND, et al",
+        "pmid": "33188205",
+        "pmcid": "PMC7666191",
+        "journal": "Sci Data",
+        "volume": "7",
+        "issue": "1",
+        "pages": "393",
+        "doi": "10.1038/s41597-020-00716-7"
+      },
+      {
+        "id": "url:48fc72c0d3d207c3",
+        "type": "project",
+        "url": "https://ibb.iarc.who.int/",
+        "title": "International Agency for Research on Cancer. IARC Biobank inventory",
+        "accessed": "2027-01-02",
+        "citation": "International Agency for Research on Cancer. IARC Biobank inventory. https://ibb.iarc.who.int/ (accessed 2027-01-02)."
+      }
+    ],
+    "primary_reference": "pmid:21717116",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Case-cohort study",
+      "geography": "multinational",
+      "country_code": null,
+      "access_links": []
+    },
+    "relationships": [
+      {
+        "target": "biobanks/europe/the-international-agency-for-research-on-cancer-iarc-biobank",
+        "relation": "check_overlap",
+        "ref": "url:48fc72c0d3d207c3"
+      }
+    ],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "pmid:33188205"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported"
+  }
+}

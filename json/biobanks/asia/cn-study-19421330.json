@@ -1,0 +1,100 @@
+{
+  "NAME": "Taiwan young-onset hypertension GWAS (PMID 19421330)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "case-control study",
+  "SAMPLE SIZE": "~350 array",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/19421330/",
+  "DESCRIPTION": "First-stage genome-wide association analysis of 175 matched case-control pairs.",
+  "PARTICIPANTS": "First-stage genome-wide association analysis of 175 matched case-control pairs.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Yang HC, Liang YJ, Wu YL, et al. Genome-wide association study of young-onset hypertension in the Han Chinese population of Taiwan. PLoS One (2009). doi:10.1371/journal.pone.0005459. PMID 19421330",
+  "TAGS": [
+    "Biobank / cohort",
+    "Case-control study",
+    "Genotyping array",
+    "Study-defined sample",
+    "GWAS"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "pmid": "19421330",
+        "pmcid": "PMC2674219",
+        "title": "Genome-wide association study of young-onset hypertension in the Han Chinese population of Taiwan.",
+        "authors_short": "Yang HC, Liang YJ, Wu YL, et al",
+        "journal": "PLoS One",
+        "doi": "10.1371/journal.pone.0005459",
+        "id": "pmid:19421330",
+        "year": 2009,
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/19421330/",
+        "citation": "Yang HC, Liang YJ, Wu YL, et al. Genome-wide association study of young-onset hypertension in the Han Chinese population of Taiwan. PLoS One (2009). doi:10.1371/journal.pone.0005459. PMID 19421330"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "array",
+        "unit": "people",
+        "stage": "analysis",
+        "n": 350,
+        "relation": "=",
+        "scale": {
+          "op": "~",
+          "value": 350
+        },
+        "scope": "First-stage genome-wide association analysis of 175 matched case-control pairs.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2674219/",
+        "ref": "pmid:19421330",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:19421330",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Case-control study",
+      "geography": "single",
+      "country_code": "TW",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "pmid:19421330"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "台湾早发高血压研究",
+      "area_zh": "台湾",
+      "group_zh": "专病与临床队列",
+      "method_zh": "芯片",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 350 人",
+      "note_zh": "第一阶段 175 对匹配病例及对照，验证组未计。",
+      "evidence_location_zh": "论文方法",
+      "threshold_met": true,
+      "source_pmid": "19421330",
+      "cases": 175,
+      "controls": 175
+    }
+  }
+}

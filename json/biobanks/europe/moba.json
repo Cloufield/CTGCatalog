@@ -1,0 +1,132 @@
+{
+  "NAME": "Norwegian Mother, Father and Child Cohort Study",
+  "SECTION": "Biobanks",
+  "TOPIC": "EUROPE",
+  "CONTINENT": "EUROPE",
+  "STUDY TYPE": "family cohort",
+  "MAIN_ANCESTRY": "Predominantly EUR",
+  "PARTICIPANTS": "Parents and children recruited during pregnancy in Norway",
+  "ADDED": "2027-01",
+  "SAMPLE SIZE": "~200k array after QC / >40k trios",
+  "DESCRIPTION": "Norwegian family cohort with linked parents and children. The genotype release counts individuals after quality control. Family analyses count complete trios.",
+  "SHORT NAME": "MoBa",
+  "URL": "https://www.fhi.no/en/news/2026/the-moba-cohort-study-provides-a-clearer-picture-of-how-genes-influence-our-lives/",
+  "MANUAL_CITATION": "The genetic and environmental composition of socioeconomic status in Norway. doi:10.1038/s41467-025-58961-6\nThe MoBa cohort study provides a clearer picture of how genes influence our lives - NIPH. https://www.fhi.no/en/news/2026/the-moba-cohort-study-provides-a-clearer-picture-of-how-genes-influence-our-lives/",
+  "CITATION": "Magnus P, Irgens LM, Haug K, et al. Cohort profile: the Norwegian Mother and Child Cohort Study (MoBa). Int J Epidemiol (2006). doi:10.1093/ije/dyl170. PMID 16926217",
+  "TAGS": [
+    "Biobank / cohort",
+    "Family-based",
+    "Birth cohort",
+    "Longitudinal",
+    "Genotyping array"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "array",
+        "n": 207569,
+        "relation": "=",
+        "scope": "Unique individuals with QC-passed genotype arrays",
+        "source": "https://www.nature.com/articles/s41467-025-58961-6",
+        "ref": "pmid:40368932",
+        "unit": "people",
+        "stage": "after_qc",
+        "scale": {
+          "op": "~",
+          "value": 200000
+        },
+        "summary_order": 1
+      },
+      {
+        "metric": "trios",
+        "n": 44000,
+        "relation": ">",
+        "scope": "Complete trios in family analysis, unit is families",
+        "source": "https://www.fhi.no/en/news/2026/the-moba-cohort-study-provides-a-clearer-picture-of-how-genes-influence-our-lives/",
+        "ref": "url:e1e153510d5e5559",
+        "unit": "trios",
+        "stage": "analysis",
+        "scale": {
+          "op": ">",
+          "value": 40000
+        },
+        "summary_order": 2
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "pmid:16926217",
+        "type": "article",
+        "title": "Cohort profile: the Norwegian Mother and Child Cohort Study (MoBa).",
+        "citation": "Magnus P, Irgens LM, Haug K, et al. Cohort profile: the Norwegian Mother and Child Cohort Study (MoBa). Int J Epidemiol (2006). doi:10.1093/ije/dyl170. PMID 16926217",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/16926217/",
+        "year": 2006,
+        "authors_short": "Magnus P, Irgens LM, Haug K, et al",
+        "pmid": "16926217",
+        "journal": "Int J Epidemiol",
+        "volume": "35",
+        "issue": "5",
+        "pages": "1146-1150",
+        "doi": "10.1093/ije/dyl170"
+      },
+      {
+        "id": "pmid:40368932",
+        "type": "article",
+        "title": "The genetic and environmental composition of socioeconomic status in Norway.",
+        "citation": "Ebeltoft JC, Eilertsen EM, Cheesman R, et al. The genetic and environmental composition of socioeconomic status in Norway. Nat Commun (2025). doi:10.1038/s41467-025-58961-6. PMID 40368932",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40368932/",
+        "year": 2025,
+        "authors_short": "Ebeltoft JC, Eilertsen EM, Cheesman R, et al",
+        "pmid": "40368932",
+        "pmcid": "PMC12078464",
+        "journal": "Nat Commun",
+        "volume": "16",
+        "issue": "1",
+        "pages": "4461",
+        "doi": "10.1038/s41467-025-58961-6"
+      },
+      {
+        "id": "url:e1e153510d5e5559",
+        "type": "news",
+        "url": "https://www.fhi.no/en/news/2026/the-moba-cohort-study-provides-a-clearer-picture-of-how-genes-influence-our-lives/",
+        "title": "Norwegian Institute of Public Health. MoBa family analysis, 2026",
+        "accessed": "2027-01-02",
+        "citation": "Norwegian Institute of Public Health. MoBa family analysis, 2026. https://www.fhi.no/en/news/2026/the-moba-cohort-study-provides-a-clearer-picture-of-how-genes-influence-our-lives/ (accessed 2027-01-02)."
+      }
+    ],
+    "primary_reference": "pmid:16926217",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Family-based",
+      "geography": "single",
+      "country_code": "NO",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "pmid:40368932"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "correction_links": {
+      "pmid:40368932": [
+        "https://pubmed.ncbi.nlm.nih.gov/40537494/"
+      ]
+    }
+  }
+}

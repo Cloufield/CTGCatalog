@@ -1,0 +1,96 @@
+{
+  "NAME": "High-altitude Tibetan mother and newborn study (PMID 37643619)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "birth cohort",
+  "SAMPLE SIZE": "~2.3k genome-wide genotypes",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/37643619/",
+  "DESCRIPTION": "Mothers in 2,252 Tibetan mother–newborn pairs in a GWAS of reproductive and maternal physiological traits.",
+  "PARTICIPANTS": "Mothers in 2,252 Tibetan mother–newborn pairs in a GWAS of reproductive and maternal physiological traits.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "He Y, Guo Y, Zheng W, et al. Polygenic adaptation leads to a higher reproductive fitness of native Tibetans at high altitude. Curr Biol (2023). doi:10.1016/j.cub.2023.08.021. PMID 37643619",
+  "TAGS": [
+    "Biobank / cohort",
+    "Birth cohort",
+    "Genome-wide genotyping",
+    "GWAS",
+    "Family-based",
+    "Study-defined sample"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "Polygenic adaptation leads to a higher reproductive fitness of native Tibetans at high altitude.",
+        "authors_short": "He Y, Guo Y, Zheng W, et al",
+        "journal": "Curr Biol",
+        "pmid": "37643619",
+        "doi": "10.1016/j.cub.2023.08.021",
+        "id": "pmid:37643619",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37643619/",
+        "year": 2023,
+        "citation": "He Y, Guo Y, Zheng W, et al. Polygenic adaptation leads to a higher reproductive fitness of native Tibetans at high altitude. Curr Biol (2023). doi:10.1016/j.cub.2023.08.021. PMID 37643619"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "genotype",
+        "scale": {
+          "op": "~",
+          "value": 2300
+        },
+        "unit": "people",
+        "stage": "analysis",
+        "scope": "Mothers in 2,252 Tibetan mother–newborn pairs in a GWAS of reproductive and maternal physiological traits.",
+        "source": "https://doi.org/10.1016/j.cub.2023.08.021",
+        "ref": "pmid:37643619",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:37643619",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Birth cohort",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "高原藏族母婴生殖及生理表型研究",
+      "area_zh": "青藏高原",
+      "group_zh": "出生与母婴",
+      "method_zh": "全基因组分型",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 2,300 人（母亲）",
+      "note_zh": "2,252 对母婴，按母亲人数计。分析 12 项生殖表型及 76 项母体生理表型。尚未确认运动摄氧量指标。",
+      "source_pmid": "37643619",
+      "evidence_location_zh": "论文摘要",
+      "threshold_met": true,
+      "topic_zh": "高原与运动",
+      "vo2max_confirmed": false
+    }
+  }
+}

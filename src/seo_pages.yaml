@@ -50,6 +50,10 @@ Biobanks_ASIA:
   en: ["Biobanks and Cohorts in Asia", "Biobanks and population cohorts in Asia"]
   zh: ["亚洲的生物样本库与人群队列", "亚洲的生物样本库和人群队列"]
   names: [BioBank Japan, China Kadoorie Biobank, Taiwan Biobank, KoGES, GenomeIndia]
+Biobanks_China:
+  en: ["Genomic studies in mainland China, Hong Kong, Macao and Taiwan", "Biobanks and genomic studies with at least 100 participants"]
+  zh: ["中国大陆及港澳台基因组研究专题", "按地区、研究人群、检测方式和文献查找百人以上基因组研究"]
+  names: [China Kadoorie Biobank, Hong Kong Genome Project, Taiwan Biobank]
 Biobanks_EUROPE:
   en: ["Biobanks and Cohorts in Europe", "Biobanks and population cohorts in Europe"]
   zh: ["欧洲的生物样本库与人群队列", "欧洲的生物样本库和人群队列"]

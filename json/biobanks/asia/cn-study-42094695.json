@@ -1,0 +1,101 @@
+{
+  "NAME": "Suzhou adolescent myopia progression GWAS (PMID 42094695)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "population cohort",
+  "SAMPLE SIZE": "~290 array",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/42094695/",
+  "DESCRIPTION": "Suzhou adolescent myopia progression GWAS. Genomic subset reported in the cited study.",
+  "PARTICIPANTS": "Suzhou adolescent myopia progression GWAS. Genomic subset reported in the cited study.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Liu Q, Shen H, Dang X, et al. Genome-wide association study of myopia progression in Chinese adolescents and application of polygenic risk score prediction. Front Chem (2026). doi:10.3389/fchem.2026.1778732. PMID 42094695",
+  "TAGS": [
+    "Biobank / cohort",
+    "Population cohort",
+    "Genotyping array",
+    "GWAS",
+    "Longitudinal",
+    "Study-defined sample"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "Genome-wide association study of myopia progression in Chinese adolescents and application of polygenic risk score prediction.",
+        "authors_short": "Liu Q, Shen H, Dang X, et al",
+        "journal": "Front Chem",
+        "pmid": "42094695",
+        "doi": "10.3389/fchem.2026.1778732",
+        "pmcid": "PMC13139945",
+        "id": "pmid:42094695",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42094695/",
+        "year": 2026,
+        "citation": "Liu Q, Shen H, Dang X, et al. Genome-wide association study of myopia progression in Chinese adolescents and application of polygenic risk score prediction. Front Chem (2026). doi:10.3389/fchem.2026.1778732. PMID 42094695"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "array",
+        "scale": {
+          "op": "~",
+          "value": 290
+        },
+        "unit": "people",
+        "stage": "analysis",
+        "scope": "Suzhou adolescent myopia progression GWAS. Genomic subset reported in the cited study.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13139945/",
+        "ref": "pmid:42094695",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:42094695",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Population cohort",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "pmid:42094695"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "苏州中学生近视进展随访研究",
+      "area_zh": "江苏苏州五所中学",
+      "group_zh": "社区与人群",
+      "method_zh": "芯片",
+      "name_status": "descriptive",
+      "follow_up_zh": "明确随访",
+      "scale_zh": "约 290 人",
+      "note_zh": "294 名完成两年随访的学生，使用亚洲筛查芯片。",
+      "source_pmid": "42094695",
+      "evidence_location_zh": "论文方法",
+      "threshold_met": true,
+      "topic_zh": "眼科与脑科学",
+      "province_codes": [
+        "JS"
+      ]
+    }
+  }
+}

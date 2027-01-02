@@ -4,9 +4,9 @@
   "SECTION": "Biobanks",
   "TOPIC": "EUROPE",
   "CONTINENT": "EUROPE",
-  "SAMPLE SIZE": "~327k genotyped",
+  "SAMPLE SIZE": "~300k genotyped in CHB-CID",
   "URL": "https://doi.org/10.1007/s10654-025-01239-4",
-  "DESCRIPTION": "Hospital-based Danish biobank that keeps leftover blood samples from patients, linked to the national health registers. Its chronic inflammatory disease cohort (CHB-CID) has 327,084 genotyped individuals; the IBD sub-cohort (CHB-CID:IBD, 2025 profile) includes 10,626 people with Crohn's disease or ulcerative colitis, with patients without IBD and Danish Blood Donor Study participants as controls. Recruitment and clinical updates are continuous.",
+  "DESCRIPTION": "Danish hospital biobank linking residual blood samples to national health registers. The CHB-CID genetic study also includes blood donors.",
   "PMID": 40488802,
   "MAIN_ANCESTRY": "EUR",
   "PARTICIPANTS": "Danish hospital patients and blood donors",
@@ -23,9 +23,85 @@
   "ABSTRACT": "The Copenhagen Hospital Biobank-chronic inflammatory disease-inflammatory bowel disease (CHB-CID: IBD) cohort contributes to genetic research in inflammatory bowel disease, including Crohn's disease and ulcerative colitis. Of the 327,084 enrolled and genotyped individuals in the cohort, 10,626 have been diagnosed with IBD as of May 2023. The CHB-CID: IBD cohort includes both patients without IBD and healthy blood donors as control groups. Clinical data is collected from Danish registries and patient records, including details on hospital contacts, co-morbidities, medication, surgical procedures, and laboratory investigations. The cohort features a wide age range (> 18 years), extensive population coverage representative of Danish adults, and validated IBD diagnoses. Finally, the cohort benefits from continuous recruitment and regular updates of clinical information. The aim is to enhance IBD management and ultimately improve patients' quality of life.",
   "DOI": "10.1007/s10654-025-01239-4",
   "PMC ID": "PMC12263709",
-  "CITATION": "Darbani B, Brodersen T, Liljensøe A, Sørensen SB, ...&, Andersen V. (2025) Cohort profile: Copenhagen Hospital Biobank-chronic inflammatory disease-inflammatory bowel disease (CHB-CID:IBD) genetic cohort. Eur J Epidemiol, 40 (6) 721-734. doi:10.1007/s10654-025-01239-4. PMID 40488802",
+  "CITATION": "Darbani B, Brodersen T, Liljensøe A, et al. Cohort profile: Copenhagen Hospital Biobank-chronic inflammatory disease-inflammatory bowel disease (CHB-CID:IBD) genetic cohort. Eur J Epidemiol (2025). doi:10.1007/s10654-025-01239-4. PMID 40488802",
   "FIRST_AUTHOR": "Darbani B",
+  "LAST_REVIEWED": "2027-01",
+  "STUDY TYPE": "health system biobank",
+  "TAGS": [
+    "Biobank / cohort",
+    "Health system biobank"
+  ],
   "_meta": {
-    "source_sheet": "Biobanks"
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "genotype",
+        "n": 327084,
+        "relation": "=",
+        "scope": "CHB-CID cohort, includes blood donors",
+        "source": "https://link.springer.com/article/10.1007/s10654-025-01239-4",
+        "ref": "pmid:40488802",
+        "unit": "people",
+        "stage": "analysis",
+        "scale": {
+          "op": "~",
+          "value": 300000
+        },
+        "summary_order": 1
+      }
+    ],
+    "overlap_check": [
+      "biobanks/europe/danish-blood-donor-study"
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "pmid:40488802",
+        "type": "article",
+        "title": "Cohort profile: Copenhagen Hospital Biobank-chronic inflammatory disease-inflammatory bowel disease (CHB-CID:IBD) genetic cohort.",
+        "citation": "Darbani B, Brodersen T, Liljensøe A, et al. Cohort profile: Copenhagen Hospital Biobank-chronic inflammatory disease-inflammatory bowel disease (CHB-CID:IBD) genetic cohort. Eur J Epidemiol (2025). doi:10.1007/s10654-025-01239-4. PMID 40488802",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40488802/",
+        "year": 2025,
+        "authors_short": "Darbani B, Brodersen T, Liljensøe A, et al",
+        "pmid": "40488802",
+        "pmcid": "PMC12263709",
+        "journal": "Eur J Epidemiol",
+        "volume": "40",
+        "issue": "6",
+        "pages": "721-734",
+        "doi": "10.1007/s10654-025-01239-4"
+      }
+    ],
+    "primary_reference": "pmid:40488802",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Health system biobank",
+      "geography": "single",
+      "country_code": "DK",
+      "access_links": []
+    },
+    "relationships": [
+      {
+        "target": "biobanks/europe/danish-blood-donor-study",
+        "relation": "shared_subset",
+        "ref": "pmid:40488802"
+      }
+    ],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported"
   }
 }

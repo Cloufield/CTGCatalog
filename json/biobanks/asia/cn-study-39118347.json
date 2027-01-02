@@ -1,0 +1,111 @@
+{
+  "NAME": "Adolescent-onset gout genome study (PMID 39118347)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "case-control study",
+  "SAMPLE SIZE": "~900 WGS",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/39118347/",
+  "DESCRIPTION": "Chinese discovery series of 905 participants, including gout, hyperuricemia and normouricemic groups.",
+  "PARTICIPANTS": "Chinese discovery series of 905 participants, including gout, hyperuricemia and normouricemic groups.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Ji A, Sui Y, Xue X, et al. Novel Genetic Loci in Early-Onset Gout Derived From Whole-Genome Sequencing of an Adolescent Gout Cohort. Arthritis Rheumatol (2025). doi:10.1002/art.42969. PMID 39118347",
+  "TAGS": [
+    "Biobank / cohort",
+    "Case-control study",
+    "WGS",
+    "Study-defined sample"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "pmid": "39118347",
+        "title": "Novel Genetic Loci in Early-Onset Gout Derived From Whole-Genome Sequencing of an Adolescent Gout Cohort.",
+        "authors_short": "Ji A, Sui Y, Xue X, et al",
+        "journal": "Arthritis Rheumatol",
+        "doi": "10.1002/art.42969",
+        "id": "pmid:39118347",
+        "year": 2025,
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39118347/",
+        "citation": "Ji A, Sui Y, Xue X, et al. Novel Genetic Loci in Early-Onset Gout Derived From Whole-Genome Sequencing of an Adolescent Gout Cohort. Arthritis Rheumatol (2025). doi:10.1002/art.42969. PMID 39118347"
+      },
+      {
+        "pmid": "40296464",
+        "title": "Correction to \"Novel Genetic Loci in Early-Onset Gout Derived From Whole-Genome Sequencing of an Adolescent Gout Cohort\".",
+        "journal": "Arthritis Rheumatol",
+        "doi": "10.1002/art.43178",
+        "id": "pmid:40296464",
+        "year": 2026,
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40296464/",
+        "citation": "Correction to \"Novel Genetic Loci in Early-Onset Gout Derived From Whole-Genome Sequencing of an Adolescent Gout Cohort\". Arthritis Rheumatol (2026). doi:10.1002/art.43178. PMID 40296464"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "WGS",
+        "unit": "people",
+        "stage": "analysis",
+        "n": 905,
+        "relation": "=",
+        "scale": {
+          "op": "~",
+          "value": 900
+        },
+        "scope": "Chinese discovery series of 905 participants, including gout, hyperuricemia and normouricemic groups.",
+        "source": "https://doi.org/10.1002/art.42969",
+        "ref": "pmid:39118347",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:39118347",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Case-control study",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "quantified",
+        "refs": [
+          "pmid:39118347"
+        ]
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "青少年起病痛风全基因组研究",
+      "area_zh": "未细分地区",
+      "group_zh": "专病与临床队列",
+      "method_zh": "WGS",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 900 人",
+      "note_zh": "发现组含痛风、高尿酸血症及正常尿酸人群。未加计另行验证候选位点的 2,834 人。 原文有勘误，见 PMID 40296464。",
+      "evidence_location_zh": "论文摘要与发现组样本",
+      "threshold_met": true,
+      "source_pmid": "39118347",
+      "site_status": "Chinese population, recruitment site not confirmed"
+    },
+    "correction_pmids": [
+      "40296464"
+    ]
+  }
+}

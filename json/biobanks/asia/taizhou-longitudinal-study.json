@@ -1,0 +1,119 @@
+{
+  "NAME": "Taizhou Longitudinal Study",
+  "SHORT NAME": "TZL",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "population cohort",
+  "SAMPLE SIZE": "~50k genome-wide genotypes / ~200k enrolled",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/41663009/",
+  "DESCRIPTION": "Adults recruited in 2009–2014 with genome-wide genotypes in the population cohort. Adults recruited across urban and rural Taizhou.",
+  "PARTICIPANTS": "Adults recruited in 2009–2014 with genome-wide genotypes in the population cohort.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Jiang Y, Lu L, Liu Z, et al. The Taizhou Longitudinal Study: a population-based biobank resource of genetic and biochemical biomarkers for precision medicine in China. J Genet Genomics (2026). doi:10.1016/j.jgg.2026.02.004. PMID 41663009",
+  "TAGS": [
+    "Biobank / cohort",
+    "Population cohort",
+    "Prospective cohort",
+    "Longitudinal",
+    "Genome-wide genotyping"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "The Taizhou Longitudinal Study: a population-based biobank resource of genetic and biochemical biomarkers for precision medicine in China.",
+        "authors_short": "Jiang Y, Lu L, Liu Z, et al",
+        "journal": "J Genet Genomics",
+        "pmid": "41663009",
+        "doi": "10.1016/j.jgg.2026.02.004",
+        "id": "pmid:41663009",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41663009/",
+        "year": 2026,
+        "citation": "Jiang Y, Lu L, Liu Z, et al. The Taizhou Longitudinal Study: a population-based biobank resource of genetic and biochemical biomarkers for precision medicine in China. J Genet Genomics (2026). doi:10.1016/j.jgg.2026.02.004. PMID 41663009"
+      },
+      {
+        "id": "url:84ddf33308d9ab11",
+        "type": "repository",
+        "url": "https://atlaslongitudinaldatasets.ac.uk/datasets/tis",
+        "title": "Atlas of Longitudinal Datasets. Taizhou Imaging Study",
+        "accessed": "2027-01-02",
+        "citation": "Atlas of Longitudinal Datasets. Taizhou Imaging Study. https://atlaslongitudinaldatasets.ac.uk/datasets/tis (accessed 2027-01-02)."
+      }
+    ],
+    "counts": [
+      {
+        "metric": "genotype",
+        "scale": {
+          "op": "~",
+          "value": 50000
+        },
+        "unit": "people",
+        "stage": "assayed",
+        "scope": "Adults recruited in 2009–2014 with genome-wide genotypes in the population cohort.",
+        "source": "https://doi.org/10.1016/j.jgg.2026.02.004",
+        "ref": "pmid:41663009",
+        "summary_order": 1
+      },
+      {
+        "metric": "enrolled",
+        "scale": {
+          "op": "~",
+          "value": 200000
+        },
+        "unit": "people",
+        "stage": "enrolled",
+        "scope": "Adults recruited across urban and rural Taizhou.",
+        "source": "https://doi.org/10.1016/j.jgg.2026.02.004",
+        "ref": "pmid:41663009",
+        "summary_order": 2
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:41663009",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Population cohort",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "泰州纵向研究",
+      "area_zh": "江苏泰州",
+      "group_zh": "社区与人群",
+      "name_status": "named",
+      "follow_up_zh": "明确随访",
+      "scale_zh": "约 5 万人（分型）",
+      "method_zh": "全基因组分型",
+      "note_zh": "超过 20 万人入组，约 5 万人有全基因组分型。影像子队列未单独计算。",
+      "evidence_location_zh": "论文摘要",
+      "source_pmid": "41663009",
+      "threshold_met": true,
+      "province_codes": [
+        "JS"
+      ]
+    },
+    "overlap_check": []
+  }
+}

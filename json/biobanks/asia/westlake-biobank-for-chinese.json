@@ -4,14 +4,159 @@
   "SECTION": "Biobanks",
   "TOPIC": "ASIA",
   "CONTINENT": "ASIA",
-  "SAMPLE SIZE": "~14k",
+  "SAMPLE SIZE": "~15k recruited / ~4k WGS / ~6k array in pilot",
   "NOTE": "Westlake University",
   "MANUAL_CITATION": "Cong, P. K., Bai, W. Y., Li, J. C., Yang, M. Y., Khederzadeh, S., Gai, S. R., ... & Zheng, H. F. (2022). Genomic analyses of 10,376 individuals in the Westlake BioBank for Chinese (WBBC) pilot project. Nature Communications, 13(1), 1-15.\n Zhu, X. W., Liu, K. Q., Wang, P. Y., Liu, J. Q., Chen, J. Y., Xu, X. J., ... & Zheng, H. F. (2021). Cohort profile: the Westlake BioBank for Chinese (WBBC) pilot project. BMJ open, 11(6), e045564.",
   "URL": "https://wbbc.westlake.edu.cn/",
-  "DESCRIPTION": "The Westlake BioBank for Chinese (WBBC) cohort is a population-based prospective study with its major purpose to better understand the effect of genetic and environmental factors on growth and development from youngster to elderly. The dataset comprises a wide range of demographics and anthropometric measures, serological tests, physical activity, sleep quality, age at menarche and bone mineral density. WBBC is designed as a prospective cohort study and will recruit at least 100,000 Chinese samples. The pilot project of WBBC has recruited a total of 14,726 participants (4,751 males and 9,975 females) and the baseline survey was carried out from 2017 to 2019.",
-  "_meta": {
-    "source_sheet": "Biobanks"
-  },
+  "DESCRIPTION": "Chinese population cohort studying genetic and environmental influences on development and health. Some pilot participants contributed both array and whole-genome data.",
   "MAIN_ANCESTRY": "EAS",
-  "PARTICIPANTS": "Han Chinese adults (Westlake biobank)"
+  "PARTICIPANTS": "Han Chinese adults (Westlake biobank)",
+  "LAST_REVIEWED": "2027-01",
+  "STUDY TYPE": "population cohort",
+  "CITATION": "Cong PK, Bai WY, Li JC, et al. Genomic analyses of 10,376 individuals in the Westlake BioBank for Chinese (WBBC) pilot project. Nat Commun (2022). doi:10.1038/s41467-022-30526-x. PMID 35618720",
+  "TAGS": [
+    "Biobank / cohort",
+    "Population cohort",
+    "WGS",
+    "Genotyping array"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "WGS",
+        "n": 4480,
+        "relation": "=",
+        "scope": "WBBC pilot after sample exclusions",
+        "source": "https://www.nature.com/articles/s41467-022-30526-x",
+        "ref": "pmid:35618720",
+        "unit": "people",
+        "stage": "analysis",
+        "scale": {
+          "op": "~",
+          "value": 4000
+        },
+        "summary_order": 2
+      },
+      {
+        "metric": "array",
+        "n": 6025,
+        "relation": "=",
+        "scope": "WBBC pilot, 184 also sequenced",
+        "source": "https://www.nature.com/articles/s41467-022-30526-x",
+        "ref": "pmid:35618720",
+        "unit": "people",
+        "stage": "analysis",
+        "scale": {
+          "op": "~",
+          "value": 6000
+        },
+        "summary_order": 3
+      },
+      {
+        "metric": "enrolled",
+        "stage": "enrolled",
+        "unit": "people",
+        "scale": {
+          "op": "~",
+          "value": 15000
+        },
+        "scope": "Participants enrolled at time of pilot report",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/35618720/",
+        "ref": "pmid:35618720",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "pmid:35618720",
+        "type": "article",
+        "title": "Genomic analyses of 10,376 individuals in the Westlake BioBank for Chinese (WBBC) pilot project.",
+        "citation": "Cong PK, Bai WY, Li JC, et al. Genomic analyses of 10,376 individuals in the Westlake BioBank for Chinese (WBBC) pilot project. Nat Commun (2022). doi:10.1038/s41467-022-30526-x. PMID 35618720",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35618720/",
+        "year": 2022,
+        "authors_short": "Cong PK, Bai WY, Li JC, et al",
+        "pmid": "35618720",
+        "pmcid": "PMC9135724",
+        "journal": "Nat Commun",
+        "volume": "13",
+        "issue": "1",
+        "pages": "2939",
+        "doi": "10.1038/s41467-022-30526-x"
+      }
+    ],
+    "primary_reference": "pmid:35618720",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Population cohort",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "pmid:35618720"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "quantified",
+        "refs": [
+          "pmid:35618720"
+        ]
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "西湖生物样本库",
+      "area_zh": "甘肃、河北、黑龙江、河南、内蒙古、吉林、辽宁、宁夏、青海、陕西、山东、山西、天津、安徽、江苏、重庆、福建、贵州、湖北、湖南、江西、四川、云南、浙江、广西、广东、海南",
+      "group_zh": "社区与人群",
+      "method_zh": "芯片 + WGS",
+      "scale_zh": "WGS 约 4,000 人，芯片约 6,000 人",
+      "note_zh": "按先导研究的不同平台分别计数。地图只标记图 4 相关正文逐一列明的 27 个汉族样本来源地区，未按 29 个项目覆盖地推断。各地区共用全项目样本量。",
+      "source_pmid": "35618720",
+      "name_status": "named",
+      "follow_up_zh": "未标明随访",
+      "evidence_location_zh": "论文正文",
+      "threshold_met": true,
+      "also_global": true,
+      "province_codes": [
+        "GS",
+        "HE",
+        "HL",
+        "HA",
+        "NM",
+        "JL",
+        "LN",
+        "NX",
+        "QH",
+        "SN",
+        "SD",
+        "SX",
+        "TJ",
+        "AH",
+        "JS",
+        "CQ",
+        "FJ",
+        "GZ",
+        "HB",
+        "HN",
+        "JX",
+        "SC",
+        "YN",
+        "ZJ",
+        "GX",
+        "GD",
+        "HI"
+      ]
+    }
+  }
 }

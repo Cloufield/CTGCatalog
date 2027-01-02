@@ -3,9 +3,9 @@
   "SECTION": "Biobanks",
   "TOPIC": "ASIA",
   "CONTINENT": "ASIA",
-  "SAMPLE SIZE": "~10k (WGS)",
+  "SAMPLE SIZE": "~10k WGS",
   "URL": "https://genomeindia.in/",
-  "DESCRIPTION": "National whole-genome sequencing project funded by India's Department of Biotechnology. It sequenced 9,768 healthy individuals from 83 populations across India, including tribal and non-tribal groups. The project found 44 million variants absent from gnomAD, 1000 Genomes and GenomeAsia, and built an Indian imputation reference panel. Completion was announced in January 2025; data are held at the Indian Biological Data Centre (IBDC) and accessed by application.",
+  "DESCRIPTION": "GenomeIndia characterizes genetic diversity across 83 populations in India. The number shown is the reported whole-genome analysis set.",
   "PMID": 40200122,
   "MAIN_ANCESTRY": "SAS",
   "PARTICIPANTS": "Healthy Indians from 83 populations (tribal and non-tribal)",
@@ -21,9 +21,109 @@
   "ABSTRACT": "",
   "DOI": "10.1038/s41588-025-02153-x",
   "PMC ID": "",
-  "CITATION": "Bhattacharyya C, Subramanian K, Uppili B, Biswas NK, ...&, Kahali B. (2025) Mapping genetic diversity with the GenomeIndia project. Nat Genet, 57 (4) 767-773. doi:10.1038/s41588-025-02153-x. PMID 40200122",
+  "CITATION": "Bhattacharyya C, Subramanian K, Uppili B, et al. Mapping genetic diversity with the GenomeIndia project. Nat Genet (2025). doi:10.1038/s41588-025-02153-x. PMID 40200122",
   "FIRST_AUTHOR": "Bhattacharyya C",
+  "LAST_REVIEWED": "2027-01",
+  "DATA ACCESS": "https://ibdc.dbt.gov.in/gidb/",
+  "STUDY TYPE": "genome programme",
+  "TAGS": [
+    "Biobank / cohort",
+    "Genome programme",
+    "WGS"
+  ],
   "_meta": {
-    "source_sheet": "Biobanks"
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "WGS",
+        "n": 9768,
+        "relation": "=",
+        "scope": "GenomeIndia analysis across 83 populations",
+        "source": "https://www.nature.com/articles/d44151-026-00082-0",
+        "ref": "doi:10.1038/d44151-026-00082-0",
+        "unit": "people",
+        "stage": "inventory",
+        "scale": {
+          "op": "~",
+          "value": 10000
+        },
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "pmid:40200122",
+        "type": "article",
+        "title": "Mapping genetic diversity with the GenomeIndia project.",
+        "citation": "Bhattacharyya C, Subramanian K, Uppili B, et al. Mapping genetic diversity with the GenomeIndia project. Nat Genet (2025). doi:10.1038/s41588-025-02153-x. PMID 40200122",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40200122/",
+        "year": 2025,
+        "authors_short": "Bhattacharyya C, Subramanian K, Uppili B, et al",
+        "pmid": "40200122",
+        "journal": "Nat Genet",
+        "volume": "57",
+        "issue": "4",
+        "pages": "767-773",
+        "doi": "10.1038/s41588-025-02153-x"
+      },
+      {
+        "id": "pmid:43053325",
+        "type": "article",
+        "title": "GI-DB: a comprehensive variant database for exploring the extensive genetic diversity of the Indian population.",
+        "citation": "Uppili B, Mukherjee A, Deshpande S, et al. GI-DB: a comprehensive variant database for exploring the extensive genetic diversity of the Indian population. Nucleic Acids Res (2026). doi:10.1093/nar/gkag1179. PMID 43053325",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43053325/",
+        "year": 2026,
+        "authors_short": "Uppili B, Mukherjee A, Deshpande S, et al",
+        "pmid": "43053325",
+        "journal": "Nucleic Acids Res",
+        "pages": "gkag1179",
+        "doi": "10.1093/nar/gkag1179"
+      },
+      {
+        "id": "doi:10.1038/d44151-026-00082-0",
+        "type": "news",
+        "url": "https://www.nature.com/articles/d44151-026-00082-0",
+        "title": "Nature India. India’s DNA map uncovers millions of missing genetic variants",
+        "accessed": "2027-01-02",
+        "citation": "Nature India. India’s DNA map uncovers millions of missing genetic variants. https://www.nature.com/articles/d44151-026-00082-0 (accessed 2027-01-02).",
+        "year": 2026,
+        "doi": "10.1038/d44151-026-00082-0"
+      }
+    ],
+    "primary_reference": "pmid:40200122",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Genome programme",
+      "geography": "single",
+      "country_code": "IN",
+      "access_links": [
+        "https://ibdc.dbt.gov.in/gidb/"
+      ]
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "quantified",
+        "refs": [
+          "doi:10.1038/d44151-026-00082-0"
+        ]
+      }
+    },
+    "size_status": "reported",
+    "correction_links": {
+      "pmid:40200122": [
+        "https://pubmed.ncbi.nlm.nih.gov/40341780/"
+      ]
+    }
   }
 }

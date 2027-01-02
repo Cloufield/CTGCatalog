@@ -1,0 +1,128 @@
+{
+  "NAME": "Shanghai Changfeng Study",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "population cohort",
+  "SAMPLE SIZE": "~5.7k array",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/21120588/",
+  "DESCRIPTION": "Community adults aged 45 and older with genotypes and metabolite profiles in the discovery sample.",
+  "PARTICIPANTS": "Community adults aged 45 and older with genotypes and metabolite profiles in the discovery sample.",
+  "MAIN_ANCESTRY": "EAS",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Gao X, Hofman A, Hu Y, et al. The Shanghai Changfeng Study: a community-based prospective cohort study of chronic diseases among middle-aged and elderly: objectives and design. Eur J Epidemiol (2010). doi:10.1007/s10654-010-9525-6. PMID 21120588",
+  "TAGS": [
+    "Biobank / cohort",
+    "Population cohort",
+    "Prospective cohort",
+    "Metabolomics",
+    "Genotyping array",
+    "GWAS"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "The Shanghai Changfeng Study: a community-based prospective cohort study of chronic diseases among middle-aged and elderly: objectives and design.",
+        "authors_short": "Gao X, Hofman A, Hu Y, et al",
+        "journal": "Eur J Epidemiol",
+        "pmid": "21120588",
+        "doi": "10.1007/s10654-010-9525-6",
+        "id": "pmid:21120588",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/21120588/",
+        "year": 2010,
+        "citation": "Gao X, Hofman A, Hu Y, et al. The Shanghai Changfeng Study: a community-based prospective cohort study of chronic diseases among middle-aged and elderly: objectives and design. Eur J Epidemiol (2010). doi:10.1007/s10654-010-9525-6. PMID 21120588"
+      },
+      {
+        "title": "Cross-ancestry analyses of Chinese and European populations reveal insights into the genetic architecture and disease implication of metabolites.",
+        "authors_short": "Lin C, Xia M, Dai Y, et al",
+        "journal": "Cell Genom",
+        "pmid": "40118068",
+        "doi": "10.1016/j.xgen.2025.100810",
+        "pmcid": "PMC12008806",
+        "id": "pmid:40118068",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40118068/",
+        "year": 2025,
+        "citation": "Lin C, Xia M, Dai Y, et al. Cross-ancestry analyses of Chinese and European populations reveal insights into the genetic architecture and disease implication of metabolites. Cell Genom (2025). doi:10.1016/j.xgen.2025.100810. PMID 40118068"
+      },
+      {
+        "title": "Twelve Loci Associated With Bone Density in Middle-aged and Elderly Chinese: The Shanghai Changfeng Study.",
+        "authors_short": "Zeng H, Ge J, Xu W, et al",
+        "journal": "J Clin Endocrinol Metab",
+        "pmid": "36228083",
+        "doi": "10.1210/clinem/dgac597",
+        "id": "pmid:36228083",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36228083/",
+        "year": 2023,
+        "citation": "Zeng H, Ge J, Xu W, et al. Twelve Loci Associated With Bone Density in Middle-aged and Elderly Chinese: The Shanghai Changfeng Study. J Clin Endocrinol Metab (2023). doi:10.1210/clinem/dgac597. PMID 36228083"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "array",
+        "scale": {
+          "op": "~",
+          "value": 5700
+        },
+        "unit": "people",
+        "stage": "analysis",
+        "scope": "Community adults aged 45 and older with genotypes and metabolite profiles in the discovery sample.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12008806/",
+        "ref": "pmid:40118068",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:21120588",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Population cohort",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": [
+        "https://bigd.big.ac.cn/gvm/getProjectDetail?Project=GVP000053"
+      ]
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "pmid:40118068"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "上海长风研究",
+      "area_zh": "上海长风",
+      "group_zh": "社区与人群",
+      "name_status": "named",
+      "follow_up_zh": "前瞻性设计",
+      "scale_zh": "约 5,700 人",
+      "method_zh": "芯片",
+      "note_zh": "核磁代谢组研究的芯片子集。骨密度研究也使用长风数据，保留作旁证。",
+      "evidence_location_zh": "论文正文或表格",
+      "source_pmid": "40118068",
+      "threshold_met": true,
+      "province_codes": [
+        "SH"
+      ]
+    },
+    "access_note": "Summary statistics from the pooled metabolite analysis only."
+  },
+  "DATA ACCESS": "Pooled summary statistics only: https://bigd.big.ac.cn/gvm/getProjectDetail?Project=GVP000053"
+}

@@ -1,0 +1,96 @@
+{
+  "NAME": "Tianjin severe preeclampsia discovery GWAS (PMID 37735976)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "case-control study",
+  "SAMPLE SIZE": "~280 genome-wide genotypes",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/37735976/",
+  "DESCRIPTION": "Severe preeclampsia cases and healthy controls in the Tianjin discovery GWAS.",
+  "PARTICIPANTS": "Severe preeclampsia cases and healthy controls in the Tianjin discovery GWAS.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Cao Z, Ma L, Cai W, et al. Genome-wide association study reveals HSF2, GJA1 and TRIM36 as susceptibility genes for preeclampsia: a community-based population study in Tianjin, China. Hypertens Pregnancy (2023). doi:10.1080/10641955.2023.2256863. PMID 37735976",
+  "TAGS": [
+    "Biobank / cohort",
+    "Case-control study",
+    "Genome-wide genotyping",
+    "GWAS",
+    "Study-defined sample"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "Genome-wide association study reveals HSF2, GJA1 and TRIM36 as susceptibility genes for preeclampsia: a community-based population study in Tianjin, China.",
+        "authors_short": "Cao Z, Ma L, Cai W, et al",
+        "journal": "Hypertens Pregnancy",
+        "pmid": "37735976",
+        "doi": "10.1080/10641955.2023.2256863",
+        "id": "pmid:37735976",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37735976/",
+        "year": 2023,
+        "citation": "Cao Z, Ma L, Cai W, et al. Genome-wide association study reveals HSF2, GJA1 and TRIM36 as susceptibility genes for preeclampsia: a community-based population study in Tianjin, China. Hypertens Pregnancy (2023). doi:10.1080/10641955.2023.2256863. PMID 37735976"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "genotype",
+        "scale": {
+          "op": "~",
+          "value": 280
+        },
+        "unit": "people",
+        "stage": "analysis",
+        "scope": "Severe preeclampsia cases and healthy controls in the Tianjin discovery GWAS.",
+        "source": "https://doi.org/10.1080/10641955.2023.2256863",
+        "ref": "pmid:37735976",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:37735976",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Case-control study",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "天津重度子痫前期病例对照研究",
+      "area_zh": "天津",
+      "group_zh": "出生与母婴",
+      "method_zh": "全基因组分型",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 280 人",
+      "note_zh": "发现组 92 例病例和 187 名对照，合并后超过百人。验证组不计，平台暂未确认。",
+      "source_pmid": "37735976",
+      "evidence_location_zh": "论文摘要",
+      "threshold_met": true,
+      "province_codes": [
+        "TJ"
+      ]
+    }
+  }
+}

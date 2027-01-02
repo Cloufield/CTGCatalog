@@ -3,13 +3,92 @@
   "SECTION": "Biobanks",
   "TOPIC": "EUROPE",
   "CONTINENT": "EUROPE",
-  "SAMPLE SIZE": "~100k",
+  "SAMPLE SIZE": "~80k volunteers",
   "MANUAL_CITATION": " Finer, S., Martin, H. C., Khan, A., Hunt, K. A., MacLaughlin, B., Ahmed, Z., ... & van Heel, D. A. (2020). Cohort Profile: East London Genes & Health (ELGH), a community-based population genomics and health study in British Bangladeshi and British Pakistani people. International journal of epidemiology, 49(1), 20-21i.",
   "URL": "https://www.genesandhealth.org/",
-  "DESCRIPTION": " Genes & Health is a huge long-term study of 100,000 people of Bangladeshi and Pakistani origin. We will link genes with health records, to study disease and treatments. Some volunteers may be invited for further studies. We are inviting volunteers to take part in two regions of the UK: East London (East London Genes & Health) and Bradford (Bradford Genes & Health).",
-  "_meta": {
-    "source_sheet": "Biobanks"
-  },
+  "DESCRIPTION": "Genes & Health follows British people of Bangladeshi and Pakistani heritage. The wider programme includes East London and Bradford and links NHS health data to array genotyping and exome sequencing. The displayed enrollment is programme-wide.",
   "MAIN_ANCESTRY": "SAS",
-  "PARTICIPANTS": "British Bangladeshi and Pakistani adults (East London)"
+  "PARTICIPANTS": "British Bangladeshi and Pakistani volunteers (programme-wide count)",
+  "DATA ACCESS": "https://genesandhealth.org/researchers/data/",
+  "LAST_REVIEWED": "2027-01",
+  "STUDY TYPE": "population cohort",
+  "CITATION": "Finer S, Martin HC, Khan A, et al. Cohort Profile: East London Genes & Health (ELGH), a community-based population genomics and health study in British Bangladeshi and British Pakistani people. Int J Epidemiol (2020). doi:10.1093/ije/dyz174. PMID 31504546",
+  "TAGS": [
+    "Biobank / cohort",
+    "Population cohort"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "enrolled",
+        "n": 80002,
+        "relation": "=",
+        "scope": "Genes & Health volunteer counter across sites",
+        "source": "https://genesandhealth.org/",
+        "ref": "url:8a04c65a901dbde1",
+        "unit": "people",
+        "stage": "enrolled",
+        "scale": {
+          "op": "~",
+          "value": 80000
+        },
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "pmid:31504546",
+        "type": "article",
+        "title": "Cohort Profile: East London Genes & Health (ELGH), a community-based population genomics and health study in British Bangladeshi and British Pakistani people.",
+        "citation": "Finer S, Martin HC, Khan A, et al. Cohort Profile: East London Genes & Health (ELGH), a community-based population genomics and health study in British Bangladeshi and British Pakistani people. Int J Epidemiol (2020). doi:10.1093/ije/dyz174. PMID 31504546",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31504546/",
+        "year": 2020,
+        "authors_short": "Finer S, Martin HC, Khan A, et al",
+        "pmid": "31504546",
+        "pmcid": "PMC7124496",
+        "journal": "Int J Epidemiol",
+        "volume": "49",
+        "issue": "1",
+        "pages": "20-21i",
+        "doi": "10.1093/ije/dyz174"
+      },
+      {
+        "id": "url:8a04c65a901dbde1",
+        "type": "project",
+        "url": "https://genesandhealth.org/",
+        "title": "Genes & Health. Study recruitment",
+        "accessed": "2027-01-02",
+        "citation": "Genes & Health. Study recruitment. https://genesandhealth.org/ (accessed 2027-01-02)."
+      }
+    ],
+    "primary_reference": "pmid:31504546",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Population cohort",
+      "geography": "single",
+      "country_code": "GB",
+      "access_links": [
+        "https://genesandhealth.org/researchers/data/"
+      ]
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported"
+  }
 }

@@ -1,0 +1,98 @@
+{
+  "NAME": "Fuwai hypertrophic cardiomyopathy case-control series (PMID 33586461)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "case-control study",
+  "SAMPLE SIZE": "~1.8k WES",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/33586461/",
+  "DESCRIPTION": "Cases with hypertrophic cardiomyopathy and non-HCM controls with exomes in the FHOD3 analysis.",
+  "PARTICIPANTS": "Cases with hypertrophic cardiomyopathy and non-HCM controls with exomes in the FHOD3 analysis.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Wu G, Ruan J, Liu J, et al. Variant Spectrum of Formin Homology 2 Domain-Containing 3 Gene in Chinese Patients With Hypertrophic Cardiomyopathy. J Am Heart Assoc (2021). doi:10.1161/JAHA.120.018236. PMID 33586461",
+  "TAGS": [
+    "Biobank / cohort",
+    "Case-control study",
+    "Study-defined sample",
+    "WES"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "Variant Spectrum of Formin Homology 2 Domain-Containing 3 Gene in Chinese Patients With Hypertrophic Cardiomyopathy.",
+        "authors_short": "Wu G, Ruan J, Liu J, et al",
+        "journal": "J Am Heart Assoc",
+        "pmid": "33586461",
+        "doi": "10.1161/JAHA.120.018236",
+        "pmcid": "PMC8174292",
+        "id": "pmid:33586461",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33586461/",
+        "year": 2021,
+        "citation": "Wu G, Ruan J, Liu J, et al. Variant Spectrum of Formin Homology 2 Domain-Containing 3 Gene in Chinese Patients With Hypertrophic Cardiomyopathy. J Am Heart Assoc (2021). doi:10.1161/JAHA.120.018236. PMID 33586461"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "WES",
+        "scale": {
+          "op": "~",
+          "value": 1800
+        },
+        "unit": "people",
+        "stage": "analysis",
+        "scope": "Cases with hypertrophic cardiomyopathy and non-HCM controls with exomes in the FHOD3 analysis.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8174292/",
+        "ref": "pmid:33586461",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:33586461",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Case-control study",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "quantified",
+        "refs": [
+          "pmid:33586461"
+        ]
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "阜外肥厚型心肌病病例对照样本",
+      "area_zh": "北京阜外医院",
+      "group_zh": "临床研究",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 1,800 人",
+      "method_zh": "WES",
+      "note_zh": "约千名病例和约八百名对照，使用论文分析集。",
+      "evidence_location_zh": "论文正文或表格",
+      "source_pmid": "33586461",
+      "threshold_met": true,
+      "province_codes": [
+        "BJ"
+      ]
+    }
+  }
+}

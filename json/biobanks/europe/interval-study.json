@@ -3,13 +3,128 @@
   "SECTION": "Biobanks",
   "TOPIC": "EUROPE",
   "CONTINENT": "EUROPE",
-  "SAMPLE SIZE": "~50k",
+  "SAMPLE SIZE": "~45k trial donors / ~3k in proteomics analysis",
   "MANUAL_CITATION": "Moore, C., Bolton, T., Walker, M., Kaptoge, S., Allen, D., Daynes, M., ... & Thompson, S. G. (2016). Recruitment and representativeness of blood donors in the INTERVAL randomised trial assessing varying inter-donation intervals. Trials, 17(1), 1-12.",
   "URL": "https://www.intervalstudy.org.uk/",
-  "DESCRIPTION": "Between June 2012 and June 2014, the INTERVAL study recruited about 25,000 men and about 25,000 women at NHS Blood and Transplant (NSHBT) blood donation centres across England. During the study participants are asked to give blood either at usual donation intervals or more frequently. Men donate every 12, 10 or 8 weeks and women every 16, 14 or 12 weeks.",
-  "_meta": {
-    "source_sheet": "Biobanks"
-  },
+  "DESCRIPTION": "Blood donors in England participated in a randomized study of donation intervals. A molecular study of a subset mapped genetic associations with plasma proteins.",
   "MAIN_ANCESTRY": "EUR",
-  "PARTICIPANTS": "English blood donors (INTERVAL)"
+  "PARTICIPANTS": "English blood donors (INTERVAL)",
+  "LAST_REVIEWED": "2027-01",
+  "STUDY TYPE": "donor trial",
+  "CITATION": "Moore C, Bolton T, Walker M, et al. Recruitment and representativeness of blood donors in the INTERVAL randomised trial assessing varying inter-donation intervals. Trials (2016). doi:10.1186/s13063-016-1579-7. PMID 27645285",
+  "TAGS": [
+    "Biobank / cohort",
+    "Clinical trial",
+    "Donor cohort",
+    "Proteomics"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "proteomics",
+        "n": 3301,
+        "relation": "=",
+        "scope": "Plasma protein QTL discovery analysis",
+        "source": "https://www.nature.com/articles/s41586-018-0175-2",
+        "ref": "pmid:29875488",
+        "unit": "people",
+        "stage": "analysis",
+        "scale": {
+          "op": "~",
+          "value": 3000
+        },
+        "summary_order": 2
+      },
+      {
+        "metric": "cohort",
+        "stage": "cohort",
+        "unit": "people",
+        "scale": {
+          "op": "~",
+          "value": 45000
+        },
+        "scope": "Randomised blood donors",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/28941948/",
+        "ref": "pmid:28941948",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "pmid:27645285",
+        "type": "article",
+        "title": "Recruitment and representativeness of blood donors in the INTERVAL randomised trial assessing varying inter-donation intervals.",
+        "citation": "Moore C, Bolton T, Walker M, et al. Recruitment and representativeness of blood donors in the INTERVAL randomised trial assessing varying inter-donation intervals. Trials (2016). doi:10.1186/s13063-016-1579-7. PMID 27645285",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27645285/",
+        "year": 2016,
+        "authors_short": "Moore C, Bolton T, Walker M, et al",
+        "pmid": "27645285",
+        "pmcid": "PMC5029021",
+        "journal": "Trials",
+        "volume": "17",
+        "issue": "1",
+        "pages": "458",
+        "doi": "10.1186/s13063-016-1579-7"
+      },
+      {
+        "id": "pmid:28941948",
+        "type": "article",
+        "title": "Efficiency and safety of varying the frequency of whole blood donation (INTERVAL): a randomised trial of 45 000 donors.",
+        "citation": "Di Angelantonio E, Thompson SG, Kaptoge S, et al. Efficiency and safety of varying the frequency of whole blood donation (INTERVAL): a randomised trial of 45 000 donors. Lancet (2017). doi:10.1016/s0140-6736(17)31928-1. PMID 28941948",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28941948/",
+        "year": 2017,
+        "authors_short": "Di Angelantonio E, Thompson SG, Kaptoge S, et al",
+        "pmid": "28941948",
+        "pmcid": "PMC5714430",
+        "journal": "Lancet",
+        "volume": "390",
+        "issue": "10110",
+        "pages": "2360-2371",
+        "doi": "10.1016/s0140-6736(17)31928-1"
+      },
+      {
+        "id": "pmid:29875488",
+        "type": "article",
+        "title": "Genomic atlas of the human plasma proteome.",
+        "citation": "Sun BB, Maranville JC, Peters JE, et al. Genomic atlas of the human plasma proteome. Nature (2018). doi:10.1038/s41586-018-0175-2. PMID 29875488",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29875488/",
+        "year": 2018,
+        "authors_short": "Sun BB, Maranville JC, Peters JE, et al",
+        "pmid": "29875488",
+        "pmcid": "PMC6697541",
+        "journal": "Nature",
+        "volume": "558",
+        "issue": "7708",
+        "pages": "73-79",
+        "doi": "10.1038/s41586-018-0175-2"
+      }
+    ],
+    "primary_reference": "pmid:27645285",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Clinical trial",
+      "geography": "single",
+      "country_code": "GB",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported"
+  }
 }

@@ -1,0 +1,96 @@
+{
+  "NAME": "Hubei seven-county Han SNP study (PMID 33191788)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "genomic reference resource",
+  "SAMPLE SIZE": "~120 genome-wide genotypes",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/33191788/",
+  "DESCRIPTION": "Han participants from seven Hubei counties with genome-wide SNP data.",
+  "PARTICIPANTS": "Han participants from seven Hubei counties with genome-wide SNP data.",
+  "MAIN_ANCESTRY": "EAS",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Yang X, Wang XX, He G, et al. Genomic insight into the population history of Central Han Chinese. Ann Hum Biol (2021). doi:10.1080/03014460.2020.1851396. PMID 33191788",
+  "TAGS": [
+    "Biobank / cohort",
+    "Genomic reference resource",
+    "Study-defined sample",
+    "Population genetics",
+    "Genome-wide genotyping"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "Genomic insight into the population history of Central Han Chinese.",
+        "authors_short": "Yang X, Wang XX, He G, et al",
+        "journal": "Ann Hum Biol",
+        "pmid": "33191788",
+        "doi": "10.1080/03014460.2020.1851396",
+        "id": "pmid:33191788",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33191788/",
+        "year": 2021,
+        "citation": "Yang X, Wang XX, He G, et al. Genomic insight into the population history of Central Han Chinese. Ann Hum Biol (2021). doi:10.1080/03014460.2020.1851396. PMID 33191788"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "genotype",
+        "scale": {
+          "op": "~",
+          "value": 120
+        },
+        "unit": "people",
+        "stage": "assayed",
+        "scope": "Han participants from seven Hubei counties with genome-wide SNP data.",
+        "source": "https://doi.org/10.1080/03014460.2020.1851396",
+        "ref": "pmid:33191788",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:33191788",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Genomic reference resource",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "湖北七县汉族样本",
+      "area_zh": "湖北",
+      "group_zh": "群体参考",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 120 人",
+      "method_zh": "全基因组分型",
+      "note_zh": "只计湖北七县新采样人群，排除历史或外部参照人群。",
+      "evidence_location_zh": "论文摘要",
+      "source_pmid": "33191788",
+      "threshold_met": true,
+      "province_codes": [
+        "HB"
+      ]
+    }
+  }
+}

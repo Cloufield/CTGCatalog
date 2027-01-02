@@ -1,0 +1,98 @@
+{
+  "NAME": "Hong Kong bilingual childhood language GWAS (PMID 38538593)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "population cohort",
+  "SAMPLE SIZE": "~1k array",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/38538593/",
+  "DESCRIPTION": "Cantonese and English language and reading phenotypes in 1,046 children in Hong Kong, including twins and singletons.",
+  "PARTICIPANTS": "Cantonese and English language and reading phenotypes in 1,046 children in Hong Kong, including twins and singletons.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Lin YP, Shi Y, Zhang R, et al. A genome-wide association study of Chinese and English language phenotypes in Hong Kong Chinese children. NPJ Sci Learn (2024). doi:10.1038/s41539-024-00229-7. PMID 38538593",
+  "TAGS": [
+    "Biobank / cohort",
+    "Population cohort",
+    "Genotyping array",
+    "Study-defined sample",
+    "GWAS"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "pmid": "38538593",
+        "pmcid": "PMC10973362",
+        "title": "A genome-wide association study of Chinese and English language phenotypes in Hong Kong Chinese children.",
+        "authors_short": "Lin YP, Shi Y, Zhang R, et al",
+        "journal": "NPJ Sci Learn",
+        "doi": "10.1038/s41539-024-00229-7",
+        "id": "pmid:38538593",
+        "year": 2024,
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38538593/",
+        "citation": "Lin YP, Shi Y, Zhang R, et al. A genome-wide association study of Chinese and English language phenotypes in Hong Kong Chinese children. NPJ Sci Learn (2024). doi:10.1038/s41539-024-00229-7. PMID 38538593"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "array",
+        "unit": "people",
+        "stage": "analysis",
+        "n": 1046,
+        "relation": "=",
+        "scale": {
+          "op": "~",
+          "value": 1000
+        },
+        "scope": "Cantonese and English language and reading phenotypes in 1,046 children in Hong Kong, including twins and singletons.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10973362/",
+        "ref": "pmid:38538593",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:38538593",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Population cohort",
+      "geography": "single",
+      "country_code": "HK",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "pmid:38538593"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "香港双语儿童阅读及语言能力研究",
+      "area_zh": "香港",
+      "group_zh": "社区与人群",
+      "method_zh": "芯片",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 1,000 人",
+      "note_zh": "双生子及单胎儿童使用 OmniZhongHua-8 芯片分型，质控后共 1,046 人，研究 34 项读写及语言表型。",
+      "evidence_location_zh": "论文方法",
+      "threshold_met": true,
+      "source_pmid": "38538593"
+    }
+  }
+}

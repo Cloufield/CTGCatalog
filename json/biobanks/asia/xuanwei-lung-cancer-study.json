@@ -1,0 +1,101 @@
+{
+  "NAME": "Xuanwei Lung Cancer Study",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "case-control study",
+  "SAMPLE SIZE": "~670 genome-wide genotypes",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/33385923/",
+  "DESCRIPTION": "Xuanwei lung adenocarcinoma cases and controls in a separate analysis of genome-wide data on never-smoking women.",
+  "PARTICIPANTS": "Xuanwei lung adenocarcinoma cases and controls in a separate analysis of genome-wide data on never-smoking women.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Blechter B, Wong JYY, Agnes Hsiung C, et al. Sub-multiplicative interaction between polygenic risk score and household coal use in relation to lung adenocarcinoma among never-smoking women in Asia. Environ Int (2021). doi:10.1016/j.envint.2020.105975. PMID 33385923",
+  "TAGS": [
+    "Biobank / cohort",
+    "Case-control study",
+    "Genome-wide genotyping",
+    "GWAS"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "pmid": "33385923",
+        "pmcid": "PMC8378844",
+        "title": "Sub-multiplicative interaction between polygenic risk score and household coal use in relation to lung adenocarcinoma among never-smoking women in Asia.",
+        "authors_short": "Blechter B, Wong JYY, Agnes Hsiung C, et al",
+        "journal": "Environ Int",
+        "doi": "10.1016/j.envint.2020.105975",
+        "id": "pmid:33385923",
+        "year": 2021,
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33385923/",
+        "citation": "Blechter B, Wong JYY, Agnes Hsiung C, et al. Sub-multiplicative interaction between polygenic risk score and household coal use in relation to lung adenocarcinoma among never-smoking women in Asia. Environ Int (2021). doi:10.1016/j.envint.2020.105975. PMID 33385923"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "genotype",
+        "unit": "people",
+        "stage": "analysis",
+        "n": 674,
+        "relation": "=",
+        "scale": {
+          "op": "~",
+          "value": 670
+        },
+        "scope": "Xuanwei lung adenocarcinoma cases and controls in a separate analysis of genome-wide data on never-smoking women.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8378844/",
+        "ref": "pmid:33385923",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:33385923",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Case-control study",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "宣威肺癌研究",
+      "area_zh": "云南宣威",
+      "group_zh": "专病与临床队列",
+      "method_zh": "全基因组分型",
+      "name_status": "named",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 670 人",
+      "note_zh": "宣威单独分析含 152 例病例、522 名对照。与同文台湾、沈阳、上海三项研究分列。",
+      "evidence_location_zh": "论文摘要与方法",
+      "threshold_met": true,
+      "source_pmid": "33385923",
+      "province_codes": [
+        "YN"
+      ],
+      "cases": 152,
+      "controls": 522,
+      "family_id": "flcca"
+    }
+  }
+}

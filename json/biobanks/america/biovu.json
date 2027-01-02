@@ -3,14 +3,125 @@
   "SECTION": "Biobanks",
   "TOPIC": "AMERICA",
   "CONTINENT": "AMERICA",
-  "SAMPLE SIZE": "~120k",
-  "URL": "https://bbofa.org/",
-  "DESCRIPTION": "Planning for BioVU began in mid-2004 and the first samples were collected in February 2007. Prior to collecting DNA samples, all aspects of the BioVU project were extensively tested. BioVU now accrues 500-1000 samples per week, totaling more than 275,000 DNA samples as of January 2022. Vanderbilt clinic patients may sign the BioVU Consent Form if they wish to donate their excess blood samples, or not sign the form if they do not wish to participate.",
-  "MAIN_ANCESTRY": "EUR",
+  "SAMPLE SIZE": ">300k DNA samples / ~40k WGS in study",
+  "URL": "https://victr.vumc.org/data-resource-biovu/",
+  "DESCRIPTION": "Vanderbilt BioVU links de-identified DNA samples to clinical records. An Alliance for Genomic Discovery preprint reports a whole-genome study with substantial representation of people of African ancestry.",
+  "MAIN_ANCESTRY": "AFR,EUR and other ancestries",
   "PARTICIPANTS": "Vanderbilt University Medical Center patients",
   "NOTE": "Alliance for Genomic Discovery (AGD; Illumina and Nashville Biosciences): whole-genome sequencing of 35,024 BioVU participants, 80% with majority African ancestry, linked to a median ~10 years of EHR data (AGD35k; Avery C et al., medRxiv 2025, doi:10.1101/2025.10.30.25338549, PMID 41282679).",
-  "LAST_REVIEWED": "2026-12",
+  "LAST_REVIEWED": "2027-01",
+  "DATA ACCESS": "https://victr.vumc.org/data-resource-biovu/",
+  "MANUAL_CITATION": "Genome sequencing of 35,024 predominantly African ancestry persons addresses gaps in genomics and healthcare. PMID 41282679",
+  "STUDY TYPE": "health system biobank",
+  "CITATION": "Roden DM, Pulley JM, Basford MA, et al. Development of a large-scale de-identified DNA biobank to enable personalized medicine. Clin Pharmacol Ther (2008). doi:10.1038/clpt.2008.89. PMID 18500243",
+  "TAGS": [
+    "Biobank / cohort",
+    "Health system biobank",
+    "WGS"
+  ],
   "_meta": {
-    "source_sheet": "Biobanks"
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "DNA",
+        "n": 350000,
+        "relation": ">",
+        "scope": "Banked DNA samples",
+        "source": "https://victr.vumc.org/data-resource-biovu/",
+        "ref": "url:275292d5a399b46b",
+        "unit": "samples",
+        "stage": "inventory",
+        "scale": {
+          "op": ">",
+          "value": 300000
+        },
+        "summary_order": 1
+      },
+      {
+        "metric": "WGS",
+        "n": 35024,
+        "relation": "=",
+        "scope": "AGD35k study subset, preprint",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/41282679/",
+        "ref": "pmid:41282679",
+        "unit": "people",
+        "stage": "analysis",
+        "scale": {
+          "op": "~",
+          "value": 40000
+        },
+        "summary_order": 2
+      }
+    ],
+    "resource_source": "https://pubmed.ncbi.nlm.nih.gov/41282679/",
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "pmid:18500243",
+        "type": "article",
+        "title": "Development of a large-scale de-identified DNA biobank to enable personalized medicine.",
+        "citation": "Roden DM, Pulley JM, Basford MA, et al. Development of a large-scale de-identified DNA biobank to enable personalized medicine. Clin Pharmacol Ther (2008). doi:10.1038/clpt.2008.89. PMID 18500243",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/18500243/",
+        "year": 2008,
+        "authors_short": "Roden DM, Pulley JM, Basford MA, et al",
+        "pmid": "18500243",
+        "pmcid": "PMC3763939",
+        "journal": "Clin Pharmacol Ther",
+        "volume": "84",
+        "issue": "3",
+        "pages": "362-369",
+        "doi": "10.1038/clpt.2008.89"
+      },
+      {
+        "id": "url:275292d5a399b46b",
+        "type": "project",
+        "url": "https://victr.vumc.org/data-resource-biovu/",
+        "title": "Vanderbilt Institute for Clinical and Translational Research. BioVU data resource",
+        "accessed": "2027-01-02",
+        "citation": "Vanderbilt Institute for Clinical and Translational Research. BioVU data resource. https://victr.vumc.org/data-resource-biovu/ (accessed 2027-01-02)."
+      },
+      {
+        "id": "pmid:41282679",
+        "type": "preprint",
+        "title": "Genome sequencing of 35,024 predominantly African ancestry persons addresses gaps in genomics and healthcare",
+        "citation": "Avery C, Babanejad M, Baker J, et al. Genome sequencing of 35,024 predominantly African ancestry persons addresses gaps in genomics and healthcare. medRxiv (2025). [Preprint] doi:10.1101/2025.10.30.25338549. PMID 41282679",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41282679/",
+        "year": 2025,
+        "authors_short": "Avery C, Babanejad M, Baker J, et al",
+        "pmid": "41282679",
+        "journal": "medRxiv",
+        "doi": "10.1101/2025.10.30.25338549",
+        "pmcid": "PMC12636650"
+      }
+    ],
+    "primary_reference": "pmid:18500243",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Health system biobank",
+      "geography": "single",
+      "country_code": "US",
+      "access_links": [
+        "https://victr.vumc.org/data-resource-biovu/"
+      ]
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "quantified",
+        "refs": [
+          "pmid:41282679"
+        ]
+      }
+    },
+    "size_status": "reported"
   }
 }

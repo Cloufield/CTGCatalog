@@ -1,0 +1,116 @@
+{
+  "NAME": "National Survey of Physical Traits",
+  "SHORT NAME": "NSPT",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "population cohort",
+  "SAMPLE SIZE": "~3k array",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/40118068/",
+  "DESCRIPTION": "Han adults enrolled in three Chinese cities in 2015–2018 with both genotyping and metabolomics.",
+  "PARTICIPANTS": "Han adults enrolled in three Chinese cities in 2015–2018 with both genotyping and metabolomics.",
+  "MAIN_ANCESTRY": "EAS",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Lin C, Xia M, Dai Y, et al. Cross-ancestry analyses of Chinese and European populations reveal insights into the genetic architecture and disease implication of metabolites. Cell Genom (2025). doi:10.1016/j.xgen.2025.100810. PMID 40118068",
+  "TAGS": [
+    "Biobank / cohort",
+    "Population cohort",
+    "Prospective cohort",
+    "Metabolomics",
+    "Genotyping array",
+    "GWAS"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "Cross-ancestry analyses of Chinese and European populations reveal insights into the genetic architecture and disease implication of metabolites.",
+        "authors_short": "Lin C, Xia M, Dai Y, et al",
+        "journal": "Cell Genom",
+        "pmid": "40118068",
+        "doi": "10.1016/j.xgen.2025.100810",
+        "pmcid": "PMC12008806",
+        "id": "pmid:40118068",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40118068/",
+        "year": 2025,
+        "citation": "Lin C, Xia M, Dai Y, et al. Cross-ancestry analyses of Chinese and European populations reveal insights into the genetic architecture and disease implication of metabolites. Cell Genom (2025). doi:10.1016/j.xgen.2025.100810. PMID 40118068"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "array",
+        "scale": {
+          "op": "~",
+          "value": 3000
+        },
+        "unit": "people",
+        "stage": "analysis",
+        "scope": "Han adults enrolled in three Chinese cities in 2015–2018 with both genotyping and metabolomics.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12008806/",
+        "ref": "pmid:40118068",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:40118068",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Population cohort",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": [
+        "https://bigd.big.ac.cn/gvm/getProjectDetail?Project=GVP000053"
+      ]
+    },
+    "relationships": [
+      {
+        "target": "biobanks/asia/cn-study-39929826",
+        "ref": "pmid:40118068",
+        "relation": "check_overlap"
+      }
+    ],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "pmid:40118068"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "体质特征调查三地样本",
+      "area_zh": "南宁、江苏泰州、郑州",
+      "group_zh": "社区与人群",
+      "name_status": "named",
+      "follow_up_zh": "前瞻性设计",
+      "scale_zh": "约 3,000 人",
+      "method_zh": "芯片",
+      "note_zh": "只计三地同时具备分型与代谢数据的样本。与泰州纵向研究有无交叉尚未证实。",
+      "evidence_location_zh": "论文正文或表格",
+      "source_pmid": "40118068",
+      "threshold_met": true,
+      "province_codes": [
+        "JS",
+        "HA",
+        "GX"
+      ]
+    },
+    "access_note": "Summary statistics from the pooled metabolite analysis only.",
+    "overlap_check": [
+      "biobanks/asia/cn-study-39929826"
+    ]
+  },
+  "DATA ACCESS": "Pooled summary statistics only: https://bigd.big.ac.cn/gvm/getProjectDetail?Project=GVP000053"
+}

@@ -4,14 +4,127 @@
   "SECTION": "Biobanks",
   "TOPIC": "AFRICA",
   "CONTINENT": "AFRICA",
-  "SAMPLE SIZE": "50k+ (initiative-wide)",
+  "SAMPLE SIZE": "~100k recruited / ~50k genotyped samples",
   "NOTE": "NIH & Wellcome–funded consortium of studies and biobanks across Africa.",
-  "DESCRIPTION": "Human Heredity and Health in Africa: pan-African genomics and epidemiology initiative producing genome-wide data, reference panels, and phenotype-linked biosamples for disease and population-genetics GWAS.",
-  "MANUAL_CITATION": "H3Africa Consortium (2025). H3Africa: a model for implementing biobank-based genomic research in resource-constrained settings. Human Molecular Genetics. PMID: 40618283.",
+  "DESCRIPTION": "African genomics research consortium. The NIH summary covers recruitment and genotype samples across studies, including programmes also listed separately.",
+  "MANUAL_CITATION": "H3Africa Consortium (2025). H3Africa: a model for implementing biobank-based genomic research in resource-constrained settings. Human Molecular Genetics. PMID: 40618283.\nHuman Heredity and Health in Africa (H3Africa) resources and achievements endure beyond its end - Fogarty International Center at NIH. https://fic.nih.gov/News/GlobalHealthMatters/march-april-2022/Pages/human-heredity-health-h3-africa-achievements-endure.aspx",
   "URL": "https://h3africa.org/",
-  "_meta": {
-    "source_sheet": "Biobanks"
-  },
   "MAIN_ANCESTRY": "AFR",
-  "PARTICIPANTS": "African participants (H3Africa consortium studies)"
+  "PARTICIPANTS": "African participants (H3Africa consortium studies)",
+  "LAST_REVIEWED": "2027-01",
+  "STUDY TYPE": "cohort consortium",
+  "CITATION": "Sengupta D, Choudhury A, Ramsay M. H3Africa: a model for implementing biobank-based genomic research in resource-constrained settings. Hum Mol Genet (2025). doi:10.1093/hmg/ddaf113. PMID 40618283",
+  "TAGS": [
+    "Biobank / cohort",
+    "Cohort consortium"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "enrolled",
+        "n": 100338,
+        "relation": "=",
+        "scope": "Initiative-wide, NIH report 2022",
+        "source": "https://fic.nih.gov/News/GlobalHealthMatters/march-april-2022/Pages/human-heredity-health-h3-africa-achievements-endure.aspx",
+        "ref": "url:eebf033ab53fd63e",
+        "unit": "people",
+        "stage": "enrolled",
+        "scale": {
+          "op": "~",
+          "value": 100000
+        },
+        "summary_order": 1
+      },
+      {
+        "metric": "genotype",
+        "n": 50000,
+        "relation": "=",
+        "scope": "Genotyped samples across studies, 2022",
+        "source": "https://fic.nih.gov/News/GlobalHealthMatters/march-april-2022/Pages/human-heredity-health-h3-africa-achievements-endure.aspx",
+        "ref": "url:eebf033ab53fd63e",
+        "unit": "samples",
+        "stage": "inventory",
+        "scale": {
+          "op": "~",
+          "value": 50000
+        },
+        "summary_order": 2
+      }
+    ],
+    "overlap_check": [
+      "biobanks/africa/awi-gen"
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "pmid:40618283",
+        "type": "article",
+        "title": "H3Africa: a model for implementing biobank-based genomic research in resource-constrained settings.",
+        "citation": "Sengupta D, Choudhury A, Ramsay M. H3Africa: a model for implementing biobank-based genomic research in resource-constrained settings. Hum Mol Genet (2025). doi:10.1093/hmg/ddaf113. PMID 40618283",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40618283/",
+        "year": 2025,
+        "authors_short": "Sengupta D, Choudhury A, Ramsay M",
+        "pmid": "40618283",
+        "journal": "Hum Mol Genet",
+        "pages": "ddaf113",
+        "doi": "10.1093/hmg/ddaf113"
+      },
+      {
+        "id": "url:eebf033ab53fd63e",
+        "type": "news",
+        "url": "https://fic.nih.gov/News/GlobalHealthMatters/march-april-2022/Pages/human-heredity-health-h3-africa-achievements-endure.aspx",
+        "title": "NIH Fogarty International Center. H3Africa resources and achievements, March–April 2022",
+        "accessed": "2027-01-02",
+        "citation": "NIH Fogarty International Center. H3Africa resources and achievements, March–April 2022. https://fic.nih.gov/News/GlobalHealthMatters/march-april-2022/Pages/human-heredity-health-h3-africa-achievements-endure.aspx (accessed 2027-01-02)."
+      },
+      {
+        "id": "pmid:30259792",
+        "type": "article",
+        "title": "Genomic and environmental risk factors for cardiometabolic diseases in Africa: methods used for Phase 1 of the AWI-Gen population cross-sectional study.",
+        "citation": "Ali SA, Soo C, Agongo G, et al. Genomic and environmental risk factors for cardiometabolic diseases in Africa: methods used for Phase 1 of the AWI-Gen population cross-sectional study. Glob Health Action (2018). doi:10.1080/16549716.2018.1507133. PMID 30259792",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30259792/",
+        "year": 2018,
+        "authors_short": "Ali SA, Soo C, Agongo G, et al",
+        "pmid": "30259792",
+        "pmcid": "PMC6161608",
+        "journal": "Glob Health Action",
+        "volume": "11",
+        "issue": "sup2",
+        "pages": "1507133",
+        "doi": "10.1080/16549716.2018.1507133"
+      }
+    ],
+    "primary_reference": "pmid:40618283",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Cohort consortium",
+      "geography": "multinational",
+      "country_code": null,
+      "access_links": []
+    },
+    "relationships": [
+      {
+        "target": "biobanks/africa/awi-gen",
+        "relation": "includes",
+        "ref": "pmid:30259792"
+      }
+    ],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported"
+  }
 }

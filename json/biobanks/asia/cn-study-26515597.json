@@ -1,0 +1,99 @@
+{
+  "NAME": "Chinese colorectal cancer discovery GWAS (PMID 26515597)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "case-control study",
+  "SAMPLE SIZE": "~1.9k genome-wide genotypes",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/26515597/",
+  "DESCRIPTION": "Chinese colorectal cancer discovery GWAS. Discovery analysis, 932 cases and 966 controls.",
+  "PARTICIPANTS": "Chinese colorectal cancer discovery GWAS. Discovery analysis, 932 cases and 966 controls.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Jiang K, Sun Y, Wang C, et al. Genome-wide association study identifies two new susceptibility loci for colorectal cancer at 5q23.3 and 17q12 in Han Chinese. Oncotarget (2015). doi:10.18632/oncotarget.5530. PMID 26515597",
+  "TAGS": [
+    "Biobank / cohort",
+    "Case-control study",
+    "Genome-wide genotyping",
+    "GWAS",
+    "Study-defined sample"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "Genome-wide association study identifies two new susceptibility loci for colorectal cancer at 5q23.3 and 17q12 in Han Chinese.",
+        "authors_short": "Jiang K, Sun Y, Wang C, et al",
+        "journal": "Oncotarget",
+        "pmid": "26515597",
+        "doi": "10.18632/oncotarget.5530",
+        "pmcid": "PMC4741898",
+        "id": "pmid:26515597",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26515597/",
+        "year": 2015,
+        "citation": "Jiang K, Sun Y, Wang C, et al. Genome-wide association study identifies two new susceptibility loci for colorectal cancer at 5q23.3 and 17q12 in Han Chinese. Oncotarget (2015). doi:10.18632/oncotarget.5530. PMID 26515597"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "genotype",
+        "scale": {
+          "op": "~",
+          "value": 1900
+        },
+        "unit": "people",
+        "stage": "analysis",
+        "scope": "Chinese colorectal cancer discovery GWAS. Discovery analysis, 932 cases and 966 controls.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4741898/",
+        "ref": "pmid:26515597",
+        "summary_order": 1,
+        "n": 1898,
+        "relation": "="
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:26515597",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Case-control study",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "结直肠癌三阶段研究",
+      "area_zh": "中国汉族人群",
+      "group_zh": "专病与临床队列",
+      "method_zh": "全基因组分型",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 1,900 人",
+      "note_zh": "发现阶段 932 例病例、966 名对照。仅计第一阶段，排除两组验证样本。",
+      "source_pmid": "26515597",
+      "evidence_location_zh": "论文摘要",
+      "threshold_met": true,
+      "topic_zh": "其他肿瘤与筛查",
+      "cases": 932,
+      "controls": 966
+    }
+  }
+}

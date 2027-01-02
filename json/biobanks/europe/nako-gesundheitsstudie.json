@@ -4,13 +4,142 @@
   "SECTION": "Biobanks",
   "TOPIC": "EUROPE",
   "CONTINENT": "EUROPE",
-  "SAMPLE SIZE": "~205k",
-  "DESCRIPTION": "German National Cohort (NAKO) is a large prospective study with biosamples and extensive phenotyping; genome-wide genotype data support GWAS and omics analyses under controlled access.",
+  "SAMPLE SIZE": "~200k participants / target ~200k array and ≥25k WGS",
+  "DESCRIPTION": "German population cohort with biospecimens and health measurements. Genetic programme targets describe planned coverage and include Genome of Europe work.",
   "MANUAL_CITATION": "Ahrens, W., Jöckel, K. H., Patzak, A., Leitzmann, M., Schicht, T., Stang, A., ... & Greiser, K. H. (2014). The German National Cohort: aims, study design and organization. European Journal of Epidemiology, 29(5), 371-382.",
   "URL": "https://www.nako.de/en/",
-  "_meta": {
-    "source_sheet": "Biobanks"
-  },
   "MAIN_ANCESTRY": "EUR",
-  "PARTICIPANTS": "German adults (NAKO national cohort)"
+  "PARTICIPANTS": "German adults (NAKO national cohort)",
+  "DATA ACCESS": "https://nako.de/en/research/research-data/genetic-data/",
+  "LAST_REVIEWED": "2027-01",
+  "STUDY TYPE": "population cohort",
+  "CITATION": "German National Cohort (GNC) Consortium. The German National Cohort: aims, study design and organization. Eur J Epidemiol (2014). doi:10.1007/s10654-014-9890-7. PMID 24840228",
+  "TAGS": [
+    "Biobank / cohort",
+    "Population cohort",
+    "Prospective cohort"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "array_target",
+        "n": 200000,
+        "relation": "=",
+        "scope": "Scope of the NAKO Genotype project",
+        "source": "https://nako.de/en/research/research-data/genetic-data/",
+        "ref": "url:b2fd7ee970f28b00",
+        "unit": "people",
+        "stage": "target",
+        "scale": {
+          "op": "~",
+          "value": 200000
+        },
+        "summary_order": 2
+      },
+      {
+        "metric": "WGS_target",
+        "n": 25000,
+        "relation": ">=",
+        "scope": "Sequencing programme scope",
+        "source": "https://nako.de/en/research/research-data/genetic-data/",
+        "ref": "url:b2fd7ee970f28b00",
+        "unit": "people",
+        "stage": "target",
+        "scale": {
+          "op": ">=",
+          "value": 25000
+        },
+        "summary_order": 3
+      },
+      {
+        "metric": "enrolled",
+        "stage": "enrolled",
+        "unit": "people",
+        "scale": {
+          "op": "~",
+          "value": 200000
+        },
+        "scope": "Initial NAKO recruitment",
+        "source": "https://nako.de/en/research/",
+        "ref": "url:63c5c1bafc0e2b1a",
+        "summary_order": 1
+      }
+    ],
+    "overlap_check": [
+      "biobanks/europe/genome-of-europe"
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "pmid:24840228",
+        "type": "article",
+        "title": "The German National Cohort: aims, study design and organization.",
+        "citation": "German National Cohort (GNC) Consortium. The German National Cohort: aims, study design and organization. Eur J Epidemiol (2014). doi:10.1007/s10654-014-9890-7. PMID 24840228",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24840228/",
+        "year": 2014,
+        "authors_short": "German National Cohort (GNC) Consortium",
+        "pmid": "24840228",
+        "pmcid": "PMC4050302",
+        "journal": "Eur J Epidemiol",
+        "volume": "29",
+        "issue": "5",
+        "pages": "371-382",
+        "doi": "10.1007/s10654-014-9890-7"
+      },
+      {
+        "id": "url:b2fd7ee970f28b00",
+        "type": "project",
+        "url": "https://nako.de/en/research/research-data/genetic-data/",
+        "title": "German National Cohort. NAKO genetic data",
+        "accessed": "2027-01-02",
+        "citation": "German National Cohort. NAKO genetic data. https://nako.de/en/research/research-data/genetic-data/ (accessed 2027-01-02)."
+      },
+      {
+        "id": "url:63c5c1bafc0e2b1a",
+        "type": "project",
+        "url": "https://nako.de/en/research/",
+        "title": "German National Cohort. Research with NAKO",
+        "accessed": "2027-01-02",
+        "citation": "German National Cohort. Research with NAKO. https://nako.de/en/research/ (accessed 2027-01-02)."
+      }
+    ],
+    "primary_reference": "pmid:24840228",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Population cohort",
+      "geography": "single",
+      "country_code": "DE",
+      "access_links": [
+        "https://nako.de/en/research/research-data/genetic-data/"
+      ]
+    },
+    "relationships": [
+      {
+        "target": "biobanks/europe/genome-of-europe",
+        "relation": "check_overlap",
+        "ref": "url:b2fd7ee970f28b00"
+      }
+    ],
+    "assays": {
+      "array": {
+        "status": "planned",
+        "refs": [
+          "url:b2fd7ee970f28b00"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "planned",
+        "refs": [
+          "url:b2fd7ee970f28b00"
+        ]
+      }
+    },
+    "size_status": "reported"
+  }
 }

@@ -1,0 +1,110 @@
+{
+  "NAME": "Chinese National Twin Registry",
+  "SHORT NAME": "CNTR",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "family-based",
+  "SAMPLE SIZE": "~500 twins before array QC",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/31708009/",
+  "DESCRIPTION": "Twins in the 240-pair Illumina HumanOmniZhongHua-8 experiment before quality control.",
+  "PARTICIPANTS": "Twins in the 240-pair Illumina HumanOmniZhongHua-8 experiment before quality control.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Huang T, Gao W, Lv J, et al. The Chinese National Twin Registry: A Unique Data Source for Systems Epidemiology of Complex Disease. Twin Res Hum Genet (2019). doi:10.1017/thg.2019.85. PMID 31708009",
+  "TAGS": [
+    "Biobank / cohort",
+    "Family-based",
+    "Twin study",
+    "Genotyping array"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "The Chinese National Twin Registry: A Unique Data Source for Systems Epidemiology of Complex Disease.",
+        "authors_short": "Huang T, Gao W, Lv J, et al",
+        "journal": "Twin Res Hum Genet",
+        "pmid": "31708009",
+        "doi": "10.1017/thg.2019.85",
+        "id": "pmid:31708009",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31708009/",
+        "year": 2019,
+        "citation": "Huang T, Gao W, Lv J, et al. The Chinese National Twin Registry: A Unique Data Source for Systems Epidemiology of Complex Disease. Twin Res Hum Genet (2019). doi:10.1017/thg.2019.85. PMID 31708009"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "array",
+        "scale": {
+          "op": "~",
+          "value": 500
+        },
+        "unit": "people",
+        "stage": "assayed",
+        "scope": "Twins in the 240-pair Illumina HumanOmniZhongHua-8 experiment before quality control.",
+        "source": "https://doi.org/10.1017/thg.2019.85",
+        "ref": "pmid:31708009",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:31708009",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Family-based",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [
+      {
+        "target": "biobanks/asia/qingdao-twin-registry",
+        "relation": "check_overlap",
+        "ref": "pmid:31708009"
+      },
+      {
+        "target": "biobanks/asia/guangzhou-twin-eye-study",
+        "ref": "pmid:31708009",
+        "relation": "check_overlap"
+      }
+    ],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "pmid:31708009"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "中国双生子登记系统",
+      "area_zh": "全国多地",
+      "group_zh": "家系与双生子",
+      "name_status": "named",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 500 人",
+      "method_zh": "芯片",
+      "note_zh": "以双生子个体计，约240对进入芯片分型。这是登记系统的一个子集。",
+      "evidence_location_zh": "论文正文或表格",
+      "source_pmid": "31708009",
+      "threshold_met": true
+    },
+    "overlap_check": [
+      "biobanks/asia/qingdao-twin-registry",
+      "biobanks/asia/guangzhou-twin-eye-study"
+    ]
+  }
+}

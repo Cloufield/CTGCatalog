@@ -1,0 +1,99 @@
+{
+  "NAME": "Framingham Heart Study",
+  "SECTION": "Biobanks",
+  "TOPIC": "AMERICA",
+  "CONTINENT": "AMERICA",
+  "STUDY TYPE": "family cohort",
+  "MAIN_ANCESTRY": "EUR",
+  "PARTICIPANTS": "Three generations of families in Framingham, Massachusetts",
+  "ADDED": "2027-01",
+  "SAMPLE SIZE": "~9k genotyped in SHARe",
+  "DESCRIPTION": "Multigenerational cardiovascular cohort in Massachusetts. The SHARe dataset counts array genotypes after sample checks.",
+  "SHORT NAME": "FHS",
+  "URL": "https://dbgap.ncbi.nlm.nih.gov/study/phs000128.v3.p3/",
+  "DATA ACCESS": "https://dbgap.ncbi.nlm.nih.gov/study/phs000128.v3.p3/",
+  "MANUAL_CITATION": "dbGaP Study Details - phs000128.v3.p3. https://dbgap.ncbi.nlm.nih.gov/study/phs000128.v3.p3/",
+  "CITATION": "Mahmood SS, Levy D, Vasan RS, et al. The Framingham Heart Study and the epidemiology of cardiovascular disease: a historical perspective. Lancet (2014). doi:10.1016/s0140-6736(13)61752-3. PMID 24084292",
+  "TAGS": [
+    "Biobank / cohort",
+    "Family-based",
+    "Longitudinal",
+    "Genotyping array"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "array",
+        "n": 9274,
+        "relation": "=",
+        "scope": "FHS SHARe after sample checks, phs000128.v3.p3",
+        "source": "https://dbgap.ncbi.nlm.nih.gov/study/phs000128.v3.p3/",
+        "ref": "url:eebee03fff8bcd70",
+        "unit": "people",
+        "stage": "after_qc",
+        "scale": {
+          "op": "~",
+          "value": 9000
+        },
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "pmid:24084292",
+        "type": "article",
+        "title": "The Framingham Heart Study and the epidemiology of cardiovascular disease: a historical perspective.",
+        "citation": "Mahmood SS, Levy D, Vasan RS, et al. The Framingham Heart Study and the epidemiology of cardiovascular disease: a historical perspective. Lancet (2014). doi:10.1016/s0140-6736(13)61752-3. PMID 24084292",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24084292/",
+        "year": 2014,
+        "authors_short": "Mahmood SS, Levy D, Vasan RS, et al",
+        "pmid": "24084292",
+        "pmcid": "PMC4159698",
+        "journal": "Lancet",
+        "volume": "383",
+        "issue": "9921",
+        "pages": "999-1008",
+        "doi": "10.1016/s0140-6736(13)61752-3"
+      },
+      {
+        "id": "url:eebee03fff8bcd70",
+        "type": "repository",
+        "url": "https://dbgap.ncbi.nlm.nih.gov/study/phs000128.v3.p3/",
+        "title": "NCBI dbGaP. Framingham Heart Study, phs000128.v3.p3",
+        "accessed": "2027-01-02",
+        "citation": "NCBI dbGaP. Framingham Heart Study, phs000128.v3.p3. https://dbgap.ncbi.nlm.nih.gov/study/phs000128.v3.p3/ (accessed 2027-01-02)."
+      }
+    ],
+    "primary_reference": "pmid:24084292",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Family-based",
+      "geography": "single",
+      "country_code": "US",
+      "access_links": [
+        "https://dbgap.ncbi.nlm.nih.gov/study/phs000128.v3.p3/"
+      ]
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "url:eebee03fff8bcd70"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported"
+  }
+}

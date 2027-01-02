@@ -64,6 +64,7 @@ theme:
 extra_css:
   - stylesheets/gwaslab-theme.css
   - stylesheets/extra.min.css
+  - stylesheets/biobank-filter.css
 
 markdown_extensions:
   - md_in_html
@@ -77,6 +78,7 @@ markdown_extensions:
       generic: true
 
 extra_javascript:
+  - javascripts/biobank-filter.js
   - javascripts/mathjax.js
   - https://unpkg.com/tablesort@5.3.0/dist/tablesort.min.js
   - javascripts/tablesort.js
@@ -115,12 +117,13 @@ not_in_nav: |
 nav: 
     - Home : index.md
     - Biobanks: 
-      - Biobanks: Biobanks.md 
+      - Major global cohorts: Biobanks.md
       - Africa: Biobanks_AFRICA.md
       - America: Biobanks_AMERICA.md
       - Asia: Biobanks_ASIA.md
       - Europe: Biobanks_EUROPE.md
       - Oceania: Biobanks_OCEANIA.md
+      - Mainland China, Hong Kong, Macao and Taiwan: Biobanks_China.md
     - Sumstats: 
       - Sumstats: Sumstats.md 
       - Behaviour: Sumstats_Behaviour.md

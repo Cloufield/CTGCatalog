@@ -1,0 +1,97 @@
+{
+  "NAME": "NHRI-RP-1",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "genomic reference resource",
+  "SAMPLE SIZE": "~2.6k WGS samples",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/42576224/",
+  "DESCRIPTION": "Taiwanese whole genomes from in-house National Health Research Institutes datasets used to construct NHRI-RP-1.",
+  "PARTICIPANTS": "Taiwanese whole genomes from in-house National Health Research Institutes datasets used to construct NHRI-RP-1.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Cheng KH, Chen YR, Chung RH, et al. A population-specific genomic reference panel for Taiwan: NHRI-RP-1. J Biomed Sci (2026). doi:10.1186/s12929-026-01261-y. PMID 42576224",
+  "TAGS": [
+    "Biobank / cohort",
+    "Genomic reference resource",
+    "WGS",
+    "Population genetics"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "pmid": "42576224",
+        "pmcid": "PMC13459345",
+        "title": "A population-specific genomic reference panel for Taiwan: NHRI-RP-1.",
+        "authors_short": "Cheng KH, Chen YR, Chung RH, et al",
+        "journal": "J Biomed Sci",
+        "doi": "10.1186/s12929-026-01261-y",
+        "id": "pmid:42576224",
+        "year": 2026,
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42576224/",
+        "citation": "Cheng KH, Chen YR, Chung RH, et al. A population-specific genomic reference panel for Taiwan: NHRI-RP-1. J Biomed Sci (2026). doi:10.1186/s12929-026-01261-y. PMID 42576224"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "WGS",
+        "unit": "samples",
+        "stage": "analysis",
+        "n": 2561,
+        "relation": "=",
+        "scale": {
+          "op": "~",
+          "value": 2600
+        },
+        "scope": "Taiwanese whole genomes from in-house National Health Research Institutes datasets used to construct NHRI-RP-1.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13459345/",
+        "ref": "pmid:42576224",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:42576224",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Genomic reference resource",
+      "geography": "single",
+      "country_code": "TW",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "quantified",
+        "refs": [
+          "pmid:42576224"
+        ]
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "台湾国卫院基因组参考面板 NHRI-RP-1",
+      "area_zh": "台湾",
+      "group_zh": "群体参考",
+      "method_zh": "WGS",
+      "name_status": "named",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 2,600 份样本",
+      "note_zh": "参考面板基于国卫院内部的 2,561 份全基因组序列，按来源数据规模计。",
+      "evidence_location_zh": "论文摘要",
+      "threshold_met": true,
+      "source_pmid": "42576224"
+    }
+  }
+}

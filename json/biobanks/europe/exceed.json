@@ -1,0 +1,101 @@
+{
+  "NAME": "Extended Cohort for E-health, Environment and DNA",
+  "SECTION": "Biobanks",
+  "TOPIC": "EUROPE",
+  "CONTINENT": "EUROPE",
+  "STUDY TYPE": "population cohort",
+  "MAIN_ANCESTRY": "Multiple ancestries",
+  "PARTICIPANTS": "Adults in Leicester, Leicestershire and Rutland, UK",
+  "ADDED": "2027-01",
+  "SAMPLE SIZE": "~10k recruited / ~5k array",
+  "DESCRIPTION": "Leicester cohort linking health records, environmental measures and genetics. Initial recruitment included a subset genotyped on the UK Biobank array.",
+  "SHORT NAME": "EXCEED",
+  "URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11635928/",
+  "MANUAL_CITATION": "Extended Cohort for E-health, Environment and DNA (EXCEED) COVID-19 focus. PMC11635928",
+  "CITATION": "Lee PH, Guyatt AL, John C, et al. Extended Cohort for E-health, Environment and DNA (EXCEED) COVID-19 focus. Wellcome Open Res (2021). doi:10.12688/wellcomeopenres.17437.1. PMID 39669688",
+  "TAGS": [
+    "Biobank / cohort",
+    "Population cohort",
+    "Genotyping array"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "enrolled",
+        "n": 10156,
+        "relation": "=",
+        "scope": "Initial recruitment 2013–2018",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11635928/",
+        "ref": "pmid:39669688",
+        "unit": "people",
+        "stage": "enrolled",
+        "scale": {
+          "op": "~",
+          "value": 10000
+        },
+        "summary_order": 1
+      },
+      {
+        "metric": "array",
+        "n": 5214,
+        "relation": "=",
+        "scope": "Initial recruitment, UK Biobank array",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11635928/",
+        "ref": "pmid:39669688",
+        "unit": "people",
+        "stage": "analysis",
+        "scale": {
+          "op": "~",
+          "value": 5000
+        },
+        "summary_order": 2
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "pmid:39669688",
+        "type": "article",
+        "title": "Extended Cohort for E-health, Environment and DNA (EXCEED) COVID-19 focus.",
+        "citation": "Lee PH, Guyatt AL, John C, et al. Extended Cohort for E-health, Environment and DNA (EXCEED) COVID-19 focus. Wellcome Open Res (2021). doi:10.12688/wellcomeopenres.17437.1. PMID 39669688",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39669688/",
+        "year": 2021,
+        "authors_short": "Lee PH, Guyatt AL, John C, et al",
+        "pmid": "39669688",
+        "pmcid": "PMC11635928",
+        "journal": "Wellcome Open Res",
+        "volume": "6",
+        "pages": "349",
+        "doi": "10.12688/wellcomeopenres.17437.1"
+      }
+    ],
+    "primary_reference": "pmid:39669688",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Population cohort",
+      "geography": "single",
+      "country_code": "GB",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "pmid:39669688"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported"
+  }
+}

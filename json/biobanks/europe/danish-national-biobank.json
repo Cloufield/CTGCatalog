@@ -4,14 +4,92 @@
   "SECTION": "Biobanks",
   "TOPIC": "EUROPE",
   "CONTINENT": "EUROPE",
-  "SAMPLE SIZE": "millions of stored samples (registry-linked)",
+  "SAMPLE SIZE": "~3M serum samples / ~1M donors",
   "NOTE": "National archive of human tissue and fluid samples; genotyping in linked research studies.",
-  "DESCRIPTION": "Nationwide biobank infrastructure integrating samples from the health system; enables large-scale genetic and epidemiological studies when linked to Danish registers.",
+  "DESCRIPTION": "Danish national biospecimen infrastructure linked to registers. The scale shown refers to the serum collection only.",
   "MANUAL_CITATION": "Statens Serum Institut. The Danish National Biobank (DNB): national storage, Danish Biobank Register, and access framework for health research in Denmark. Overview: https://en.ssi.dk/research/the-danish-national-biobank",
   "URL": "https://www.danishnationalbiobank.com/",
-  "_meta": {
-    "source_sheet": "Biobanks"
-  },
   "MAIN_ANCESTRY": "EUR",
-  "PARTICIPANTS": "Danish national biobank participants"
+  "PARTICIPANTS": "Danish national biobank participants",
+  "DATA ACCESS": "https://www.danishnationalbiobank.com/research-info/dnb-biological-samples",
+  "LAST_REVIEWED": "2027-01",
+  "STUDY TYPE": "biobank network or infrastructure",
+  "CITATION": "Statens Serum Institut. Danish National Biobank biological samples. https://www.danishnationalbiobank.com/research-info/dnb-biological-samples (accessed 2027-01-02).",
+  "TAGS": [
+    "Biobank / cohort",
+    "Biobank infrastructure"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "specimens",
+        "n": 3300000,
+        "relation": "=",
+        "scope": "Serum samples only",
+        "source": "https://www.danishnationalbiobank.com/research-info/dnb-biological-samples",
+        "ref": "url:74b26cef0d0f1c0f",
+        "unit": "specimens",
+        "stage": "inventory",
+        "scale": {
+          "op": "~",
+          "value": 3000000
+        },
+        "summary_order": 1
+      },
+      {
+        "metric": "biospecimen_donors",
+        "n": 950000,
+        "relation": "=",
+        "scope": "Serum collection only",
+        "source": "https://www.danishnationalbiobank.com/research-info/dnb-biological-samples",
+        "ref": "url:74b26cef0d0f1c0f",
+        "unit": "people",
+        "stage": "inventory",
+        "scale": {
+          "op": "~",
+          "value": 1000000
+        },
+        "summary_order": 2
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "url:74b26cef0d0f1c0f",
+        "type": "project",
+        "url": "https://www.danishnationalbiobank.com/research-info/dnb-biological-samples",
+        "title": "Statens Serum Institut. Danish National Biobank biological samples",
+        "accessed": "2027-01-02",
+        "citation": "Statens Serum Institut. Danish National Biobank biological samples. https://www.danishnationalbiobank.com/research-info/dnb-biological-samples (accessed 2027-01-02)."
+      }
+    ],
+    "primary_reference": "url:74b26cef0d0f1c0f",
+    "citation_role": "website",
+    "resource": {
+      "version": 1,
+      "type": "Biobank infrastructure",
+      "geography": "single",
+      "country_code": "DK",
+      "access_links": [
+        "https://www.danishnationalbiobank.com/research-info/dnb-biological-samples"
+      ]
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported"
+  }
 }

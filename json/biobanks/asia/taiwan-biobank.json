@@ -4,15 +4,146 @@
   "SECTION": "Biobanks",
   "TOPIC": "ASIA",
   "CONTINENT": "ASIA",
-  "SAMPLE SIZE": "~150k",
+  "SAMPLE SIZE": ">150k participants / ~1.5k WGS / ~100k imputed in study",
   "DATA ACCESS": "https://taiwanview.twbiobank.org.tw/data_appl (application required)",
-  "MANUAL_CITATION": "Feng, Y. C. A., Chen, C. Y., Chen, T. T., Kuo, P. H., Hsu, Y. H., Yang, H. I., ... & Lin, Y. F. (2021). Taiwan Biobank: a rich biomedical research database of the Taiwanese population. medRxiv.\n Feng, Y. C. A., Chen, C. Y., Chen, T. T., Kuo, P. H., Hsu, Y. H., Yang, H. I., ... & Lin, Y. F. (2022). Taiwan Biobank: a rich biomedical research database of the Taiwanese population. Cell Genomics, 100197.",
+  "MANUAL_CITATION": "Feng, Y. C. A., Chen, C. Y., Chen, T. T., Kuo, P. H., Hsu, Y. H., Yang, H. I., ... & Lin, Y. F. (2021). Taiwan Biobank: a rich biomedical research database of the Taiwanese population. medRxiv.\n Feng, Y. C. A., Chen, C. Y., Chen, T. T., Kuo, P. H., Hsu, Y. H., Yang, H. I., ... & Lin, Y. F. (2022). Taiwan Biobank: a rich biomedical research database of the Taiwanese population. Cell Genomics, 100197.\nMitochondrial variation in Taiwan Biobank reveals ancestry structure and trait associations. PMID 41244588",
   "URL": "https://www.twbiobank.org.tw/",
-  "DESCRIPTION": "The Taiwan Biobank (TWB) is an ongoing prospective study of over 150,000 individuals aged 30-70. A comprehensive list of phenotypes was collected for each consented participant at recruitment and follow-up visits through structured interviews and physical measurements. Biomarkers and genetic data were also generated for all participants from blood and urine samples.",
+  "DESCRIPTION": "Taiwan Biobank links longitudinal health measures to genomic data. The mitochondrial variation study used different sequencing and imputation subsets.",
   "MAIN_ANCESTRY": "EAS",
   "PARTICIPANTS": "Han Chinese adults (general-population recruitment)",
-  "CITATION": "Feng, Y. C. A., Chen, C. Y., Chen, T. T., Kuo, P. H., Hsu, Y. H., Yang, H. I., ... & Lin, Y. F. (2021). Taiwan Biobank: a rich biomedical research database of the Taiwanese population. medRxiv. Feng, Y. C. A., Chen, C. Y., Chen, T. T., Kuo, P. H., Hsu, Y. H., Yang, H. I., ... & Lin, Y. F. (2022). Taiwan Biobank: a rich biomedical research database of the Taiwanese population. Cell Genomics, 100197.",
+  "CITATION": "Feng YA, Chen CY, Chen TT, et al. Taiwan Biobank: A rich biomedical research database of the Taiwanese population. Cell Genom (2022). doi:10.1016/j.xgen.2022.100197. PMID 36776991",
+  "LAST_REVIEWED": "2027-01",
+  "STUDY TYPE": "population cohort",
+  "TAGS": [
+    "Biobank / cohort",
+    "Population cohort",
+    "WGS",
+    "Imputation"
+  ],
   "_meta": {
-    "source_sheet": "Biobanks"
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "WGS",
+        "n": 1492,
+        "relation": "=",
+        "scope": "Mitochondrial analysis subset",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/41244588/",
+        "ref": "pmid:41244588",
+        "unit": "people",
+        "stage": "analysis",
+        "scale": {
+          "op": "~",
+          "value": 1500
+        },
+        "summary_order": 2
+      },
+      {
+        "metric": "imputed",
+        "n": 101473,
+        "relation": "=",
+        "scope": "Mitochondrial variant imputation study",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/41244588/",
+        "ref": "pmid:41244588",
+        "unit": "people",
+        "stage": "imputed",
+        "scale": {
+          "op": "~",
+          "value": 100000
+        },
+        "summary_order": 3
+      },
+      {
+        "metric": "enrolled",
+        "stage": "enrolled",
+        "unit": "people",
+        "scale": {
+          "op": ">",
+          "value": 150000
+        },
+        "scope": "Taiwan Biobank profile population",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/36776991/",
+        "ref": "pmid:36776991",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "pmid:36776991",
+        "type": "article",
+        "title": "Taiwan Biobank: A rich biomedical research database of the Taiwanese population.",
+        "citation": "Feng YA, Chen CY, Chen TT, et al. Taiwan Biobank: A rich biomedical research database of the Taiwanese population. Cell Genom (2022). doi:10.1016/j.xgen.2022.100197. PMID 36776991",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36776991/",
+        "year": 2022,
+        "authors_short": "Feng YA, Chen CY, Chen TT, et al",
+        "pmid": "36776991",
+        "pmcid": "PMC9903657",
+        "journal": "Cell Genom",
+        "volume": "2",
+        "issue": "11",
+        "pages": "100197",
+        "doi": "10.1016/j.xgen.2022.100197"
+      },
+      {
+        "id": "pmid:41244588",
+        "type": "article",
+        "title": "Mitochondrial variation in Taiwan Biobank reveals ancestry structure and trait associations.",
+        "citation": "Chou TH, Chien PM, Chen PX, et al. Mitochondrial variation in Taiwan Biobank reveals ancestry structure and trait associations. iScience (2025). doi:10.1016/j.isci.2025.113746. PMID 41244588",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41244588/",
+        "year": 2025,
+        "authors_short": "Chou TH, Chien PM, Chen PX, et al",
+        "pmid": "41244588",
+        "pmcid": "PMC12616121",
+        "journal": "iScience",
+        "volume": "28",
+        "issue": "11",
+        "pages": "113746",
+        "doi": "10.1016/j.isci.2025.113746"
+      }
+    ],
+    "primary_reference": "pmid:36776991",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Population cohort",
+      "geography": "single",
+      "country_code": "TW",
+      "access_links": [
+        "https://taiwanview.twbiobank.org.tw/data_appl"
+      ]
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "quantified",
+        "refs": [
+          "pmid:41244588"
+        ]
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "台湾人体生物资料库",
+      "area_zh": "台湾",
+      "group_zh": "社区与人群",
+      "method_zh": "WGS + 基因型填补",
+      "name_status": "named",
+      "follow_up_zh": "明确随访",
+      "scale_zh": "WGS 约 1,500 人，填补约 10 万人",
+      "note_zh": "线粒体研究中的两个分析子集可能重叠，不能相加。",
+      "source_pmid": "41244588",
+      "evidence_location_zh": "论文正文",
+      "threshold_met": true,
+      "also_global": true
+    }
   }
 }

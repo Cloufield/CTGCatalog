@@ -1,0 +1,101 @@
+{
+  "NAME": "Anqing Pregnant Women Cohort (APWC)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "birth cohort",
+  "SAMPLE SIZE": "~2.6k genome-wide genotypes",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/42482087/",
+  "DESCRIPTION": "Two stages of the Anqing pregnancy cohort contributed 536 gestational diabetes cases and 2,051 controls to the genome-wide analysis.",
+  "PARTICIPANTS": "Two stages of the Anqing pregnancy cohort contributed 536 gestational diabetes cases and 2,051 controls to the genome-wide analysis.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Dong Y, Hu AQ, Han BX, et al. Genomic and lipidomic analysis reveals lipid mediation of genetic risk in gestational diabetes. BMC Med (2026). doi:10.1186/s12916-026-05083-5. PMID 42482087",
+  "TAGS": [
+    "Biobank / cohort",
+    "Birth cohort",
+    "Genome-wide genotyping",
+    "GWAS",
+    "Case-control study"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "pmid": "42482087",
+        "pmcid": "PMC13681748",
+        "title": "Genomic and lipidomic analysis reveals lipid mediation of genetic risk in gestational diabetes.",
+        "authors_short": "Dong Y, Hu AQ, Han BX, et al",
+        "journal": "BMC Med",
+        "doi": "10.1186/s12916-026-05083-5",
+        "id": "pmid:42482087",
+        "year": 2026,
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42482087/",
+        "citation": "Dong Y, Hu AQ, Han BX, et al. Genomic and lipidomic analysis reveals lipid mediation of genetic risk in gestational diabetes. BMC Med (2026). doi:10.1186/s12916-026-05083-5. PMID 42482087"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "genotype",
+        "unit": "people",
+        "stage": "analysis",
+        "n": 2587,
+        "relation": "=",
+        "scale": {
+          "op": "~",
+          "value": 2600
+        },
+        "scope": "Two stages of the Anqing pregnancy cohort contributed 536 gestational diabetes cases and 2,051 controls to the genome-wide analysis.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13681748/",
+        "ref": "pmid:42482087",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:42482087",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Birth cohort",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "安庆孕妇队列",
+      "area_zh": "安徽安庆",
+      "group_zh": "出生与母婴",
+      "method_zh": "全基因组分型",
+      "name_status": "named",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 2,600 人",
+      "note_zh": "安庆市立医院两阶段妊娠糖尿病分析共 536 例病例、2,051 名对照。脂质组子集不重复计入。",
+      "evidence_location_zh": "论文方法",
+      "threshold_met": true,
+      "source_pmid": "42482087",
+      "province_codes": [
+        "AH"
+      ],
+      "cases": 536,
+      "controls": 2051
+    }
+  }
+}

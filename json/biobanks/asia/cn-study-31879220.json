@@ -1,0 +1,97 @@
+{
+  "NAME": "Extranodal NK/T-cell lymphoma discovery GWAS (PMID 31879220)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "case-control study",
+  "SAMPLE SIZE": "~8.5k genome-wide genotypes",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/31879220/",
+  "DESCRIPTION": "Han Chinese discovery series from 19 centres, with replication samples excluded.",
+  "PARTICIPANTS": "Han Chinese discovery series from 19 centres, with replication samples excluded.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Lin GW, Xu C, Chen K, et al. Genetic risk of extranodal natural killer T-cell lymphoma: a genome-wide association study in multiple populations. Lancet Oncol (2020). doi:10.1016/S1470-2045(19)30799-5. PMID 31879220",
+  "TAGS": [
+    "Biobank / cohort",
+    "Case-control study",
+    "Genome-wide genotyping",
+    "Study-defined sample",
+    "GWAS"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "pmid": "31879220",
+        "title": "Genetic risk of extranodal natural killer T-cell lymphoma: a genome-wide association study in multiple populations.",
+        "authors_short": "Lin GW, Xu C, Chen K, et al",
+        "journal": "Lancet Oncol",
+        "doi": "10.1016/S1470-2045(19)30799-5",
+        "id": "pmid:31879220",
+        "year": 2020,
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31879220/",
+        "citation": "Lin GW, Xu C, Chen K, et al. Genetic risk of extranodal natural killer T-cell lymphoma: a genome-wide association study in multiple populations. Lancet Oncol (2020). doi:10.1016/S1470-2045(19)30799-5. PMID 31879220"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "genotype",
+        "unit": "people",
+        "stage": "analysis",
+        "n": 8452,
+        "relation": "=",
+        "scale": {
+          "op": "~",
+          "value": 8500
+        },
+        "scope": "Han Chinese discovery series from 19 centres, with replication samples excluded.",
+        "source": "https://doi.org/10.1016/S1470-2045(19)30799-5",
+        "ref": "pmid:31879220",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:31879220",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Case-control study",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "结外 NK/T 细胞淋巴瘤多中心研究",
+      "area_zh": "南部、中部及北部 19 个中心",
+      "group_zh": "专病与临床队列",
+      "method_zh": "全基因组分型",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 8,500 人",
+      "note_zh": "按发现阶段 700 例及 7,752 名对照计，未将四组验证样本合并。",
+      "evidence_location_zh": "论文摘要",
+      "threshold_met": true,
+      "source_pmid": "31879220",
+      "cases": 700,
+      "controls": 7752
+    }
+  }
+}

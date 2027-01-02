@@ -1,0 +1,99 @@
+{
+  "NAME": "4D-SZ cohort",
+  "SHORT NAME": "4D-SZ",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "population cohort",
+  "SAMPLE SIZE": "~3k WGS",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/34873157/",
+  "DESCRIPTION": "Adults sampled at a 2017 health examination in Shenzhen with high-depth human WGS.",
+  "PARTICIPANTS": "Adults sampled at a 2017 health examination in Shenzhen with high-depth human WGS.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Liu X, Tong X, Zhu J, et al. Metagenome-genome-wide association studies reveal human genetic impact on the oral microbiome. Cell Discov (2021). doi:10.1038/s41421-021-00356-0. PMID 34873157",
+  "TAGS": [
+    "Biobank / cohort",
+    "Population cohort",
+    "Multi-omics",
+    "WGS"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "Metagenome-genome-wide association studies reveal human genetic impact on the oral microbiome.",
+        "authors_short": "Liu X, Tong X, Zhu J, et al",
+        "journal": "Cell Discov",
+        "pmid": "34873157",
+        "doi": "10.1038/s41421-021-00356-0",
+        "pmcid": "PMC8648780",
+        "id": "pmid:34873157",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34873157/",
+        "year": 2021,
+        "citation": "Liu X, Tong X, Zhu J, et al. Metagenome-genome-wide association studies reveal human genetic impact on the oral microbiome. Cell Discov (2021). doi:10.1038/s41421-021-00356-0. PMID 34873157"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "WGS",
+        "scale": {
+          "op": "~",
+          "value": 3000
+        },
+        "unit": "people",
+        "stage": "assayed",
+        "scope": "Adults sampled at a 2017 health examination in Shenzhen with high-depth human WGS.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8648780/",
+        "ref": "pmid:34873157",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:34873157",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Population cohort",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "quantified",
+        "refs": [
+          "pmid:34873157"
+        ]
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "深圳 4D-SZ 多组学队列",
+      "area_zh": "广东深圳",
+      "group_zh": "社区与人群",
+      "name_status": "named",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 3,000 人",
+      "method_zh": "WGS",
+      "note_zh": "只计宿主全基因组测序，口腔样品数另有口径。",
+      "evidence_location_zh": "论文正文或表格",
+      "source_pmid": "34873157",
+      "threshold_met": true,
+      "province_codes": [
+        "GD"
+      ]
+    }
+  }
+}

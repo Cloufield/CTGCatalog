@@ -1,0 +1,101 @@
+{
+  "NAME": "Inner Mongolia Han population study (PMID 42904016)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "genomic reference resource",
+  "SAMPLE SIZE": "~180 array",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/42904016/",
+  "DESCRIPTION": "Han participants across 12 prefecture-level areas in Inner Mongolia. Of 225 genotyped participants, 182 unrelated individuals passed quality control.",
+  "PARTICIPANTS": "Han participants across 12 prefecture-level areas in Inner Mongolia. Of 225 genotyped participants, 182 unrelated individuals passed quality control.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Li X, Wang M, Su H, et al. Evolutionary history and biological adaptation of Han Chinese people on the Mongolian Plateau. Hlife (2024). doi:10.1016/j.hlife.2024.04.005. PMID 42904016",
+  "TAGS": [
+    "Biobank / cohort",
+    "Genomic reference resource",
+    "Genotyping array",
+    "Study-defined sample",
+    "Population genetics"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "pmid": "42904016",
+        "pmcid": "PMC13681629",
+        "title": "Evolutionary history and biological adaptation of Han Chinese people on the Mongolian Plateau.",
+        "authors_short": "Li X, Wang M, Su H, et al",
+        "journal": "Hlife",
+        "doi": "10.1016/j.hlife.2024.04.005",
+        "id": "pmid:42904016",
+        "year": 2024,
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42904016/",
+        "citation": "Li X, Wang M, Su H, et al. Evolutionary history and biological adaptation of Han Chinese people on the Mongolian Plateau. Hlife (2024). doi:10.1016/j.hlife.2024.04.005. PMID 42904016"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "array",
+        "unit": "people",
+        "stage": "analysis",
+        "n": 182,
+        "relation": "=",
+        "scale": {
+          "op": "~",
+          "value": 180
+        },
+        "scope": "Han participants across 12 prefecture-level areas in Inner Mongolia. Of 225 genotyped participants, 182 unrelated individuals passed quality control.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13681629/",
+        "ref": "pmid:42904016",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:42904016",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Genomic reference resource",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "pmid:42904016"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "内蒙古汉族群体遗传研究",
+      "area_zh": "内蒙古十二盟市",
+      "group_zh": "群体参考",
+      "method_zh": "芯片",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 180 人",
+      "note_zh": "内蒙古 12 个盟市共 225 人使用 Affymetrix WG V1 芯片，质控后保留 182 名无近亲关系者。",
+      "evidence_location_zh": "论文方法",
+      "threshold_met": true,
+      "source_pmid": "42904016",
+      "province_codes": [
+        "NM"
+      ]
+    }
+  }
+}

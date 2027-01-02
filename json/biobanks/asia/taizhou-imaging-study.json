@@ -4,13 +4,90 @@
   "SECTION": "Biobanks",
   "TOPIC": "ASIA",
   "CONTINENT": "ASIA",
-  "SAMPLE SIZE": "~1K",
+  "SAMPLE SIZE": "~900 initial participants",
   "MANUAL_CITATION": "Jiang, Y., Cui, M., Tian, W., Zhu, S., Chen, J., Suo, C., ... & Taizhou Imaging Study Group. (2021). Lifestyle, multi‐omics features, and preclinical dementia among Chinese: the Taizhou Imaging Study. Alzheimer's & Dementia, 17(1), 18-28.",
   "DESCRIPTION": "Prospective Chinese cohort (Taizhou) combining lifestyle factors with multi-omics and brain imaging to study aging and preclinical dementia.",
   "URL": "https://www.fdtzihs.org.cn/dljs",
-  "_meta": {
-    "source_sheet": "Biobanks"
-  },
   "MAIN_ANCESTRY": "EAS",
-  "PARTICIPANTS": "Han Chinese adults (Taizhou imaging cohort)"
+  "PARTICIPANTS": "Han Chinese adults (Taizhou imaging cohort)",
+  "LAST_REVIEWED": "2027-01",
+  "STUDY TYPE": "population cohort",
+  "CITATION": "Jiang Y, Cui M, Tian W, et al. Lifestyle, multi-omics features, and preclinical dementia among Chinese: The Taizhou Imaging Study. Alzheimers Dement (2021). doi:10.1002/alz.12171. PMID 32776666",
+  "TAGS": [
+    "Biobank / cohort",
+    "Population cohort",
+    "Prospective cohort",
+    "Imaging"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "baseline",
+        "n": 904,
+        "relation": "=",
+        "scope": "Initial imaging subcohort, 2013–2018",
+        "source": "https://atlaslongitudinaldatasets.ac.uk/datasets/tis",
+        "ref": "url:84ddf33308d9ab11",
+        "unit": "people",
+        "stage": "baseline",
+        "scale": {
+          "op": "~",
+          "value": 900
+        },
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "pmid:32776666",
+        "type": "article",
+        "title": "Lifestyle, multi-omics features, and preclinical dementia among Chinese: The Taizhou Imaging Study.",
+        "citation": "Jiang Y, Cui M, Tian W, et al. Lifestyle, multi-omics features, and preclinical dementia among Chinese: The Taizhou Imaging Study. Alzheimers Dement (2021). doi:10.1002/alz.12171. PMID 32776666",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32776666/",
+        "year": 2021,
+        "authors_short": "Jiang Y, Cui M, Tian W, et al",
+        "pmid": "32776666",
+        "journal": "Alzheimers Dement",
+        "volume": "17",
+        "issue": "1",
+        "pages": "18-28",
+        "doi": "10.1002/alz.12171"
+      },
+      {
+        "id": "url:84ddf33308d9ab11",
+        "type": "repository",
+        "url": "https://atlaslongitudinaldatasets.ac.uk/datasets/tis",
+        "title": "Atlas of Longitudinal Datasets. Taizhou Imaging Study",
+        "accessed": "2027-01-02",
+        "citation": "Atlas of Longitudinal Datasets. Taizhou Imaging Study. https://atlaslongitudinaldatasets.ac.uk/datasets/tis (accessed 2027-01-02)."
+      }
+    ],
+    "primary_reference": "pmid:32776666",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Population cohort",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported"
+  }
 }

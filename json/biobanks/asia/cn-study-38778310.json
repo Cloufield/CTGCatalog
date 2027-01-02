@@ -1,0 +1,98 @@
+{
+  "NAME": "Tianjin neonatal intensive care series (PMID 38778310)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "clinical series",
+  "SAMPLE SIZE": "~120 WES",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/38778310/",
+  "DESCRIPTION": "Neonates with suspected genetic diseases in intensive care at Tianjin Children's Hospital, 2018–2021.",
+  "PARTICIPANTS": "Neonates with suspected genetic diseases in intensive care at Tianjin Children's Hospital, 2018–2021.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Zhang R, Cui X, Zhang Y, et al. Whole-exome sequencing as the first-tier test for patients in neonatal intensive care unit: a Chinese single-center study. BMC Pediatr (2024). doi:10.1186/s12887-024-04820-0. PMID 38778310",
+  "TAGS": [
+    "Biobank / cohort",
+    "Clinical series",
+    "Study-defined sample",
+    "WES"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "Whole-exome sequencing as the first-tier test for patients in neonatal intensive care unit: a Chinese single-center study.",
+        "authors_short": "Zhang R, Cui X, Zhang Y, et al",
+        "journal": "BMC Pediatr",
+        "pmid": "38778310",
+        "doi": "10.1186/s12887-024-04820-0",
+        "pmcid": "PMC11110365",
+        "id": "pmid:38778310",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38778310/",
+        "year": 2024,
+        "citation": "Zhang R, Cui X, Zhang Y, et al. Whole-exome sequencing as the first-tier test for patients in neonatal intensive care unit: a Chinese single-center study. BMC Pediatr (2024). doi:10.1186/s12887-024-04820-0. PMID 38778310"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "WES",
+        "scale": {
+          "op": "~",
+          "value": 120
+        },
+        "unit": "people",
+        "stage": "assayed",
+        "scope": "Neonates with suspected genetic diseases in intensive care at Tianjin Children's Hospital, 2018–2021.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11110365/",
+        "ref": "pmid:38778310",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:38778310",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Clinical series",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "quantified",
+        "refs": [
+          "pmid:38778310"
+        ]
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "天津儿童医院新生儿重症病例组",
+      "area_zh": "天津",
+      "group_zh": "临床研究",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 120 人",
+      "method_zh": "WES",
+      "note_zh": "回顾性临床观察，疑似遗传性疾病的新生儿接受 WES。",
+      "evidence_location_zh": "论文摘要",
+      "source_pmid": "38778310",
+      "threshold_met": true,
+      "province_codes": [
+        "TJ"
+      ]
+    }
+  }
+}

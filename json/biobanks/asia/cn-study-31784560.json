@@ -1,0 +1,103 @@
+{
+  "NAME": "Seven-centre epilepsy trio exome reanalysis (PMID 31784560)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "family-based",
+  "SAMPLE SIZE": "~820 WES",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/31784560/",
+  "DESCRIPTION": "Probands with suspected genetic epilepsy in seven participating hospitals whose initial trio-WES reports were negative, 2016–2018.",
+  "PARTICIPANTS": "Probands with suspected genetic epilepsy in seven participating hospitals whose initial trio-WES reports were negative, 2016–2018.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Li J, Gao K, Cai S, et al. Germline de novo variants in CSNK2B in Chinese patients with epilepsy. Sci Rep (2019). doi:10.1038/s41598-019-53484-9. PMID 31784560",
+  "TAGS": [
+    "Biobank / cohort",
+    "Family-based",
+    "WES",
+    "Study-defined sample"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "Germline de novo variants in CSNK2B in Chinese patients with epilepsy.",
+        "authors_short": "Li J, Gao K, Cai S, et al",
+        "journal": "Sci Rep",
+        "pmid": "31784560",
+        "doi": "10.1038/s41598-019-53484-9",
+        "pmcid": "PMC6884442",
+        "id": "pmid:31784560",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31784560/",
+        "year": 2019,
+        "citation": "Li J, Gao K, Cai S, et al. Germline de novo variants in CSNK2B in Chinese patients with epilepsy. Sci Rep (2019). doi:10.1038/s41598-019-53484-9. PMID 31784560"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "WES",
+        "scale": {
+          "op": "~",
+          "value": 820
+        },
+        "unit": "people",
+        "stage": "analysis",
+        "scope": "Probands with suspected genetic epilepsy in seven participating hospitals whose initial trio-WES reports were negative, 2016–2018.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6884442/",
+        "ref": "pmid:31784560",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:31784560",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Family-based",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "quantified",
+        "refs": [
+          "pmid:31784560"
+        ]
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "七院疑似遗传性癫痫家系再分析",
+      "area_zh": "西安交大二附院、北大第一医院等七院",
+      "group_zh": "家系与双生子",
+      "method_zh": "WES",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 820 人（多地合计）",
+      "note_zh": "按 816 名初次报告阴性的先证者计。未重复计入父母，也不以阳性个案数代表全组。西安交大二附院为参加单位之一。",
+      "source_pmid": "31784560",
+      "evidence_location_zh": "论文方法",
+      "threshold_met": true,
+      "xian_scope": "pooled",
+      "xian_minimum_confirmed": null,
+      "northwest_involved": true,
+      "study_total": 816,
+      "province_codes": [
+        "BJ",
+        "SN"
+      ]
+    }
+  }
+}

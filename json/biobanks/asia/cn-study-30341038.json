@@ -1,0 +1,96 @@
+{
+  "NAME": "Seven-site schizophrenia imaging and cognition study (PMID 30341038)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "case-control study",
+  "SAMPLE SIZE": "~900 array",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/30341038/",
+  "DESCRIPTION": "Patients with schizophrenia and healthy controls with brain MRI and genome-wide OmniZhongHua-8 genotyping in the primary cohort.",
+  "PARTICIPANTS": "Patients with schizophrenia and healthy controls with brain MRI and genome-wide OmniZhongHua-8 genotyping in the primary cohort.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Luo N, Sui J, Chen J, et al. A Schizophrenia-Related Genetic-Brain-Cognition Pathway Revealed in a Large Chinese Population. EBioMedicine (2018). doi:10.1016/j.ebiom.2018.10.009. PMID 30341038",
+  "TAGS": [
+    "Biobank / cohort",
+    "Case-control study",
+    "Genotyping array",
+    "Imaging",
+    "Study-defined sample"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "A Schizophrenia-Related Genetic-Brain-Cognition Pathway Revealed in a Large Chinese Population.",
+        "authors_short": "Luo N, Sui J, Chen J, et al",
+        "journal": "EBioMedicine",
+        "pmid": "30341038",
+        "doi": "10.1016/j.ebiom.2018.10.009",
+        "pmcid": "PMC6284414",
+        "id": "pmid:30341038",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30341038/",
+        "year": 2018,
+        "citation": "Luo N, Sui J, Chen J, et al. A Schizophrenia-Related Genetic-Brain-Cognition Pathway Revealed in a Large Chinese Population. EBioMedicine (2018). doi:10.1016/j.ebiom.2018.10.009. PMID 30341038"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "array",
+        "scale": {
+          "op": "~",
+          "value": 900
+        },
+        "unit": "people",
+        "stage": "analysis",
+        "scope": "Patients with schizophrenia and healthy controls with brain MRI and genome-wide OmniZhongHua-8 genotyping in the primary cohort.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6284414/",
+        "ref": "pmid:30341038",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:30341038",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Case-control study",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "pmid:30341038"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "精神分裂症脑影像与认知七中心研究",
+      "area_zh": "中国七中心",
+      "group_zh": "专病与临床队列",
+      "method_zh": "芯片",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 900 人",
+      "note_zh": "首组 450 名病例与 455 名对照做全基因组芯片分型。论文聚焦其中部分位点，独立验证组未计。",
+      "source_pmid": "30341038",
+      "evidence_location_zh": "论文方法",
+      "threshold_met": true
+    }
+  }
+}

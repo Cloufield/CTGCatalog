@@ -1,0 +1,119 @@
+{
+  "NAME": "Myopia Associated Genetics and Intervention Consortium",
+  "SHORT NAME": "MAGIC",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "disease cohort",
+  "SAMPLE SIZE": "~9.4k WES",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/42209431/",
+  "DESCRIPTION": "Unrelated high-myopia patients in the exome-based screening study.",
+  "PARTICIPANTS": "Unrelated high-myopia patients in the exome-based screening study.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Chen ZJ, Zhang R, Wu H, et al. The MAGIC Cohort Study: Genetic Associations of Anisometropia in Chinese Population. Genomics Proteomics Bioinformatics (2026). doi:10.1093/gpbjnl/qzag039. PMID 42209431",
+  "TAGS": [
+    "Biobank / cohort",
+    "Disease cohort",
+    "WES"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "The MAGIC Cohort Study: Genetic Associations of Anisometropia in Chinese Population.",
+        "authors_short": "Chen ZJ, Zhang R, Wu H, et al",
+        "journal": "Genomics Proteomics Bioinformatics",
+        "pmid": "42209431",
+        "doi": "10.1093/gpbjnl/qzag039",
+        "id": "pmid:42209431",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42209431/",
+        "year": 2026,
+        "citation": "Chen ZJ, Zhang R, Wu H, et al. The MAGIC Cohort Study: Genetic Associations of Anisometropia in Chinese Population. Genomics Proteomics Bioinformatics (2026). doi:10.1093/gpbjnl/qzag039. PMID 42209431"
+      },
+      {
+        "title": "Screening Mutations of the Monogenic Syndromic High Myopia by Whole Exome Sequencing From MAGIC Project.",
+        "authors_short": "Chen C, An G, Yu X, et al",
+        "journal": "Invest Ophthalmol Vis Sci",
+        "pmid": "38315492",
+        "doi": "10.1167/iovs.65.2.9",
+        "pmcid": "PMC10851780",
+        "id": "pmid:38315492",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38315492/",
+        "year": 2024,
+        "citation": "Chen C, An G, Yu X, et al. Screening Mutations of the Monogenic Syndromic High Myopia by Whole Exome Sequencing From MAGIC Project. Invest Ophthalmol Vis Sci (2024). doi:10.1167/iovs.65.2.9. PMID 38315492"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "WES",
+        "scale": {
+          "op": "~",
+          "value": 9400
+        },
+        "unit": "people",
+        "stage": "analysis",
+        "scope": "Unrelated high-myopia patients in the exome-based screening study.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10851780/",
+        "ref": "pmid:38315492",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:42209431",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Disease cohort",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [
+      {
+        "target": "biobanks/asia/cn-study-37171956",
+        "ref": "pmid:42209431",
+        "relation": "check_overlap"
+      }
+    ],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "quantified",
+        "refs": [
+          "pmid:38315492"
+        ]
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "温州近视遗传与干预队列",
+      "area_zh": "浙江温州",
+      "group_zh": "专病与临床队列",
+      "name_status": "named",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 9,400 人",
+      "method_zh": "WES",
+      "note_zh": "按高度近视 WES 研究子集计，未将后期招募人数当作已测序人数。",
+      "evidence_location_zh": "论文正文或表格",
+      "source_pmid": "38315492",
+      "threshold_met": true,
+      "province_codes": [
+        "ZJ"
+      ]
+    },
+    "overlap_check": [
+      "biobanks/asia/cn-study-37171956"
+    ]
+  }
+}

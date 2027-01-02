@@ -1,0 +1,125 @@
+{
+  "NAME": "Chinese Consortium for Prostate Cancer Genetics",
+  "SHORT NAME": "ChinaPCa",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "case-control study",
+  "SAMPLE SIZE": "~2.4k array",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/23023329/",
+  "DESCRIPTION": "Chinese Consortium for Prostate Cancer Genetics. Discovery analysis, 1,417 cases and 1,008 controls.",
+  "PARTICIPANTS": "Chinese Consortium for Prostate Cancer Genetics. Discovery analysis, 1,417 cases and 1,008 controls.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Xu J, Mo Z, Ye D, et al. Genome-wide association study in Chinese men identifies two new prostate cancer risk loci at 9q31.2 and 19q13.4. Nat Genet (2012). doi:10.1038/ng.2424. PMID 23023329",
+  "TAGS": [
+    "Biobank / cohort",
+    "Case-control study",
+    "Genotyping array",
+    "GWAS"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "Genome-wide association study in Chinese men identifies two new prostate cancer risk loci at 9q31.2 and 19q13.4.",
+        "authors_short": "Xu J, Mo Z, Ye D, et al",
+        "journal": "Nat Genet",
+        "pmid": "23023329",
+        "doi": "10.1038/ng.2424",
+        "pmcid": "PMC4116636",
+        "id": "pmid:23023329",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23023329/",
+        "year": 2012,
+        "citation": "Xu J, Mo Z, Ye D, et al. Genome-wide association study in Chinese men identifies two new prostate cancer risk loci at 9q31.2 and 19q13.4. Nat Genet (2012). doi:10.1038/ng.2424. PMID 23023329"
+      },
+      {
+        "title": "Genome-Wide Association Study of Bladder Cancer in a Chinese Cohort Reveals a New Susceptibility Locus at 5q12.3.",
+        "authors_short": "Wang M, Li Z, Chu H, et al",
+        "journal": "Cancer Res",
+        "pmid": "27206850",
+        "doi": "10.1158/0008-5472.CAN-15-2564",
+        "id": "pmid:27206850",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27206850/",
+        "year": 2016,
+        "citation": "Wang M, Li Z, Chu H, et al. Genome-Wide Association Study of Bladder Cancer in a Chinese Cohort Reveals a New Susceptibility Locus at 5q12.3. Cancer Res (2016). doi:10.1158/0008-5472.CAN-15-2564. PMID 27206850"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "array",
+        "scale": {
+          "op": "~",
+          "value": 2400
+        },
+        "unit": "people",
+        "stage": "analysis",
+        "scope": "Chinese Consortium for Prostate Cancer Genetics. Discovery analysis, 1,417 cases and 1,008 controls.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4116636/",
+        "ref": "pmid:23023329",
+        "summary_order": 1,
+        "n": 2425,
+        "relation": "="
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:23023329",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Case-control study",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [
+      {
+        "target": "biobanks/asia/cn-study-27206850",
+        "ref": "pmid:27206850",
+        "relation": "shared_subset"
+      }
+    ],
+    "assays": {
+      "array": {
+        "status": "quantified",
+        "refs": [
+          "pmid:23023329"
+        ]
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "中国前列腺癌遗传学协作组",
+      "area_zh": "中国 · 上海对照",
+      "group_zh": "专病与临床队列",
+      "method_zh": "芯片",
+      "name_status": "named",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 2,400 人",
+      "note_zh": "发现阶段 1,417 例病例、1,008 名对照。取质控后分析人数。上海对照也用于膀胱癌研究。",
+      "source_pmid": "23023329",
+      "evidence_location_zh": "论文正文",
+      "threshold_met": true,
+      "topic_zh": "其他肿瘤与筛查",
+      "cases": 1417,
+      "controls": 1008,
+      "province_codes": [
+        "SH"
+      ]
+    },
+    "overlap_check": [
+      "biobanks/asia/cn-study-27206850"
+    ]
+  }
+}

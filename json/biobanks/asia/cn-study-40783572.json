@@ -1,0 +1,110 @@
+{
+  "NAME": "Lung cancer non-coding variant WGS discovery study (PMID 40783572)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "case-control study",
+  "SAMPLE SIZE": "~11k WGS",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/40783572/",
+  "DESCRIPTION": "Chinese participants sequenced for the discovery stage of a lung cancer study. The combined analysis and previous lung cancer series are not added.",
+  "PARTICIPANTS": "Chinese participants sequenced for the discovery stage of a lung cancer study. The combined analysis and previous lung cancer series are not added.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Zhou D, Wu M, Tan Q, et al. Non-coding genetic elements of lung cancer identified using whole genome sequencing in 13,722 Chinese. Nat Commun (2025). doi:10.1038/s41467-025-62459-6. PMID 40783572",
+  "TAGS": [
+    "Biobank / cohort",
+    "Case-control study",
+    "WGS",
+    "Study-defined sample",
+    "GWAS"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "pmid": "40783572",
+        "pmcid": "PMC12335547",
+        "title": "Non-coding genetic elements of lung cancer identified using whole genome sequencing in 13,722 Chinese.",
+        "authors_short": "Zhou D, Wu M, Tan Q, et al",
+        "journal": "Nat Commun",
+        "doi": "10.1038/s41467-025-62459-6",
+        "id": "pmid:40783572",
+        "year": 2025,
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40783572/",
+        "citation": "Zhou D, Wu M, Tan Q, et al. Non-coding genetic elements of lung cancer identified using whole genome sequencing in 13,722 Chinese. Nat Commun (2025). doi:10.1038/s41467-025-62459-6. PMID 40783572"
+      },
+      {
+        "pmid": "36113475",
+        "title": "Analyses of rare predisposing variants of lung cancer in 6,004 whole genomes in Chinese.",
+        "authors_short": "Wang C, Dai J, Qin N, et al",
+        "journal": "Cancer Cell",
+        "doi": "10.1016/j.ccell.2022.08.013",
+        "id": "pmid:36113475",
+        "year": 2022,
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36113475/",
+        "citation": "Wang C, Dai J, Qin N, et al. Analyses of rare predisposing variants of lung cancer in 6,004 whole genomes in Chinese. Cancer Cell (2022). doi:10.1016/j.ccell.2022.08.013. PMID 36113475"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "WGS",
+        "unit": "people",
+        "stage": "analysis",
+        "n": 11058,
+        "relation": "=",
+        "scale": {
+          "op": "~",
+          "value": 11000
+        },
+        "scope": "Chinese participants sequenced for the discovery stage of a lung cancer study. The combined analysis and previous lung cancer series are not added.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12335547/",
+        "ref": "pmid:40783572",
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:40783572",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Case-control study",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "quantified",
+        "refs": [
+          "pmid:40783572"
+        ]
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "肺癌非编码变异全基因组研究",
+      "area_zh": "多地区",
+      "group_zh": "专病与临床队列",
+      "method_zh": "WGS",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 11,000 人",
+      "note_zh": "按发现阶段 11,058 人计。合并分析的 13,722 人、早期 6,004 人测序研究及肺癌芯片队列不可直接累加。",
+      "evidence_location_zh": "论文研究设计与发现阶段",
+      "threshold_met": true,
+      "source_pmid": "40783572"
+    }
+  }
+}

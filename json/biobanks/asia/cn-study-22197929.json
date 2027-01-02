@@ -1,0 +1,98 @@
+{
+  "NAME": "Han Chinese IgA nephropathy GWAS (PMID 22197929)",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "case-control study",
+  "SAMPLE SIZE": "~5.7k genome-wide genotypes",
+  "URL": "https://pubmed.ncbi.nlm.nih.gov/22197929/",
+  "DESCRIPTION": "Han Chinese IgA nephropathy GWAS. Discovery analysis, 1,434 cases and 4,270 controls.",
+  "PARTICIPANTS": "Han Chinese IgA nephropathy GWAS. Discovery analysis, 1,434 cases and 4,270 controls.",
+  "MAIN_ANCESTRY": "Not assigned",
+  "ADDED": "2027-01",
+  "LAST_REVIEWED": "2027-01",
+  "CITATION": "Yu XQ, Li M, Zhang H, et al. A genome-wide association study in Han Chinese identifies multiple susceptibility loci for IgA nephropathy. Nat Genet (2011). doi:10.1038/ng.1047. PMID 22197929",
+  "TAGS": [
+    "Biobank / cohort",
+    "Case-control study",
+    "Genome-wide genotyping",
+    "GWAS",
+    "Study-defined sample"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "references": [
+      {
+        "title": "A genome-wide association study in Han Chinese identifies multiple susceptibility loci for IgA nephropathy.",
+        "authors_short": "Yu XQ, Li M, Zhang H, et al",
+        "journal": "Nat Genet",
+        "pmid": "22197929",
+        "doi": "10.1038/ng.1047",
+        "id": "pmid:22197929",
+        "type": "article",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/22197929/",
+        "year": 2011,
+        "citation": "Yu XQ, Li M, Zhang H, et al. A genome-wide association study in Han Chinese identifies multiple susceptibility loci for IgA nephropathy. Nat Genet (2011). doi:10.1038/ng.1047. PMID 22197929"
+      }
+    ],
+    "counts": [
+      {
+        "metric": "genotype",
+        "scale": {
+          "op": "~",
+          "value": 5700
+        },
+        "unit": "people",
+        "stage": "analysis",
+        "scope": "Han Chinese IgA nephropathy GWAS. Discovery analysis, 1,434 cases and 4,270 controls.",
+        "source": "https://doi.org/10.1038/ng.1047",
+        "ref": "pmid:22197929",
+        "summary_order": 1,
+        "n": 5704,
+        "relation": "="
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "pmid:22197929",
+    "citation_role": "study",
+    "resource": {
+      "version": 1,
+      "type": "Case-control study",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "IgA 肾病两阶段研究",
+      "area_zh": "中国汉族人群",
+      "group_zh": "专病与临床队列",
+      "method_zh": "全基因组分型",
+      "name_status": "descriptive",
+      "follow_up_zh": "未标明随访",
+      "scale_zh": "约 5,700 人",
+      "note_zh": "发现阶段 1,434 例病例、4,270 名对照。",
+      "source_pmid": "22197929",
+      "evidence_location_zh": "论文摘要",
+      "threshold_met": true,
+      "topic_zh": "其他专病",
+      "cases": 1434,
+      "controls": 4270
+    }
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "NAME": "Pakistan Genome Resource",
+  "SECTION": "Biobanks",
+  "TOPIC": "ASIA",
+  "CONTINENT": "ASIA",
+  "STUDY TYPE": "genomic biobank",
+  "MAIN_ANCESTRY": "SAS",
+  "PARTICIPANTS": "Participants recruited in Pakistan",
+  "ADDED": "2027-01",
+  "SAMPLE SIZE": "~170k participants / ~170k WES samples / ~7k WGS samples",
+  "DESCRIPTION": "The Pakistan Genome Resource investigates rare variants, autozygosity and natural loss of gene function. The study reports participants and separate exome and genome sample counts after filtering. The estimates are rounded independently.",
+  "SHORT NAME": "PGR",
+  "URL": "https://www.nature.com/articles/s41586-026-10667-5",
+  "MANUAL_CITATION": "Analysis of 173,303 exomes and genomes in the Pakistan Genome Resource. doi:10.1038/s41586-026-10667-5",
+  "CITATION": "Koch C, Khalid S, Khan MZ, et al. Analysis of 173,303 exomes and genomes in the Pakistan Genome Resource. Nature (2026). doi:10.1038/s41586-026-10667-5. PMID 42310464",
+  "TAGS": [
+    "Biobank / cohort",
+    "Genomic biobank",
+    "WES",
+    "WGS"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "cohort",
+        "n": 173303,
+        "relation": "=",
+        "scope": "Pakistan Genome Resource participants in the 2026 study",
+        "source": "https://www.nature.com/articles/s41586-026-10667-5",
+        "ref": "pmid:42310464",
+        "unit": "people",
+        "stage": "cohort",
+        "scale": {
+          "op": "~",
+          "value": 170000
+        },
+        "summary_order": 1
+      },
+      {
+        "metric": "WES",
+        "n": 166625,
+        "relation": "=",
+        "unit": "samples",
+        "stage": "after_qc",
+        "scope": "Samples analysed after filtering in the PGR study, WES",
+        "scale": {
+          "op": "~",
+          "value": 170000
+        },
+        "ref": "pmid:42310464",
+        "source": "https://www.nature.com/articles/s41586-026-10667-5",
+        "summary_order": 2
+      },
+      {
+        "metric": "WGS",
+        "n": 6678,
+        "relation": "=",
+        "unit": "samples",
+        "stage": "after_qc",
+        "scope": "Samples analysed after filtering in the PGR study, WGS",
+        "scale": {
+          "op": "~",
+          "value": 7000
+        },
+        "ref": "pmid:42310464",
+        "source": "https://www.nature.com/articles/s41586-026-10667-5",
+        "summary_order": 3
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "pmid:42310464",
+        "type": "article",
+        "title": "Analysis of 173,303 exomes and genomes in the Pakistan Genome Resource.",
+        "citation": "Koch C, Khalid S, Khan MZ, et al. Analysis of 173,303 exomes and genomes in the Pakistan Genome Resource. Nature (2026). doi:10.1038/s41586-026-10667-5. PMID 42310464",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42310464/",
+        "year": 2026,
+        "authors_short": "Koch C, Khalid S, Khan MZ, et al",
+        "pmid": "42310464",
+        "pmcid": "PMC13489957",
+        "journal": "Nature",
+        "volume": "656",
+        "issue": "8128",
+        "pages": "670-679",
+        "doi": "10.1038/s41586-026-10667-5"
+      }
+    ],
+    "primary_reference": "pmid:42310464",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Genomic biobank",
+      "geography": "single",
+      "country_code": "PK",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "quantified",
+        "refs": [
+          "pmid:42310464"
+        ]
+      },
+      "WGS": {
+        "status": "quantified",
+        "refs": [
+          "pmid:42310464"
+        ]
+      }
+    },
+    "size_status": "reported"
+  }
+}

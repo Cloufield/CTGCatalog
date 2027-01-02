@@ -3,12 +3,59 @@
   "SECTION": "Biobanks",
   "TOPIC": "AMERICA",
   "CONTINENT": "AMERICA",
-  "SAMPLE SIZE": "~20k",
-  "URL": "https://www.galatea.bio/#main-biobank",
-  "DESCRIPTION": " Biobank consented samples with associated clinical data from diverse populations from throughout the United States and Latin America via healthcare and biopharma partnerships.",
-  "_meta": {
-    "source_sheet": "Biobanks"
-  },
+  "SAMPLE SIZE": "Not confirmed",
+  "URL": "https://bbofa.org/",
+  "DESCRIPTION": "The Biobank of the Americas recruits participants from diverse backgrounds in the US and Latin America to study genetic variation and disease. The project site does not specify a current count by genomic assay.",
   "MAIN_ANCESTRY": "AMR,EUR",
-  "PARTICIPANTS": "US and Latin American clinical / biopharma-linked participants"
+  "PARTICIPANTS": "US and Latin American clinical / biopharma-linked participants",
+  "MANUAL_CITATION": "The Biobank of the Americas. https://bbofa.org/",
+  "LAST_REVIEWED": "2027-01",
+  "STUDY TYPE": "biobank network or infrastructure",
+  "CITATION": "The Biobank of the Americas. https://bbofa.org/ (accessed 2027-01-02).",
+  "TAGS": [
+    "Biobank / cohort",
+    "Biobank infrastructure"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "unverified_legacy_size": "~20k",
+    "resource_source": "https://bbofa.org/",
+    "references": [
+      {
+        "id": "url:b4091db3a64272ff",
+        "type": "project",
+        "url": "https://bbofa.org/",
+        "title": "The Biobank of the Americas",
+        "accessed": "2027-01-02",
+        "citation": "The Biobank of the Americas. https://bbofa.org/ (accessed 2027-01-02)."
+      }
+    ],
+    "counts": [],
+    "counts_checked": "2027-01-02",
+    "primary_reference": "url:b4091db3a64272ff",
+    "citation_role": "website",
+    "resource": {
+      "version": 1,
+      "type": "Biobank infrastructure",
+      "geography": "multinational",
+      "country_code": null,
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "unknown",
+        "refs": []
+      }
+    },
+    "size_status": "unknown"
+  }
 }

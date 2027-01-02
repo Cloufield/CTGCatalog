@@ -4,14 +4,98 @@
   "SECTION": "Biobanks",
   "TOPIC": "ASIA",
   "CONTINENT": "ASIA",
-  "SAMPLE SIZE": "~114k",
+  "SAMPLE SIZE": "~100k across platforms",
   "NOTE": "PGG.Han\nShanghaiTech University; University of Chinese Academy of Sciences",
   "MANUAL_CITATION": "Gao, Y., Zhang, C., Yuan, L., Ling, Y., Wang, X., Liu, C., ... & Xu, S. (2020). PGG. Han: the Han Chinese genome database and analysis platform. Nucleic acids research, 48(D1), D971-D976.",
   "URL": "https://www.hanchinesegenomes.org/",
-  "DESCRIPTION": "a reference panel of 114 783 Han Chinese individuals (the Han100K), with whole-genome deep-sequenced or high-density genome-wide single-nucleotide variants (SNVs) genotyped or imputed.",
-  "_meta": {
-    "source_sheet": "Biobanks"
-  },
+  "DESCRIPTION": "PGG.Han combines whole genomes and high-density genome-wide variants from Han Chinese participants. The combined scale cannot be assigned to sequencing alone.",
   "MAIN_ANCESTRY": "EAS",
-  "PARTICIPANTS": "Han Chinese adults (reference genomes)"
+  "PARTICIPANTS": "Han Chinese adults (reference genomes)",
+  "LAST_REVIEWED": "2027-01",
+  "STUDY TYPE": "reference resource",
+  "CITATION": "Gao Y, Zhang C, Yuan L, et al. PGG.Han: the Han Chinese genome database and analysis platform. Nucleic Acids Res (2020). doi:10.1093/nar/gkz829. PMID 31584086",
+  "TAGS": [
+    "Biobank / cohort",
+    "Genomic reference resource"
+  ],
+  "_meta": {
+    "source_sheet": "Biobanks",
+    "counts": [
+      {
+        "metric": "mixed_genomic",
+        "n": 114783,
+        "relation": "=",
+        "scope": "PGG.Han, whole genomes or high-density genome-wide variants",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/31584086/",
+        "ref": "pmid:31584086",
+        "unit": "people",
+        "stage": "analysis",
+        "scale": {
+          "op": "~",
+          "value": 100000
+        },
+        "summary_order": 1
+      }
+    ],
+    "counts_checked": "2027-01-02",
+    "references": [
+      {
+        "id": "pmid:31584086",
+        "type": "article",
+        "title": "PGG.Han: the Han Chinese genome database and analysis platform.",
+        "citation": "Gao Y, Zhang C, Yuan L, et al. PGG.Han: the Han Chinese genome database and analysis platform. Nucleic Acids Res (2020). doi:10.1093/nar/gkz829. PMID 31584086",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31584086/",
+        "year": 2020,
+        "authors_short": "Gao Y, Zhang C, Yuan L, et al",
+        "pmid": "31584086",
+        "pmcid": "PMC6943055",
+        "journal": "Nucleic Acids Res",
+        "volume": "48",
+        "issue": "d1",
+        "pages": "D971-D976",
+        "doi": "10.1093/nar/gkz829"
+      }
+    ],
+    "primary_reference": "pmid:31584086",
+    "citation_role": "resource",
+    "resource": {
+      "version": 1,
+      "type": "Genomic reference resource",
+      "geography": "single",
+      "country_code": "CN",
+      "access_links": []
+    },
+    "relationships": [],
+    "assays": {
+      "array": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WES": {
+        "status": "unknown",
+        "refs": []
+      },
+      "WGS": {
+        "status": "combined",
+        "refs": [
+          "pmid:31584086"
+        ]
+      }
+    },
+    "size_status": "reported",
+    "cn_review": {
+      "name_zh": "汉族人群基因组计划一期",
+      "area_zh": "中国多地区",
+      "group_zh": "群体参考",
+      "method_zh": "WGS 或分型",
+      "scale_zh": "约 10 万人",
+      "note_zh": "合并不同来源的基因组和高密度分型数据，不能全部算作 WGS。",
+      "source_pmid": "31584086",
+      "name_status": "named",
+      "follow_up_zh": "未标明随访",
+      "evidence_location_zh": "论文",
+      "threshold_met": true,
+      "also_global": true
+    }
+  }
 }
